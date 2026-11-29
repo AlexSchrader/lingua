@@ -95,7 +95,15 @@ export default function ChoiceCard({ item, allItems, onGraded, onCantHear, audio
         {listening ? (
           // onCantHear tells the session the learner could not hear it - a signal
           // about the ROOM more often than about the word. See TypeCard.
-          <ListenPrompt item={item} onShowIt={() => { onCantHear?.(item.id); setRevealed(true); setPicked(null); }} />
+          // The escape is for BEFORE an answer. Once one is in, the right option is
+          // already green: "Show it" there used to clear the pick (setPicked(null)) and
+          // let the learner re-pick for a `good` grade. Hidden once answered, as on
+          // TypeCard, and the handler refuses a late tap anyway.
+          <ListenPrompt
+            item={item}
+            showEscape={!answered}
+            onShowIt={() => { if (answered) return; onCantHear?.(item.id); setRevealed(true); }}
+          />
         ) : reverse ? (
           <span style={{ fontSize: 28, fontWeight: 600, textAlign: "center" }}>{item.meaning}</span>
         ) : (
@@ -173,7 +181,7 @@ export default function ChoiceCard({ item, allItems, onGraded, onCantHear, audio
 
 // Kept as its own component so `useItemAudio` (which autoplays on mount) is only
 // active in listening mode — a plain choice never auto-speaks and gives itself away.
-function ListenPrompt({ item, onShowIt }) {
+function ListenPrompt({ item, onShowIt, showEscape = true }) {
   const { play, active } = useItemAudio(item);
   return (
     <>
@@ -184,13 +192,15 @@ function ListenPrompt({ item, onShowIt }) {
       >
         <Volume2 size={30} />
       </button>
-      <button
-        data-bot="show"
-        onClick={onShowIt}
-        style={{ border: "none", background: "transparent", color: C.inkSoft, fontSize: 12, fontWeight: 700, fontFamily: F.body, cursor: "pointer", textDecoration: "underline" }}
-      >
-        Can't hear it? Show it
-      </button>
+      {showEscape && (
+        <button
+          data-bot="show"
+          onClick={onShowIt}
+          style={{ border: "none", background: "transparent", color: C.inkSoft, fontSize: 12, fontWeight: 700, fontFamily: F.body, cursor: "pointer", textDecoration: "underline" }}
+        >
+          Can't hear it? Show it
+        </button>
+      )}
     </>
   );
 }
