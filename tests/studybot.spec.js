@@ -385,6 +385,10 @@ test("Show it: Continue is ready at once after a can't-hear answer, an ordinary 
         await tap(page, "c0");
         await page.waitForTimeout(300);
         expect(await continueUp(), "an ordinary listening answer waits for its clip").toBe(false);
+        // Once answered, "Show it" is gone: it used to clear the pick and let the
+        // learner re-pick with the right option already green.
+        expect((await actions(page)).some((a) => a.id === "show"), "no Show it after an answer").toBe(false);
+        expect((await act(page, "show")).ok, "a late Show it does nothing").toBe(false);
         seen.waited = true;
       } else {
         await tap(page, "show");
