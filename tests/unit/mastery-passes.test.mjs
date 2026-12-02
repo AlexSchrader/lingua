@@ -113,3 +113,39 @@ test("migration runs once — an item with passes is left alone", () => {
   assert.equal(after.seeded, undefined);
   assert.deepEqual(after.passes, { choice: 3 });
 });
+
+// isMastered skips eligibleKinds for an item with no credit at all (no positive pass,
+// no positive `seeded`), because it is called for every item in the corpus on every
+// grade and every Today render. That shortcut must never change an answer: compare it
+// with the full rule over the WHOLE seeded corpus, for every credit shape that reaches
+// the fast path and the ones that just miss it.
+test("isMastered's no-credit fast path agrees with the full rule on every item", async () => {
+  const { seedItems } = await import("../../src/data/index.js");
+  const full = (it) => requiredPasses(it) > 0 && masteryPct(it) >= 1;
+  const all = Object.values(seedItems());
+  assert.ok(all.length > 1000, `expected the whole corpus, got ${all.length} items`);
+  let checked = 0, masteredSeen = 0;
+  for (const base of all) {
+    const kinds = eligibleKinds(base);
+    const shapes = [
+      {},                                                   // untouched, as seeded
+      { passes: {} },
+      { passes: Object.fromEntries(kinds.map((k) => [k, 0])) },
+      { passes: Object.fromEntries(kinds.map((k) => [k, -3])) },
+      { passes: { [kinds[0]]: "nope" }, seeded: "nope" },
+      { seeded: 0 },
+      { seeded: 999 },                                      // credit: takes the full path
+      { passes: allKinds(base) },                           // credit: mastered
+      { passes: allKinds(base, "15") },                     // string counts, as JSON may hold
+    ];
+    for (const s of shapes) {
+      const it = { ...base, ...s };
+      const got = isMastered(it);
+      assert.equal(got, full(it), `${base.id} ${JSON.stringify(s)}`);
+      if (got) masteredSeen++;
+      checked++;
+    }
+  }
+  assert.ok(masteredSeen > 0, "the comparison must include items that ARE mastered");
+  assert.ok(checked === all.length * 9);
+});

@@ -82,7 +82,29 @@ export function masteryPct(item) {
   return Math.max(0, Math.min(1, countedPasses(item) / need));
 }
 
+// Does the item carry ANY credit toward mastery - one positive pass on some kind, or
+// positive migration `seeded` credit? Without either, countedPasses is at most 0, so
+// masteryPct is 0 and isMastered is false whatever eligibleKinds says.
+//
+// WHY THIS EXISTS: isMastered is called for EVERY item in the corpus - the milestone
+// counters (earnedMilestones on every grade, nextMilestone on every Today/Stats render)
+// and Today's mastered tile scan all ~tens of thousands of items, nearly all untouched.
+// Each call ran eligibleKinds three times (sentence tokenising, cloze/particle checks),
+// so answering ONE card cost ~1 s of main thread on a phone-class CPU, and returning to
+// Today several seconds. Measured 2026-12-01 under 4x CPU throttle: Continue 3.5-4.5 s,
+// Back to Today 22 s, nearly all of it here (this is what timed the CI smoke out).
+// This is an exact fast path, not a rule change: tests/unit/mastery-passes.test.mjs
+// checks it agrees with the full computation over the whole seeded corpus.
+function hasMasteryCredit(item) {
+  if (Number(item?.seeded) > 0) return true;
+  const passes = item?.passes;
+  if (!passes) return false;
+  for (const k in passes) if (Number(passes[k]) > 0) return true;
+  return false;
+}
+
 export function isMastered(item) {
+  if (!hasMasteryCredit(item)) return false;
   return requiredPasses(item) > 0 && masteryPct(item) >= 1;
 }
 
