@@ -2,7 +2,10 @@ import { useNavigate, useLocation } from "react-router-dom";
 import { Home, ListTree, MessageCircle, BarChart3 } from "lucide-react";
 import { C, F } from "../theme.js";
 import { useStore, activeLangId } from "../store/useStore.js";
-import { companionName } from "../data/companions.js";
+import { navTabs } from "./navTabs.js";
+import { TUTOR_TAB } from "../lib/voiceTutor.js";
+
+const ICONS = { today: Home, ladder: ListTree, tutor: MessageCircle, stats: BarChart3 };
 
 const MAXW = 600; // keep tabs aligned with the centered content column (see AppShell)
 
@@ -14,12 +17,8 @@ export default function BottomNav() {
   // Resolved, not defaulted: `?? "ja"` named the tab after Japanese's companion for
   // any learner whose activeLang had not been written yet.
   const activeLang = activeLangId(useStore((s) => s.profile));
-  const TABS = [
-    { label: "Today", path: "/", icon: Home },
-    { label: "Ladder", path: "/ladder", icon: ListTree },
-    { label: companionName(activeLang), path: "/haruki", icon: MessageCircle },
-    { label: "Stats", path: "/stats", icon: BarChart3 },
-  ];
+  // The tutor tab only when there is a tutor to talk to (src/lib/voiceTutor.js).
+  const TABS = navTabs(activeLang, { tutor: TUTOR_TAB }).map((t) => ({ ...t, icon: ICONS[t.key] }));
 
   return (
     <nav

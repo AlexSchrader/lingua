@@ -19,6 +19,7 @@ import { useStore } from "./store/useStore.js";
 import { isPreview, authGateEnabled } from "./store/preview.js";
 import { testAuthSeed } from "./store/testAuth.js";
 import { STUDYBOT } from "./studybot/flag.js";
+import { TUTOR_TAB } from "./lib/voiceTutor.js";
 import { scheduleDailyReminder, notificationPermission } from "./lib/reminders.js";
 import { C, F, setActiveTheme, resolveTheme } from "./theme.js";
 
@@ -152,7 +153,9 @@ export default function App() {
       <Route element={<AppShell />}>
         <Route index element={<Today />} />
         <Route path="ladder" element={<Ladder />} />
-        <Route path="haruki" element={<Suspense fallback={null}><Haruki /></Suspense>} />
+        {/* Voice tutor off while its ElevenLabs account is gone (src/lib/voiceTutor.js):
+            an old bookmark or a typed URL lands on Today, not on a call that cannot connect. */}
+        <Route path="haruki" element={TUTOR_TAB ? <Suspense fallback={null}><Haruki /></Suspense> : <Navigate to="/" replace />} />
         <Route path="stats" element={<Stats />} />
         <Route path="settings" element={<Settings />} />
         <Route path="achievements" element={<Achievements />} />

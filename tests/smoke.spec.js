@@ -411,13 +411,23 @@ test("app mounts, no blank screen, no page errors", async ({ page }) => {
   await expect(page.getByText("Lingua")).toBeVisible();
 });
 
-test("can navigate all four tabs", async ({ page }) => {
+test("can navigate every tab, and the voice tutor stays out of reach while it is off", async ({ page }) => {
+  // The tutor tab was the fourth tab. It is off in normal builds until the new
+  // ElevenLabs account exists (src/lib/voiceTutor.js) — Alex, 2026-12-08: "the ais
+  // dont work in app my elevenlabs account got banned". Its naming per language is
+  // now asserted in tests/unit/nav-tabs.test.mjs.
   await page.addInitScript((json) => localStorage.setItem("lingua-v1", json), JSON.stringify(japaneseLearner()));
   await page.goto("/");
-  for (const tab of ["Today", "Ladder", "Haruki", "Stats"]) {
+  for (const tab of ["Today", "Ladder", "Stats"]) {
     await page.getByRole("button", { name: tab, exact: true }).click();
     await expect(page.locator("#root")).not.toBeEmpty();
   }
+  await expect(page.getByRole("button", { name: "Haruki", exact: true })).toHaveCount(0);
+  await expect(page.locator("nav button")).toHaveCount(3);
+  // An old bookmark to the tutor lands on Today, not on a call that cannot connect.
+  await page.goto("/haruki");
+  await expect(page).toHaveURL(/\/$/);
+  await expect(page.getByTestId("start-session")).toBeVisible();
 });
 
 test("Today shows capability signals, not the streak/XP scoreboard", async ({ page }) => {
@@ -1210,8 +1220,9 @@ test("French: a lesson completes, and no Japanese leaks onto a French card", asy
   await seedFrench(page);
   await page.goto("/");
 
-  // The tutor follows the active language — Mathieu, not Haruki.
-  await expect(page.getByRole("button", { name: "Mathieu", exact: true })).toBeVisible();
+  // No Japanese companion on a French learner's screen. (That the tutor tab is
+  // NAMED Mathieu is asserted in tests/unit/nav-tabs.test.mjs: the tab itself is off
+  // while the voice tutor's account is gone — src/lib/voiceTutor.js.)
   await expect(page.getByRole("button", { name: "Haruki", exact: true })).toHaveCount(0);
 
   await page.getByTestId("start-session").click();
