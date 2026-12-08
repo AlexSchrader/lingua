@@ -485,12 +485,25 @@ export const useStore = create(
           const wiped = (Number(blob?.resetAt) || 0) > (Number(s.resetAt) || 0);
           const base = wiped ? freshSeed() : (Object.keys(s.items).length ? s.items : freshSeed());
           const items = { ...base };
-          // The cloud blob carries only the progress overlay ({ rung, srs }); apply
-          // it onto the content-bearing base rather than replacing the item, so the
-          // learner keeps the latest curriculum content. Backward-compatible with a
-          // legacy full-item blob (rung/srs are still read; extra fields ignored).
+          // The cloud blob carries the progress overlay slimItems writes — rung, srs,
+          // and the mastery evidence: passes, passLog, seeded. Apply it onto the
+          // content-bearing base rather than replacing the item, so the learner keeps
+          // the latest curriculum content.
+          //
+          // Mastery evidence used to be dropped here (only rung/srs were read), so a
+          // pull reset every mastery bar on the receiving device — and that device's
+          // next upload then wrote the empty bars back over the cloud's. Each field
+          // falls back to the local value when the blob lacks it, exactly like
+          // rung/srs: an older blob written before mastery counted passes must not
+          // erase passes this device has.
           for (const [id, it] of Object.entries(blob.items ?? {})) {
-            if (items[id]) items[id] = { ...items[id], rung: it.rung ?? items[id].rung, srs: it.srs ?? items[id].srs };
+            const cur = items[id];
+            if (!cur) continue;
+            const next = { ...cur, rung: it.rung ?? cur.rung, srs: it.srs ?? cur.srs };
+            if (it.passes != null) next.passes = it.passes;
+            if (it.passLog != null) next.passLog = it.passLog;
+            if (it.seeded != null) next.seeded = it.seeded;
+            items[id] = next;
           }
           const next = { items, lastModified: Date.now(), resetAt: Number(blob?.resetAt) || s.resetAt || 0 };
           for (const k of ["languages", "streak", "stats", "daily", "devMode", "settings", "profile", "milestonesEarned"]) {
