@@ -86,7 +86,13 @@ function jsonb(v) {
 }
 
 let scenario = 0;
+let previous = null;
 async function boot(fake, { keepStore = false } = {}) {
+  // End the previous scenario's session even if that test failed before its own
+  // signOut — otherwise its cloudSync instance keeps reacting to this one's store.
+  if (previous?.authCb) previous.authCb("SIGNED_OUT", null);
+  previous = fake;
+  await settle();
   if (!keepStore) useStore.setState(pristine, true);
   globalThis.__fakeSupabase = fake;
   globalThis.document = Object.assign(new EventTarget(), { visibilityState: "visible" });
@@ -141,10 +147,12 @@ test("no upload of any kind before the sign-in comparison has run (app opened of
   fake.fetchFail = true; // offline at open: the comparison cannot run
   await signIn(fake);
   assert.equal(auth().status, "error");
+  useStore.getState().markImportantChange("Lesson complete");
   setRung(2); // studies offline
   await hide(); // closes the app with an upload pending: it retries the COMPARISON, not a push
   assert.equal(fake.upserts.length, 0, "nothing pushed over a cloud nobody compared with");
   assert.equal(auth().status, "error", "still offline: an honest error, never stuck on Syncing");
+  assert.equal(useStore.getState().syncNotice?.tone, "warn", "the save toast says it is not saved yet");
 
   fake.fetchFail = false;
   fake.cloud = cloudRow(1, Date.parse("2026-01-02")); // older than what this device did
@@ -191,6 +199,7 @@ test("a failed upload is NOT pushed over another device's newer work on return �
   await hide();
   assert.equal(auth().status, "error");
   const before = fake.upserts.length;
+  await hide(); // closing the app again (no upload pending) must NOT push the old failed state blind
 
   // Meanwhile the learner studies on the laptop, which saves newer progress.
   fake.uploadMode = "ok";
@@ -303,5 +312,47 @@ test("an answer given while an upload is in flight, then not sent, is not pulled
   await show(); // back online
   assert.equal(rung(), 3, "the unsent answer survived");
   assert.equal(fake.cloud.data.items[ID].rung, 3, "and was sent");
+  await signOut(fake);
+});
+
+test("sign out and in as someone else while the first check is still waiting: the new account still gets its check", async () => {
+  const fake = makeFake();
+  await boot(fake);
+  setRung(1, Date.parse("2026-01-01"));
+  let release;
+  fake.fetchHold = new Promise((r) => (release = r));
+  fake.authCb("SIGNED_IN", { user: { id: "A", email: null } }); // A's fetch hangs
+  await settle();
+  await signOut(fake);
+  fake.authCb("SIGNED_IN", { user: { id: "B", email: null } }); // B's fetch waits on the same network
+  await settle();
+  release();
+  await settle();
+  assert.equal(auth().initialSyncDone, true, "B is not stranded on the splash");
+  assert.equal(auth().status, "synced");
+  await signOut(fake);
+});
+
+test('"saved to your account" waits for the NEWEST change, not the upload that was already in flight', async () => {
+  const fake = makeFake();
+  await boot(fake);
+  setRung(1, Date.parse("2026-01-01"));
+  await signIn(fake);
+
+  fake.uploadMode = "hang";
+  setRung(2);
+  await hide(); // rung 2 in flight
+  useStore.getState().markImportantChange("Lesson complete");
+  setRung(3); // the lesson finishes while rung 2 is still on its way
+  fake.hung[0](); // rung 2 lands
+  await settle();
+  assert.equal(useStore.getState().syncNotice, null, "not 'saved' yet — the finished lesson has not gone up");
+  assert.equal(auth().status, "syncing");
+
+  await hide(); // rung 3's upload goes
+  fake.hung[1]();
+  await settle();
+  assert.match(useStore.getState().syncNotice?.text ?? "", /saved to your account/);
+  assert.equal(fake.cloud.data.items[ID].rung, 3);
   await signOut(fake);
 });

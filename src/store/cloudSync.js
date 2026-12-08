@@ -17,6 +17,10 @@ const DEBOUNCE_MS = 1500;
 const DECIDE_TIMEOUT_MS = 8000;
 
 let currentUser = null;
+// Bumped on every sign-in and sign-out. Async work captures it when it starts and
+// drops its result if it changed meanwhile — "the same user id" is not enough, since
+// A → sign out → A again is a new session whose comparison has not run yet.
+let session = 0;
 let lastSerialized = null; // last blob SEEN by onStoreChange (change-detection dedupe)
 // The last blob sync is DONE with: confirmed on the server, just pulled from it, or
 // deliberately refused by the empty-profile interlock. `lastSerialized` cannot do
@@ -24,11 +28,13 @@ let lastSerialized = null; // last blob SEEN by onStoreChange (change-detection 
 // to look finished and nothing ever retried it.
 let settledSerialized = null;
 let inFlightSerialized = null; // the blob an upload is sending right now
-// True while the FIRST comparison after sign-in is waiting on the cloud. Store changes
+// The FIRST comparison after sign-in is waiting on the cloud. Store changes
 // in that window are boot housekeeping — the app shell's daily rollover on the first
 // open of a new day, the deck reconciling with new content — and must not stamp this
 // device as "just changed", or the comparison sees a stale phone as the newest copy.
-let bootDeciding = false;
+// Holds the session number while that session's first comparison is in flight
+// (-1 otherwise), so an older session finishing late cannot switch it off.
+let bootSession = -1;
 // True once this sign-in's push-or-pull decision actually ran. A flush before that
 // would push local over a cloud nobody has compared it with — the exact overwrite
 // chooseSource exists to prevent — so uploadNow refuses until it has run.
@@ -98,6 +104,7 @@ async function uploadNow() {
   lastSerialized = serialized;
   inFlightSerialized = serialized;
   const userId = currentUser.id;
+  const mySession = session;
   const { ok, error } = await attemptUpload(() =>
     supabase.from("progress").upsert({
       user_id: userId,
@@ -110,7 +117,7 @@ async function uploadNow() {
   // Signed out, or into another account, while this was in flight: the answer is
   // about a session that no longer exists. Touch nothing — not the badge, not the
   // settled mark, not the interlock state the next sign-in seeds for itself.
-  if (currentUser?.id !== userId) return;
+  if (session !== mySession) return;
   if (ok) {
     settledSerialized = serialized;
     cloudHasProgress = hasMeaningfulProgress(blob);
@@ -190,9 +197,9 @@ function onStoreChange() {
   const ser = JSON.stringify(blobNow());
   if (ser === lastSerialized) return;
   lastSerialized = ser;
-  // Not during the first comparison: see bootDeciding. Whatever changed is still in
+  // Not during the first comparison: see bootSession. Whatever changed is still in
   // the blob — a push sends it, a pull replaces it with the newer cloud copy.
-  if (bootDeciding) return;
+  if (bootSession === session) return;
   useStore.getState().bumpModified();
   scheduleUpload();
 }
@@ -207,6 +214,7 @@ async function onSignIn(u) {
   // progress from another device on every single app open.
   lastSerialized = JSON.stringify(blobNow());
   currentUser = u;
+  session++;
   signInDecided = false;
   // Anything the device already carried is history as far as the upload guard is
   // concerned; only a reset performed from here on counts as live intent. Seeded HERE,
@@ -217,22 +225,24 @@ async function onSignIn(u) {
   // Best-effort: pull the chosen username so the UI can greet by handle. Not
   // awaited — the progress comparison below should not wait a round trip on it.
   loadUsername(u);
-  bootDeciding = true;
+  const mySession = session;
+  bootSession = mySession;
   try {
     await decideSource();
   } finally {
-    bootDeciding = false;
+    if (bootSession === mySession) bootSession = -1;
   }
 }
 
 async function loadUsername(u) {
+  const mySession = session;
   try {
     const { data: prof } = await supabase
       .from("profiles")
       .select("username")
       .eq("id", u.id)
       .maybeSingle();
-    if (prof?.username && currentUser?.id === u.id)
+    if (prof?.username && currentUser?.id === u.id && session === mySession)
       useStore.getState().setAuth({ user: { id: u.id, email: u.email ?? null, username: prof.username } });
   } catch {
     /* non-fatal — greeting just falls back to the display name */
@@ -252,14 +262,15 @@ function withTimeout(promise, ms) {
 // This sign-in's one comparison of local with the cloud: push, or pull. Runs at
 // sign-in, and again from catchUp if it could not run then (app opened offline) —
 // until it has run, uploadNow refuses to send anything at all.
-let deciding = false;
+let decidingSession = -1; // the session whose comparison is in flight, if any
 async function decideSource() {
   const u = currentUser;
-  if (!u || signInDecided || deciding) return;
-  deciding = true;
+  const mySession = session;
+  if (!u || signInDecided || decidingSession === mySession) return;
+  decidingSession = mySession;
   try {
     const cloud = await withTimeout(fetchCloud(u.id), DECIDE_TIMEOUT_MS);
-    if (currentUser?.id !== u.id) return; // signed out / switched account meanwhile
+    if (session !== mySession) return; // signed out / switched account meanwhile
     // Seed the safety interlock from the real cloud state BEFORE any local write can
     // fire an upload — this is what protects a real cloud from a torn local.
     cloudHasProgress = hasMeaningfulProgress(cloud?.blob);
@@ -277,31 +288,30 @@ async function decideSource() {
     if (decision === "pull" && cloud) {
       let blob = cloud.blob;
       if ((cloud.version ?? 1) < PERSIST_VERSION) blob = migrateState({ ...blob }, cloud.version);
-      applyingCloud = true;
-      useStore.getState().hydrateFromCloud(blob);
-      lastSerialized = JSON.stringify(blobNow());
-      settledSerialized = lastSerialized; // just pulled: this IS the server's copy
-      applyingCloud = false;
-      cloudHasProgress = hasMeaningfulProgress(blob);
+      applyCloud(blob);
       signInDecided = true;
       useStore.getState().setAuth({ status: "synced", error: null });
     } else {
       signInDecided = true;
-      await uploads.request(); // push — also creates the row on first sign-in
+      // Push — also creates the row on first sign-in. Not awaited: the upload settles
+      // the badge itself, and the onboarding gate (initialSyncDone) only needs to know
+      // nothing is coming DOWN. Awaiting it would hold a new sign-in behind a previous
+      // session's hung upload in the shared queue.
+      uploads.request();
     }
   } catch (e) {
-    if (currentUser?.id === u.id) {
+    if (session === mySession) {
       const error = String(e?.message ?? e);
       useStore.getState().setAuth({ status: "error", error });
       useStore.getState().resolveSyncNotice(false, error);
     }
   } finally {
-    deciding = false;
+    if (decidingSession === mySession) decidingSession = -1;
     // The initial post-sign-in pull is now resolved (pulled, pushed, or errored).
     // Release the onboarding gate: a returning user's `onboarded` has landed, and
     // any later "syncing" is just a debounced upload — which must NOT splash-unmount
     // the onboarding flow (that was the "Continue does nothing" trap). See App.jsx.
-    if (currentUser?.id === u.id) useStore.getState().setAuth({ initialSyncDone: true });
+    if (session === mySession) useStore.getState().setAuth({ initialSyncDone: true });
   }
 }
 
@@ -314,9 +324,10 @@ async function decideSource() {
 async function pullFromCloud() {
   if (!currentUser || applyingCloud) return false;
   const u = currentUser;
+  const mySession = session;
   try {
     const cloud = await fetchCloud(u.id);
-    if (currentUser?.id !== u.id) return false; // signed out / switched account meanwhile
+    if (session !== mySession) return false; // signed out / switched account meanwhile
     if (!cloud || cloud.blob == null) return true;
     // The cloud holds exactly what this device last sent or received: nothing new
     // from another device. Do not pull it back — the server's timestamp is later than
@@ -341,12 +352,7 @@ async function pullFromCloud() {
     }
     let blob = cloud.blob;
     if ((cloud.version ?? 1) < PERSIST_VERSION) blob = migrateState({ ...blob }, cloud.version);
-    applyingCloud = true;
-    useStore.getState().hydrateFromCloud(blob);
-    lastSerialized = JSON.stringify(blobNow());
-    settledSerialized = lastSerialized; // just pulled: this IS the server's copy
-    applyingCloud = false;
-    cloudHasProgress = hasMeaningfulProgress(blob);
+    applyCloud(blob);
     useStore.getState().setAuth({ status: "synced", error: null });
     return true;
   } catch {
@@ -370,8 +376,24 @@ async function catchUp() {
   if (await pullFromCloud()) retryUnsent();
 }
 
+// Put a cloud blob into the store without it echoing back as a local change.
+// try/finally: a throw inside hydrate must not leave applyingCloud stuck on, which
+// would silently stop every later change from syncing for the rest of the session.
+function applyCloud(blob) {
+  applyingCloud = true;
+  try {
+    useStore.getState().hydrateFromCloud(blob);
+  } finally {
+    applyingCloud = false;
+  }
+  lastSerialized = JSON.stringify(blobNow());
+  settledSerialized = lastSerialized; // just pulled: this IS the server's copy
+  cloudHasProgress = hasMeaningfulProgress(blob);
+}
+
 function onSignOut() {
   currentUser = null;
+  session++;
   clearTimeout(uploadTimer);
   signInDecided = false; // the next sign-in compares with its cloud before any flush
   settledSerialized = null;
@@ -541,7 +563,11 @@ export function initCloudSync() {
   };
   document.addEventListener("visibilitychange", maybeCatchUp);
   window.addEventListener("focus", maybeCatchUp);
-  window.addEventListener("online", maybeCatchUp);
+  // Reconnecting is rare and is exactly when unsent work should go: not throttled, or
+  // a foreground event while still offline would use up the window.
+  window.addEventListener("online", () => {
+    if (currentUser) catchUp();
+  });
 
   // Never let a pending upload die with the page. Hidden = app switched away or
   // closing (on phones often the last event a page gets); pagehide is the close-a-tab
