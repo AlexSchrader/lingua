@@ -57,7 +57,7 @@ export const UNIT37 = {
         { id: "ja-u37l3-ben", type: "kanji", front: "勉", reading: "ben", meaning: "effort", example: { jp: "日本語を勉強します。", en: "I study Japanese." }, accept: ["diligence", "study", "exertion"], hint: "勉 = effort / diligence (べん). 力 (power) at the bottom. 勉強 = study (pushing yourself)." },
         { id: "ja-u37l3-koto", type: "kanji", front: "事", reading: "koto", meaning: "matter", example: { jp: "その事を知っています。", en: "I know about that matter." }, accept: ["thing", "affair", "business (a matter)"], hint: "事 = matter / thing (こと). An abstract 'thing' or affair. 仕事 = work; 大事 = important." },
         { id: "ja-u37l3-in", type: "kanji", front: "員", reading: "in", meaning: "member", example: { jp: "店員に聞きます。", en: "I ask the shop clerk." }, accept: ["staff", "personnel", "employee"], hint: "員 = member / staff (いん). 店員 = shop clerk; 会社員 = company employee. 口 (mouth) + 貝 (shell)." },
-        { id: "ja-u37l3-koji", type: "vocab", front: "工事", reading: "kōji", meaning: "roadworks", example: { jp: "駅の前で工事をしています。", en: "There are roadworks in front of the station." }, drill: { jp: "道で工事をしています。", en: "There are roadworks on the road." }, accept: ["construction work","building work","the works"], hint: "工 (craft) + 事 (matter) — the work itself. 工事中 = under construction, on every street sign." },
+        { id: "ja-u37l3-koji", type: "vocab", front: "工事", reading: "kōji", meaning: "roadworks", example: { jp: "駅の前で工事をしています。", en: "There are roadworks in front of the station." }, drill: { jp: "工事はらいげつまでです。", en: "The construction work lasts until next month." }, accept: ["construction work","building work","the works"], hint: "工 (craft) + 事 (matter) — the work itself. 工事中 = under construction, on every street sign." },
       ],
     },
   ],

@@ -23,7 +23,7 @@ export const UNIT33 = {
         { id: "ja-u33l1-hiraku", type: "kanji", front: "開", reading: "hiraku", meaning: "to open", example: { jp: "本を開きます。", en: "I open the book." }, accept: ["open", "unseal", "open up"], hint: "開 = open. 門 (gate) with two hands lifting the bar off — the gate opens. 本を開く = open a book." },
         { id: "ja-u33l1-tsu", type: "kanji", front: "通", reading: "tsū", meaning: "pass through", example: { jp: "この道を通ります。", en: "I pass through this street." }, accept: ["commute", "go through", "traffic"], hint: "通 = pass through / commute. 交通 = traffic (こうつう). The road (⻌) lets you go through." },
         { id: "ja-u33l1-tsukau", type: "kanji", front: "使", reading: "tsukau", meaning: "to use", example: { jp: "はしを使います。", en: "I use chopsticks." }, accept: ["use", "employ", "make use of"], hint: "使 = to use. 亻 (person) + 吏 (official): an official sends a person to do a job — you use them." },
-        { id: "ja-u33l1-tsugaku", type: "vocab", front: "通学", reading: "tsūgaku", meaning: "commuting to school", example: { jp: "毎日電車で通学します。", en: "I commute to school by train every day." }, drill: { jp: "電車で通学します。", en: "I commute to school by train." }, accept: ["going to school", "the school commute", "travelling to school"], hint: "通 (pass through) + 学 (study) — the trip to school you make over and over." },
+        { id: "ja-u33l1-tsugaku", type: "vocab", front: "通学", reading: "tsūgaku", meaning: "commuting to school", example: { jp: "毎日電車で通学します。", en: "I commute to school by train every day." }, drill: { jp: "通学は大変です。", en: "Getting to school is hard work." }, accept: ["going to school", "the school commute", "travelling to school"], hint: "通 (pass through) + 学 (study) — the trip to school you make over and over." },
       ],
     },
     {
@@ -40,7 +40,7 @@ export const UNIT33 = {
         { id: "ja-u33l2-okiru", type: "kanji", front: "起", reading: "okiru", meaning: "to get up", example: { jp: "六時に起きます。", en: "I get up at six." }, accept: ["wake up", "rise", "arise"], hint: "起 = get up / wake. 走 (run) + 己 (self): you rouse yourself and rise." },
         { id: "ja-u33l2-kiru", type: "kanji", front: "着", reading: "kiru", meaning: "to wear", example: { jp: "コートを着ます。", en: "I wear a coat." }, accept: ["wear", "arrive", "put on"], hint: "着 = wear (also 'arrive'). 到着 = arrival (とうちゃく). Clothes land on you; a traveler lands at a place." },
         { id: "ja-u33l2-hakobu", type: "kanji", front: "運", reading: "hakobu", meaning: "to carry", example: { jp: "にもつを運びます。", en: "I carry the luggage." }, accept: ["carry","transport","luck"], hint: "運 = carry (also 'luck'). 軍 (army) on the road (⻌): moving troops. 運動 = exercise, 運 = fortune." },
-        { id: "ja-u33l2-undo", type: "vocab", front: "運動", reading: "undō", meaning: "exercise", example: { jp: "私は毎日運動します。", en: "I exercise every day." }, drill: { jp: "毎日運動します。", en: "I exercise every day." }, accept: ["sport","physical exercise","a workout"], hint: "運 (carry) + 動 (move) — moving your body about. You know it as うんどう; this is the writing." },
+        { id: "ja-u33l2-undo", type: "vocab", front: "運動", reading: "undō", meaning: "exercise", example: { jp: "私は毎日運動します。", en: "I exercise every day." }, drill: { jp: "運動はからだにいいです。", en: "Exercise is good for your body." }, accept: ["sport","physical exercise","a workout"], hint: "運 (carry) + 動 (move) — moving your body about. You know it as うんどう; this is the writing." },
       ],
     },
   ],
