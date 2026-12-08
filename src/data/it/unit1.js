@@ -68,7 +68,10 @@
 //     target language), it is not a bug, do not rename it. `example.en` = English.
 //     `example` TEACHES (may be long, two clauses at B1+); `drill` is a DIFFERENT
 //     sentence that `cloze:choice` and `sentence:build` take apart. A drill must be:
-//       • 3–8 space-separated words, no punctuation inside it (a final . ? ! is fine);
+//       • 3–8 space-separated words, no punctuation inside it, and no ? or ! even
+//         at the end — lint's drill check flags both. Write a question drill
+//         without its ? ("Perché la chiesa è famosa"); a final . is fine.
+//         ⚠️ SUPERSEDED: "(a final . ? ! is fine)" — wrong, found by the u12 seat.
 //       • NOT the example and NOT a clause trimmed off it (teach-quality ratchet);
 //       • contain the FRONT VERBATIM AS A WHOLE WORD. This is where Italian bites:
 //           ✗ articulated prepositions eat the article: front `il mare`, drill
