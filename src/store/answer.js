@@ -178,12 +178,48 @@ export function alsoMeans(item, typed, shownAnswer, right) {
   return meaningVariants(item).filter((v) => !checkMeaning(typed ?? "", { meaning: v }) && !shown.has(v));
 }
 
+// "or" is the one separator that is usually NOT a list. "sooner or later", "more
+// or less", "whether or not", "two or more", "dirty air or water" are each ONE
+// answer; splitting them graded "later" correct for いずれ and "water" correct for
+// a pollution card (teaching scan, 2026-12-08). So "or" splits only the plain
+// "X or Y" shape — one word each side, neither a function word — which is how
+// authors write two real senses ("come or go", "brother or sister", "a crash or
+// a wreck"). "/", "," and ";" still always split.
+const OR_FIXED = new Set([
+  "more", "less", "sooner", "later", "whether", "not", "give", "take", "either", "neither",
+  "one", "other", "else", "so", "rather", "even", "instead", "something", "somebody",
+  "someone", "possibly", "alternatively", "true", "false", "up", "down", "if", "on", "off",
+  "in", "out", "here", "there", "now", "then", "this", "that", "all", "nothing", "never",
+  "yes", "no", "two", "three", "ten",
+]);
+const ONE_WORD = /^[\p{L}\p{M}'-]+$/u;
+
+function splitSenses(gloss) {
+  // Parentheticals go first: "(formal or plural)" is an aside, never two answers,
+  // and splitting inside one left fragments like "plural)" as accepted answers.
+  const g = String(gloss).replace(/\(.*?\)/g, " ");
+  const out = [];
+  for (const part of g.split(/\s*[/,;]\s*/)) {
+    const m = part.trim().match(/^(.+?)\s+or\s+(.+)$/i);
+    if (m) {
+      const a = normalizeMeaning(m[1]);
+      const b = normalizeMeaning(m[2]);
+      if (ONE_WORD.test(a) && ONE_WORD.test(b) && !OR_FIXED.has(a) && !OR_FIXED.has(b)) {
+        out.push(a, b);
+        continue;
+      }
+    }
+    out.push(part);
+  }
+  return out;
+}
+
 export function meaningVariants(item) {
   const raw = [item?.meaning, ...(item?.accept || [])].filter(Boolean);
   const out = [];
   const seen = new Set();
   for (const gloss of raw) {
-    for (const part of String(gloss).split(/\s*(?:[/,;]|\bor\b)\s*/)) {
+    for (const part of splitSenses(gloss)) {
       const v = normalizeMeaning(part);
       if (v && !seen.has(v)) { seen.add(v); out.push(v); }
     }
@@ -191,14 +227,57 @@ export function meaningVariants(item) {
   return out;
 }
 
+// British vs American spelling, hyphens and apostrophes are not what a meaning card
+// tests. "labor" was graded wrong where an author wrote "labour", "traveled" where
+// they wrote "travelled", "driving license" against "licence" (teaching scan,
+// 2026-12-08). Applied to BOTH sides at comparison time only — never to what is
+// displayed — so an odd fold like "promise" → "promize" is invisible and harmless.
+const SPELLING_WORDS = new Map([
+  ["licence", "license"], ["licences", "licenses"], ["defence", "defense"], ["offence", "offense"],
+  ["pretence", "pretense"], ["practise", "practice"], ["practised", "practiced"], ["practising", "practicing"],
+  ["programme", "program"], ["programmes", "programs"], ["catalogue", "catalog"], ["dialogue", "dialog"],
+  ["analogue", "analog"], ["grey", "gray"], ["aluminium", "aluminum"], ["pyjamas", "pajamas"],
+  ["plough", "plow"], ["sceptical", "skeptical"], ["judgement", "judgment"], ["ageing", "aging"],
+  ["manoeuvre", "maneuver"], ["enrol", "enroll"], ["fulfil", "fulfill"], ["skilful", "skillful"],
+  ["instalment", "installment"], ["mould", "mold"], ["smoulder", "smolder"], ["cosy", "cozy"],
+  ["moustache", "mustache"], ["jewellery", "jewelry"], ["cheque", "check"], ["tyre", "tire"],
+]);
+// "cheque"/"tyre" fold onto real words, but only ever on BOTH sides of one card's
+// comparison, so "check" can only pass on a card that already accepts "cheque".
+// -re → -er only for the English words that actually have it. A general rule
+// turned French "septembre" into "september", letting the front pass as its own
+// meaning.
+const RE_WORDS = /^(cent|theat|met|lit|kilomet|centimet|millimet|fib|calib|somb|lust|spect|meag|sab|mit|goit|sepulch)re(s|d)?$/u;
+function foldWord(w) {
+  const m = SPELLING_WORDS.get(w);
+  if (m) return m;
+  return w
+    .replace(/^(\p{L}{3,})our(s|ed|ing|ite|ites|able|ful|less|er|ers|ism)?$/u, "$1or$2")
+    .replace(/^(\p{L}{3,})is(e|es|ed|ing|ation|ations|er|ers)$/u, "$1iz$2")
+    .replace(/^(\p{L}{3,})ys(e|es|ed|ing)$/u, "$1yz$2")
+    .replace(RE_WORDS, (_, stem, suf = "") => `${stem}er${suf}`)
+    .replace(/^(\p{L}{2,}e)ll(ed|ing|er|ers)$/u, "$1l$2");
+}
+export function foldSpelling(s = "") {
+  return String(s)
+    .replace(/['’]/g, "")
+    .replace(/-/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .replace(/\p{L}+/gu, foldWord);
+}
+
 // A meaning answer matches any single sense (split) OR the whole gloss as written
 // ("rice" / "meal" / "rice/meal" all pass). Lenient — see above.
 export function checkMeaning(input, item) {
   const a = normalizeMeaning(input);
   if (!a) return false;
-  if (meaningVariants(item).includes(a)) return true;
+  const variants = meaningVariants(item);
+  if (variants.includes(a)) return true;
   const full = [item?.meaning, ...(item?.accept || [])].filter(Boolean).map(normalizeMeaning);
-  return full.includes(a);
+  if (full.includes(a)) return true;
+  const fa = foldSpelling(a);
+  return [...variants, ...full].some((v) => foldSpelling(v) === fa);
 }
 
 // Detect a romaji (Latin-letter) answer — used on the PRODUCE card to nudge the
