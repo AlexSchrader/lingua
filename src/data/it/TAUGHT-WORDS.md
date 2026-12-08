@@ -1,7 +1,7 @@
 # IT — words already taught
 
 **Generated file — do not hand-edit.** Regenerate with `npm run taught:words -- it`.
-Snapshot 2026-12-08: **27 words** across **1 authored unit(s)**, **125 slot(s) still stubs**.
+Snapshot 2026-12-08: **3058 words** across **126 authored unit(s)**, **0 slot(s) still stubs**.
 
 ## How to use this (RUNBOOK §4)
 
@@ -15,179 +15,3320 @@ Snapshot 2026-12-08: **27 words** across **1 authored unit(s)**, **125 slot(s) s
 - **It is a snapshot.** Regenerate after any merge; the merge seat should regenerate as the last step so the next band starts from the truth.
 - **A word being listed is not a licence to use it in *any* unit** — the rule is taught *at or before* your unit. Check the slot number in the index, not just the presence.
 
-## Who owns which slots this band
-
-The block split the scaffold assigned. A word a **later** block will obviously own (its grammar tense, its themed domain) is theirs — use it in an example if you must, do not teach it. A word an **earlier** block owns is already decided: lower slot wins.
-
-| block | slots |
-|---|---|
-| 1 | u88–u100 |
-| 2 | u101–u113 |
-| 3 | u114–u126 |
-
-## Slots still stubs — not yours unless you were assigned them
-
-| slot | unit | title |
-|---|---|---|
-| 2 | `it-u2` | Greetings |
-| 3 | `it-u3` | Introducing yourself |
-| 4 | `it-u4` | Family |
-| 5 | `it-u5` | Numbers and time |
-| 6 | `it-u6` | Food and drink |
-| 7 | `it-u7` | Town and places |
-| 8 | `it-u8` | Colors and weather |
-| 9 | `it-u9` | Days and months |
-| 10 | `it-u10` | Describing things |
-| 11 | `it-u11` | Body and health |
-| 12 | `it-u12` | Grammar 1 — basic sentence |
-| 13 | `it-u13` | Grammar 2 — verbs and particles |
-| 14 | `it-u14` | Grammar 3 — past tense and agreement |
-| 15 | `it-u15` | Vocabulary 1 |
-| 16 | `it-u16` | Vocabulary 2 |
-| 17 | `it-u17` | Vocabulary 3 |
-| 18 | `it-u18` | Vocabulary 4 |
-| 19 | `it-u19` | Vocabulary 5 |
-| 20 | `it-u20` | Vocabulary 6 |
-| 21 | `it-u21` | Activities and routine |
-| 22 | `it-u22` | Feelings and states |
-| 23 | `it-u23` | Travel and transport |
-| 24 | `it-u24` | Work and school |
-| 25 | `it-u25` | Health and the body |
-| 26 | `it-u26` | Nature and animals |
-| 27 | `it-u27` | Shopping and money |
-| 28 | `it-u28` | Time and adverbs |
-| 29 | `it-u29` | Connecting words |
-| 30 | `it-u30` | Home and household |
-| 31 | `it-u31` | Personality and character |
-| 32 | `it-u32` | Society and daily life |
-| 33 | `it-u33` | Technology and communication |
-| 34 | `it-u34` | Nature and science |
-| 35 | `it-u35` | Culture and leisure |
-| 36 | `it-u36` | Grammar 4 — compound and linked clauses |
-| 37 | `it-u37` | Grammar 5 — conditionals, ability, comparison |
-| 38 | `it-u38` | Conjugation drill 1 |
-| 39 | `it-u39` | Conjugation drill 2 |
-| 40 | `it-u40` | Vocabulary 1 (A2) |
-| 41 | `it-u41` | Vocabulary 2 (A2) |
-| 42 | `it-u42` | Vocabulary 3 (A2) |
-| 43 | `it-u43` | Vocabulary 4 (A2) |
-| 44 | `it-u44` | Vocabulary 5 (A2) |
-| 45 | `it-u45` | Vocabulary 6 (A2) |
-| 46 | `it-u46` | Vocabulary 7 (A2) |
-| 47 | `it-u47` | Vocabulary 8 (A2) |
-| 48 | `it-u48` | Vocabulary 9 (A2) |
-| 49 | `it-u49` | Vocabulary 10 (A2) |
-| 50 | `it-u50` | Vocabulary 11 (A2) |
-| 51 | `it-u51` | Opinion and agreement |
-| 52 | `it-u52` | Cause and consequence |
-| 53 | `it-u53` | Comparison and degree |
-| 54 | `it-u54` | Hedging and uncertainty |
-| 55 | `it-u55` | News and society |
-| 56 | `it-u56` | Work and process |
-| 57 | `it-u57` | Emotion, finer shades |
-| 58 | `it-u58` | Abstract ideas |
-| 59 | `it-u59` | Change over time |
-| 60 | `it-u60` | Problems and solutions |
-| 61 | `it-u61` | Rules, permission, obligation |
-| 62 | `it-u62` | Plans and intentions |
-| 63 | `it-u63` | Experience and memory |
-| 64 | `it-u64` | Media and entertainment |
-| 65 | `it-u65` | Environment and place |
-| 66 | `it-u66` | Money and the economy |
-| 67 | `it-u67` | Health and wellbeing |
-| 68 | `it-u68` | Relationships and society |
-| 69 | `it-u69` | Grammar 6 — linked and subordinate clauses |
-| 70 | `it-u70` | Grammar 7 — passive, causative, indirect |
-| 71 | `it-u71` | Grammar 8 — nuance, evidentiality, nominalization |
-| 72 | `it-u72` | Register 1 — polite vs plain |
-| 73 | `it-u73` | Register 2 — softening and formality |
-| 74 | `it-u74` | Vocabulary 1 (B1) |
-| 75 | `it-u75` | Vocabulary 2 (B1) |
-| 76 | `it-u76` | Vocabulary 3 (B1) |
-| 77 | `it-u77` | Vocabulary 4 (B1) |
-| 78 | `it-u78` | Vocabulary 5 (B1) |
-| 79 | `it-u79` | Vocabulary 6 (B1) |
-| 80 | `it-u80` | Vocabulary 7 (B1) |
-| 81 | `it-u81` | Vocabulary 8 (B1) |
-| 82 | `it-u82` | Vocabulary 9 (B1) |
-| 83 | `it-u83` | Vocabulary 10 (B1) |
-| 84 | `it-u84` | Vocabulary 11 (B1) |
-| 85 | `it-u85` | Vocabulary 12 (B1) |
-| 86 | `it-u86` | Vocabulary 13 (B1) |
-| 87 | `it-u87` | Vocabulary 14 (B1) |
-| 88 | `it-u88` | Argument and persuasion |
-| 89 | `it-u89` | Evidence and sources |
-| 90 | `it-u90` | Systems and abstraction |
-| 91 | `it-u91` | Nuance and degree |
-| 92 | `it-u92` | Politics and law |
-| 93 | `it-u93` | Business and negotiation |
-| 94 | `it-u94` | Science and technology |
-| 95 | `it-u95` | History and culture |
-| 96 | `it-u96` | Arts and criticism |
-| 97 | `it-u97` | Ethics and responsibility |
-| 98 | `it-u98` | Risk and uncertainty |
-| 99 | `it-u99` | Identity and society |
-| 100 | `it-u100` | Career and organisations |
-| 101 | `it-u101` | Environment and the global |
-| 102 | `it-u102` | Health systems and care |
-| 103 | `it-u103` | Education and research |
-| 104 | `it-u104` | Media and narrative |
-| 105 | `it-u105` | Emotion, subtle and mixed |
-| 106 | `it-u106` | Grammar 9 — conditional nuance and counterfactuals |
-| 107 | `it-u107` | Grammar 10 — formal written structures |
-| 108 | `it-u108` | Grammar 11 — discourse, cohesion, hedged claims |
-| 109 | `it-u109` | Register 3 — deference: humble and honorific speech |
-| 110 | `it-u110` | Register 4 — written, public and institutional voice |
-| 111 | `it-u111` | Vocabulary 1 (B2) |
-| 112 | `it-u112` | Vocabulary 2 (B2) |
-| 113 | `it-u113` | Vocabulary 3 (B2) |
-| 114 | `it-u114` | Vocabulary 4 (B2) |
-| 115 | `it-u115` | Vocabulary 5 (B2) |
-| 116 | `it-u116` | Vocabulary 6 (B2) |
-| 117 | `it-u117` | Vocabulary 7 (B2) |
-| 118 | `it-u118` | Vocabulary 8 (B2) |
-| 119 | `it-u119` | Vocabulary 9 (B2) |
-| 120 | `it-u120` | Vocabulary 10 (B2) |
-| 121 | `it-u121` | Vocabulary 11 (B2) |
-| 122 | `it-u122` | Vocabulary 12 (B2) |
-| 123 | `it-u123` | Vocabulary 13 (B2) |
-| 124 | `it-u124` | Vocabulary 14 (B2) |
-| 125 | `it-u125` | Vocabulary 15 (B2) |
-| 126 | `it-u126` | Vocabulary 16 (B2) |
-
 ## Index — every taught word, alphabetical
 
 `word` — slot · meaning
 
 - `à` — u1
+- `a` — u13 · at
+- `a breve` — u62 · shortly
+- `a causa di` — u52 · because of
+- `a condizione che` — u69 · on condition that
+- `a costo di` — u106 · even at the cost of
+- `a destra` — u7 · on the right
+- `a differenza di` — u80 · unlike
+- `a dire il vero` — u71 · to tell the truth
+- `a domani` — u2 · see you tomorrow
+- `a lungo` — u59 · for a long time
+- `a malapena` — u118 · barely
+- `a meno che` — u69 · unless
+- `a mio avviso` — u108 · in my view
+- `a nome di` — u109 · on behalf of
+- `a occhio` — u81 · by eye
+- `a occhio e croce` — u115 · at a rough guess
+- `a parte` — u29 · apart from
+- `a partire da` — u85 · starting from
+- `a passo di lumaca` — u115 · at a snail's pace
+- `a patto che` — u106 · so long as
+- `a presto` — u2 · see you soon
+- `a proposito` — u49 · by the way
+- `a quanto pare` — u54 · apparently
+- `a quanto si dice` — u108 · reportedly
+- `a quei tempi` — u63 · in those days
+- `a quest'ora` — u106 · by this time
+- `a sinistra` — u7 · on the left
+- `a Sua disposizione` — u72 · at your service
+- `a sua volta` — u80 · in turn
+- `a tempo pieno` — u85 · full-time
+- `a un certo punto` — u36 · at one point
+- `a volte` — u28 · sometimes
+- `abbagliante` — u124 · dazzling
+- `abbastanza` — u49 · quite
+- `abbondante` — u125 · plentiful
+- `abbracciare` — u38 · to hug
+- `abbronzato` — u79 · tanned
+- `abitare` — u3 · to reside
+- `abituarsi` — u39 · to get used to
+- `abrogare` — u92 · to repeal
+- `abusivo` — u121 · unauthorised
+- `accadere` — u55 · to occur
+- `accanto` — u49 · next to
+- `accendere` — u46 · to switch on
+- `accettabile` — u116 · acceptable
+- `accettare` — u69 · to accept
+- `accidenti` — u44 · damn
+- `accogliere` — u68 · to take in
+- `accompagnare` — u38 · to accompany
+- `accorgersi` — u46 · to notice
+- `accudire` — u102 · to tend to
+- `accuratamente` — u118 · carefully
+- `accusare` — u126 · to accuse
+- `acqua in bocca` — u81 · mum's the word
+- `acquisire` — u112 · to acquire
+- `acuto` — u102 · acute
+- `ad ogni modo` — u108 · at any rate
+- `adattarsi` — u59 · to adapt
+- `adatto` — u78 · suitable
+- `addirittura` — u71 · no less than
+- `addormentarsi` — u21 · to fall asleep
+- `adesso` — u17 · now
+- `adottare` — u111 · to adopt
+- `affascinante` — u71 · fascinating
+- `affatto` — u91 · at all
+- `affermare` — u70 · to assert
+- `afferrare` — u76 · to grab
+- `affidabile` — u78 · reliable
+- `affinché` — u69 · so that
+- `affollato` — u79 · crowded
+- `affrontare` — u60 · to face up to
+- `agevolare` — u112 · to facilitate
+- `aggirare` — u112 · to get round
+- `aggiungere` — u40 · to add
+- `aggravare` — u111 · to aggravate
+- `agitato` — u57 · agitated
+- `agosto` — u9 · August
+- `agrodolce` — u105 · bittersweet
+- `aiutare` — u19 · to help
+- `al fine di` — u107 · in order to
+- `alcuni` — u50 · some
+- `all'improvviso` — u36 · suddenly
+- `all'ultimo momento` — u85 · at the last minute
+- `allegare` — u110 · to enclose
+- `allegro` — u31 · cheerful
+- `allenarsi` — u67 · to work out
+- `allevare` — u87 · to bring up
+- `allontanarsi` — u76 · to move away
+- `allora` — u29 · well then
+- `almeno` — u49 · at least
+- `alquanto` — u91 · somewhat
+- `alto` — u10 · tall
+- `altrettanto` — u53 · equally
+- `altrimenti` — u106 · otherwise
+- `altro` — u20 · other
+- `altrui` — u107 · other people's
+- `altruista` — u117 · unselfish
+- `alzare il gomito` — u115 · to drink too much
+- `alzarsi` — u19 · to get up
+- `amare` — u22 · to love
+- `amareggiato` — u57 · embittered
+- `amaro` — u48 · bitter
+- `ambientato` — u104 · set in
+- `ambiguo` — u91 · ambiguous
+- `ambivalente` — u105 · ambivalent
+- `ambizioso` — u117 · ambitious
+- `americano` — u3 · American
+- `ammesso che` — u69 · assuming that
+- `ammettere` — u51 · to admit
+- `ammirare` — u75 · to admire
+- `ammontare a` — u125 · to amount to
+- `ampliare` — u111 · to expand
+- `anche` — u12 · also
+- `anche se` — u36 · even if
+- `ancora` — u14 · still
+- `andare` — u7 · to go
+- `andare a gonfie vele` — u81 · to go swimmingly
+- `andare a letto` — u21 · to go to bed
+- `andare avanti` — u113 · to keep going
+- `andare d'accordo` — u68 · to get on well
+- `andare diversamente` — u106 · to turn out differently
+- `andarsene` — u70 · to go away
+- `annoiato` — u22 · bored
+- `annuale` — u85 · yearly
+- `annullare` — u62 · to call off
+- `annunciare` — u70 · to announce
+- `annusare` — u124 · to sniff
+- `anticipare` — u85 · to bring forward
+- `antipatico` — u31 · unpleasant
+- `anzi` — u29 · on the contrary
+- `anzitutto` — u108 · first and foremost
+- `appagato` — u105 · fulfilled
+- `apparentemente` — u108 · seemingly
+- `appartenere` — u75 · to belong
+- `appena` — u14 · just
+- `appendere` — u87 · to hang up
+- `applaudire` — u35 · to applaud
+- `appoggiare` — u51 · to support
+- `apposta` — u49 · on purpose
+- `approfittare` — u87 · to take advantage
+- `approfondire` — u103 · to go deeper into
+- `approssimativo` — u116 · approximate
+- `approvare` — u51 · to approve
+- `appunto` — u49 · precisely
+- `aprile` — u9 · April
+- `aprire` — u13 · to open
+- `arancione` — u8 · orange
+- `arbitrario` — u116 · arbitrary
+- `arrabbiato` — u22 · angry
+- `arrampicarsi` — u38 · to climb
+- `arrangiarsi` — u60 · to make do
+- `arrendersi` — u87 · to surrender
+- `arrestare` — u70 · to arrest
+- `arrivare` — u14 · to arrive
+- `arrivederci` — u2 · goodbye
+- `ArrivederLa` — u72 · goodbye to you (formal)
+- `arrogante` — u117 · arrogant
+- `arrossire` — u105 · to blush
+- `arrotondare` — u125 · to round off
+- `asciutto` — u79 · dry
+- `ascoltare` — u13 · to listen
+- `aspettare` — u18 · to wait
+- `assaggiare` — u40 · to taste
+- `assai` — u91 · a great deal
+- `assegnare` — u100 · to assign
+- `assicurarsi` — u98 · to make sure
+- `assimilare` — u103 · to assimilate
+- `assistere` — u123 · to be present at
+- `assoluto` — u53 · absolute
+- `assolvere` — u92 · to acquit
+- `assomigliare` — u53 · to resemble
+- `assumere` — u24 · to hire
+- `assumersi la responsabilità` — u97 · to take responsibility
+- `astratto` — u78 · abstract
+- `attenda in linea` — u72 · please hold
+- `attendere` — u75 · to await
+- `attendibile` — u89 · trustworthy
+- `attento` — u48 · careful
+- `atterrare` — u23 · to land
+- `attraversare` — u23 · to cross
+- `attuale` — u78 · present-day
+- `attualmente` — u59 · at present
+- `attuare` — u111 · to implement
+- `augurare` — u69 · to wish someone (something)
+- `auguri` — u44 · best wishes
+- `aumentare` — u39 · to increase
+- `automatizzare` — u94 · to automate
+- `autorizzare` — u61 · to authorise
+- `avaro` — u31 · stingy
+- `avercela con` — u81 · to have it in for
+- `avere` — u12 · to have
+- `avere fretta` — u81 · to be in a hurry
+- `avere intenzione di` — u62 · to intend to
+- `avere la testa fra le nuvole` — u115 · to have one's head in the clouds
+- `avere le mani bucate` — u115 · to be a spendthrift
+- `avere torto` — u51 · to be wrong
+- `avere una fame da lupi` — u115 · to be starving
+- `avere voglia di` — u81 · to feel like
+- `avvalersi di` — u110 · to avail oneself of
+- `avvenire` — u106 · to come about
+- `avvertire` — u75 · to warn
+- `avviare` — u111 · to launch
+- `avvicinarsi` — u76 · to approach
+- `avvisare` — u77 · to notify
+- `avvolgere` — u112 · to wrap
+- `azzardato` — u98 · rash
+- `azzurro` — u8 · light blue
+- `baciare` — u38 · to kiss
+- `bagnato` — u79 · wet
+- `balbettare` — u77 · to stammer
+- `ballare` — u19 · to dance
+- `banale` — u96 · trite
+- `basso` — u10 · low
+- `bastare` — u38 · to be enough
+- `beh` — u49 · um, well
+- `bello` — u10 · beautiful
+- `benché` — u69 · although
+- `bene` — u2 · well
+- `benestante` — u99 · well-off
+- `bensì` — u80 · but rather
+- `benvenuto` — u2 · welcome
+- `bere` — u6 · to drink
+- `bianco` — u8 · white
+- `biondo` — u79 · blond
+- `bisogna` — u61 · it's necessary
+- `blu` — u8 · dark blue
+- `boh` — u44 · no idea
+- `bollire` — u40 · to boil
+- `bravo` — u37 · good at something
+- `breve` — u48 · brief
+- `brillare` — u124 · to shine
+- `brontolare` — u77 · to grumble
+- `bruciare` — u87 · to burn
+- `bruno` — u79 · dark-haired
+- `bruscamente` — u118 · abruptly
+- `brutto` — u10 · ugly
+- `buon appetito` — u2 · enjoy your meal
+- `buon compleanno` — u44 · happy birthday
+- `buon viaggio` — u44 · have a good trip
+- `buonanotte` — u2 · good night
+- `buonasera` — u2 · good evening
+- `buongiorno` — u2 · good morning
+- `buono` — u6 · good
+- `buttare giù` — u113 · to knock down
+- `c'è` — u7 · there is
+- `c'è mancato poco` — u106 · that was a close call
+- `cadere` — u14 · to fall
+- `cadere dalle nuvole` — u115 · to be taken aback
+- `calcolare` — u125 · to calculate
+- `caldo` — u8 · hot
+- `calmarsi` — u22 · to calm down
+- `calpestare` — u126 · to trample on
+- `calvo` — u79 · bald
+- `cambiare` — u27 · to exchange
+- `cambiare idea` — u62 · to change one's mind
+- `camminare` — u19 · to walk
+- `cancellare` — u33 · to delete
+- `candidarsi` — u100 · to put oneself forward
+- `cane che abbaia non morde` — u115 · his bark is worse than his bite
+- `cantare` — u19 · to sing
+- `capace` — u37 · capable
+- `capire` — u13 · to understand
+- `capitare` — u63 · to crop up
+- `caricare` — u33 · to charge
+- `carino` — u31 · cute
+- `caro` — u10 · expensive
+- `casomai` — u106 · if by any chance
+- `casuale` — u98 · random
+- `cattivo` — u10 · bad
+- `cavarsela` — u60 · to get by
+- `ce l'ho` — u70 · I've got it
+- `cedere` — u87 · to yield
+- `cento` — u5 · hundred
+- `cercare` — u19 · to look for
+- `cercarsela` — u113 · to ask for it
+- `certo` — u37 · of course
 - `ché` — u1
+- `che` — u12 · which/that (connector)
+- `che bello` — u44 · how lovely
+- `che fortuna` — u44 · how lucky
+- `che io sappia` — u69 · as far as I know
+- `che ne dici` — u43 · how about it
+- `che noia` — u44 · how boring
+- `che ore sono` — u5 · what time is it
+- `che peccato` — u44 · what a shame
+- `che schifo` — u44 · how disgusting
+- `che strano` — u44 · how strange
+- `che tempo fa` — u8 · what's the weather like
+- `che vergogna` — u44 · how embarrassing
+- `chi` — u12 · who
+- `chi dorme non piglia pesci` — u115 · the early bird catches the worm
+- `chi la fa l'aspetti` — u115 · what goes around comes around
+- `chiacchierare` — u77 · to chat
+- `chiamare` — u19 · to call
+- `chiamarsi` — u3 · to be called
+- `chiarire` — u77 · to clarify
+- `chiaro` — u48 · clear
+- `chiedere` — u17 · to ask
+- `chiedere perdono` — u126 · to ask forgiveness
+- `chissà` — u54 · who knows
+- `chiudere` — u13 · to close
+- `chiudere un occhio` — u81 · to turn a blind eye
+- `chiunque` — u36 · whoever
 - `ci` — u1
+- `ci` — u21 · us/to us
+- `ci penso io` — u70 · leave it to me
+- `ci sono` — u12 · there are
+- `ci vediamo` — u43 · see you
+- `ci vuole` — u70 · it takes
 - `ciao` — u1 · hi
+- `ciascuno` — u50 · each one
+- `cieco` — u124 · blind
+- `cinquanta` — u50 · fifty
+- `cinque` — u5 · five
+- `ciò che` — u36 · the thing that
+- `cioè` — u29 · that is
+- `ciononostante` — u69 · nonetheless
+- `circa` — u54 · approximately
+- `citare` — u77 · to quote
+- `cliccare` — u33 · to click
+- `coerente` — u88 · consistent
+- `coinvolgere` — u87 · to involve
+- `col senno di poi` — u106 · with hindsight
+- `collaborare` — u100 · to collaborate
+- `coloro che` — u107 · those who
+- `colpevole` — u83 · guilty
+- `colui che` — u107 · he who
+- `combattuto` — u105 · torn
+- `come` — u12 · how
+- `come se` — u69 · as if
+- `come stai` — u2 · how are you
+- `cominciare` — u13 · to begin
+- `commemorare` — u95 · to commemorate
+- `commosso` — u57 · moved (emotionally)
+- `comodo` — u48 · comfortable
+- `compensare` — u101 · to offset
+- `compiere` — u110 · to accomplish
+- `compilare` — u41 · to fill in
+- `complessivo` — u90 · overall
+- `complesso` — u78 · complex
+- `completamente` — u71 · completely
+- `complicato` — u48 · complicated
+- `complimenti` — u44 · well done
+- `comportare` — u111 · to entail
+- `comportarsi` — u87 · to behave
+- `composto da` — u90 · made up of
+- `comprare` — u13 · to buy
+- `comprendere` — u75 · to comprehend
+- `comprensivo` — u123 · understanding
+- `comprovare` — u89 · to substantiate
+- `comunicare` — u77 · to communicate
+- `comunque` — u29 · anyway
+- `con` — u13 · with
+- `con calma` — u118 · calmly
+- `con chi parlo` — u72 · who am I speaking to?
+- `con osservanza` — u109 · respectfully yours
+- `concedere` — u61 · to grant
+- `concentrarsi` — u87 · to concentrate
+- `concepire` — u111 · to conceive
+- `concordare` — u51 · to concur
+- `concreto` — u78 · concrete
+- `condannare` — u70 · to convict
+- `condividere` — u33 · to share
+- `condurre` — u75 · to lead
+- `confermare` — u62 · to confirm
+- `confrontare` — u53 · to compare
+- `confutare` — u88 · to refute
+- `congratulazioni` — u44 · congratulations
+- `conoscere` — u4 · to be acquainted with
+- `conquistare` — u87 · to win over
+- `conseguire` — u112 · to attain
+- `consentito` — u61 · permitted
+- `considerare` — u75 · to consider
+- `considerevole` — u91 · considerable
+- `consigliare` — u37 · to advise
+- `consolidare` — u111 · to consolidate
+- `consultare` — u89 · to consult
+- `contagioso` — u67 · contagious
+- `contare` — u5 · to count
+- `contemporaneamente` — u118 · simultaneously
+- `contenere` — u75 · to contain
+- `contento` — u14 · pleased
+- `continuare` — u36 · to carry on
+- `contraddire` — u51 · to contradict
+- `contrastante` — u105 · conflicting
+- `contro` — u80 · against
+- `controbattere` — u88 · to rebut
+- `controllare` — u47 · to check
+- `conveniente` — u123 · good value
+- `convenire` — u123 · to be worthwhile
+- `convincente` — u71 · convincing
+- `convincere` — u47 · to convince
+- `coordinare` — u56 · to coordinate
+- `coprire` — u47 · to cover
+- `coraggioso` — u31 · brave
+- `cordiali saluti` — u72 · kind regards
+- `correggere` — u47 · to correct
+- `correre` — u19 · to run
+- `corrispondere` — u111 · to correspond
+- `corrotto` — u97 · corrupt
+- `corteggiare` — u68 · to court
+- `cortesemente` — u73 · courteously
+- `corto` — u48 · short
+- `cosa` — u12 · what
+- `così` — u37 · like this
+- `così così` — u2 · so-so
+- `costare un occhio della testa` — u81 · to cost an arm and a leg
+- `costituire` — u90 · to constitute
+- `costringere` — u61 · to force
+- `costruire` — u39 · to build
+- `cotto` — u48 · cooked
+- `credere` — u19 · to believe
+- `crescere` — u38 · to grow up
+- `criticare` — u51 · to criticise
+- `crollare` — u125 · to collapse
+- `cronico` — u102 · chronic
+- `crudo` — u48 · raw
+- `cucinare` — u15 · to cook
+- `cui` — u36 · whom
+- `curare` — u102 · to treat (medically)
+- `curioso` — u31 · curious
+- `d'accordo` — u43 · agreed
+- `d'altra parte` — u29 · on the other hand
+- `d'altronde` — u80 · for that matter
+- `d'ora in poi` — u62 · from now on
+- `da` — u13 · from
+- `da allora` — u59 · since then
+- `da bambino` — u36 · as a child
+- `da parte di` — u70 · on the part of
+- `da un lato` — u108 · on the one hand
+- `dai` — u44 · come on
+- `dal momento che` — u107 · given the fact that
+- `dare` — u19 · to give
+- `dare del Lei` — u72 · to address formally
+- `dare del tu` — u72 · to be on first-name terms
+- `dare fastidio` — u81 · to bother
+- `dare il via` — u114 · to kick off
+- `dare luogo a` — u114 · to give rise to
+- `dare per scontato` — u114 · to take for granted
+- `dare ragione a` — u114 · to side with
+- `dare retta a` — u114 · to take someone's advice
+- `dare un'occhiata` — u114 · to take a look
+- `dato che` — u36 · given that
+- `davanti` — u49 · in front
+- `davvero` — u44 · really
+- `debole` — u78 · weak
+- `decidere` — u36 · to decide
+- `decollare` — u23 · to take off
+- `dedicarsi` — u87 · to devote oneself
+- `dedurre` — u88 · to deduce
+- `definire` — u75 · to define
+- `definitivamente` — u118 · for good
+- `definitivo` — u116 · permanent
+- `del resto` — u71 · after all
+- `del tutto` — u91 · entirely
+- `delegare` — u56 · to delegate
+- `delocalizzare` — u101 · to offshore
+- `deludente` — u71 · disappointing
+- `deluso` — u22 · disappointed
+- `dentro` — u49 · inside
+- `deplorevole` — u116 · deplorable
+- `derivare` — u52 · to stem from
+- `descrivere` — u75 · to describe
+- `desidera` — u72 · what would you like?
+- `desiderare` — u38 · to wish
+- `determinare` — u52 · to determine
+- `detto questo` — u107 · that said
+- `di` — u13 · of
+- `di conseguenza` — u52 · as a result
+- `di corsa` — u85 · in a rush
+- `di fatto` — u108 · in practice
+- `di gran lunga` — u53 · by far
+- `di nuovo` — u28 · again
+- `di parte` — u104 · biased
+- `di per sé` — u91 · in itself
+- `di punto in bianco` — u115 · out of the blue
+- `di solito` — u17 · usually
+- `dicembre` — u9 · December
+- `dichiarare` — u70 · to declare
+- `diciamo` — u73 · let's say
+- `diciannove` — u50 · nineteen
+- `diciassette` — u50 · seventeen
+- `diciotto` — u50 · eighteen
+- `dieci` — u5 · ten
+- `dietro` — u49 · behind
+- `difficile` — u10 · difficult
+- `diffidente` — u117 · distrustful
+- `digitale` — u94 · digital
+- `dimagrire` — u25 · to lose weight
+- `dimenticare` — u19 · to forget
+- `dimettersi` — u100 · to resign
+- `dimezzare` — u125 · to halve
+- `diminuire` — u39 · to decrease
+- `dimostrare` — u75 · to demonstrate
+- `dipendere` — u39 · to depend
+- `dipingere` — u21 · to paint
+- `dire` — u19 · to say
+- `direttamente` — u71 · directly
+- `dirigere` — u75 · to direct
+- `disagiato` — u99 · deprived
+- `discutere` — u38 · to discuss
+- `discutibile` — u116 · questionable
+- `disdire` — u62 · to cancel
+- `disegnare` — u21 · to draw
+- `disoccupato` — u24 · unemployed
+- `disordinato` — u78 · messy
+- `disponibile` — u73 · available
+- `distinguere` — u53 · to distinguish
+- `distinti saluti` — u72 · yours faithfully
+- `distorcere` — u89 · to distort
+- `distratto` — u78 · absent-minded
+- `diventare` — u39 · to become
+- `diverso` — u37 · different
+- `divertente` — u31 · funny
+- `divertirsi` — u21 · to have fun
+- `dividere` — u47 · to split
+- `divorziare` — u68 · to divorce
+- `dodici` — u5 · twelve
+- `dolce` — u48 · sweet
+- `dolcemente` — u118 · gently
+- `domani` — u9 · tomorrow
+- `domattina` — u28 · tomorrow morning
+- `domenica` — u9 · Sunday
+- `dopo` — u20 · after
+- `dopo aver` — u107 · after having
+- `dopodiché` — u80 · after which
+- `dopodomani` — u28 · day after tomorrow
+- `dormire` — u11 · to sleep
+- `dove` — u7 · where
+- `dovere` — u13 · must
+- `dovuto a` — u52 · due to
+- `dritto` — u7 · straight on
+- `dubbioso` — u54 · doubtful
+- `dubitare` — u47 · to doubt
+- `due` — u5 · two
+- `dunque` — u52 · hence
+- `durante` — u28 · during
+- `durare` — u46 · to go on for
+- `duraturo` — u116 · lasting
+- `duro` — u79 · hard
 - `è` — u1
 - `è` — u1 · is
 - `e` — u1 · and
+- `è ora di` — u61 · it's time to
+- `è permesso` — u61 · may I come in?
+- `è pur vero che` — u88 · admittedly
+- `eccessivo` — u53 · excessive
+- `ecco` — u36 · here is
+- `ecco perché` — u52 · that's why
+- `economico` — u10 · cheap
+- `educato` — u31 · polite
+- `effettuare` — u73 · to carry out
+- `efficace` — u78 · effective
+- `efficiente` — u56 · efficient
+- `egoista` — u31 · selfish
+- `egregio` — u72 · esteemed
+- `elaborare` — u111 · to elaborate
+- `eleggere` — u70 · to elect
+- `elogiare` — u96 · to commend
+- `emarginato` — u99 · marginalised
+- `emigrare` — u110 · to emigrate
+- `emozionato` — u22 · excited
+- `empirico` — u94 · empirical
+- `entrambi` — u29 · both
+- `entrare` — u14 · to enter
+- `entro` — u28 · by (a deadline)
+- `entro e non oltre` — u110 · no later than
+- `entusiasta` — u57 · enthusiastic
+- `eppure` — u29 · and yet
+- `equilibrato` — u67 · balanced
+- `equo` — u97 · equitable
+- `esatto` — u51 · exactly right
+- `escludere` — u68 · to exclude
+- `escogitare` — u111 · to devise
+- `esercitarsi` — u47 · to practise
+- `esiguo` — u125 · meagre
+- `esile` — u116 · slender
+- `Esimio` — u109 · eminent
+- `esistere` — u58 · to exist
+- `esitare` — u54 · to hesitate
+- `esordire` — u110 · to make one's debut
+- `esortare` — u112 · to urge
+- `esplicito` — u91 · explicit
+- `esprimere` — u51 · to express
+- `essere` — u12 · to be
+- `essere al settimo cielo` — u81 · to be on cloud nine
+- `essere al verde` — u81 · to be broke
+- `essere alle stelle` — u115 · to be sky-high
+- `essere un pesce fuor d'acqua` — u115 · to be a fish out of water
+- `estremamente` — u91 · extremely
+- `estremo` — u53 · extreme
+- `estroverso` — u117 · outgoing
+- `eventuale` — u123 · potential
+- `eventualmente` — u73 · if need be
+- `evidente` — u54 · evident
+- `evitare` — u36 · to avoid
+- `evolversi` — u59 · to evolve
+- `fa` — u14 · ago
+- `facile` — u10 · easy
+- `fallire` — u56 · to fail
+- `falso` — u48 · false
+- `far leva su` — u88 · to play on
+- `far notare` — u70 · to point out
+- `far sapere` — u70 · to let someone know
+- `farcela` — u81 · to make it
+- `fare` — u3 · to do
+- `fare a gara` — u114 · to vie
+- `fare a meno di` — u61 · to do without
+- `fare attenzione` — u81 · to pay attention
+- `fare bella figura` — u81 · to make a good impression
+- `fare benzina` — u42 · to fill up
+- `fare carriera` — u114 · to climb the ladder
+- `fare caso a` — u81 · to pay heed to
+- `fare colazione` — u21 · to have breakfast
+- `fare finta di` — u70 · to pretend
+- `fare fronte a` — u114 · to cope with
+- `fare i conti con` — u114 · to come to terms with
+- `fare il pesce in barile` — u115 · to sit on the fence
+- `fare il possibile` — u114 · to do one's utmost
+- `fare il punto` — u100 · to take stock
+- `fare la fila` — u81 · to queue up
+- `fare marcia indietro` — u113 · to backpedal
+- `fare orecchie da mercante` — u115 · to turn a deaf ear
+- `fare pace` — u126 · to make up
+- `fare presente` — u114 · to bring to someone's attention
+- `fare tesoro di` — u63 · to take to heart
+- `fare una figuraccia` — u81 · to embarrass oneself
+- `farsi la barba` — u21 · to shave
+- `farsi male` — u70 · to hurt oneself
+- `farsi sentire` — u70 · to get in touch
+- `faticosamente` — u118 · laboriously
+- `fatto ciò` — u107 · having done so
+- `favorire` — u112 · to favour
+- `febbraio` — u9 · February
+- `felice` — u14 · happy
+- `ferire` — u126 · to injure
+- `fermarsi` — u46 · to come to a stop
+- `fermo restando che` — u88 · it being understood that
+- `festeggiare` — u39 · to celebrate
+- `fidarsi` — u46 · to trust
+- `figurati` — u44 · don't mention it
+- `figurativo` — u96 · figurative
+- `finalmente` — u28 · finally
+- `finché` — u36 · as long as
+- `finire` — u13 · to finish
+- `fino a` — u28 · until
+- `fino a un certo punto` — u88 · up to a point
+- `fino ad allora` — u85 · until then
+- `finora` — u59 · so far
+- `firmare` — u41 · to sign
+- `fissare` — u62 · to set (a date)
+- `fluttuare` — u98 · to fluctuate
+- `fondare` — u70 · to found
+- `formulare` — u94 · to formulate
+- `fornire` — u73 · to provide
+- `forse` — u37 · perhaps
+- `forte` — u10 · strong
+- `fra poco` — u28 · soon
+- `freddo` — u8 · cold
+- `fregarsene` — u113 · not to give a damn
+- `frenare` — u42 · to brake
+- `frequentare` — u38 · to attend
+- `fresco` — u48 · fresh
+- `frettolosamente` — u118 · hastily
+- `friggere` — u40 · to fry
+- `fumare` — u38 · to smoke
+- `funzionare` — u33 · to function
+- `fuori` — u49 · outside
+- `furbo` — u117 · crafty
+- `garantire` — u54 · to guarantee
+- `geloso` — u22 · jealous
+- `generale` — u78 · general
+- `generalizzare` — u90 · to generalise
+- `generalmente` — u71 · generally
+- `generoso` — u31 · generous
+- `gennaio` — u9 · January
+- `gentile` — u10 · kind
+- `Gentile Signora` — u72 · Dear Madam
+- `gentilmente` — u73 · kindly
+- `gestire` — u56 · to run a business
 - `gh` — u1
 - `gi` — u1
+- `già` — u14 · already
+- `giallo` — u8 · yellow
+- `giocare` — u19 · to play
+- `giocarsi il tutto per tutto` — u98 · to go for broke
+- `giovane` — u10 · young
+- `giovedì` — u9 · Thursday
+- `girare` — u7 · to turn
+- `giugno` — u9 · June
+- `giungere` — u110 · to come to
+- `giustamente` — u118 · rightly
+- `giustificare` — u97 · to justify
+- `giusto` — u48 · fair
 - `gli` — u1
+- `gli` — u21 · to him
 - `gn` — u1
+- `gradire` — u73 · to appreciate
+- `gradualmente` — u59 · gradually
+- `grande` — u10 · big
+- `grasso` — u79 · fat
+- `gratis` — u27 · free of charge
+- `grato` — u73 · grateful
+- `grave` — u78 · grave, serious
+- `grazie` — u2 · thank you
+- `grazie a` — u52 · thanks to
+- `grazie mille` — u72 · thanks a million
+- `gridare` — u77 · to shout
+- `grigio` — u8 · grey
+- `guadagnare` — u24 · to earn
+- `guardare` — u13 · to watch
+- `guarire` — u25 · to heal
+- `guidare` — u18 · to drive
+- `hai ragione` — u44 · you're right
+- `ho bisogno di` — u20 · I need
+- `ho fame` — u6 · I'm hungry
+- `ho sete` — u6 · I'm thirsty
+- `ho sonno` — u21 · I'm sleepy
 - `ì` — u1
+- `i baffi` — u79 · moustache
+- `i contanti` — u27 · cash
+- `i diritti civili` — u99 · civil rights
+- `i social` — u104 · social media
+- `i soldi` — u16 · everyday money
+- `identificarsi` — u99 · to identify with
+- `ieri` — u14 · yesterday
+- `ignorare` — u60 · to ignore
+- `il bagaglio` — u23 · luggage
+- `il bagliore` — u124 · glare
 - `il bagno` — u1 · bathroom
+- `il balcone` — u30 · balcony
+- `il bambino` — u4 · child
+- `il bancomat` — u27 · cash machine
+- `il bene comune` — u97 · common good
+- `il beneficio` — u86 · benefit
+- `il benessere` — u67 · wellbeing
+- `il bicchiere` — u40 · drinking glass
+- `il biglietto` — u18 · ticket
+- `il bilancio` — u66 · budget
+- `il binario` — u23 · platform
+- `il bivio` — u97 · fork in the road
+- `il boato` — u124 · roar
+- `il bonifico` — u41 · bank transfer
+- `il bosco` — u26 · forest
+- `il box` — u123 · lock-up garage
+- `il braccio` — u11 · arm
+- `il brevetto` — u94 · patent
+- `il brindisi` — u43 · toast (drink)
+- `il brusio` — u124 · murmur
+- `il buio` — u79 · darkness
+- `il burro` — u40 · butter
+- `il cacciavite` — u122 · screwdriver
+- `il caffè` — u6 · coffee
+- `il calcio` — u35 · football
+- `il calendario` — u85 · calendar
+- `il calo` — u125 · decline
+- `il cambiamento climatico` — u101 · climate change
+- `il cameriere` — u6 · waiter
+- `il campione` — u89 · sample
+- `il campo` — u74 · field
+- `il canale` — u64 · channel
+- `il cancello` — u30 · gate
+- `il candidato` — u92 · candidate
+- `il cane` — u4 · dog
+- `il cantante` — u35 · singer
+- `il cantiere` — u121 · building site
+- `il caos` — u119 · chaos
+- `il capello` — u25 · hair
+- `il capo` — u17 · boss
+- `il capolavoro` — u96 · masterpiece
+- `il cappello` — u16 · hat
+- `il cappotto` — u16 · coat
+- `il carattere` — u31 · personality
+- `il carcere` — u83 · jail
+- `il carico di lavoro` — u100 · workload
+- `il carrello` — u27 · trolley
+- `il cartone` — u123 · cardboard
+- `il casco` — u42 · helmet
+- `il casello` — u121 · toll booth
+- `il caso` — u74 · case
+- `il cavalcavia` — u121 · overpass
+- `il cavallo` — u26 · horse
+- `il cellulare` — u33 · mobile phone
+- `il centro` — u74 · centre
+- `il centro storico` — u65 · old town
+- `il cerchio` — u45 · circle
+- `il certificato` — u83 · certificate
+- `il cervello` — u76 · brain
+- `il cervo` — u120 · deer
+- `il cespuglio` — u120 · bush
+- `il cestino` — u82 · litter bin
+- `il ceto medio` — u99 · middle class
+- `il chiarimento` — u126 · clarification
+- `il chilo` — u27 · kilo
+- `il chiodo` — u122 · nail (metal)
+- `il chirurgo` — u67 · surgeon
+- `il cibo` — u82 · food
+- `il ciclo` — u90 · cycle
+- `il cielo` — u26 · sky
+- `il cimitero` — u82 · cemetery
+- `il cinghiale` — u120 · wild boar
+- `il cittadino` — u32 · citizen
+- `il cliente` — u16 · customer
+- `il clima` — u34 · climate
+- `il codice fiscale` — u41 · tax code
+- `il cognome` — u3 · surname
+- `il collega` — u17 · colleague
+- `il collegamento` — u33 · link
+- `il collegio` — u123 · boarding school
+- `il collo` — u11 · neck
+- `il colloquio` — u24 · job interview
+- `il colore` — u8 · colour
+- `il colpo di scena` — u104 · plot twist
+- `il coltello` — u40 · knife
+- `il combustibile fossile` — u101 · fossil fuel
+- `il commento` — u64 · comment
+- `il commercio` — u66 · trade
+- `il commesso` — u16 · shop assistant
+- `il compito` — u24 · homework
+- `il compleanno` — u43 · birthday
+- `il comportamento` — u86 · behaviour
+- `il compromesso` — u51 · compromise
+- `il comune` — u32 · town council
+- `il concerto` — u35 · concert
+- `il concetto` — u58 · concept
+- `il concorrente` — u93 · competitor
+- `il conduttore` — u64 · presenter
+- `il confetto` — u123 · sugared almond
+- `il confine` — u65 · border
+- `il conflitto` — u60 · conflict
+- `il conoscente` — u68 · acquaintance
+- `il consenso` — u61 · consent
+- `il consiglio` — u37 · advice
+- `il consiglio di amministrazione` — u100 · board of directors
+- `il consumatore` — u66 · consumer
+- `il consumo` — u101 · consumption
+- `il conteggio` — u125 · tally
+- `il continente` — u84 · continent
+- `il conto` — u6 · bill
+- `il conto corrente` — u41 · current account
+- `il contorno` — u43 · side dish
+- `il contrario` — u53 · opposite
+- `il contratto` — u24 · contract
+- `il contratto a tempo determinato` — u100 · fixed-term contract
+- `il controllo` — u119 · control
+- `il convegno` — u103 · conference
+- `il coperto` — u43 · cover charge
+- `il coraggio` — u22 · courage
+- `il cornetto` — u43 · croissant
+- `il corpo` — u11 · body
+- `il corridoio` — u30 · hallway
+- `il corso` — u24 · course
+- `il costume da bagno` — u123 · swimsuit
+- `il cotone` — u45 · cotton
+- `il crimine` — u83 · crime
+- `il crinale` — u120 · ridge
+- `il critico` — u96 · critic
+- `il cucchiaio` — u40 · spoon
+- `il cugino` — u4 · cousin
+- `il cuore` — u11 · heart
+- `il cuscino` — u30 · pillow
+- `il danno` — u86 · damage
+- `il dato` — u89 · data point
+- `il debito` — u66 · debt
+- `il decennio` — u85 · decade
+- `il decreto` — u92 · decree
+- `il degrado` — u121 · urban decay
+- `il denaro` — u16 · money
+- `il dente` — u11 · tooth
+- `il depuratore` — u121 · water treatment plant
+- `il deputato` — u92 · member of parliament
+- `il deserto` — u65 · desert
+- `il desiderio` — u62 · desire
+- `il destino` — u58 · fate
+- `il dialogo` — u126 · dialogue
+- `il diario` — u63 · diary
+- `il dibattito` — u51 · debate
+- `il difetto` — u86 · flaw
+- `il dipendente` — u24 · employee
+- `il direttore` — u100 · director
+- `il dirigente` — u100 · executive
+- `il diritto` — u32 · right (entitlement)
+- `il disagio` — u105 · unease
+- `il discorso` — u77 · speech
+- `il disegno di legge` — u92 · draft bill
+- `il disordine` — u119 · disarray
+- `il dispositivo` — u94 · device
+- `il disprezzo` — u57 · contempt
+- `il distributore` — u42 · petrol station
+- `il disturbo` — u102 · disorder
+- `il dito` — u25 · finger
+- `il divano` — u15 · sofa
+- `il divario` — u99 · divide
+- `il divertimento` — u64 · fun
+- `il divieto` — u61 · ban
+- `il docente` — u103 · lecturer
+- `il documento` — u41 · document
+- `il dolce` — u43 · dessert
+- `il dolore` — u11 · pain
+- `il dominio` — u119 · domination
+- `il doppio` — u50 · double
+- `il dottorato` — u103 · doctorate
+- `il dottore` — u109 · Dr
+- `il fango` — u120 · mud
+- `il farmaco` — u102 · medication
+- `il fatto` — u74 · fact
+- `il fattore` — u52 · factor
+- `il fatturato` — u93 · turnover
+- `il femminismo` — u99 · feminism
+- `il fenomeno` — u94 · phenomenon
+- `il ferro` — u45 · iron
+- `il fidanzato` — u68 · boyfriend
+- `il figlio` — u4 · son
+- `il filo` — u122 · wire
+- `il finale` — u104 · ending
+- `il finanziamento` — u103 · funding
+- `il fine settimana` — u21 · weekend
+- `il fiore` — u26 · flower
+- `il fiume` — u18 · river
+- `il flusso` — u90 · flow
+- `il fondo` — u74 · bottom
+- `il formaggio` — u6 · cheese
+- `il fornitore` — u93 · supplier
+- `il francobollo` — u41 · stamp
+- `il fratello` — u4 · brother
+- `il frigorifero` — u15 · fridge
+- `il fruscio` — u124 · rustle
+- `il fulmine` — u84 · lightning
+- `il fuoco` — u34 · fire
+- `il furto` — u83 · theft
+- `il futuro` — u28 · future
+- `il gabbiano` — u120 · seagull
+- `il garbo` — u73 · tact
+- `il gatto` — u26 · cat
 - `il gelato` — u1 · ice cream
+- `il genere` — u74 · sort
+- `il genitore` — u4 · parent
+- `il ghiacciaio` — u65 · glacier
+- `il ghiaccio` — u34 · ice
+- `il giardino` — u15 · garden
+- `il ginocchio` — u25 · knee
+- `il gioco` — u64 · game
+- `il giornale` — u32 · newspaper
+- `il giornalismo` — u104 · journalism
+- `il giornalista` — u24 · journalist
+- `il giorno` — u9 · day
+- `il giorno feriale` — u85 · working day
+- `il giorno festivo` — u85 · public holiday
+- `il giudice` — u83 · judge
+- `il giudizio` — u96 · judgement
+- `il golfo` — u84 · gulf
+- `il gomito` — u76 · elbow
+- `il governo` — u32 · government
+- `il grado` — u53 · extent
+- `il grafico` — u89 · graph
+- `il grattacielo` — u82 · skyscraper
+- `il gruppo` — u74 · group
+- `il guaio` — u60 · trouble
+- `il guasto` — u42 · breakdown
+- `il labbro` — u76 · lip
+- `il laboratorio` — u94 · laboratory
+- `il ladro` — u83 · thief
+- `il lago` — u18 · lake
+- `il lampione` — u123 · streetlamp
+- `il lato` — u45 · side
 - `il latte` — u1 · milk
+- `il lavandino` — u30 · sink
+- `il lavoro` — u3 · job
+- `il legame` — u68 · bond
+- `il legno` — u45 · wood
+- `il lenzuolo` — u30 · sheet
 - `il letto` — u1 · bed
+- `il lettore` — u55 · reader
+- `il libro` — u17 · book
+- `il licenziamento` — u100 · dismissal
+- `il liceo` — u103 · high school
+- `il limite` — u86 · limit
+- `il limone` — u40 · lemon
+- `il litro` — u50 · litre
+- `il livello` — u53 · level
+- `il locale` — u43 · venue
+- `il lucchetto` — u122 · padlock
+- `il lungomare` — u82 · seafront
+- `il lupo` — u26 · wolf
+- `il magazzino` — u123 · warehouse
+- `il malinteso` — u126 · misunderstanding
+- `il marchio` — u93 · brand
+- `il marciapiede` — u42 · pavement
+- `il mare` — u18 · sea
+- `il margine di errore` — u98 · margin of error
+- `il marito` — u4 · husband
+- `il marmo` — u45 · marble
+- `il martello` — u122 · hammer
+- `il massimo` — u53 · maximum
+- `il matrimonio` — u68 · marriage
+- `il meccanico` — u42 · mechanic
+- `il meccanismo` — u90 · mechanism
+- `il medico` — u11 · doctor
+- `il medico di base` — u102 · GP
+- `il Medioevo` — u95 · Middle Ages
+- `il menefreghismo` — u97 · couldn't-care-less attitude
+- `il mercato` — u7 · market
+- `il merito` — u86 · merit
+- `il mese` — u9 · month
+- `il messaggio` — u33 · message
+- `il metallo` — u45 · metal
+- `il metodo` — u56 · method
+- `il mezzogiorno` — u85 · midday
+- `il milione` — u50 · million
+- `il millennio` — u85 · millennium
+- `il minimo` — u53 · minimum
+- `il ministro` — u55 · minister
+- `il minuto` — u5 · minute
+- `il modello` — u90 · model
+- `il modo` — u74 · way
+- `il modulo` — u41 · form
+- `il momento` — u28 · moment
+- `il mondo` — u34 · world
+- `il monumento` — u82 · monument
+- `il motivo` — u52 · reason
+- `il motore` — u42 · engine
+- `il movimento` — u99 · movement
+- `il municipio` — u82 · town hall
+- `il muro` — u15 · wall
+- `il muscolo` — u76 · muscle
+- `il museo` — u7 · museum
+- `il mutuo` — u66 · mortgage
+- `il narratore` — u104 · narrator
+- `il naso` — u11 · nose
+- `il nastro adesivo` — u122 · sticky tape
+- `il negozio` — u7 · shop
+- `il nesso` — u90 · connection
+- `il nodo alla gola` — u105 · lump in one's throat
+- `il nome` — u3 · name
+- `il nonno` — u4 · grandfather
+- `il numero` — u5 · number
+- `il pacco` — u41 · parcel
+- `il padre` — u4 · father
+- `il paesaggio` — u65 · landscape
+- `il paese` — u3 · country
+- `il pagamento` — u41 · payment
+- `il paio` — u50 · pair
+- `il palazzo` — u82 · block of flats
+- `il palco` — u35 · stage
+- `il palinsesto` — u104 · TV schedule
+- `il pane` — u6 · bread
+- `il pannello solare` — u101 · solar panel
+- `il papà` — u4 · dad
+- `il parcheggio` — u42 · car park
+- `il parco` — u7 · park
+- `il parente` — u123 · relative
+- `il parere` — u86 · view
+- `il parlamento` — u55 · parliament
+- `il parrucchiere` — u82 · hairdresser
+- `il partito` — u55 · political party
+- `il passaggio` — u56 · step
+- `il passaporto` — u23 · passport
+- `il passatempo` — u21 · pastime
+- `il passato` — u28 · past
+- `il pasticcio` — u60 · mess
+- `il patrimonio` — u95 · heritage
+- `il pavimento` — u15 · floor
+- `il pedone` — u42 · pedestrian
+- `il pendio` — u120 · slope
+- `il pendolare` — u121 · commuter
+- `il pensiero` — u58 · thought
+- `il percorso` — u63 · path
+- `il pericolo` — u86 · danger
+- `il periodo` — u28 · period of time
+- `il permesso` — u41 · permit
+- `il personaggio` — u64 · character (in a story)
 - `il pesce` — u1 · fish
+- `il peso` — u25 · weight
+- `il pettegolezzo` — u104 · gossip
+- `il petto` — u76 · chest
+- `il pezzo` — u27 · piece
+- `il pianeta` — u34 · planet
+- `il piano` — u30 · storey
+- `il piano regolatore` — u121 · zoning plan
+- `il piatto` — u40 · plate
+- `il picco` — u125 · peak
+- `il piede` — u11 · foot
+- `il pisolino` — u21 · nap
+- `il poliziotto` — u24 · police officer
+- `il pollo` — u6 · chicken
+- `il polmone` — u76 · lung
+- `il polso` — u76 · wrist
+- `il pomeriggio` — u19 · afternoon
+- `il pomodoro` — u6 · tomato
+- `il pompiere` — u82 · firefighter
+- `il ponte` — u7 · bridge
+- `il popolo` — u95 · populace
+- `il portafoglio` — u27 · wallet
+- `il porto` — u23 · harbour
+- `il posto` — u18 · seat
+- `il pranzo` — u6 · lunch
+- `il prato` — u120 · meadow
+- `il preavviso` — u100 · notice period
+- `il pregiudizio` — u68 · prejudice
+- `il premio` — u64 · prize
+- `il preside` — u103 · head teacher
+- `il presidente` — u55 · president
+- `il prestigio` — u119 · prestige
+- `il prestito` — u41 · loan
+- `il preventivo` — u66 · estimate
+- `il prezzo` — u16 · price
+- `il principio` — u58 · principle
+- `il privilegio` — u99 · privilege
+- `il problema` — u32 · problem
+- `il processo` — u56 · process
+- `il prodotto` — u56 · product
+- `il professore` — u109 · professor
+- `il profitto` — u93 · profit
+- `il profumo` — u124 · fragrance
+- `il progetto` — u24 · project
+- `il programma` — u33 · program
+- `il progresso` — u59 · progress
+- `il pronto soccorso` — u67 · A&E
+- `il proposito` — u62 · resolution
+- `il proprietario` — u30 · owner
+- `il protagonista` — u63 · main character
+- `il pubblico ministero` — u92 · public prosecutor
+- `il pullman` — u23 · coach
+- `il punto` — u74 · point
+- `il punto di vista` — u51 · point of view
+- `il punto è che` — u108 · the point is
+- `il quaderno` — u17 · notebook
+- `il quadro` — u35 · painting
+- `il quartiere` — u30 · neighbourhood
+- `il quarto` — u5 · quarter
+- `il racconto` — u35 · short story
+- `il raffreddore` — u25 · common cold
+- `il ragazzo` — u4 · boy
+- `il ramo` — u120 · branch
+- `il rancore` — u57 · resentment
+- `il rapporto` — u68 · relationship
+- `il razzismo` — u55 · racism
+- `il re` — u95 · king
+- `il reato` — u83 · criminal offence
+- `il redattore` — u104 · editor
+- `il reddito` — u66 · income
+- `il regalo` — u16 · gift
+- `il regista` — u35 · film director
+- `il regno` — u95 · kingdom
+- `il regolamento` — u61 · set of regulations
+- `il relatore` — u103 · thesis supervisor
+- `il rendimento` — u93 · investment return
+- `il reparto` — u27 · department
+- `il reperto` — u95 · archaeological find
+- `il requisito` — u100 · requirement
+- `il resto` — u16 · change
+- `il ricavo` — u93 · revenue
+- `il ricercatore` — u103 · researcher
+- `il richiedente` — u110 · applicant
+- `il ricordo` — u36 · memory
+- `il ricorso` — u92 · appeal (legal)
+- `il riferimento` — u89 · reference
+- `il rifiuto` — u34 · waste
+- `il riflesso` — u124 · reflection
+- `il righello` — u122 · ruler
+- `il rimborso` — u27 · refund
+- `il rimedio` — u60 · remedy
+- `il rimpianto` — u57 · regret
+- `il Rinascimento` — u95 · Renaissance
+- `il rinnovo` — u83 · renewal
+- `il riscaldamento globale` — u65 · global warming
+- `il rischio` — u54 · risk
+- `il riso` — u40 · rice
+- `il risparmio` — u66 · savings
+- `il ristorante` — u7 · restaurant
+- `il risultato` — u52 · result
+- `il ritardo` — u23 · delay
+- `il ritorno` — u23 · return trip
+- `il ritratto` — u96 · portrait
+- `il romanzo` — u35 · novel
+- `il rubinetto` — u122 · tap
+- `il rumore` — u82 · noise
+- `il ruolo` — u56 · role
+- `il sacrificio` — u97 · sacrifice
+- `il sale` — u40 · salt
+- `il sangue` — u25 · blood
+- `il sapore` — u124 · flavour
+- `il secchio` — u122 · bucket
+- `il secolo` — u28 · century
+- `il semaforo` — u42 · traffic lights
+- `il seme` — u120 · seed
+- `il seminario` — u103 · seminar
+- `il senato` — u92 · senate
+- `il senso` — u58 · sense
+- `il senso di colpa` — u57 · guilt
+- `il serpente` — u26 · snake
+- `il servizio` — u82 · service
+- `il settore` — u56 · sector
+- `il significato` — u58 · meaning
+- `il signore` — u2 · gentleman
+- `il simbolo` — u96 · symbol
+- `il sindacato` — u100 · trade union
+- `il sindaco` — u32 · mayor
+- `il sintomo` — u67 · symptom
+- `il sistema` — u74 · system
+- `il sito` — u33 · website
+- `il soccorso` — u60 · rescue
+- `il socio` — u93 · business partner
+- `il soggiorno` — u15 · living room
+- `il sole` — u8 · sun
+- `il sollievo` — u57 · relief
+- `il sondaggio` — u89 · opinion poll
+- `il sospetto` — u119 · suspicion
+- `il sottotitolo` — u64 · subtitle
+- `il successo` — u56 · success
+- `il succo` — u43 · juice
+- `il supermercato` — u7 · supermarket
+- `il tasso` — u66 · rate
+- `il tatto` — u124 · sense of touch
+- `il tavolo` — u15 · table
+- `il tè` — u6 · tea
+- `il teatro` — u35 · theatre
+- `il telefono` — u3 · phone
+- `il telegiornale` — u55 · TV news
+- `il tema` — u74 · theme
+- `il tempo` — u8 · weather
+- `il temporale` — u34 · storm
+- `il tentativo` — u60 · attempt
+- `il terremoto` — u84 · earthquake
+- `il territorio` — u65 · territory
+- `il testimone` — u83 · witness
+- `il tetto` — u30 · roof
+- `il tirocinio` — u100 · internship
+- `il titolo` — u55 · headline
+- `il tono` — u77 · tone
+- `il topo` — u26 · mouse
+- `il torrente` — u84 · stream
+- `il totale` — u125 · total
+- `il tradimento` — u126 · betrayal
+- `il traffico` — u42 · traffic
+- `il traghetto` — u23 · ferry
+- `il tramonto` — u84 · sunset
+- `il trapano` — u122 · drill
+- `il trapianto` — u102 · transplant
+- `il treno` — u18 · train
+- `il tribunale` — u83 · court of law
+- `il tronco` — u120 · trunk
+- `il tumore` — u102 · tumour
+- `il tuono` — u84 · thunder
+- `il turista` — u23 · tourist
+- `il turno` — u41 · someone's turn
+- `il vaccino` — u67 · vaccine
+- `il valore` — u58 · value
+- `il vantaggio` — u86 · advantage
+- `il venditore` — u66 · seller
+- `il vento` — u34 · wind
+- `il vestito` — u16 · dress
+- `il vetro` — u45 · glass
+- `il viadotto` — u121 · viaduct
+- `il viaggio` — u18 · journey
+- `il viale` — u82 · avenue
+- `il vicino` — u30 · neighbour
+- `il vicolo` — u82 · alley
+- `il videogioco` — u64 · video game
+- `il vigile` — u82 · traffic warden
+- `il villaggio` — u65 · village
+- `il vincolo` — u119 · constraint
+- `il vino` — u6 · wine
+- `il volo` — u23 · flight
+- `il volontariato` — u102 · voluntary work
+- `il volontario` — u68 · volunteer
+- `il voto` — u24 · mark
+- `il vulcano` — u65 · volcano
+- `illegale` — u92 · illegal
+- `imbarazzato` — u57 · embarrassed
+- `immaginare` — u47 · to imagine
+- `imminente` — u116 · imminent
+- `immorale` — u97 · immoral
+- `imparare` — u17 · to learn
+- `imparziale` — u104 · impartial
+- `impeccabile` — u116 · impeccable
+- `impegnato` — u48 · busy
+- `impennarsi` — u125 · to soar
+- `implicare` — u52 · to imply
+- `implicito` — u91 · implicit
+- `importare` — u47 · to matter
+- `imprevedibile` — u98 · unpredictable
+- `improbabile` — u98 · unlikely
+- `in` — u13 · into
+- `in allegato` — u72 · please find attached
+- `in altre parole` — u80 · in other words
+- `in anticipo` — u28 · ahead of time
+- `in base a` — u107 · on the basis of
+- `in bilico` — u98 · hanging in the balance
+- `in bocca al lupo` — u44 · good luck
+- `in calce` — u110 · at the foot of the page
+- `in caso di` — u106 · in case of
+- `in compenso` — u80 · to make up for it
+- `in conclusione` — u80 · in conclusion
+- `in cui` — u107 · in which
+- `in definitiva` — u108 · ultimately
+- `in effetti` — u49 · as a matter of fact
+- `in fede` — u109 · in good faith (above a signature)
+- `in fin dei conti` — u80 · when all is said and done
+- `in gamba` — u81 · on the ball
+- `in grado di` — u37 · able to
+- `in linea di massima` — u91 · broadly speaking
+- `in mancanza di` — u106 · in the absence of
+- `in merito a` — u107 · with regard to
+- `in misura minore` — u91 · to a lesser extent
+- `in modo che` — u69 · in such a way that
+- `in ogni caso` — u80 · in any case
+- `in orario` — u85 · on time
+- `in primo luogo` — u80 · in the first place
+- `in quanto` — u107 · inasmuch as
+- `in quattro e quattr'otto` — u115 · in no time at all
+- `in realtà` — u108 · actually
+- `in secondo luogo` — u108 · secondly
+- `in seguito` — u80 · later on
+- `in sintesi` — u80 · in summary
+- `in sostanza` — u108 · in essence
+- `in un certo senso` — u54 · in a sense
+- `in via di estinzione` — u101 · endangered
+- `in virtù di` — u107 · by virtue of
+- `in vista di` — u62 · in view of
+- `incerto` — u54 · uncertain
+- `inciampare` — u76 · to trip
+- `includere` — u75 · to include
+- `incollare` — u112 · to stick together
+- `inconfutabile` — u89 · irrefutable
+- `incontrare` — u21 · to meet
+- `incoraggiare` — u112 · to encourage
+- `incredibile` — u86 · unbelievable
+- `indebolire` — u111 · to weaken
+- `indicare` — u75 · to indicate
+- `indimenticabile` — u63 · unforgettable
+- `indubbiamente` — u54 · undoubtedly
+- `inevitabile` — u106 · inevitable
+- `infatti` — u29 · in fact
+- `infine` — u29 · lastly
+- `influenzare` — u52 · to influence
+- `infondato` — u88 · groundless
+- `informare` — u77 · to inform
+- `ingannare` — u126 · to deceive
+- `ingannevole` — u89 · misleading
+- `ingenuo` — u117 · naive
+- `inginocchiarsi` — u76 · to kneel
+- `ingiustamente` — u118 · unjustly
+- `inglese` — u3 · English
+- `ingrassare` — u67 · to put on weight
+- `innamorarsi` — u22 · to fall in love
+- `innocente` — u83 · innocent
+- `inoltrarsi` — u112 · to venture into
+- `inoltre` — u29 · moreover
+- `inquieto` — u57 · restless
+- `inquinare` — u65 · to pollute
+- `insegnare` — u17 · to teach
+- `insieme` — u20 · together
+- `insinuare` — u88 · to insinuate
+- `insistere` — u51 · to insist
+- `insomma` — u29 · in short
+- `instabile` — u98 · unstable
+- `insultare` — u77 · to insult
+- `intanto` — u36 · meanwhile
+- `integrarsi` — u68 · to integrate
+- `intelligente` — u31 · intelligent
+- `intendere` — u123 · to mean
+- `interagire` — u90 · to interact
+- `interessarsi` — u39 · to be interested
+- `interpretare` — u96 · to interpret
+- `interrompere` — u77 · to interrupt
+- `intervenire` — u111 · to intervene
+- `intraprendente` — u117 · enterprising
+- `intraprendere` — u110 · to undertake
+- `intravedere` — u124 · to glimpse
+- `introverso` — u117 · introverted
+- `intuire` — u111 · to intuit
+- `inutile` — u78 · useless
+- `invadente` — u117 · intrusive
+- `invecchiare` — u59 · to grow old
+- `invece` — u37 · instead
+- `inventare` — u70 · to invent
+- `investire` — u66 · to invest
+- `invitare` — u21 · to invite
+- `involontariamente` — u118 · unintentionally
+- `io` — u12 · I
+- `ipotetico` — u106 · hypothetical
+- `ironicamente` — u118 · ironically
+- `irrilevante` — u91 · irrelevant
+- `iscriversi` — u103 · to enrol
+- `istintivamente` — u118 · instinctively
+- `italiano` — u3 · Italian
+- `l'abbonamento` — u64 · subscription
+- `l'abitante` — u65 · inhabitant
+- `l'abito non fa il monaco` — u115 · don't judge a book by its cover
+- `l'abitudine` — u63 · habit
+- `l'accordo` — u93 · agreement
+- `l'accusa` — u83 · accusation
+- `l'acqua` — u6 · water
+- `l'acquedotto` — u121 · water mains
+- `l'acquirente` — u66 · buyer
+- `l'acquisto` — u66 · purchase
+- `l'adolescenza` — u59 · adolescence
+- `l'adulto` — u59 · adult
+- `l'aereo` — u18 · plane
+- `l'aeroporto` — u18 · airport
+- `l'affare` — u66 · bargain
+- `l'affitto` — u30 · rent
+- `l'affresco` — u96 · fresco
+- `l'agenda` — u62 · planner (diary)
+- `l'aiuto` — u19 · aid
+- `l'alba` — u84 · dawn
+- `l'albergo` — u23 · hotel
+- `l'albero` — u26 · tree
+- `l'algoritmo` — u94 · algorithm
+- `l'alimentazione` — u67 · nutrition
+- `l'allergia` — u67 · allergy
+- `l'alluvione` — u84 · flood
+- `l'alternativa` — u60 · alternative
+- `l'altro ieri` — u28 · day before yesterday
+- `l'altruismo` — u97 · altruism
+- `l'amarezza` — u105 · bitterness
+- `l'ambiente` — u34 · environment
+- `l'ambito` — u103 · sphere
+- `l'ambizione` — u119 · ambition
+- `l'ambulanza` — u67 · ambulance
+- `l'amicizia` — u68 · friendship
+- `l'amico` — u2 · friend
+- `l'amministratore delegato` — u100 · chief executive
+- `l'ammissione` — u103 · admission
+- `l'andata` — u23 · outward journey
+- `l'aneddoto` — u63 · anecdote
+- `l'anidride carbonica` — u101 · carbon dioxide
+- `l'anima` — u58 · soul
+- `l'animale` — u26 · animal
+- `l'anniversario` — u63 · anniversary
 - `l'anno` — u1 · year
+- `l'ansia` — u57 · anxiety
+- `l'antichità` — u95 · antiquity
+- `l'antipasto` — u43 · starter
+- `l'anziano` — u102 · elderly person
+- `l'aperitivo` — u43 · aperitif
+- `l'appartamento` — u15 · apartment
+- `l'appartenenza` — u99 · belonging
+- `l'appello` — u103 · exam session
+- `l'apprendimento` — u103 · learning process
+- `l'appuntamento` — u41 · appointment
+- `l'aquila` — u120 · eagle
+- `l'arcobaleno` — u84 · rainbow
+- `l'argento` — u45 · silver
+- `l'argomentazione` — u88 · line of argument
+- `l'argomento` — u74 · topic
+- `l'aria` — u34 · air
+- `l'armadio` — u15 · wardrobe
+- `l'arrivo` — u23 · arrival
+- `l'articolo` — u55 · article
+- `l'artista` — u35 · artist
+- `l'ascensore` — u15 · lift
+- `l'asciugamano` — u30 · towel
+- `l'asilo` — u82 · nursery school
+- `l'aspetto` — u74 · aspect
+- `l'aspirapolvere` — u30 · vacuum cleaner
+- `l'aspirazione` — u119 · aspiration
+- `l'assenza` — u86 · absence
+- `l'assicurazione` — u66 · insurance
+- `l'assistenza` — u60 · assistance
+- `l'associazione` — u68 · association
+- `l'astrazione` — u90 · abstraction
+- `l'astronomia` — u94 · astronomy
+- `l'atteggiamento` — u86 · attitude
+- `l'attivista` — u99 · activist
+- `l'attività` — u74 · activity
+- `l'attore` — u35 · actor
+- `l'attrezzo` — u122 · tool
+- `l'aumento` — u125 · rise
+- `l'autobus` — u18 · bus
+- `l'autodidatta` — u103 · self-taught person
+- `l'autonomia` — u119 · autonomy
+- `l'autore` — u89 · author
+- `l'autorità` — u119 · authority
+- `l'autostrada` — u42 · motorway
+- `l'autunno` — u8 · autumn
+- `l'avanguardia` — u96 · avant-garde
+- `l'avventura` — u63 · adventure
+- `l'avvocato` — u24 · lawyer
+- `l'azienda` — u17 · company
+- `l'eccesso` — u125 · excess
+- `l'eccezione` — u61 · exception
+- `l'eco` — u124 · echo
+- `l'economia` — u66 · economy
+- `l'ecosistema` — u101 · ecosystem
+- `l'edicola` — u82 · newsstand
+- `l'edificio` — u82 · building
+- `l'edilizia` — u121 · construction industry
+- `l'editore` — u123 · publisher
+- `l'effetto` — u52 · effect
+- `l'effetto serra` — u101 · greenhouse effect
+- `l'elemento` — u74 · element
+- `l'elezione` — u32 · election
+- `l'emergenza` — u60 · emergency
+- `l'emissione` — u101 · emission
+- `l'emittente` — u104 · broadcaster
+- `l'energia` — u34 · energy
+- `l'epilogo` — u104 · epilogue
+- `l'epoca` — u59 · era
+- `l'equilibrio` — u90 · equilibrium
+- `l'erba` — u26 · grass
+- `l'eredità` — u95 · legacy
+- `l'erosione` — u120 · erosion
+- `l'errore` — u47 · mistake
+- `l'esame` — u17 · exam
+- `l'esclusione` — u99 · exclusion
+- `l'esercito` — u95 · army
+- `l'esigenza` — u86 · need
+- `l'esperienza` — u24 · experience
+- `l'esperimento` — u34 · experiment
+- `l'esperto` — u60 · expert
+- `l'essere umano` — u58 · human being
+- `l'estate` — u8 · summer
+- `l'estero` — u86 · abroad
+- `l'estetica` — u96 · aesthetics
+- `l'età` — u3 · age
+- `l'etica` — u97 · ethics
+- `l'etnia` — u99 · ethnicity
+- `l'etto` — u27 · hundred grams
+- `l'euforia` — u105 · euphoria
+- `l'evento` — u55 · event
+- `l'identità` — u86 · identity
+- `l'immigrazione` — u55 · immigration
+- `l'impatto` — u94 · impact
+- `l'impegno` — u62 · commitment
+- `l'impero` — u95 · empire
+- `l'impiegato` — u24 · office worker
+- `l'importanza` — u86 · importance
+- `l'impresa` — u56 · business venture
+- `l'impressione` — u63 · impression
+- `l'imprevisto` — u98 · unforeseen event
+- `l'impronta ecologica` — u101 · ecological footprint
+- `l'imputato` — u92 · defendant
+- `l'incendio` — u84 · blaze
+- `l'incertezza` — u98 · uncertainty
+- `l'inchiesta` — u104 · investigative report
+- `l'incidente` — u25 · accident
+- `l'inclusione` — u99 · inclusion
+- `l'incontro` — u63 · encounter
+- `l'inconveniente` — u109 · inconvenience
+- `l'incrocio` — u42 · crossroads
+- `l'indagine` — u83 · investigation
+- `l'indipendenza` — u119 · independence
+- `l'indirizzo` — u3 · address
+- `l'industria` — u66 · industry
+- `l'infanzia` — u59 · childhood
+- `l'infermiere` — u24 · nurse
+- `l'inflazione` — u66 · inflation
+- `l'influenza` — u25 · flu
+- `l'informazione` — u41 · information
+- `l'ingegnere` — u24 · engineer
+- `l'ingorgo` — u121 · traffic jam
+- `l'inizio` — u74 · beginning
+- `l'innovazione` — u94 · innovation
+- `l'inquietudine` — u105 · disquiet
+- `l'inquinamento` — u34 · pollution
+- `l'insalata` — u40 · salad
+- `l'insegnante` — u3 · teacher
+- `l'insetto` — u26 · insect
+- `l'integrità` — u97 · integrity
+- `l'intelligenza artificiale` — u94 · artificial intelligence
+- `l'interdipendenza` — u101 · interdependence
+- `l'interesse` — u66 · interest (on money)
+- `l'intervento chirurgico` — u102 · surgical operation
+- `l'intervista` — u55 · interview
+- `l'invasione` — u95 · invasion
+- `l'inverno` — u8 · winter
+- `l'invidia` — u57 · envy
+- `l'ipocrisia` — u97 · hypocrisy
+- `l'ipotesi` — u54 · hypothesis
+- `l'irritazione` — u105 · irritation
+- `l'isola` — u26 · island
+- `l'ispirazione` — u96 · inspiration
+- `l'istante` — u85 · instant
+- `l'istanza` — u110 · formal petition
+- `l'istruzione` — u103 · education
+- `l'obbligo` — u61 · obligation
+- `l'obiettivo` — u62 · goal
+- `l'obiezione` — u88 · objection
+- `l'occasione` — u63 · opportunity
+- `l'occasione mancata` — u106 · missed opportunity
+- `l'occhio` — u11 · eye
+- `l'oceano` — u84 · ocean
+- `l'odore` — u124 · smell
+- `l'offerta` — u27 · special offer
+- `l'offesa` — u126 · offence
+- `l'oggetto` — u74 · object
+- `l'olio` — u40 · oil
+- `l'ombra` — u124 · shadow
+- `l'onda` — u84 · wave
+- `l'onestà` — u97 · honesty
+- `l'onorevole` — u109 · the Honourable
+- `l'opera d'arte` — u96 · artwork
+- `l'operaio` — u56 · factory worker
+- `l'operazione` — u67 · operation
+- `l'opinione` — u51 · opinion
+- `l'opinione pubblica` — u104 · public opinion
+- `l'opposizione` — u92 · opposition
+- `l'ora` — u5 · hour
+- `l'orario` — u23 · timetable
+- `l'ordine` — u86 · tidiness
+- `l'orecchio` — u11 · ear
+- `l'origine` — u52 · origin
+- `l'oro` — u45 · gold
+- `l'orologio` — u5 · clock
+- `l'orso` — u26 · bear
+- `l'ospedale` — u7 · hospital
+- `l'ospitalità` — u68 · hospitality
+- `l'osso` — u76 · bone
+- `l'ostacolo` — u60 · obstacle
+- `l'uccello` — u26 · bird
+- `l'ufficio` — u7 · office
+- `l'uguaglianza` — u58 · equality
+- `l'unificazione` — u95 · unification
+- `l'unità` — u90 · unit
+- `l'università` — u24 · university
+- `l'uomo` — u4 · man
+- `l'uovo` — u6 · egg
+- `l'uragano` — u84 · hurricane
+- `l'urbanistica` — u121 · urban planning
+- `l'usanza` — u95 · custom
+- `l'uscita` — u23 · exit
+- `l'utente` — u64 · user
+- `la` — u21 · her/it (object)
+- `la badante` — u102 · live-in carer
+- `la balena` — u120 · whale
+- `la banca` — u7 · bank
+- `la base` — u74 · basis
+- `la battaglia` — u95 · battle
+- `la batteria` — u33 · battery
+- `la battuta` — u77 · quip
+- `la bellezza` — u71 · beauty
+- `la beneficenza` — u68 · charity
+- `la benzina` — u42 · petrol
+- `la bibliografia` — u89 · bibliography
+- `la biblioteca` — u82 · library
+- `la bicicletta` — u18 · bicycle
+- `la biodiversità` — u101 · biodiversity
+- `la biologia` — u94 · biology
+- `la birra` — u43 · beer
+- `la bocca` — u11 · mouth
+- `la bolletta` — u30 · utility bill
+- `la borsa` — u16 · bag
+- `la borsa di studio` — u103 · scholarship
 - `la bottiglia` — u1 · bottle
+- `la brina` — u120 · frost
+- `la bufala` — u89 · hoax
+- `la buonuscita` — u100 · severance pay
+- `la burocrazia` — u83 · bureaucracy
+- `la busta` — u41 · envelope
+- `la camera` — u15 · bedroom
+- `la camicia` — u16 · shirt
+- `la campagna` — u18 · countryside
+- `la campagna elettorale` — u92 · election campaign
+- `la cantina` — u30 · cellar
+- `la canzone` — u35 · song
+- `la capacità` — u86 · ability
+- `la caramella` — u123 · boiled sweet
+- `la carenza` — u125 · shortage
+- `la carne` — u6 · meat
+- `la carota` — u40 · carrot
+- `la carriera` — u56 · career
+- `la carta` — u16 · paper
+- `la carta d'identità` — u41 · identity card
+- `la carta di credito` — u27 · credit card
+- `la casa` — u7 · house
+- `la casa di riposo` — u102 · care home
+- `la cascata` — u65 · waterfall
+- `la cassa` — u27 · till
+- `la categoria` — u90 · category
+- `la catena` — u122 · chain
+- `la causa` — u52 · cause
+- `la cautela` — u98 · caution
+- `la caviglia` — u76 · ankle
+- `la celebrità` — u64 · celebrity
+- `la cena` — u6 · dinner
+- `la censura` — u104 · censorship
+- `la centrale elettrica` — u121 · power station
+- `la chiamata` — u33 · phone call
+- `la chiarezza` — u71 · clarity
+- `la chiave` — u15 · key
 - `la chiesa` — u1 · church
+- `la chimica` — u94 · chemistry
+- `la chitarra` — u21 · guitar
+- `la cifra` — u125 · figure
+- `la cipolla` — u40 · onion
+- `la citazione` — u89 · quotation
 - `la città` — u1 · city
+- `la cittadinanza` — u92 · citizenship
+- `la classe` — u17 · class (group of pupils)
+- `la clausola` — u93 · clause
+- `la coalizione` — u92 · coalition
+- `la coda` — u27 · queue
+- `la coerenza` — u88 · consistency
+- `la coincidenza` — u23 · connecting train
+- `la colazione` — u6 · breakfast
+- `la colla` — u122 · glue
+- `la collina` — u26 · hill
+- `la colonna sonora` — u64 · soundtrack
+- `la colpa` — u52 · fault
+- `la competenza` — u100 · competence
+- `la complessità` — u119 · complexity
+- `la componente` — u90 · component
+- `la comunità` — u68 · community
+- `la concessione` — u88 · concession
+- `la concorrenza` — u93 · market competition
+- `la condizione` — u74 · condition
+- `la conferenza` — u123 · lecture
+- `la conferma` — u89 · confirmation
+- `la confidenza` — u123 · familiarity
+- `la confusione` — u119 · confusion
+- `la conoscenza` — u58 · knowledge
+- `la conseguenza` — u52 · consequence
+- `la controproposta` — u93 · counteroffer
+- `la convalescenza` — u102 · convalescence
+- `la conversazione` — u77 · conversation
+- `la convinzione` — u51 · conviction
+- `la convivenza` — u68 · cohabitation
+- `la coperta` — u30 · blanket
+- `la copia` — u41 · copy
+- `la coppia` — u50 · couple
+- `la corda` — u122 · rope
+- `la corrente` — u120 · current (water)
+- `la corruzione` — u97 · corruption
+- `la cortesia` — u73 · courtesy
+- `la coscienza` — u58 · conscience
+- `la costa` — u65 · coast
+- `la costituzione` — u92 · constitution
+- `la credibilità` — u119 · credibility
+- `la crescita` — u66 · growth
+- `la criminalità` — u55 · criminality
+- `la crisi` — u32 · crisis
+- `la critica` — u96 · critique
+- `la cronaca` — u55 · news report
+- `la cucina` — u15 · kitchen
+- `la cucitrice` — u122 · stapler
+- `la cultura` — u86 · culture
+- `la cura` — u67 · treatment
+- `la data` — u28 · date
+- `la debolezza` — u71 · weakness
+- `la decisione` — u62 · decision
+- `la deforestazione` — u101 · deforestation
+- `la delusione` — u57 · disappointment
+- `la democrazia` — u55 · democracy
+- `la denuncia` — u83 · report to the police
+- `la depressione` — u67 · depression
+- `la determinazione` — u119 · determination
+- `la diagnosi` — u67 · diagnosis
+- `la dieta` — u25 · diet
+- `la difesa` — u92 · defence
+- `la differenza` — u53 · difference
+- `la difficoltà` — u60 · difficulty
+- `la dignità` — u58 · dignity
+- `la dipendenza` — u94 · addiction
+- `la diplomazia` — u126 · diplomacy
+- `la disabilità` — u102 · disability
+- `la discarica` — u121 · landfill
+- `la discoteca` — u43 · nightclub
+- `la discriminazione` — u68 · discrimination
+- `la discussione` — u123 · argument
+- `la disinformazione` — u89 · disinformation
+- `la disoccupazione` — u55 · unemployment
+- `la disponibilità` — u73 · willingness
+- `la distinzione` — u91 · distinction
+- `la disuguaglianza` — u55 · inequality
+- `la dittatura` — u95 · dictatorship
+- `la diversità` — u68 · diversity
+- `la doccia` — u15 · shower
+- `la domanda` — u17 · question
+- `la donna` — u4 · woman
+- `la dozzina` — u50 · dozen
+- `la durata` — u85 · duration
+- `la fabbrica` — u56 · factory
+- `la faccia` — u11 · face
+- `la facoltà` — u103 · faculty
+- `la famiglia` — u4 · family
+- `la fantasia` — u58 · imagination
+- `la farfalla` — u26 · butterfly
+- `la farina` — u40 · flour
+- `la farmacia` — u11 · pharmacy
+- `la fase` — u56 · phase
+- `la fattoria` — u123 · farm
+- `la fattura` — u66 · invoice
+- `la fauna` — u101 · wildlife
+- `la febbre` — u11 · fever
+- `la felicità` — u22 · happiness
+- `la ferita` — u25 · wound
+- `la fermata` — u18 · stop
+- `la ferrovia` — u121 · railway
+- `la festa` — u21 · party
+- `la fiducia` — u119 · confidence
+- `la figlia` — u4 · daughter
+- `la fila` — u74 · row
+- `la filiale` — u93 · branch office
+- `la fine` — u74 · end
+- `la finestra` — u15 · window
+- `la firma` — u41 · signature
+- `la fisica` — u94 · physics
+- `la foce` — u84 · river mouth
+- `la foglia` — u26 · leaf
+- `la fognatura` — u121 · sewer system
+- `la folla` — u55 · crowd
+- `la fontana` — u82 · fountain
+- `la fonte` — u89 · source of information
+- `la forchetta` — u40 · fork
+- `la forma` — u45 · shape
+- `la formazione` — u100 · training
+- `la forza` — u86 · strength
+- `la fotografia` — u63 · photograph
+- `la frana` — u84 · landslide
+- `la frase` — u77 · sentence
+- `la frazione` — u125 · fraction
+- `la fronte` — u76 · forehead
+- `la frustrazione` — u105 · frustration
+- `la frutta` — u6 · fruit
+- `la galleria` — u121 · tunnel
+- `la gamba` — u11 · leg
+- `la gara` — u64 · competition
+- `la garanzia` — u27 · warranty
+- `la gelosia` — u105 · jealousy
+- `la generazione` — u59 · generation
+- `la genetica` — u94 · genetics
+- `la gente` — u32 · people
+- `la gentilezza` — u71 · kindness
+- `la gerarchia` — u90 · hierarchy
+- `la giacca` — u16 · jacket
+- `la gioia` — u22 · joy
+- `la gioventù` — u59 · youth
+- `la gita` — u43 · day trip
+- `la giustizia` — u58 · justice
+- `la globalizzazione` — u101 · globalisation
+- `la goccia` — u50 · drop
+- `la gola` — u76 · throat
+- `la gomma` — u42 · tyre
+- `la gonna` — u16 · skirt
+- `la graffetta` — u122 · paper clip
+- `la grandine` — u84 · hail
+- `la gratitudine` — u105 · gratitude
+- `la grotta` — u65 · cave
+- `la guancia` — u76 · cheek
+- `la guerra` — u32 · war
+- `la guida` — u23 · guide
+- `la lampada` — u15 · lamp
+- `la lampadina` — u122 · light bulb
+- `la lana` — u45 · wool
+- `la laurea` — u24 · degree
+- `la lavanderia` — u82 · launderette
+- `la lavatrice` — u30 · washing machine
+- `la lealtà` — u97 · loyalty
+- `la legge` — u32 · law
+- `la lettera` — u41 · letter
+- `la lettura` — u123 · reading
+- `la lezione` — u17 · lesson
+- `la libertà` — u58 · freedom
+- `la libreria` — u82 · bookshop
+- `la linea` — u45 · line
+- `la lingua` — u3 · language
+- `la lista d'attesa` — u102 · waiting list
+- `la lite` — u126 · falling-out
+- `la logica` — u58 · logic
+- `la luce` — u15 · light
+- `la luna` — u34 · moon
+- `la macchina` — u18 · car
+- `la madre` — u4 · mother
+- `la madrelingua` — u99 · mother tongue
+- `la maggior parte` — u50 · most
+- `la maggioranza` — u92 · majority
+- `la maglietta` — u16 · T-shirt
+- `la malattia` — u67 · illness
+- `la malinconia` — u105 · melancholy
+- `la mamma` — u4 · mum
+- `la mancanza` — u86 · lack
+- `la mancia` — u43 · tip
+- `la manifestazione` — u55 · demonstration
+- `la mano` — u11 · hand
+- `la mansione` — u100 · duty (task)
+- `la mappa` — u18 · map
+- `la marca da bollo` — u110 · revenue stamp
+- `la marea` — u120 · tide
+- `la marmellata` — u123 · jam
+- `la matematica` — u94 · mathematics
+- `la materia` — u24 · school subject
+- `la mattina` — u19 · morning
+- `la media` — u89 · average
+- `la medicina` — u25 · medicine
+- `la mela` — u6 · apple
+- `la memoria` — u63 · faculty of memory
+- `la mentalità` — u86 · mindset
+- `la mente` — u58 · mind
+- `la metà` — u53 · one half
+- `la metafora` — u96 · metaphor
+- `la metropolitana` — u18 · underground
+- `la mezzanotte` — u85 · midnight
+- `la migrazione` — u101 · migration
+- `la minaccia` — u86 · threat
+- `la minoranza` — u99 · minority
+- `la mobilità sociale` — u99 · social mobility
+- `la moglie` — u4 · wife
+- `la moneta` — u41 · coin
+- `la montagna` — u18 · mountain
+- `la mostra` — u35 · exhibition
+- `la motivazione` — u119 · motivation
+- `la moto` — u23 · motorbike
+- `la movida` — u121 · nightlife scene
+- `la mucca` — u26 · cow
+- `la multa` — u42 · fine (penalty)
+- `la multinazionale` — u101 · multinational company
+- `la musica` — u19 · music
+- `la narrazione` — u104 · narrative
+- `la natura` — u58 · nature
+- `la natura morta` — u96 · still life
+- `la nave` — u23 · ship
+- `la nazionalità` — u99 · nationality
+- `la nebbia` — u34 · fog
+- `la necessità` — u86 · necessity
+- `la negligenza` — u97 · negligence
+- `la neve` — u8 · snow
+- `la nonna` — u4 · grandmother
+- `la norma` — u92 · legal norm
+- `la nostalgia` — u57 · homesickness
+- `la notizia` — u32 · piece of news
 - `la notte` — u1 · night
+- `la novità` — u71 · something new
+- `la nozione` — u103 · notion
+- `la nuvola` — u34 · cloud
+- `la pace` — u32 · peace
+- `la palestra` — u25 · gym
+- `la palude` — u120 · marsh
+- `la panchina` — u82 · bench
+- `la pancia` — u25 · belly
+- `la parità di genere` — u99 · gender equality
+- `la parola` — u17 · word
+- `la parte` — u74 · part
+- `la partenza` — u23 · departure
+- `la partita` — u35 · match
+- `la pasticceria` — u82 · cake shop
+- `la patata` — u40 · potato
+- `la patente` — u42 · driving licence
+- `la patologia` — u102 · medical condition
+- `la paura` — u22 · fear
+- `la pausa` — u24 · pause
+- `la pelle` — u45 · leather
+- `la pena` — u83 · punishment
+- `la penale` — u93 · penalty clause
+- `la penisola` — u84 · peninsula
+- `la penna` — u17 · pen
+- `la pensione` — u85 · retirement
+- `la pentola` — u40 · saucepan
+- `la pera` — u40 · pear
+- `la percentuale` — u53 · percentage
+- `la perdita` — u93 · loss
+- `la periferia` — u65 · outskirts
+- `la persona` — u2 · person
+- `la pianta` — u26 · plant
+- `la pianura` — u65 · plain
 - `la piazza` — u1 · square (in a town)
+- `la pietra` — u26 · stone
+- `la pioggia` — u8 · rain
+- `la pista ciclabile` — u121 · cycle lane
+- `la pittura` — u96 · art of painting
+- `la plastica` — u45 · plastic
+- `la poesia` — u35 · poem
+- `la polemica` — u104 · controversy
+- `la politica` — u32 · politics
+- `la polizia` — u32 · police
+- `la porta` — u15 · door
+- `la porzione` — u43 · portion
+- `la posizione` — u88 · stance
+- `la possibilità` — u54 · possibility
+- `la posta` — u41 · mail
+- `la posta in gioco` — u98 · the stakes
+- `la povertà` — u32 · poverty
+- `la pratica` — u83 · paperwork
+- `la precauzione` — u98 · precaution
+- `la precisione` — u119 · precision
+- `La prego di` — u109 · I kindly ask you to
+- `la preistoria` — u95 · prehistory
+- `la premessa` — u88 · premise
+- `la prenotazione` — u23 · booking
+- `la presa` — u122 · socket
+- `la presenza` — u86 · presence
+- `la prevenzione` — u102 · prevention
+- `la previsione` — u54 · forecast
+- `la prigione` — u83 · prison
+- `la primavera` — u8 · spring
+- `la priorità` — u60 · priority
+- `la probabilità` — u98 · probability
+- `la procedura` — u56 · procedure
+- `la produttività` — u100 · productivity
+- `la promozione` — u56 · promotion
+- `la proporzione` — u125 · proportion
+- `la proposta` — u93 · proposal
+- `la prova` — u89 · proof
+- `la provenienza` — u99 · place of origin
+- `la provincia` — u65 · province
+- `la pubblicazione` — u103 · publication
+- `la pubblicità` — u64 · advertising
+- `la puntata` — u64 · episode
+- `la puzza` — u124 · stench
+- `la qualifica` — u100 · qualification
+- `la qualità` — u56 · quality
+- `la quantità` — u50 · quantity
+- `la quercia` — u120 · oak
+- `la questione` — u60 · issue
+- `la quota di mercato` — u93 · market share
+- `la rabbia` — u22 · anger
+- `la raccolta differenziata` — u101 · separate waste collection
+- `la radice` — u120 · root
+- `la ragazza` — u4 · girl
+- `la realtà` — u58 · reality
+- `la realtà virtuale` — u94 · virtual reality
+- `la recensione` — u64 · review
+- `la redazione` — u104 · editorial office
+- `la regina` — u95 · queen
+- `la regione` — u65 · region
+- `la regola` — u61 · rule
+- `la religione` — u32 · religion
+- `la repubblica` — u92 · republic
+- `la reputazione` — u119 · reputation
+- `la residenza` — u83 · registered residence
+- `la responsabilità` — u56 · responsibility
+- `la rete` — u33 · network
+- `la rete elettrica` — u121 · power grid
+- `la retorica` — u88 · rhetoric
+- `la riabilitazione` — u102 · rehabilitation
+- `la ricchezza` — u66 · wealth
+- `la ricerca` — u33 · search
+- `la ricetta` — u25 · prescription
+- `la richiesta` — u41 · request
+- `la riforma` — u92 · reform
+- `La ringrazio` — u72 · I thank you
+- `la risorsa` — u65 · resource
+- `la risposta` — u17 · answer
+- `la ristrutturazione` — u121 · renovation
+- `la riunione` — u17 · meeting
+- `la riva` — u84 · shore
+- `la rivista` — u35 · magazine
+- `la rivoluzione` — u95 · revolution
+- `la roccia` — u84 · rock
+- `la rotonda` — u42 · roundabout
+- `la rugiada` — u120 · dew
+- `la ruota` — u42 · wheel
+- `la sabbia` — u84 · sand
+- `la saggezza` — u63 · wisdom
+- `la salute` — u11 · health
+- `la salute mentale` — u67 · mental health
+- `la sanità` — u102 · public health service
+- `la sanzione` — u61 · sanction
+- `la scadenza` — u56 · deadline
+- `la scala` — u15 · staircase
+- `la scala a pioli` — u122 · ladder
+- `la scarpa` — u16 · shoe
+- `la scatola` — u27 · box
+- `la scelta` — u62 · choice
+- `la scena` — u64 · scene
+- `la schiena` — u11 · back
+- `la scienza` — u34 · science
+- `la sconfitta` — u95 · defeat
+- `la scopa` — u122 · broom
+- `la scoperta` — u94 · discovery
+- `la scrivania` — u24 · desk
+- `la scultura` — u96 · sculpture
+- `la scuola` — u7 · school
+- `la sede` — u93 · head office
+- `la sedia` — u15 · chair
+- `la sentenza` — u83 · verdict
+- `la sera` — u19 · evening
+- `la serata` — u43 · evening out
+- `la serie` — u64 · series
+- `la seta` — u45 · silk
+- `la settimana` — u9 · week
+- `la sfida` — u86 · challenge
+- `la sfumatura` — u91 · nuance
+- `la siccità` — u84 · drought
+- `la sicurezza` — u71 · safety
+- `la signora` — u2 · lady
+- `la situazione` — u74 · situation
+- `la società` — u32 · society
+- `la soddisfazione` — u105 · satisfaction
+- `la solidarietà` — u68 · solidarity
+- `la solitudine` — u57 · loneliness
+- `la soluzione` — u60 · solution
+- `la somiglianza` — u53 · similarity
+- `la somma` — u125 · sum
+- `la sorella` — u4 · sister
+- `la sorgente` — u84 · source (of a river)
+- `la sorpresa` — u57 · surprise
+- `la sorveglianza` — u94 · surveillance
+- `la sottigliezza` — u91 · subtlety
+- `la spalla` — u25 · shoulder
+- `la spazzatura` — u30 · rubbish
+- `la specie` — u101 · species
+- `la sperimentazione` — u103 · testing
+- `la spesa` — u66 · expense
+- `la spiaggia` — u18 · beach
+- `la spiegazione` — u86 · explanation
+- `la sponda` — u120 · riverbank
+- `la squadra` — u35 · team
+- `la stabilità` — u119 · stability
+- `la stagione` — u8 · season
+- `la stampa` — u104 · the press
+- `la stampante` — u33 · printer
+- `la stanchezza` — u67 · tiredness
+- `la stanza` — u15 · room
+- `la stazione` — u7 · station
+- `la stella` — u34 · star
+- `la stima` — u119 · esteem
+- `la storia` — u35 · history
+- `la strada` — u7 · street
+- `la strategia` — u60 · strategy
+- `la struttura` — u90 · structure
+- `la Sua cortese attenzione` — u109 · your kind attention
+- `la sveglia` — u21 · alarm clock
+- `la tabella` — u89 · data table
+- `la taglia` — u16 · size
+- `la tangenziale` — u121 · ring road
+- `la tassa` — u41 · tax
+- `la tastiera` — u33 · keyboard
+- `la televisione` — u64 · television
+- `la temperatura` — u34 · temperature
+- `la tenda` — u123 · curtain
+- `la tendenza` — u86 · trend
+- `la tenerezza` — u57 · tenderness
+- `la tensione` — u126 · tension
+- `la teoria` — u58 · theory
+- `la terapia` — u67 · therapy
+- `la terra` — u26 · ground
+- `la tesi` — u88 · thesis
+- `la tessera sanitaria` — u102 · health insurance card
+- `la testa` — u11 · head
+- `la testata` — u104 · newspaper title
+- `la testimonianza` — u89 · testimony
+- `la tosse` — u25 · cough
+- `la totalità` — u90 · entirety
+- `la tradizione` — u32 · tradition
+- `la trama` — u64 · plot
+- `la trattativa` — u93 · negotiation
+- `la tregua` — u126 · truce
+- `la tristezza` — u22 · sadness
+- `la truffa` — u83 · scam
+- `la vacanza` — u18 · holiday
+- `la valigia` — u18 · suitcase
+- `la valle` — u26 · valley
+- `la valuta` — u66 · currency
+- `la variabile` — u90 · variable
+- `la vecchiaia` — u59 · old age
+- `la velocità` — u42 · speed
+- `la verdura` — u6 · vegetables
+- `la verità` — u58 · truth
+- `la vetrina` — u27 · shop window
+- `la vetta` — u84 · summit
+- `la vicenda` — u63 · sequence of events
+- `la videochiamata` — u33 · video call
+- `la vigilia` — u85 · eve
+- `la violenza` — u55 · violence
+- `la visita` — u25 · check-up
+- `la vista` — u124 · eyesight
+- `la vita` — u58 · life
+- `la vite` — u122 · screw
+- `la vittima` — u83 · victim
+- `la vittoria` — u95 · victory
+- `la vocazione` — u119 · vocation
+- `la voce` — u74 · voice
+- `la volontà` — u119 · will
+- `la volpe` — u26 · fox
+- `la volta` — u36 · occasion
+- `la zia` — u4 · aunt
+- `la zona pedonale` — u121 · pedestrian zone
+- `laddove` — u107 · whereas
+- `lamentarsi` — u22 · to complain
+- `lanciare` — u46 · to throw
+- `largo` — u45 · wide
+- `lasciar perdere` — u70 · to drop it
+- `lasciare` — u19 · to leave
+- `laurearsi` — u39 · to graduate
+- `lavare` — u15 · to wash
+- `lavarsi` — u21 · to have a wash
+- `lavorare` — u3 · to work
+- `Le chiedo scusa` — u72 · I apologise
+- `le dimissioni` — u100 · resignation
+- `Le dispiacerebbe` — u109 · would you mind
+- `le ferie` — u85 · holidays (from work)
+- `le forbici` — u122 · scissors
+- `Le passo` — u72 · I'll put you through
+- `le pinze` — u122 · pliers
+- `leale` — u117 · loyal
+- `lecito` — u97 · permissible
+- `legare` — u87 · to tie
+- `leggere` — u13 · to read
+- `leggermente` — u53 · slightly
+- `leggero` — u45 · lightweight
+- `legittimo` — u92 · legitimate
+- `lei` — u12 · she
+- `Lei è molto gentile` — u72 · that's very kind of you
+- `lento` — u10 · slow
+- `lì` — u12 · there
+- `libero` — u48 · free (not busy)
+- `licenziare` — u24 · to sack
+- `lieto` — u109 · delighted
+- `limitare i danni` — u98 · to limit the damage
+- `liscio` — u79 · smooth
+- `litigare` — u38 · to quarrel
+- `lo` — u21 · him/it (object)
+- `lo psicologo` — u67 · psychologist
+- `lo scaffale` — u27 · shelf
+- `lo scandalo` — u104 · scandal
+- `lo schermo` — u33 · screen
+- `lo scienziato` — u34 · scientist
+- `lo sciopero` — u55 · strike
+- `lo scoiattolo` — u120 · squirrel
+- `lo sconto` — u16 · discount
+- `lo scontrino` — u16 · receipt
+- `lo scontro` — u126 · clash
+- `lo scopo` — u62 · purpose
+- `lo scricchiolio` — u124 · creak
+- `lo scrittore` — u35 · writer
+- `lo scrupolo` — u97 · scruple
+- `lo scultore` — u96 · sculptor
+- `lo sforzo` — u67 · effort
+- `lo smoking` — u123 · dinner jacket
+- `lo spazio` — u34 · space
+- `lo spazzolino` — u21 · toothbrush
+- `lo specchio` — u30 · mirror
+- `lo specialista` — u102 · specialist
+- `lo spettacolo` — u35 · performance
+- `lo spettatore` — u64 · viewer
+- `lo sportello` — u41 · counter
+- `lo spreco` — u101 · wastage
+- `lo spuntino` — u43 · snack
+- `lo stadio` — u35 · stadium
+- `lo stagno` — u120 · pond
+- `lo Stato` — u55 · state (nation)
+- `lo stereotipo` — u99 · stereotype
+- `lo stile` — u96 · style
+- `lo stile di vita` — u67 · lifestyle
+- `lo stipendio` — u17 · salary
+- `lo stomaco` — u25 · stomach
+- `lo straccio` — u122 · rag
+- `lo straniero` — u32 · foreigner
+- `lo studente` — u3 · student
+- `lo svago` — u64 · leisure
+- `lo svantaggio` — u86 · disadvantage
+- `lo sviluppo` — u101 · development
+- `lo zio` — u4 · uncle
+- `lo zucchero` — u40 · sugar
+- `lodare` — u77 · to praise
+- `lodevole` — u116 · praiseworthy
+- `lontano` — u7 · far
+- `loro` — u12 · they
+- `luglio` — u9 · July
+- `lui` — u12 · he
+- `luminoso` — u79 · bright
+- `lunatico` — u117 · moody
+- `lunedì` — u9 · Monday
+- `lungo` — u10 · long
+- `ma` — u12 · but
+- `ma dai` — u80 · you don't say
+- `macché` — u80 · no way
+- `magari` — u37 · if only
+- `maggio` — u9 · May
+- `maggiore` — u37 · elder
+- `magro` — u79 · skinny
+- `mai` — u14 · never
+- `malato` — u11 · ill
+- `male` — u2 · badly
+- `maleducato` — u31 · rude
+- `malgrado` — u69 · in spite of
+- `malvolentieri` — u118 · reluctantly
+- `mamma mia` — u44 · good heavens
+- `mancare` — u38 · to be lacking
+- `mandare` — u33 · to send
+- `mandare avanti` — u113 · to keep running
+- `maneggiare` — u112 · to handle
+- `mangiare` — u6 · to eat
+- `mantenere` — u39 · to keep (a promise)
+- `marginale` — u91 · marginal
+- `marrone` — u8 · brown
+- `martedì` — u9 · Tuesday
+- `marzo` — u9 · March
+- `massiccio` — u116 · bulky
+- `maturo` — u63 · mature
+- `medesimo` — u107 · selfsame
+- `mediante` — u107 · by means of
+- `mediare` — u126 · to mediate
+- `medievale` — u95 · medieval
+- `meglio` — u37 · better
+- `meglio soli che male accompagnati` — u115 · better alone than in bad company
+- `meglio tardi che mai` — u81 · better late than never
+- `memorizzare` — u103 · to memorise
+- `meno` — u20 · less
+- `meno male` — u44 · thank goodness
+- `mensile` — u85 · monthly
+- `mentre` — u36 · while
+- `menzionare` — u77 · to mention
+- `meravigliarsi` — u57 · to marvel
+- `mercoledì` — u9 · Wednesday
+- `meritare` — u87 · to deserve
+- `meschino` — u117 · petty
+- `mescolare` — u40 · to stir
+- `mettercela tutta` — u113 · to give it one's all
+- `mettere` — u15 · to put
+- `mettere a punto` — u114 · to fine-tune
+- `mettere da parte` — u113 · to set aside
+- `mettere in atto` — u114 · to carry into effect
+- `mettere in difficoltà` — u114 · to put on the spot
+- `mettere in dubbio` — u114 · to call into question
+- `mettere in luce` — u114 · to highlight
+- `mettere in pratica` — u114 · to put into practice
+- `mettere le mani avanti` — u115 · to cover oneself in advance
+- `mettere su` — u113 · to set up
+- `mettersi` — u16 · to put on
+- `mezzo` — u5 · half
+- `mi` — u21 · me/to me (unstressed)
+- `mi chiedevo se` — u73 · I was wondering if
+- `mi dica` — u72 · how can I help?
+- `mi dispiace` — u2 · I'm sorry
+- `mi fa male` — u25 · it hurts
+- `mi pare` — u51 · it seems to me
+- `mi permetto di` — u109 · I take the liberty of
+- `mi piace` — u3 · I like
+- `mi scuso per` — u109 · I apologise for
+- `mica` — u49 · not at all
+- `migliorare` — u39 · to improve
+- `migliore` — u37 · best
+- `mille` — u5 · thousand
+- `minimamente` — u91 · in the slightest
+- `minore` — u37 · younger
+- `mio` — u20 · my
+- `mirare` — u62 · to aim
+- `misurare` — u47 · to measure
+- `modificare` — u59 · to modify
+- `moltiplicare` — u125 · to multiply
+- `molto` — u12 · very
+- `mondiale` — u78 · worldwide
+- `morale` — u97 · moral
+- `morbido` — u79 · soft
+- `mordersi la lingua` — u105 · to bite one's tongue
+- `morire` — u14 · to die
+- `mostrare` — u46 · to show
+- `motivare` — u100 · to motivate
+- `muoversi` — u46 · to move
+- `nascere` — u14 · to be born
+- `nascondere` — u38 · to hide
+- `navigare` — u33 · to browse
+- `nazionale` — u78 · national
+- `né` — u29 · nor
+- `ne vale la pena` — u70 · it's worth the trouble
+- `neanche` — u29 · not even
+- `necessario` — u48 · necessary
+- `negare` — u51 · to deny
+- `negoziare` — u93 · to negotiate
+- `nel caso in cui` — u69 · in case
+- `nel complesso` — u90 · all in all
+- `nel frattempo` — u59 · in the meantime
+- `nel giro di` — u85 · within
+- `nel migliore dei casi` — u106 · at best
+- `nel peggiore dei casi` — u106 · at worst
+- `nella fattispecie` — u108 · in the case at hand
+- `nero` — u8 · black
+- `nervoso` — u22 · nervous
+- `nessuno` — u20 · nobody
+- `nevicare` — u38 · it snows
+- `niente` — u12 · nothing
+- `nitido` — u116 · sharp (image)
+- `noi` — u12 · we
+- `noioso` — u31 · boring
+- `non` — u12 · not
+- `non a caso` — u108 · it's no coincidence
+- `non appena` — u36 · as soon as
+- `non avere peli sulla lingua` — u115 · to speak one's mind
+- `non c'è di che` — u72 · no need to thank me
+- `non c'entra` — u81 · it's got nothing to do with it
+- `non ci credo` — u44 · I can't believe it
+- `non è detto che` — u69 · it isn't certain that
+- `non è escluso che` — u108 · it can't be ruled out that
+- `non mi va giù` — u113 · I can't stomach it
+- `non ne posso più` — u70 · I can't take any more
+- `non si sa mai` — u54 · you never know
+- `non solo` — u29 · not only
+- `non vedo l'ora` — u43 · I can't wait
+- `nonché` — u107 · as well as
+- `nonostante` — u69 · despite
+- `nostro` — u20 · our
+- `notare` — u75 · to note
+- `notevole` — u53 · remarkable
+- `novanta` — u50 · ninety
+- `nove` — u5 · nine
+- `novembre` — u9 · November
+- `nuotare` — u19 · to swim
+- `nuovo` — u10 · new
 - `ò` — u1
+- `o` — u12 · or
+- `obbedire` — u61 · to obey
+- `obbligatorio` — u61 · compulsory
+- `obiettare` — u51 · to raise an objection
+- `obsoleto` — u94 · obsolete
+- `occorrere` — u61 · to be required
+- `occuparsi` — u39 · to look after
+- `odiare` — u22 · to hate
+- `offendersi` — u87 · to take offence
+- `offrire` — u43 · to offer
+- `oggi` — u9 · today
+- `oggigiorno` — u59 · nowadays
+- `ogni` — u20 · every
+- `ogni tanto` — u28 · now and then
+- `ognuno` — u50 · everyone
+- `oltre a` — u80 · besides
+- `oltrepassare` — u112 · to go beyond
+- `onesto` — u31 · honest
+- `onorato` — u109 · honoured
+- `opaco` — u116 · matt
+- `opportunamente` — u118 · appropriately
+- `oppure` — u29 · or else
+- `ordinare` — u27 · to order
+- `ordinato` — u78 · tidy
+- `organizzare` — u39 · to organise
+- `orgoglioso` — u22 · proud
+- `ormai` — u49 · by now
+- `ospitare` — u39 · to host
+- `osservare` — u94 · to observe
+- `ossia` — u107 · namely
+- `ostacolare` — u112 · to hinder
+- `ottanta` — u50 · eighty
+- `ottemperare` — u110 · to comply with
+- `ottenere` — u46 · to obtain
+- `ottimista` — u31 · optimistic
+- `ottimo` — u53 · excellent
+- `otto` — u5 · eight
+- `ottobre` — u9 · October
+- `ovunque` — u36 · wherever
+- `ovvero` — u71 · that is to say
+- `ovvio` — u51 · obvious
+- `pacato` — u117 · even-tempered
+- `pagare` — u16 · to pay
+- `pallido` — u79 · pale
+- `parcheggiare` — u42 · to park the car
+- `parecchio` — u50 · quite a lot
+- `parlare` — u3 · to speak
+- `partecipare` — u39 · to take part
+- `particolare` — u78 · particular
+- `particolarmente` — u71 · particularly
+- `partire` — u14 · to depart
+- `parzialmente` — u88 · partially
+- `passare` — u38 · to spend time
+- `passarsela` — u113 · to be getting along
+- `passeggiare` — u21 · to stroll
+- `paziente` — u31 · patient
+- `pazienza` — u44 · oh well
+- `peggio` — u37 · worse
+- `peggiorare` — u60 · to get worse
+- `peggiore` — u37 · worst
+- `pensare` — u19 · to think
+- `pentirsi` — u57 · to repent
+- `per` — u13 · for
+- `per assurdo` — u106 · for the sake of argument
+- `per carità` — u80 · heaven forbid
+- `per caso` — u49 · by chance
+- `per certi versi` — u91 · in some respects
+- `per così dire` — u73 · so to speak
+- `per cui` — u107 · which is why
+- `per di più` — u80 · what's more
+- `per esempio` — u29 · for example
+- `per favore` — u2 · please
+- `per fortuna` — u49 · luckily
+- `per lo più` — u108 · for the most part
+- `per quanto` — u69 · however much
+- `per quanto riguarda` — u80 · as far as X is concerned
+- `per questo` — u52 · for this reason
+- `per un pelo` — u106 · by a whisker
 - `perché` — u1 · why
+- `perché no` — u43 · why not
+- `perciò` — u29 · therefore
+- `perdere` — u35 · to lose
+- `perdonare` — u46 · to forgive
+- `perfino` — u49 · even
+- `pericoloso` — u48 · dangerous
+- `permaloso` — u117 · touchy
+- `permettere` — u39 · to allow
+- `però` — u29 · however
+- `personale` — u78 · personal
+- `persuadere` — u51 · to persuade
+- `persuasivo` — u88 · persuasive
+- `pertanto` — u52 · consequently
+- `pertinente` — u88 · pertinent
+- `pervenire` — u110 · to be received
+- `pesante` — u45 · heavy
+- `pesare` — u47 · to weigh
+- `pessimista` — u31 · pessimistic
+- `pessimo` — u53 · dreadful
+- `pettinarsi` — u21 · to comb one's hair
+- `piacere` — u72 · pleased to meet you
+- `piangere` — u22 · to cry
+- `piccolo` — u10 · small
+- `piegare` — u76 · to bend
+- `pieno` — u10 · full
+- `pignolo` — u117 · fussy
+- `pigro` — u31 · lazy
+- `piove sul bagnato` — u115 · it never rains but it pours
+- `piovere` — u38 · it rains
+- `più` — u20 · more
+- `più che altro` — u91 · more than anything
+- `più o meno` — u54 · more or less
+- `piuttosto` — u49 · rather
+- `plausibile` — u108 · plausible
+- `poco` — u20 · little
+- `poco a poco` — u59 · little by little
+- `poi` — u20 · then
+- `poiché` — u52 · because
+- `ponderare` — u111 · to weigh up
+- `porgere` — u109 · to proffer
+- `portare` — u16 · to wear
+- `portare avanti` — u113 · to push forward
+- `portare via` — u113 · to take away
+- `posso esserLe utile` — u109 · may I be of assistance
+- `potere` — u13 · can
+- `povero` — u48 · poor
+- `praticamente` — u71 · practically
+- `pratico` — u78 · practical
+- `precario` — u98 · precarious
+- `precedente` — u59 · previous
+- `precipitare` — u125 · to plummet
+- `precisare` — u70 · to specify
+- `preciso` — u78 · precise
+- `preferire` — u37 · to prefer
+- `pregare` — u86 · to pray
+- `pregiarsi di` — u109 · to have the honour of
+- `prego` — u2 · you're welcome
+- `prelevare` — u41 · to withdraw
+- `premuroso` — u117 · thoughtful
+- `prendere` — u6 · to take
+- `prendere alla lettera` — u114 · to take literally
+- `prendere atto` — u114 · to take note
+- `prendere due piccioni con una fava` — u115 · to kill two birds with one stone
+- `prendere il sopravvento` — u114 · to gain the upper hand
+- `prendere in giro` — u77 · to tease
+- `prendere in prestito` — u47 · to borrow
+- `prendere le distanze` — u114 · to distance oneself
+- `prendere piede` — u114 · to catch on
+- `prendere posizione` — u114 · to take a stand
+- `prendersela` — u81 · to take it to heart
+- `prendersi cura di` — u102 · to take care of
+- `prenotare` — u18 · to reserve
+- `preoccupato` — u22 · worried
+- `prepararsi` — u21 · to get ready
+- `presentare` — u75 · to introduce
+- `pressappoco` — u54 · roughly
+- `prestare` — u47 · to lend
+- `presto` — u17 · early
+- `presumibilmente` — u108 · presumably
+- `presunto` — u54 · alleged
+- `presuntuoso` — u117 · presumptuous
+- `presupporre` — u111 · to presuppose
+- `pretendere` — u69 · to demand
+- `prevalere` — u111 · to prevail
+- `prevedere` — u54 · to foresee
+- `prevenire` — u60 · to prevent
+- `prima` — u20 · before
+- `prima che` — u69 · before X happens
+- `prima di tutto` — u29 · first of all
+- `prima o poi` — u28 · sooner or later
+- `primo` — u50 · first
+- `principale` — u78 · main
+- `privato` — u32 · private
+- `probabile` — u98 · likely
+- `probabilmente` — u37 · probably
+- `proclamare` — u110 · to proclaim
+- `procurarsi` — u112 · to get hold of
+- `produrre` — u56 · to produce
+- `profondo` — u45 · deep
+- `progettare` — u39 · to plan
+- `programmare` — u62 · to schedule
+- `progressivamente` — u118 · progressively
+- `proibire` — u61 · to prohibit
+- `promettere` — u39 · to promise
+- `promuovere` — u111 · to promote
+- `pronto` — u14 · ready
+- `pronunciare` — u77 · to pronounce
+- `proporre` — u75 · to propose
+- `proprio` — u49 · truly
+- `prossimo` — u62 · next
+- `proteggere` — u34 · to protect
+- `protestare` — u55 · to protest
+- `provare` — u16 · to try
+- `provocare` — u52 · to bring about
+- `provvedere` — u73 · to see to
+- `provvisorio` — u116 · provisional
+- `prudente` — u98 · prudent
+- `pubblicare` — u64 · to publish
+- `pubblico` — u32 · public
+- `pulire` — u30 · to do the cleaning
+- `pulito` — u10 · clean
+- `punire` — u61 · to punish
+- `puntuale` — u28 · punctual
+- `può darsi` — u54 · it may be
+- `pur` — u107 · while still
+- `purché` — u69 · provided that
+- `pure` — u71 · as well
+- `purtroppo` — u49 · unfortunately
+- `quadrato` — u45 · square-shaped
+- `qualche` — u50 · a few
+- `qualcosa` — u20 · something
+- `qualcuno` — u20 · someone
+- `quale` — u20 · which
+- `qualora` — u69 · in the event that
+- `qualsiasi` — u69 · any
+- `qualunque` — u36 · whatever
+- `quando` — u20 · when
+- `quanto` — u5 · how much
+- `quanto a` — u80 · as for
+- `quanto costa` — u5 · how much is it
+- `quaranta` — u50 · forty
+- `quasi` — u49 · almost
+- `quattordici` — u50 · fourteen
+- `quattro` — u5 · four
+- `quello` — u12 · that
+- `quest'ultimo` — u107 · the latter
+- `questo` — u12 · this
+- `qui` — u12 · here
+- `quindi` — u29 · so
+- `quindici` — u50 · fifteen
+- `quotidiano` — u85 · daily
+- `raccogliere` — u46 · to pick up
+- `raccontare` — u38 · to tell
+- `raffigurare` — u96 · to depict
+- `rafforzare` — u111 · to strengthen
+- `raggiungere` — u39 · to reach
+- `rallentare` — u42 · to slow down
+- `rappresentare` — u75 · to represent
+- `raramente` — u28 · rarely
+- `raro` — u78 · rare
+- `rassegnato` — u57 · resigned
+- `reagire` — u52 · to react
+- `realizzare` — u39 · to achieve
+- `recarsi` — u73 · to make one's way
+- `recente` — u59 · recent
+- `recuperare` — u112 · to recover
+- `regalare` — u47 · to give as a present
+- `regnare` — u110 · to reign
+- `regolare` — u90 · to regulate
+- `regolarmente` — u118 · regularly
+- `relativamente` — u91 · relatively
+- `rendere` — u87 · to render
+- `rendere conto` — u97 · to answer for
+- `rendersi conto` — u47 · to realise
+- `rescindere` — u93 · to terminate (a contract)
+- `resistere` — u87 · to resist
+- `respingere` — u51 · to reject
+- `respirare` — u25 · to breathe
+- `responsabile` — u97 · responsible
+- `restare` — u14 · to remain
+- `restituire` — u27 · to give back
+- `resto in attesa` — u72 · I look forward to hearing from you
+- `restringere` — u111 · to narrow down
+- `riassumendo` — u108 · to sum up
+- `ribadire` — u88 · to reiterate
+- `ribattere` — u77 · to retort
+- `ricambiare` — u87 · to reciprocate
+- `riccio` — u79 · curly
+- `ricco` — u48 · rich
+- `ricevere` — u33 · to receive
+- `richiedere` — u73 · to apply for
+- `riciclare` — u34 · to recycle
+- `riconciliarsi` — u126 · to be reconciled
+- `riconoscente` — u109 · thankful
+- `riconoscere` — u46 · to recognise
+- `ricordare` — u19 · to remember
+- `ricorrere` — u111 · to resort to
+- `ricoverare` — u67 · to hospitalise
+- `ride bene chi ride ultimo` — u115 · he who laughs last laughs best
+- `ridere` — u22 · to laugh
+- `ridurre` — u75 · to reduce
+- `riempire` — u47 · to fill
+- `rientrare` — u112 · to get back home
+- `riferire` — u70 · to report
+- `rifiutare` — u87 · to refuse
+- `riflettere` — u63 · to reflect
+- `rigoroso` — u116 · rigorous
+- `riguardare` — u111 · to concern
+- `riguardo a` — u80 · regarding
+- `rilassarsi` — u21 · to relax
+- `rilevante` — u91 · relevant
+- `rimandare` — u39 · to postpone
+- `rimanere` — u75 · to be left
+- `rimediare` — u97 · to make amends
+- `rimpiangere` — u106 · to rue
+- `rimproverare` — u126 · to scold
+- `rinfacciare` — u126 · to throw back at someone
+- `ringraziare` — u46 · to thank
+- `rinnovabile` — u65 · renewable
+- `rinnovare` — u59 · to renew
+- `rinunciare` — u62 · to give up
+- `riordinare` — u30 · to tidy up
+- `riparare` — u46 · to repair
+- `ripensarci` — u62 · to reconsider
+- `ripetere` — u47 · to repeat
+- `ripetutamente` — u118 · repeatedly
+- `riposarsi` — u11 · to rest
+- `risalire a` — u111 · to date back to
+- `risarcire` — u92 · to compensate
+- `riscaldare` — u87 · to heat up
+- `rischiare` — u98 · to run the risk
+- `rischioso` — u98 · risky
+- `riservato` — u117 · reserved
+- `risolvere` — u39 · to solve
+- `risparmiare` — u27 · to save money
+- `rispettare` — u46 · to respect
+- `rispettivamente` — u118 · respectively
+- `rispetto a` — u37 · compared with
+- `rispondere` — u17 · to reply
+- `ritenere` — u51 · to deem
+- `ritirarsi` — u110 · to retire from
+- `riuscire` — u36 · to manage
+- `rivedere` — u63 · to see again
+- `rivendicare` — u99 · to lay claim to
+- `rivolgersi` — u60 · to turn to
+- `robusto` — u79 · sturdy
+- `rompere` — u25 · to break
+- `rompere le scatole` — u81 · to get on someone's nerves
+- `rosa` — u8 · pink
+- `rosso` — u8 · red
+- `rotondo` — u45 · round
+- `rubare` — u47 · to steal
+- `rumoroso` — u48 · noisy
+- `rurale` — u65 · rural
+- `ruvido` — u79 · rough
+- `sabato` — u9 · Saturday
+- `salato` — u48 · salty
+- `salire` — u14 · to go up
+- `saltare` — u38 · to jump
+- `saltare fuori` — u113 · to turn up
+- `saltuario` — u116 · occasional
+- `salutare` — u3 · to greet
+- `salvaguardare` — u101 · to preserve
+- `salvare` — u33 · to save
+- `salve` — u2 · hello
+- `salvo` — u106 · barring
+- `sano` — u25 · healthy
+- `sapere` — u13 · to know
+- `sarebbe così gentile da` — u73 · would you be so kind as to
+- `sarei grato se` — u109 · I would be grateful if
+- `sbagliare` — u47 · to get wrong
+- `sbiadito` — u124 · faded
+- `sbirciare` — u124 · to peep
+- `sbrigarsi` — u87 · to hurry up
+- `scadente` — u116 · shoddy
+- `scadere` — u83 · to expire
+- `scambiare` — u47 · to swap
+- `scampare` — u106 · to escape
+- `scaricare` — u33 · to download
+- `scarso` — u125 · scarce
+- `scegliere` — u27 · to choose
+- `scendere` — u14 · to go down
+- `schematico` — u90 · schematic
+- `scherzare` — u77 · to joke
+- `schiacciare` — u112 · to crush
 - `sci` — u1
+- `sciogliere` — u87 · to melt
+- `scivolare` — u76 · to slip
+- `scommettere` — u98 · to bet
+- `scomparire` — u110 · to pass away
+- `sconfiggere` — u110 · to vanquish
+- `sconvolto` — u57 · shocked
+- `scoppiare a piangere` — u105 · to burst into tears
+- `scoprire` — u34 · to discover
+- `scoraggiare` — u112 · to discourage
+- `scorgere` — u124 · to catch sight of
+- `scorso` — u14 · last
+- `scrivere` — u13 · to write
+- `scrupoloso` — u117 · conscientious
+- `scrutare` — u124 · to scrutinise
+- `scuro` — u79 · dark
+- `scusi` — u2 · excuse me
+- `scusi il disturbo` — u72 · sorry to bother you
+- `sdraiarsi` — u76 · to lie down
+- `sdrammatizzare` — u126 · to play down
+- `se` — u20 · if
+- `se fosse per me` — u106 · if it were up to me
+- `se fossi in te` — u106 · if I were you
+- `se non Le dispiace` — u73 · if you don't mind
+- `se non sbaglio` — u73 · if I'm not mistaken
+- `se possibile` — u73 · if possible
+- `sebbene` — u69 · even though
+- `seccamente` — u118 · curtly
+- `secondo` — u50 · second
+- `secondo me` — u51 · in my opinion
+- `sedersi` — u46 · to sit down
+- `sedici` — u50 · sixteen
+- `seguire` — u38 · to follow
+- `sei` — u5 · six
+- `sembrare` — u38 · to seem
+- `semmai` — u106 · if anything
+- `semplice` — u48 · simple
+- `sempre` — u17 · always
+- `sempre di più` — u53 · more and more
+- `sempre meno` — u53 · less and less
+- `sensazionalistico` — u104 · sensationalist
+- `sensibile` — u31 · sensitive
+- `sentire` — u13 · to hear
+- `sentirsela` — u113 · to feel up to it
+- `sentirsi` — u11 · to feel
+- `sentitamente` — u109 · most sincerely
+- `senz'altro` — u51 · definitely
+- `senza` — u29 · without
+- `senza dubbio` — u54 · no doubt
+- `separarsi` — u68 · to separate
+- `sereno` — u105 · serene
+- `serio` — u31 · serious
+- `servire` — u46 · to serve
+- `sessanta` — u50 · sixty
+- `settanta` — u50 · seventy
+- `sette` — u5 · seven
+- `settembre` — u9 · September
+- `settimanale` — u85 · weekly
+- `severo` — u61 · strict
+- `sfogarsi` — u105 · to vent
+- `sfruttare` — u97 · to exploit
+- `sì` — u2 · yes
+- `si accomodi` — u72 · please take a seat
+- `si direbbe` — u108 · one would say
+- `si prega di` — u110 · you are kindly requested to
+- `siccome` — u36 · since
+- `sicuro` — u37 · sure
+- `silenzioso` — u79 · silent
+- `simile` — u37 · similar
+- `simpatico` — u10 · nice
+- `sincero` — u31 · sincere
+- `sistemare` — u47 · to sort out
+- `smarrire` — u112 · to mislay
+- `smentire` — u89 · to issue a denial
+- `smettere` — u36 · to stop doing
+- `smetterla` — u113 · to cut it out
+- `smontare` — u88 · to pick apart
+- `smorzare` — u126 · to tone down
+- `snello` — u79 · slim
+- `sociale` — u78 · social
+- `socievole` — u117 · sociable
+- `soddisfacente` — u116 · satisfactory
+- `sognare` — u38 · to dream
+- `solo` — u20 · only
+- `sommessamente` — u118 · softly
+- `somministrare` — u102 · to administer
+- `sopportare` — u87 · to put up with
+- `sopra` — u49 · above
+- `soprattutto` — u49 · above all
+- `sopravvivere` — u87 · to survive
+- `sordo` — u124 · deaf
+- `sorgere` — u110 · to rise up
+- `sorpassare` — u42 · to overtake
+- `sorprendente` — u71 · surprising
+- `sorridere` — u22 · to smile
+- `sospettare` — u69 · to suspect
+- `sostanziale` — u91 · substantial
+- `sostenere` — u70 · to maintain (claim)
+- `sostenibile` — u65 · sustainable
+- `sostituire` — u75 · to replace
+- `sottile` — u45 · thin
+- `sotto` — u13 · under
+- `sottolineare` — u88 · to emphasise
+- `sottrarre` — u112 · to subtract
+- `sparire` — u39 · to disappear
+- `spaventato` — u22 · frightened
+- `spedire` — u41 · to post
+- `spegnere` — u46 · to switch off
+- `spendere` — u27 · to spend
+- `spensierato` — u105 · carefree
+- `sperare` — u36 · to hope
+- `sperimentare` — u63 · to try out
+- `spesso` — u17 · often
+- `Spettabile` — u109 · Messrs
+- `spettare` — u111 · to be up to
+- `spiegare` — u46 · to explain
+- `spigoloso` — u116 · angular
+- `spingere` — u46 · to push
+- `spontaneo` — u117 · spontaneous
+- `sporco` — u10 · dirty
+- `sporgersi` — u112 · to lean out
+- `sposato` — u3 · married
+- `spostare` — u46 · to shift
+- `sprecare` — u65 · to squander
+- `squillare` — u33 · to ring
+- `stabilirsi` — u110 · to settle
+- `stamattina` — u28 · this morning
+- `stanco` — u14 · tired
+- `stare` — u3 · to stay
+- `stare dietro a` — u113 · to keep up with
+- `stare per` — u62 · to be about to
+- `stasera` — u28 · tonight
+- `stesso` — u20 · same
+- `stipulare` — u93 · to draw up (a contract)
+- `stirare` — u30 · to do the ironing
+- `strada facendo` — u71 · along the way
+- `strappare` — u112 · to tear
+- `stretto` — u45 · narrow
+- `stringere` — u76 · to squeeze
+- `stroncare` — u96 · to pan (a work)
+- `struggente` — u105 · poignant
+- `studiare` — u3 · to study
+- `stupito` — u57 · astonished
+- `su` — u13 · on
+- `Sua Eccellenza` — u109 · Your Excellency
+- `subito` — u28 · immediately
+- `succedere` — u46 · to happen
+- `successivamente` — u108 · subsequently
+- `sudare` — u76 · to sweat
+- `suddetto` — u110 · aforementioned
+- `suddividere` — u90 · to subdivide
+- `sufficiente` — u125 · sufficient
+- `suggerire` — u75 · to suggest
+- `suggestivo` — u96 · evocative
+- `sul serio` — u44 · seriously
+- `suo` — u20 · his
+- `suonare` — u21 · to play an instrument
+- `superare` — u24 · to pass
+- `superficiale` — u116 · superficial
+- `supporre` — u54 · to suppose
+- `sussurrare` — u77 · to whisper
+- `svegliarsi` — u19 · to wake up
+- `sviluppare` — u56 · to develop
+- `svitare` — u112 · to unscrew
+- `svuotare` — u47 · to empty out
+- `tagliare` — u40 · to cut
+- `tant'è vero che` — u71 · so much so that
+- `tanto` — u37 · so much
+- `tanto più che` — u108 · all the more so since
+- `tanto quanto` — u53 · as much as
+- `tardi` — u17 · late
+- `telefonare` — u39 · to make a phone call
+- `temere` — u69 · to be afraid
+- `tempestivo` — u116 · timely
+- `tempo fa` — u63 · a while ago
+- `temporaneamente` — u118 · temporarily
+- `tenace` — u117 · tenacious
+- `tenere` — u38 · to hold
+- `tenere d'occhio` — u81 · to keep an eye on
+- `tenere duro` — u113 · to hang in there
+- `tenere testa a` — u113 · to stand up to
+- `teorico` — u90 · theoretical
+- `terzo` — u50 · third
+- `teso` — u57 · tense
+- `testardo` — u31 · stubborn
+- `ti` — u21 · you/to you (unstressed)
+- `tiepido` — u79 · lukewarm
+- `timido` — u31 · shy
+- `tipo` — u49 · sort of
+- `tirare` — u46 · to pull
+- `tirare fuori` — u113 · to pull out
+- `tirare su` — u113 · to cheer up
+- `tirarsi indietro` — u113 · to back out
+- `toccare` — u46 · to touch
+- `togliere` — u75 · to remove
+- `tollerante` — u99 · tolerant
+- `tollerare` — u61 · to tolerate
+- `tornare` — u14 · to return
+- `tornare in mente` — u63 · to come back to mind
+- `tra` — u13 · between
+- `tra l'altro` — u81 · among other things
+- `tradire` — u68 · to betray
+- `tramandare` — u95 · to hand down
+- `tramite` — u107 · via
+- `tranne` — u29 · except
+- `tranquillo` — u22 · calm
+- `trascurabile` — u91 · negligible
+- `trascurare` — u60 · to neglect
+- `trasferirsi` — u30 · to move house
+- `trasformare` — u59 · to transform
+- `trasparente` — u116 · transparent
+- `trattandosi di` — u107 · since it concerns
+- `trattare` — u75 · to deal with
+- `trattenere` — u105 · to hold back
+- `tre` — u5 · three
+- `tredici` — u50 · thirteen
+- `tremare` — u76 · to tremble
+- `trenta` — u50 · thirty
+- `triplicare` — u125 · to triple
+- `triste` — u14 · sad
+- `troppo` — u20 · too much
+- `trovare` — u7 · to find
+- `truccarsi` — u21 · to put on make-up
+- `tu` — u12 · you
+- `tuo` — u20 · your
+- `tutelare` — u92 · to safeguard
+- `tuttavia` — u29 · nevertheless
+- `tutto` — u20 · all
+- `tutto sommato` — u80 · on the whole
 - `ù` — u1
+- `uguale` — u37 · equal
+- `ultimamente` — u71 · lately
+- `ultimo` — u50 · final
+- `umido` — u79 · damp
+- `umile` — u117 · humble
+- `umiliare` — u126 · to humiliate
+- `un attimo` — u72 · just a moment
+- `un po'` — u73 · a bit
+- `un sacco di` — u50 · loads of
+- `una volta` — u107 · once
+- `undici` — u50 · eleven
+- `unico` — u86 · unique
+- `uno` — u5 · one
+- `urbano` — u65 · urban
+- `urlare` — u77 · to scream
+- `usare` — u19 · to use
+- `uscire` — u14 · to go out
+- `usufruire` — u73 · to make use of
+- `utile` — u48 · useful
+- `va bene` — u2 · all right
+- `va detto che` — u108 · it must be said that
+- `vabbè` — u80 · fine, whatever
+- `vacillare` — u98 · to waver
+- `vago` — u54 · vague
+- `valere` — u47 · to be worth
+- `valido` — u116 · sound
+- `valutare` — u62 · to assess
+- `varcare` — u112 · to step across
+- `vecchio` — u10 · old
+- `vedere` — u13 · to see
+- `veloce` — u10 · fast
+- `vendere` — u16 · to sell
+- `venerdì` — u9 · Friday
+- `venire` — u14 · to come
+- `venire fuori` — u113 · to come out
+- `venire incontro a` — u93 · to meet halfway
+- `venire meno` — u113 · to give out
+- `venti` — u5 · twenty
+- `verde` — u8 · green
+- `vergognarsi` — u87 · to be ashamed
+- `verificare` — u89 · to verify
+- `vero` — u48 · true
+- `verosimilmente` — u108 · in all likelihood
+- `versare` — u41 · to deposit
+- `verso` — u54 · towards
+- `vestirsi` — u19 · to get dressed
+- `viaggiare` — u18 · to travel
+- `vicino` — u7 · near
+- `vietato` — u61 · forbidden
+- `vigente` — u110 · in force
+- `vincere` — u35 · to win
+- `vincolante` — u93 · binding
+- `violare` — u61 · to violate
+- `virale` — u104 · viral
+- `visitare` — u38 · to visit
+- `visto che` — u52 · seeing that
+- `vivace` — u78 · lively
+- `vivere` — u38 · to live
+- `voi` — u12 · you all
+- `volendo` — u71 · if you like
+- `volentieri` — u43 · gladly
+- `volere` — u3 · to want
+- `volere è potere` — u115 · where there's a will there's a way
+- `volevo chiedere` — u73 · I wanted to ask
+- `voltare pagina` — u126 · to turn the page
+- `voltarsi` — u76 · to turn round
+- `volutamente` — u118 · deliberately
+- `vorrebbe gentilmente` — u109 · would you kindly
+- `vostro` — u21 · belonging to you all
+- `votare` — u32 · to vote
+- `vuoto` — u10 · empty
 
 ## By unit — what each slot teaches
 
 **u1 · I suoni** (27) — `à`, `è`, `ì`, `ò`, `ù`, `è`, `la città`, `ci`, `ché`, `gi`, `gh`, `ciao`, `la chiesa`, `perché`, `il gelato`, `gn`, `gli`, `sci`, `il bagno`, `la bottiglia`, `il pesce`, `e`, `il latte`, `la notte`, `il letto`, `l'anno`, `la piazza`
+
+**u2 · I saluti** (24) — `buongiorno`, `buonasera`, `buonanotte`, `arrivederci`, `salve`, `a presto`, `grazie`, `per favore`, `prego`, `scusi`, `mi dispiace`, `sì`, `come stai`, `bene`, `male`, `così così`, `l'amico`, `va bene`, `il signore`, `la signora`, `benvenuto`, `buon appetito`, `la persona`, `a domani`
+
+**u3 · Mi presento** (24) — `mi piace`, `volere`, `chiamarsi`, `il nome`, `il cognome`, `abitare`, `italiano`, `inglese`, `americano`, `il paese`, `la lingua`, `parlare`, `il lavoro`, `lavorare`, `lo studente`, `studiare`, `l'insegnante`, `fare`, `l'età`, `l'indirizzo`, `il telefono`, `sposato`, `salutare`, `stare`
+
+**u4 · La famiglia** (24) — `la famiglia`, `la madre`, `il padre`, `il fratello`, `la sorella`, `il figlio`, `la figlia`, `il marito`, `la moglie`, `il genitore`, `il nonno`, `la nonna`, `lo zio`, `la zia`, `il cugino`, `il bambino`, `il ragazzo`, `la ragazza`, `l'uomo`, `la donna`, `la mamma`, `il papà`, `conoscere`, `il cane`
+
+**u5 · I numeri e l'ora** (24) — `uno`, `due`, `tre`, `quattro`, `cinque`, `sei`, `sette`, `otto`, `nove`, `dieci`, `venti`, `cento`, `quanto`, `quanto costa`, `mille`, `il numero`, `contare`, `dodici`, `che ore sono`, `l'ora`, `il minuto`, `mezzo`, `il quarto`, `l'orologio`
+
+**u6 · Mangiare e bere** (24) — `mangiare`, `bere`, `il caffè`, `l'acqua`, `il pane`, `il vino`, `la colazione`, `il pranzo`, `la cena`, `ho fame`, `ho sete`, `prendere`, `la carne`, `il pollo`, `il formaggio`, `l'uovo`, `la frutta`, `la verdura`, `la mela`, `il pomodoro`, `il tè`, `il conto`, `il cameriere`, `buono`
+
+**u7 · In città** (24) — `la strada`, `la casa`, `il negozio`, `la stazione`, `il museo`, `la banca`, `andare`, `c'è`, `dove`, `vicino`, `lontano`, `il ristorante`, `la scuola`, `l'ospedale`, `il mercato`, `il supermercato`, `l'ufficio`, `il parco`, `a destra`, `a sinistra`, `dritto`, `girare`, `trovare`, `il ponte`
+
+**u8 · I colori e il tempo** (24) — `rosso`, `giallo`, `verde`, `bianco`, `nero`, `blu`, `il colore`, `grigio`, `marrone`, `rosa`, `arancione`, `azzurro`, `il tempo`, `il sole`, `la pioggia`, `la neve`, `che tempo fa`, `la stagione`, `caldo`, `freddo`, `l'estate`, `l'inverno`, `la primavera`, `l'autunno`
+
+**u9 · I giorni e i mesi** (24) — `lunedì`, `martedì`, `mercoledì`, `giovedì`, `venerdì`, `sabato`, `domenica`, `il giorno`, `la settimana`, `il mese`, `oggi`, `domani`, `gennaio`, `febbraio`, `marzo`, `aprile`, `maggio`, `giugno`, `luglio`, `agosto`, `settembre`, `ottobre`, `novembre`, `dicembre`
+
+**u10 · Com'è?** (24) — `grande`, `piccolo`, `bello`, `brutto`, `nuovo`, `vecchio`, `alto`, `basso`, `lungo`, `forte`, `facile`, `difficile`, `caro`, `economico`, `pulito`, `sporco`, `pieno`, `vuoto`, `cattivo`, `simpatico`, `gentile`, `veloce`, `lento`, `giovane`
+
+**u11 · Il corpo e la salute** (24) — `il corpo`, `la testa`, `la mano`, `il braccio`, `la gamba`, `il piede`, `l'occhio`, `l'orecchio`, `la bocca`, `il naso`, `il dente`, `la faccia`, `la salute`, `malato`, `il dolore`, `la febbre`, `il medico`, `la farmacia`, `il cuore`, `la schiena`, `il collo`, `dormire`, `sentirsi`, `riposarsi`
+
+**u12 · La frase base** (24) — `essere`, `io`, `tu`, `lui`, `lei`, `non`, `avere`, `noi`, `voi`, `loro`, `ci sono`, `questo`, `chi`, `cosa`, `quello`, `qui`, `lì`, `che`, `anche`, `ma`, `o`, `molto`, `come`, `niente`
+
+**u13 · Verbi e preposizioni** (24) — `potere`, `dovere`, `sapere`, `di`, `a`, `da`, `in`, `su`, `con`, `per`, `tra`, `sotto`, `comprare`, `aprire`, `chiudere`, `scrivere`, `leggere`, `capire`, `cominciare`, `finire`, `ascoltare`, `guardare`, `vedere`, `sentire`
+
+**u14 · Il passato** (24) — `ieri`, `fa`, `già`, `ancora`, `mai`, `scorso`, `venire`, `arrivare`, `partire`, `uscire`, `tornare`, `nascere`, `restare`, `entrare`, `salire`, `scendere`, `cadere`, `morire`, `stanco`, `contento`, `felice`, `triste`, `pronto`, `appena`
+
+**u15 · La casa** (24) — `la stanza`, `la camera`, `la cucina`, `il soggiorno`, `la porta`, `la finestra`, `il tavolo`, `la sedia`, `il divano`, `l'armadio`, `la lampada`, `il frigorifero`, `l'appartamento`, `il giardino`, `la chiave`, `il muro`, `la scala`, `l'ascensore`, `cucinare`, `lavare`, `mettere`, `la luce`, `la doccia`, `il pavimento`
+
+**u16 · Vestiti e soldi** (25) — `il vestito`, `la camicia`, `la gonna`, `la giacca`, `la scarpa`, `la maglietta`, `il cappello`, `il cappotto`, `la borsa`, `la taglia`, `mettersi`, `portare`, `il denaro`, `il prezzo`, `la carta`, `pagare`, `lo sconto`, `vendere`, `i soldi`, `il cliente`, `il commesso`, `lo scontrino`, `il resto`, `il regalo`, `provare`
+
+**u17 · Scuola e lavoro** (24) — `la classe`, `la lezione`, `il libro`, `la penna`, `il quaderno`, `la domanda`, `la risposta`, `rispondere`, `chiedere`, `imparare`, `insegnare`, `la parola`, `il collega`, `il capo`, `la riunione`, `l'azienda`, `lo stipendio`, `l'esame`, `presto`, `tardi`, `adesso`, `sempre`, `spesso`, `di solito`
+
+**u18 · In viaggio** (24) — `il treno`, `l'autobus`, `la macchina`, `la bicicletta`, `l'aereo`, `la metropolitana`, `il biglietto`, `il viaggio`, `viaggiare`, `l'aeroporto`, `la valigia`, `la vacanza`, `il mare`, `la montagna`, `il lago`, `il fiume`, `la spiaggia`, `la campagna`, `prenotare`, `guidare`, `aspettare`, `la mappa`, `il posto`, `la fermata`
+
+**u19 · La giornata** (25) — `svegliarsi`, `alzarsi`, `vestirsi`, `la mattina`, `il pomeriggio`, `la sera`, `dare`, `dire`, `chiamare`, `pensare`, `credere`, `giocare`, `aiutare`, `usare`, `cercare`, `lasciare`, `ricordare`, `dimenticare`, `l'aiuto`, `correre`, `camminare`, `nuotare`, `ballare`, `cantare`, `la musica`
+
+**u20 · Parole utili** (24) — `quando`, `quale`, `se`, `poi`, `dopo`, `ho bisogno di`, `mio`, `tuo`, `suo`, `nostro`, `prima`, `insieme`, `poco`, `tutto`, `troppo`, `più`, `meno`, `ogni`, `qualcosa`, `qualcuno`, `nessuno`, `altro`, `stesso`, `solo`
+
+**u21 · La routine quotidiana** (31) — `lavarsi`, `pettinarsi`, `farsi la barba`, `truccarsi`, `prepararsi`, `lo spazzolino`, `la sveglia`, `fare colazione`, `ho sonno`, `addormentarsi`, `andare a letto`, `il pisolino`, `passeggiare`, `disegnare`, `dipingere`, `suonare`, `la chitarra`, `il passatempo`, `divertirsi`, `rilassarsi`, `invitare`, `la festa`, `incontrare`, `il fine settimana`, `vostro`, `mi`, `ti`, `lo`, `la`, `gli`, `ci`
+
+**u22 · Emozioni e stati d'animo** (24) — `arrabbiato`, `preoccupato`, `nervoso`, `tranquillo`, `annoiato`, `deluso`, `la paura`, `il coraggio`, `la gioia`, `la rabbia`, `la tristezza`, `la felicità`, `amare`, `odiare`, `piangere`, `ridere`, `sorridere`, `lamentarsi`, `calmarsi`, `innamorarsi`, `emozionato`, `orgoglioso`, `geloso`, `spaventato`
+
+**u23 · In viaggio: stazioni e aeroporti** (24) — `il binario`, `l'orario`, `il ritardo`, `la partenza`, `l'arrivo`, `la coincidenza`, `il volo`, `il passaporto`, `il bagaglio`, `l'uscita`, `atterrare`, `decollare`, `l'albergo`, `la prenotazione`, `l'andata`, `il ritorno`, `il turista`, `la guida`, `la nave`, `il traghetto`, `il porto`, `la moto`, `il pullman`, `attraversare`
+
+**u24 · Lavoro e studio** (24) — `l'avvocato`, `l'ingegnere`, `l'infermiere`, `il poliziotto`, `l'impiegato`, `il giornalista`, `il colloquio`, `l'esperienza`, `assumere`, `licenziare`, `disoccupato`, `il contratto`, `l'università`, `la laurea`, `il corso`, `superare`, `il voto`, `la materia`, `la scrivania`, `il progetto`, `la pausa`, `guadagnare`, `il compito`, `il dipendente`
+
+**u25 · Il corpo e la salute** (24) — `la spalla`, `il ginocchio`, `il dito`, `lo stomaco`, `la pancia`, `il capello`, `la medicina`, `la ricetta`, `la tosse`, `il raffreddore`, `l'influenza`, `la visita`, `mi fa male`, `guarire`, `la ferita`, `il sangue`, `l'incidente`, `rompere`, `la dieta`, `il peso`, `sano`, `respirare`, `la palestra`, `dimagrire`
+
+**u26 · Natura e animali** (24) — `il gatto`, `l'animale`, `il cavallo`, `la mucca`, `l'uccello`, `il topo`, `il lupo`, `l'orso`, `la volpe`, `il serpente`, `l'insetto`, `la farfalla`, `l'albero`, `il fiore`, `l'erba`, `il bosco`, `la foglia`, `la pianta`, `la collina`, `la valle`, `il cielo`, `la terra`, `l'isola`, `la pietra`
+
+**u27 · Fare acquisti** (24) — `i contanti`, `la carta di credito`, `il bancomat`, `spendere`, `risparmiare`, `il portafoglio`, `la cassa`, `lo scaffale`, `la vetrina`, `il reparto`, `il carrello`, `la coda`, `gratis`, `l'offerta`, `il chilo`, `l'etto`, `il pezzo`, `la scatola`, `cambiare`, `restituire`, `il rimborso`, `la garanzia`, `scegliere`, `ordinare`
+
+**u28 · Il tempo e la frequenza** (24) — `a volte`, `ogni tanto`, `raramente`, `di nuovo`, `subito`, `prima o poi`, `dopodomani`, `l'altro ieri`, `stamattina`, `stasera`, `domattina`, `finalmente`, `il secolo`, `il periodo`, `il momento`, `la data`, `il futuro`, `il passato`, `fra poco`, `durante`, `fino a`, `entro`, `puntuale`, `in anticipo`
+
+**u29 · Le parole che collegano** (24) — `però`, `quindi`, `allora`, `anzi`, `cioè`, `oppure`, `inoltre`, `infatti`, `comunque`, `tuttavia`, `eppure`, `neanche`, `né`, `entrambi`, `non solo`, `tranne`, `senza`, `a parte`, `per esempio`, `insomma`, `infine`, `prima di tutto`, `d'altra parte`, `perciò`
+
+**u30 · La casa e le faccende** (24) — `pulire`, `stirare`, `la lavatrice`, `l'aspirapolvere`, `riordinare`, `la spazzatura`, `il lavandino`, `lo specchio`, `l'asciugamano`, `il cuscino`, `la coperta`, `il lenzuolo`, `il tetto`, `il piano`, `il balcone`, `il corridoio`, `la cantina`, `il cancello`, `l'affitto`, `il proprietario`, `il vicino`, `trasferirsi`, `il quartiere`, `la bolletta`
+
+**u31 · Il carattere** (24) — `timido`, `allegro`, `serio`, `divertente`, `noioso`, `carino`, `generoso`, `onesto`, `paziente`, `intelligente`, `sincero`, `coraggioso`, `pigro`, `egoista`, `maleducato`, `antipatico`, `testardo`, `avaro`, `educato`, `curioso`, `sensibile`, `ottimista`, `pessimista`, `il carattere`
+
+**u32 · La società** (24) — `la gente`, `il cittadino`, `lo straniero`, `la società`, `il governo`, `la legge`, `il comune`, `il sindaco`, `la polizia`, `la politica`, `votare`, `l'elezione`, `il problema`, `la povertà`, `la guerra`, `la pace`, `il diritto`, `la crisi`, `la tradizione`, `la religione`, `la notizia`, `il giornale`, `pubblico`, `privato`
+
+**u33 · Tecnologia e comunicazione** (24) — `il cellulare`, `il messaggio`, `lo schermo`, `la batteria`, `caricare`, `squillare`, `il sito`, `la tastiera`, `scaricare`, `cliccare`, `la rete`, `salvare`, `mandare`, `ricevere`, `la chiamata`, `la videochiamata`, `condividere`, `cancellare`, `navigare`, `la ricerca`, `il collegamento`, `la stampante`, `funzionare`, `il programma`
+
+**u34 · Natura e scienza** (24) — `il clima`, `la temperatura`, `il vento`, `la nuvola`, `il temporale`, `la nebbia`, `l'ambiente`, `l'inquinamento`, `riciclare`, `l'energia`, `il rifiuto`, `proteggere`, `il pianeta`, `la luna`, `la stella`, `il mondo`, `lo spazio`, `l'aria`, `la scienza`, `lo scienziato`, `l'esperimento`, `scoprire`, `il fuoco`, `il ghiaccio`
+
+**u35 · Cultura e tempo libero** (24) — `lo spettacolo`, `il teatro`, `l'attore`, `il regista`, `il palco`, `applaudire`, `la mostra`, `il quadro`, `l'artista`, `il concerto`, `la canzone`, `il cantante`, `il romanzo`, `lo scrittore`, `la poesia`, `la storia`, `la rivista`, `il racconto`, `la partita`, `la squadra`, `vincere`, `perdere`, `il calcio`, `lo stadio`
+
+**u36 · Frasi collegate** (24) — `ecco`, `cui`, `ciò che`, `chiunque`, `ovunque`, `qualunque`, `mentre`, `finché`, `non appena`, `siccome`, `anche se`, `dato che`, `la volta`, `da bambino`, `all'improvviso`, `a un certo punto`, `intanto`, `il ricordo`, `decidere`, `riuscire`, `smettere`, `continuare`, `sperare`, `evitare`
+
+**u37 · Meglio, peggio, magari** (24) — `meglio`, `peggio`, `migliore`, `peggiore`, `maggiore`, `minore`, `tanto`, `così`, `rispetto a`, `uguale`, `diverso`, `simile`, `invece`, `magari`, `forse`, `probabilmente`, `certo`, `sicuro`, `capace`, `bravo`, `in grado di`, `il consiglio`, `consigliare`, `preferire`
+
+**u38 · L'imperfetto: com'era** (24) — `crescere`, `sognare`, `raccontare`, `nascondere`, `saltare`, `arrampicarsi`, `sembrare`, `vivere`, `mancare`, `bastare`, `piovere`, `nevicare`, `frequentare`, `fumare`, `passare`, `visitare`, `accompagnare`, `seguire`, `litigare`, `abbracciare`, `baciare`, `discutere`, `tenere`, `desiderare`
+
+**u39 · Il futuro: domani farò** (24) — `organizzare`, `progettare`, `diventare`, `migliorare`, `raggiungere`, `realizzare`, `aumentare`, `diminuire`, `costruire`, `risolvere`, `dipendere`, `sparire`, `telefonare`, `festeggiare`, `laurearsi`, `ospitare`, `partecipare`, `rimandare`, `promettere`, `permettere`, `occuparsi`, `abituarsi`, `mantenere`, `interessarsi`
+
+**u40 · In cucina** (24) — `il coltello`, `la forchetta`, `il cucchiaio`, `il piatto`, `il bicchiere`, `la pentola`, `tagliare`, `bollire`, `friggere`, `mescolare`, `aggiungere`, `assaggiare`, `il sale`, `lo zucchero`, `l'olio`, `il burro`, `la farina`, `il riso`, `la patata`, `la cipolla`, `la carota`, `la pera`, `il limone`, `l'insalata`
+
+**u41 · Uffici e burocrazia** (28) — `la posta`, `la lettera`, `la busta`, `il francobollo`, `il pacco`, `spedire`, `il conto corrente`, `prelevare`, `versare`, `il prestito`, `il bonifico`, `la moneta`, `il documento`, `la carta d'identità`, `il modulo`, `la firma`, `compilare`, `il permesso`, `firmare`, `la copia`, `lo sportello`, `il turno`, `l'appuntamento`, `la richiesta`, `il codice fiscale`, `la tassa`, `l'informazione`, `il pagamento`
+
+**u42 · In macchina** (24) — `il semaforo`, `l'incrocio`, `l'autostrada`, `la rotonda`, `il marciapiede`, `il parcheggio`, `la patente`, `il motore`, `la ruota`, `la benzina`, `il distributore`, `la gomma`, `parcheggiare`, `frenare`, `sorpassare`, `rallentare`, `fare benzina`, `il traffico`, `la multa`, `il guasto`, `il meccanico`, `il casco`, `la velocità`, `il pedone`
+
+**u43 · Uscire** (24) — `il cornetto`, `lo spuntino`, `la birra`, `il succo`, `l'aperitivo`, `offrire`, `il dolce`, `la mancia`, `il contorno`, `l'antipasto`, `il coperto`, `la porzione`, `la discoteca`, `il locale`, `la serata`, `il compleanno`, `il brindisi`, `la gita`, `che ne dici`, `ci vediamo`, `d'accordo`, `volentieri`, `perché no`, `non vedo l'ora`
+
+**u44 · Reagire** (24) — `che peccato`, `meno male`, `che bello`, `che schifo`, `che noia`, `che fortuna`, `dai`, `boh`, `figurati`, `mamma mia`, `accidenti`, `pazienza`, `davvero`, `sul serio`, `non ci credo`, `che strano`, `hai ragione`, `che vergogna`, `auguri`, `congratulazioni`, `in bocca al lupo`, `buon viaggio`, `complimenti`, `buon compleanno`
+
+**u45 · Forme e materiali** (24) — `il legno`, `il ferro`, `il vetro`, `la lana`, `il cotone`, `l'oro`, `l'argento`, `la pelle`, `la plastica`, `il metallo`, `la seta`, `il marmo`, `la forma`, `rotondo`, `quadrato`, `il cerchio`, `la linea`, `il lato`, `largo`, `stretto`, `sottile`, `pesante`, `leggero`, `profondo`
+
+**u46 · Verbi di tutti i giorni** (24) — `spiegare`, `mostrare`, `ringraziare`, `perdonare`, `riconoscere`, `accorgersi`, `accendere`, `spegnere`, `toccare`, `spostare`, `riparare`, `raccogliere`, `muoversi`, `sedersi`, `fermarsi`, `tirare`, `spingere`, `lanciare`, `succedere`, `servire`, `durare`, `ottenere`, `rispettare`, `fidarsi`
+
+**u47 · Altri verbi utili** (24) — `sbagliare`, `l'errore`, `correggere`, `controllare`, `ripetere`, `esercitarsi`, `immaginare`, `rendersi conto`, `valere`, `importare`, `dubitare`, `convincere`, `prestare`, `prendere in prestito`, `regalare`, `dividere`, `scambiare`, `rubare`, `riempire`, `svuotare`, `sistemare`, `pesare`, `misurare`, `coprire`
+
+**u48 · Aggettivi utili** (24) — `vero`, `falso`, `giusto`, `chiaro`, `semplice`, `complicato`, `corto`, `breve`, `ricco`, `povero`, `libero`, `impegnato`, `dolce`, `salato`, `amaro`, `fresco`, `crudo`, `cotto`, `necessario`, `utile`, `pericoloso`, `comodo`, `attento`, `rumoroso`
+
+**u49 · Quasi, proprio, purtroppo** (24) — `quasi`, `almeno`, `abbastanza`, `piuttosto`, `soprattutto`, `perfino`, `purtroppo`, `per fortuna`, `ormai`, `apposta`, `per caso`, `a proposito`, `proprio`, `appunto`, `mica`, `beh`, `tipo`, `in effetti`, `fuori`, `dentro`, `sopra`, `davanti`, `dietro`, `accanto`
+
+**u50 · Quanti? Quale?** (34) — `primo`, `secondo`, `terzo`, `ultimo`, `il paio`, `la coppia`, `undici`, `tredici`, `quindici`, `trenta`, `cinquanta`, `il milione`, `ottanta`, `novanta`, `alcuni`, `qualche`, `parecchio`, `ciascuno`, `ognuno`, `la maggior parte`, `la quantità`, `il litro`, `la dozzina`, `un sacco di`, `la goccia`, `il doppio`, `quattordici`, `sedici`, `diciassette`, `diciotto`, `diciannove`, `quaranta`, `sessanta`, `settanta`
+
+**u51 · Secondo me** (24) — `secondo me`, `l'opinione`, `il punto di vista`, `ritenere`, `mi pare`, `esprimere`, `approvare`, `concordare`, `appoggiare`, `esatto`, `senz'altro`, `ovvio`, `contraddire`, `obiettare`, `criticare`, `negare`, `respingere`, `il dibattito`, `avere torto`, `persuadere`, `la convinzione`, `insistere`, `ammettere`, `il compromesso`
+
+**u52 · Cause e conseguenze** (24) — `la causa`, `il motivo`, `a causa di`, `grazie a`, `la colpa`, `provocare`, `la conseguenza`, `l'effetto`, `il risultato`, `di conseguenza`, `derivare`, `implicare`, `poiché`, `visto che`, `dunque`, `pertanto`, `ecco perché`, `per questo`, `influenzare`, `determinare`, `dovuto a`, `l'origine`, `reagire`, `il fattore`
+
+**u53 · Più o meno: confrontare** (24) — `confrontare`, `la differenza`, `la somiglianza`, `assomigliare`, `distinguere`, `il contrario`, `il massimo`, `il minimo`, `estremo`, `ottimo`, `pessimo`, `assoluto`, `sempre di più`, `sempre meno`, `di gran lunga`, `leggermente`, `notevole`, `eccessivo`, `tanto quanto`, `altrettanto`, `la metà`, `la percentuale`, `il livello`, `il grado`
+
+**u54 · Forse sì, forse no** (24) — `può darsi`, `chissà`, `non si sa mai`, `a quanto pare`, `presunto`, `supporre`, `incerto`, `dubbioso`, `esitare`, `l'ipotesi`, `la possibilità`, `il rischio`, `più o meno`, `circa`, `pressappoco`, `in un certo senso`, `vago`, `verso`, `senza dubbio`, `indubbiamente`, `evidente`, `garantire`, `prevedere`, `la previsione`
+
+**u55 · Le notizie e la società** (24) — `il telegiornale`, `l'articolo`, `il titolo`, `la cronaca`, `l'intervista`, `il lettore`, `l'evento`, `accadere`, `la manifestazione`, `lo sciopero`, `protestare`, `la folla`, `la disoccupazione`, `l'immigrazione`, `la violenza`, `il razzismo`, `la criminalità`, `la disuguaglianza`, `lo Stato`, `il parlamento`, `il ministro`, `il partito`, `la democrazia`, `il presidente`
+
+**u56 · Il lavoro: fasi e processi** (24) — `la fase`, `la procedura`, `il processo`, `il passaggio`, `la scadenza`, `il metodo`, `gestire`, `coordinare`, `delegare`, `la responsabilità`, `il ruolo`, `il settore`, `produrre`, `il prodotto`, `sviluppare`, `la fabbrica`, `l'operaio`, `la qualità`, `efficiente`, `il successo`, `fallire`, `la carriera`, `la promozione`, `l'impresa`
+
+**u57 · Sfumature di emozioni** (24) — `l'ansia`, `il sollievo`, `rassegnato`, `teso`, `agitato`, `inquieto`, `il rimpianto`, `pentirsi`, `la nostalgia`, `il senso di colpa`, `commosso`, `amareggiato`, `la sorpresa`, `stupito`, `meravigliarsi`, `entusiasta`, `sconvolto`, `imbarazzato`, `la solitudine`, `la tenerezza`, `il disprezzo`, `l'invidia`, `la delusione`, `il rancore`
+
+**u58 · Idee astratte** (24) — `il concetto`, `il principio`, `la teoria`, `il significato`, `il senso`, `la realtà`, `il valore`, `la libertà`, `la giustizia`, `l'uguaglianza`, `la verità`, `la dignità`, `la mente`, `il pensiero`, `la coscienza`, `la conoscenza`, `la logica`, `la fantasia`, `esistere`, `l'essere umano`, `l'anima`, `il destino`, `la natura`, `la vita`
+
+**u59 · Tutto cambia** (24) — `trasformare`, `evolversi`, `modificare`, `adattarsi`, `il progresso`, `rinnovare`, `l'epoca`, `oggigiorno`, `attualmente`, `recente`, `precedente`, `la generazione`, `poco a poco`, `gradualmente`, `a lungo`, `nel frattempo`, `da allora`, `finora`, `invecchiare`, `l'infanzia`, `l'adolescenza`, `l'adulto`, `la gioventù`, `la vecchiaia`
+
+**u60 · Problemi e soluzioni** (24) — `la difficoltà`, `l'ostacolo`, `il guaio`, `la questione`, `il pasticcio`, `affrontare`, `la soluzione`, `il rimedio`, `l'alternativa`, `la strategia`, `il tentativo`, `cavarsela`, `rivolgersi`, `l'assistenza`, `l'esperto`, `arrangiarsi`, `l'emergenza`, `il soccorso`, `prevenire`, `peggiorare`, `il conflitto`, `ignorare`, `trascurare`, `la priorità`
+
+**u61 · Regole, permessi, obblighi** (24) — `la regola`, `il divieto`, `vietato`, `obbligatorio`, `consentito`, `il regolamento`, `bisogna`, `occorrere`, `l'obbligo`, `costringere`, `è ora di`, `fare a meno di`, `il consenso`, `autorizzare`, `concedere`, `proibire`, `l'eccezione`, `è permesso`, `violare`, `punire`, `la sanzione`, `obbedire`, `tollerare`, `severo`
+
+**u62 · Progetti e intenzioni** (24) — `avere intenzione di`, `l'obiettivo`, `lo scopo`, `mirare`, `il proposito`, `il desiderio`, `l'agenda`, `fissare`, `disdire`, `confermare`, `annullare`, `l'impegno`, `stare per`, `prossimo`, `a breve`, `d'ora in poi`, `in vista di`, `programmare`, `cambiare idea`, `rinunciare`, `la decisione`, `la scelta`, `ripensarci`, `valutare`
+
+**u63 · Esperienze e ricordi** (24) — `la memoria`, `tornare in mente`, `il diario`, `la fotografia`, `l'anniversario`, `rivedere`, `capitare`, `l'avventura`, `l'occasione`, `l'impressione`, `sperimentare`, `l'incontro`, `a quei tempi`, `tempo fa`, `la vicenda`, `il protagonista`, `l'aneddoto`, `indimenticabile`, `maturo`, `riflettere`, `l'abitudine`, `la saggezza`, `fare tesoro di`, `il percorso`
+
+**u64 · Media e intrattenimento** (24) — `la televisione`, `la puntata`, `la serie`, `il canale`, `il conduttore`, `lo spettatore`, `la trama`, `il personaggio`, `la scena`, `il sottotitolo`, `la colonna sonora`, `la recensione`, `la pubblicità`, `pubblicare`, `l'abbonamento`, `l'utente`, `il commento`, `la celebrità`, `lo svago`, `il divertimento`, `il videogioco`, `il gioco`, `il premio`, `la gara`
+
+**u65 · Ambiente e territorio** (24) — `il territorio`, `la regione`, `la provincia`, `la costa`, `il confine`, `il paesaggio`, `il centro storico`, `la periferia`, `il villaggio`, `urbano`, `rurale`, `l'abitante`, `sostenibile`, `sprecare`, `inquinare`, `il riscaldamento globale`, `la risorsa`, `rinnovabile`, `il deserto`, `la grotta`, `la cascata`, `il vulcano`, `la pianura`, `il ghiacciaio`
+
+**u66 · Soldi ed economia** (24) — `la spesa`, `il reddito`, `il bilancio`, `il debito`, `il risparmio`, `l'affare`, `l'economia`, `il commercio`, `l'industria`, `l'inflazione`, `la crescita`, `la ricchezza`, `l'interesse`, `investire`, `il mutuo`, `l'assicurazione`, `il tasso`, `la valuta`, `il venditore`, `l'acquirente`, `l'acquisto`, `il consumatore`, `la fattura`, `il preventivo`
+
+**u67 · Salute e benessere** (24) — `il benessere`, `lo stile di vita`, `l'alimentazione`, `equilibrato`, `ingrassare`, `allenarsi`, `la malattia`, `il sintomo`, `l'allergia`, `contagioso`, `la diagnosi`, `il vaccino`, `il pronto soccorso`, `l'ambulanza`, `l'operazione`, `il chirurgo`, `la cura`, `ricoverare`, `la depressione`, `la stanchezza`, `lo sforzo`, `la salute mentale`, `lo psicologo`, `la terapia`
+
+**u68 · Relazioni e comunità** (24) — `il rapporto`, `il legame`, `l'amicizia`, `il conoscente`, `il fidanzato`, `andare d'accordo`, `il matrimonio`, `separarsi`, `divorziare`, `la convivenza`, `tradire`, `corteggiare`, `la comunità`, `il volontario`, `la solidarietà`, `l'associazione`, `la beneficenza`, `integrarsi`, `il pregiudizio`, `la discriminazione`, `accogliere`, `l'ospitalità`, `escludere`, `la diversità`
+
+**u69 · Grammatica 6 — il congiuntivo** (24) — `benché`, `sebbene`, `nonostante`, `malgrado`, `per quanto`, `ciononostante`, `affinché`, `purché`, `a meno che`, `qualora`, `a condizione che`, `nel caso in cui`, `prima che`, `come se`, `in modo che`, `qualsiasi`, `ammesso che`, `che io sappia`, `temere`, `pretendere`, `sospettare`, `accettare`, `augurare`, `non è detto che`
+
+**u70 · Grammatica 7 — passivo, causativo, discorso indiretto** (24) — `fondare`, `eleggere`, `inventare`, `arrestare`, `condannare`, `da parte di`, `far sapere`, `lasciar perdere`, `far notare`, `farsi sentire`, `fare finta di`, `farsi male`, `ne vale la pena`, `ce l'ho`, `non ne posso più`, `andarsene`, `ci vuole`, `ci penso io`, `riferire`, `affermare`, `sostenere`, `dichiarare`, `annunciare`, `precisare`
+
+**u71 · Grammatica 8 — sfumature e nomi astratti** (24) — `praticamente`, `particolarmente`, `completamente`, `direttamente`, `ultimamente`, `generalmente`, `la bellezza`, `la debolezza`, `la sicurezza`, `la gentilezza`, `la chiarezza`, `la novità`, `affascinante`, `sorprendente`, `deludente`, `convincente`, `volendo`, `strada facendo`, `pure`, `addirittura`, `ovvero`, `del resto`, `a dire il vero`, `tant'è vero che`
+
+**u72 · Registro 1 — tu o Lei?** (24) — `dare del tu`, `dare del Lei`, `piacere`, `ArrivederLa`, `si accomodi`, `Lei è molto gentile`, `egregio`, `Gentile Signora`, `cordiali saluti`, `distinti saluti`, `in allegato`, `resto in attesa`, `La ringrazio`, `Le chiedo scusa`, `a Sua disposizione`, `non c'è di che`, `grazie mille`, `scusi il disturbo`, `con chi parlo`, `attenda in linea`, `Le passo`, `un attimo`, `desidera`, `mi dica`
+
+**u73 · Registro 2 — ammorbidire** (24) — `gentilmente`, `cortesemente`, `se possibile`, `se non Le dispiace`, `volevo chiedere`, `sarebbe così gentile da`, `mi chiedevo se`, `eventualmente`, `un po'`, `diciamo`, `se non sbaglio`, `per così dire`, `recarsi`, `effettuare`, `fornire`, `richiedere`, `usufruire`, `provvedere`, `grato`, `gradire`, `la cortesia`, `disponibile`, `la disponibilità`, `il garbo`
+
+**u74 · Le parole di ogni giorno** (24) — `il genere`, `il modo`, `il fatto`, `la parte`, `il punto`, `il caso`, `l'inizio`, `la fine`, `il centro`, `il fondo`, `la fila`, `il campo`, `la situazione`, `l'argomento`, `il tema`, `la condizione`, `l'attività`, `l'aspetto`, `il gruppo`, `il sistema`, `l'oggetto`, `l'elemento`, `la base`, `la voce`
+
+**u75 · Verbi frequenti I** (24) — `considerare`, `notare`, `ammirare`, `comprendere`, `definire`, `dimostrare`, `presentare`, `descrivere`, `indicare`, `rappresentare`, `proporre`, `suggerire`, `togliere`, `includere`, `contenere`, `sostituire`, `ridurre`, `appartenere`, `condurre`, `dirigere`, `avvertire`, `attendere`, `rimanere`, `trattare`
+
+**u76 · Il corpo in movimento** (24) — `il gomito`, `il polso`, `la caviglia`, `la fronte`, `il petto`, `il labbro`, `la gola`, `il polmone`, `l'osso`, `il muscolo`, `il cervello`, `la guancia`, `sdraiarsi`, `inginocchiarsi`, `voltarsi`, `avvicinarsi`, `allontanarsi`, `piegare`, `afferrare`, `stringere`, `scivolare`, `inciampare`, `tremare`, `sudare`
+
+**u77 · Comunicare** (24) — `gridare`, `urlare`, `sussurrare`, `chiacchierare`, `brontolare`, `balbettare`, `informare`, `avvisare`, `comunicare`, `menzionare`, `citare`, `chiarire`, `scherzare`, `prendere in giro`, `la battuta`, `insultare`, `lodare`, `interrompere`, `il discorso`, `la conversazione`, `il tono`, `la frase`, `pronunciare`, `ribattere`
+
+**u78 · Aggettivi utili** (24) — `debole`, `grave`, `efficace`, `adatto`, `affidabile`, `inutile`, `preciso`, `distratto`, `ordinato`, `disordinato`, `pratico`, `vivace`, `complesso`, `concreto`, `astratto`, `generale`, `particolare`, `raro`, `personale`, `sociale`, `nazionale`, `mondiale`, `principale`, `attuale`
+
+**u79 · Com'è fatto?** (24) — `magro`, `grasso`, `snello`, `calvo`, `biondo`, `pallido`, `riccio`, `liscio`, `abbronzato`, `robusto`, `bruno`, `i baffi`, `morbido`, `duro`, `ruvido`, `bagnato`, `asciutto`, `umido`, `luminoso`, `scuro`, `il buio`, `silenzioso`, `affollato`, `tiepido`
+
+**u80 · Collegare le idee** (24) — `in primo luogo`, `in seguito`, `dopodiché`, `in conclusione`, `in sintesi`, `in altre parole`, `per di più`, `oltre a`, `bensì`, `a differenza di`, `contro`, `in compenso`, `quanto a`, `riguardo a`, `per quanto riguarda`, `a sua volta`, `d'altronde`, `in fin dei conti`, `vabbè`, `macché`, `ma dai`, `tutto sommato`, `in ogni caso`, `per carità`
+
+**u81 · Modi di dire** (24) — `avere voglia di`, `avere fretta`, `fare attenzione`, `dare fastidio`, `fare caso a`, `fare la fila`, `fare bella figura`, `fare una figuraccia`, `in gamba`, `essere al verde`, `costare un occhio della testa`, `andare a gonfie vele`, `tenere d'occhio`, `chiudere un occhio`, `acqua in bocca`, `a occhio`, `essere al settimo cielo`, `non c'entra`, `prendersela`, `avercela con`, `farcela`, `rompere le scatole`, `tra l'altro`, `meglio tardi che mai`
+
+**u82 · La città e i servizi** (24) — `il municipio`, `l'edificio`, `il palazzo`, `il grattacielo`, `il monumento`, `la fontana`, `il vicolo`, `il viale`, `il lungomare`, `la panchina`, `il rumore`, `il cestino`, `la biblioteca`, `l'asilo`, `il cimitero`, `il servizio`, `il vigile`, `il pompiere`, `la libreria`, `l'edicola`, `il cibo`, `la lavanderia`, `il parrucchiere`, `la pasticceria`
+
+**u83 · Legge e burocrazia** (24) — `il tribunale`, `il giudice`, `la sentenza`, `il testimone`, `l'accusa`, `colpevole`, `il reato`, `il crimine`, `il ladro`, `il furto`, `la vittima`, `innocente`, `la denuncia`, `la prigione`, `il carcere`, `la pena`, `l'indagine`, `la truffa`, `la burocrazia`, `il certificato`, `la residenza`, `il rinnovo`, `scadere`, `la pratica`
+
+**u84 · Terra, acqua, cielo** (24) — `la penisola`, `l'oceano`, `il golfo`, `il continente`, `la riva`, `la vetta`, `la foce`, `la sorgente`, `il torrente`, `l'onda`, `la sabbia`, `la roccia`, `il terremoto`, `l'alluvione`, `la frana`, `la siccità`, `l'uragano`, `l'incendio`, `il fulmine`, `il tuono`, `la grandine`, `l'arcobaleno`, `il tramonto`, `l'alba`
+
+**u85 · Il tempo che passa** (24) — `il decennio`, `il millennio`, `la durata`, `l'istante`, `la vigilia`, `la mezzanotte`, `quotidiano`, `settimanale`, `mensile`, `annuale`, `il giorno feriale`, `il giorno festivo`, `in orario`, `all'ultimo momento`, `di corsa`, `anticipare`, `a partire da`, `fino ad allora`, `le ferie`, `a tempo pieno`, `il mezzogiorno`, `il calendario`, `nel giro di`, `la pensione`
+
+**u86 · Concetti astratti II** (31) — `la forza`, `la capacità`, `il limite`, `la mancanza`, `la presenza`, `l'assenza`, `il vantaggio`, `lo svantaggio`, `il beneficio`, `il danno`, `il pericolo`, `la minaccia`, `il comportamento`, `l'atteggiamento`, `la mentalità`, `la tendenza`, `il difetto`, `il merito`, `l'importanza`, `la necessità`, `l'esigenza`, `la sfida`, `la cultura`, `l'identità`, `il parere`, `la spiegazione`, `unico`, `incredibile`, `l'ordine`, `pregare`, `l'estero`
+
+**u87 · Verbi frequenti II** (24) — `sopportare`, `resistere`, `arrendersi`, `sopravvivere`, `cedere`, `meritare`, `comportarsi`, `concentrarsi`, `dedicarsi`, `vergognarsi`, `offendersi`, `sbrigarsi`, `rifiutare`, `coinvolgere`, `conquistare`, `ricambiare`, `rendere`, `approfittare`, `sciogliere`, `bruciare`, `riscaldare`, `appendere`, `legare`, `allevare`
+
+**u88 · Argomentare** (24) — `la tesi`, `la premessa`, `l'argomentazione`, `dedurre`, `pertinente`, `infondato`, `la retorica`, `persuasivo`, `far leva su`, `sottolineare`, `insinuare`, `smontare`, `è pur vero che`, `fino a un certo punto`, `parzialmente`, `fermo restando che`, `l'obiezione`, `la concessione`, `ribadire`, `controbattere`, `confutare`, `la coerenza`, `coerente`, `la posizione`
+
+**u89 · Prove e fonti** (24) — `la prova`, `la testimonianza`, `la conferma`, `verificare`, `comprovare`, `inconfutabile`, `la fonte`, `la citazione`, `il riferimento`, `consultare`, `l'autore`, `la bibliografia`, `il dato`, `la media`, `il campione`, `il grafico`, `la tabella`, `il sondaggio`, `la bufala`, `la disinformazione`, `smentire`, `distorcere`, `ingannevole`, `attendibile`
+
+**u90 · Sistemi e astrazioni** (24) — `la struttura`, `il meccanismo`, `la componente`, `il nesso`, `costituire`, `composto da`, `l'astrazione`, `generalizzare`, `il modello`, `teorico`, `la categoria`, `schematico`, `interagire`, `regolare`, `il flusso`, `il ciclo`, `l'equilibrio`, `la variabile`, `suddividere`, `la gerarchia`, `complessivo`, `nel complesso`, `l'unità`, `la totalità`
+
+**u91 · Sfumature e gradi** (24) — `alquanto`, `assai`, `estremamente`, `minimamente`, `del tutto`, `affatto`, `la sfumatura`, `la sottigliezza`, `la distinzione`, `ambiguo`, `implicito`, `esplicito`, `trascurabile`, `considerevole`, `sostanziale`, `marginale`, `rilevante`, `irrilevante`, `relativamente`, `per certi versi`, `in linea di massima`, `di per sé`, `più che altro`, `in misura minore`
+
+**u92 · Politica e diritto** (24) — `la costituzione`, `la repubblica`, `il deputato`, `il senato`, `la maggioranza`, `l'opposizione`, `la campagna elettorale`, `il candidato`, `la coalizione`, `la riforma`, `il decreto`, `abrogare`, `il disegno di legge`, `la norma`, `legittimo`, `illegale`, `tutelare`, `la cittadinanza`, `il ricorso`, `l'imputato`, `assolvere`, `la difesa`, `il pubblico ministero`, `risarcire`
+
+**u93 · Affari e trattative** (24) — `il fatturato`, `il profitto`, `la concorrenza`, `il concorrente`, `il marchio`, `il fornitore`, `la trattativa`, `negoziare`, `la controproposta`, `venire incontro a`, `la clausola`, `stipulare`, `l'accordo`, `vincolante`, `rescindere`, `la penale`, `il socio`, `la proposta`, `il ricavo`, `la perdita`, `il rendimento`, `la quota di mercato`, `la sede`, `la filiale`
+
+**u94 · Scienza e tecnologia** (24) — `formulare`, `osservare`, `la scoperta`, `il fenomeno`, `empirico`, `il laboratorio`, `la fisica`, `la chimica`, `la biologia`, `la matematica`, `la genetica`, `l'astronomia`, `l'intelligenza artificiale`, `l'algoritmo`, `il dispositivo`, `digitale`, `il brevetto`, `automatizzare`, `l'innovazione`, `la sorveglianza`, `la dipendenza`, `obsoleto`, `la realtà virtuale`, `l'impatto`
+
+**u95 · Storia e cultura** (24) — `il Medioevo`, `il Rinascimento`, `l'antichità`, `la preistoria`, `l'impero`, `medievale`, `la rivoluzione`, `la battaglia`, `la sconfitta`, `la vittoria`, `l'esercito`, `l'invasione`, `il re`, `la regina`, `il regno`, `la dittatura`, `il popolo`, `l'unificazione`, `il patrimonio`, `l'eredità`, `tramandare`, `l'usanza`, `commemorare`, `il reperto`
+
+**u96 · Arte e critica** (24) — `la scultura`, `la pittura`, `l'affresco`, `il capolavoro`, `l'opera d'arte`, `lo scultore`, `lo stile`, `l'avanguardia`, `l'estetica`, `figurativo`, `il ritratto`, `la natura morta`, `il critico`, `la critica`, `stroncare`, `elogiare`, `banale`, `il giudizio`, `interpretare`, `il simbolo`, `la metafora`, `raffigurare`, `suggestivo`, `l'ispirazione`
+
+**u97 · Etica e responsabilità** (24) — `l'etica`, `morale`, `immorale`, `il bivio`, `lecito`, `lo scrupolo`, `assumersi la responsabilità`, `responsabile`, `rendere conto`, `giustificare`, `rimediare`, `la negligenza`, `l'integrità`, `l'onestà`, `la lealtà`, `l'ipocrisia`, `la corruzione`, `corrotto`, `il bene comune`, `l'altruismo`, `il sacrificio`, `sfruttare`, `il menefreghismo`, `equo`
+
+**u98 · Rischio e incertezza** (24) — `rischiare`, `rischioso`, `azzardato`, `scommettere`, `la posta in gioco`, `giocarsi il tutto per tutto`, `la probabilità`, `probabile`, `improbabile`, `imprevedibile`, `l'imprevisto`, `casuale`, `la precauzione`, `prudente`, `la cautela`, `assicurarsi`, `il margine di errore`, `limitare i danni`, `l'incertezza`, `precario`, `instabile`, `vacillare`, `fluttuare`, `in bilico`
+
+**u99 · Identità e società** (24) — `l'appartenenza`, `la provenienza`, `l'etnia`, `la nazionalità`, `la madrelingua`, `identificarsi`, `l'inclusione`, `l'esclusione`, `la minoranza`, `emarginato`, `lo stereotipo`, `tollerante`, `il ceto medio`, `benestante`, `il privilegio`, `la mobilità sociale`, `il divario`, `disagiato`, `l'attivista`, `il movimento`, `la parità di genere`, `rivendicare`, `il femminismo`, `i diritti civili`
+
+**u100 · Carriera e organizzazioni** (24) — `il dirigente`, `il direttore`, `l'amministratore delegato`, `il consiglio di amministrazione`, `il sindacato`, `la mansione`, `la formazione`, `la competenza`, `il tirocinio`, `il requisito`, `la qualifica`, `candidarsi`, `collaborare`, `motivare`, `assegnare`, `il carico di lavoro`, `la produttività`, `fare il punto`, `dimettersi`, `le dimissioni`, `il licenziamento`, `il preavviso`, `la buonuscita`, `il contratto a tempo determinato`
+
+**u101 · Ambiente e mondo globale** (24) — `il cambiamento climatico`, `l'emissione`, `l'effetto serra`, `l'anidride carbonica`, `il combustibile fossile`, `la deforestazione`, `l'ecosistema`, `la biodiversità`, `la specie`, `in via di estinzione`, `salvaguardare`, `la fauna`, `la globalizzazione`, `la multinazionale`, `lo sviluppo`, `delocalizzare`, `la migrazione`, `l'interdipendenza`, `il consumo`, `l'impronta ecologica`, `lo spreco`, `la raccolta differenziata`, `il pannello solare`, `compensare`
+
+**u102 · Sanità e cura** (25) — `la sanità`, `il medico di base`, `lo specialista`, `la tessera sanitaria`, `la lista d'attesa`, `la prevenzione`, `cronico`, `acuto`, `la patologia`, `la disabilità`, `il disturbo`, `il tumore`, `l'intervento chirurgico`, `la riabilitazione`, `il farmaco`, `somministrare`, `il trapianto`, `la convalescenza`, `curare`, `prendersi cura di`, `accudire`, `la badante`, `la casa di riposo`, `l'anziano`, `il volontariato`
+
+**u103 · Istruzione e ricerca** (24) — `l'istruzione`, `il liceo`, `la facoltà`, `il docente`, `il preside`, `la borsa di studio`, `iscriversi`, `il relatore`, `il dottorato`, `l'appello`, `il seminario`, `l'ammissione`, `il ricercatore`, `il convegno`, `il finanziamento`, `la pubblicazione`, `la sperimentazione`, `l'ambito`, `l'apprendimento`, `memorizzare`, `assimilare`, `approfondire`, `la nozione`, `l'autodidatta`
+
+**u104 · Media e narrazione** (24) — `la stampa`, `l'emittente`, `la testata`, `il palinsesto`, `il redattore`, `la redazione`, `la narrazione`, `il narratore`, `il colpo di scena`, `il finale`, `l'epilogo`, `ambientato`, `l'opinione pubblica`, `i social`, `virale`, `la polemica`, `lo scandalo`, `il pettegolezzo`, `la censura`, `il giornalismo`, `l'inchiesta`, `sensazionalistico`, `imparziale`, `di parte`
+
+**u105 · Emozioni sfumate** (24) — `ambivalente`, `contrastante`, `combattuto`, `agrodolce`, `la malinconia`, `struggente`, `l'amarezza`, `la frustrazione`, `il disagio`, `l'irritazione`, `la gelosia`, `l'inquietudine`, `la soddisfazione`, `l'euforia`, `sereno`, `la gratitudine`, `appagato`, `spensierato`, `arrossire`, `sfogarsi`, `trattenere`, `scoppiare a piangere`, `il nodo alla gola`, `mordersi la lingua`
+
+**u106 · Grammatica 9 — se fosse andata diversamente** (24) — `se fossi in te`, `se fosse per me`, `semmai`, `casomai`, `ipotetico`, `per assurdo`, `a patto che`, `altrimenti`, `in caso di`, `in mancanza di`, `a costo di`, `salvo`, `col senno di poi`, `rimpiangere`, `l'occasione mancata`, `c'è mancato poco`, `per un pelo`, `andare diversamente`, `a quest'ora`, `nel migliore dei casi`, `nel peggiore dei casi`, `inevitabile`, `scampare`, `avvenire`
+
+**u107 · Grammatica 10 — la lingua scritta** (24) — `nonché`, `laddove`, `dal momento che`, `in quanto`, `per cui`, `ossia`, `in cui`, `colui che`, `coloro che`, `quest'ultimo`, `medesimo`, `altrui`, `una volta`, `pur`, `dopo aver`, `trattandosi di`, `detto questo`, `fatto ciò`, `mediante`, `tramite`, `in merito a`, `al fine di`, `in virtù di`, `in base a`
+
+**u108 · Grammatica 11 — il discorso** (24) — `anzitutto`, `in secondo luogo`, `successivamente`, `da un lato`, `in definitiva`, `riassumendo`, `in realtà`, `di fatto`, `in sostanza`, `nella fattispecie`, `per lo più`, `ad ogni modo`, `presumibilmente`, `verosimilmente`, `si direbbe`, `apparentemente`, `a quanto si dice`, `non è escluso che`, `va detto che`, `non a caso`, `a mio avviso`, `plausibile`, `il punto è che`, `tanto più che`
+
+**u109 · Registro 3 — la deferenza** (24) — `il dottore`, `il professore`, `l'onorevole`, `Sua Eccellenza`, `Esimio`, `Spettabile`, `mi permetto di`, `vorrebbe gentilmente`, `sarei grato se`, `Le dispiacerebbe`, `La prego di`, `posso esserLe utile`, `sentitamente`, `riconoscente`, `mi scuso per`, `l'inconveniente`, `onorato`, `lieto`, `porgere`, `con osservanza`, `la Sua cortese attenzione`, `in fede`, `a nome di`, `pregiarsi di`
+
+**u110 · Registro 4 — la voce scritta** (24) — `regnare`, `sconfiggere`, `giungere`, `sorgere`, `scomparire`, `proclamare`, `emigrare`, `stabilirsi`, `intraprendere`, `esordire`, `ritirarsi`, `compiere`, `pervenire`, `ottemperare`, `suddetto`, `in calce`, `entro e non oltre`, `si prega di`, `l'istanza`, `il richiedente`, `allegare`, `vigente`, `la marca da bollo`, `avvalersi di`
+
+**u111 · Verbi frequenti III** (24) — `ponderare`, `intuire`, `concepire`, `elaborare`, `escogitare`, `presupporre`, `attuare`, `avviare`, `intervenire`, `promuovere`, `adottare`, `ricorrere`, `consolidare`, `rafforzare`, `indebolire`, `ampliare`, `restringere`, `aggravare`, `comportare`, `riguardare`, `spettare`, `prevalere`, `risalire a`, `corrispondere`
+
+**u112 · Verbi frequenti IV** (24) — `favorire`, `ostacolare`, `agevolare`, `incoraggiare`, `scoraggiare`, `esortare`, `conseguire`, `acquisire`, `smarrire`, `recuperare`, `sottrarre`, `procurarsi`, `aggirare`, `oltrepassare`, `varcare`, `inoltrarsi`, `rientrare`, `sporgersi`, `maneggiare`, `strappare`, `incollare`, `schiacciare`, `avvolgere`, `svitare`
+
+**u113 · Verbi con particella** (24) — `tirare fuori`, `tirare su`, `tirarsi indietro`, `mettere su`, `mettere da parte`, `buttare giù`, `andare avanti`, `venire meno`, `venire fuori`, `saltare fuori`, `fare marcia indietro`, `non mi va giù`, `portare avanti`, `tenere testa a`, `stare dietro a`, `tenere duro`, `portare via`, `mandare avanti`, `sentirsela`, `smetterla`, `fregarsene`, `mettercela tutta`, `cercarsela`, `passarsela`
+
+**u114 · Fare, dare, prendere, mettere** (24) — `fare i conti con`, `fare fronte a`, `fare presente`, `fare il possibile`, `fare a gara`, `fare carriera`, `dare per scontato`, `dare retta a`, `dare luogo a`, `dare un'occhiata`, `dare ragione a`, `dare il via`, `prendere atto`, `prendere alla lettera`, `prendere posizione`, `prendere piede`, `prendere il sopravvento`, `prendere le distanze`, `mettere in dubbio`, `mettere in pratica`, `mettere in luce`, `mettere a punto`, `mettere in atto`, `mettere in difficoltà`
+
+**u115 · Modi di dire II** (24) — `avere le mani bucate`, `non avere peli sulla lingua`, `avere la testa fra le nuvole`, `fare orecchie da mercante`, `alzare il gomito`, `mettere le mani avanti`, `essere un pesce fuor d'acqua`, `prendere due piccioni con una fava`, `fare il pesce in barile`, `cane che abbaia non morde`, `avere una fame da lupi`, `a passo di lumaca`, `chi dorme non piglia pesci`, `l'abito non fa il monaco`, `chi la fa l'aspetti`, `volere è potere`, `meglio soli che male accompagnati`, `ride bene chi ride ultimo`, `a occhio e croce`, `in quattro e quattr'otto`, `di punto in bianco`, `cadere dalle nuvole`, `essere alle stelle`, `piove sul bagnato`
+
+**u116 · Aggettivi precisi** (24) — `valido`, `arbitrario`, `rigoroso`, `approssimativo`, `discutibile`, `superficiale`, `massiccio`, `esile`, `nitido`, `opaco`, `trasparente`, `spigoloso`, `imminente`, `tempestivo`, `duraturo`, `provvisorio`, `definitivo`, `saltuario`, `lodevole`, `deplorevole`, `accettabile`, `impeccabile`, `scadente`, `soddisfacente`
+
+**u117 · Il carattere II** (24) — `premuroso`, `altruista`, `umile`, `tenace`, `leale`, `intraprendente`, `permaloso`, `presuntuoso`, `arrogante`, `invadente`, `meschino`, `lunatico`, `riservato`, `estroverso`, `introverso`, `socievole`, `spontaneo`, `pacato`, `ambizioso`, `scrupoloso`, `pignolo`, `ingenuo`, `furbo`, `diffidente`
+
+**u118 · Avverbi di modo** (24) — `volutamente`, `involontariamente`, `accuratamente`, `faticosamente`, `frettolosamente`, `istintivamente`, `bruscamente`, `dolcemente`, `sommessamente`, `ironicamente`, `seccamente`, `con calma`, `progressivamente`, `regolarmente`, `ripetutamente`, `contemporaneamente`, `temporaneamente`, `definitivamente`, `giustamente`, `ingiustamente`, `opportunamente`, `malvolentieri`, `a malapena`, `rispettivamente`
+
+**u119 · Concetti astratti III** (24) — `la fiducia`, `il sospetto`, `la credibilità`, `la reputazione`, `il prestigio`, `la stima`, `l'autorità`, `il controllo`, `il dominio`, `il vincolo`, `l'autonomia`, `l'indipendenza`, `la motivazione`, `l'ambizione`, `la volontà`, `la determinazione`, `l'aspirazione`, `la vocazione`, `il caos`, `il disordine`, `la stabilità`, `la confusione`, `la precisione`, `la complessità`
+
+**u120 · La natura da vicino** (24) — `il ramo`, `il tronco`, `la radice`, `il seme`, `il cespuglio`, `la quercia`, `il cervo`, `il cinghiale`, `l'aquila`, `il gabbiano`, `lo scoiattolo`, `la balena`, `il pendio`, `il crinale`, `la palude`, `il prato`, `la sponda`, `lo stagno`, `la marea`, `la corrente`, `la rugiada`, `la brina`, `il fango`, `l'erosione`
+
+**u121 · La città e le infrastrutture** (24) — `la galleria`, `il cavalcavia`, `la tangenziale`, `il viadotto`, `la ferrovia`, `il casello`, `la fognatura`, `l'acquedotto`, `la rete elettrica`, `la discarica`, `il depuratore`, `la centrale elettrica`, `l'urbanistica`, `il piano regolatore`, `il cantiere`, `la ristrutturazione`, `l'edilizia`, `abusivo`, `il pendolare`, `l'ingorgo`, `la zona pedonale`, `la pista ciclabile`, `il degrado`, `la movida`
+
+**u122 · Oggetti e attrezzi** (24) — `il martello`, `il chiodo`, `la vite`, `il cacciavite`, `le pinze`, `il trapano`, `la scopa`, `il secchio`, `lo straccio`, `la presa`, `la lampadina`, `il rubinetto`, `la graffetta`, `la cucitrice`, `il nastro adesivo`, `le forbici`, `la colla`, `il righello`, `l'attrezzo`, `la corda`, `il filo`, `la catena`, `il lucchetto`, `la scala a pioli`
+
+**u123 · Falsi amici** (24) — `il parente`, `la fattoria`, `il collegio`, `il magazzino`, `l'editore`, `la conferenza`, `la tenda`, `il confetto`, `la marmellata`, `il lampione`, `la lettura`, `il costume da bagno`, `assistere`, `intendere`, `convenire`, `eventuale`, `conveniente`, `comprensivo`, `la confidenza`, `il cartone`, `la discussione`, `la caramella`, `lo smoking`, `il box`
+
+**u124 · I sensi** (24) — `scorgere`, `intravedere`, `sbirciare`, `scrutare`, `la vista`, `cieco`, `lo scricchiolio`, `il fruscio`, `il boato`, `il brusio`, `l'eco`, `sordo`, `l'odore`, `il profumo`, `la puzza`, `il sapore`, `il tatto`, `annusare`, `l'ombra`, `il riflesso`, `il bagliore`, `brillare`, `sbiadito`, `abbagliante`
+
+**u125 · Tendenze e quantità** (24) — `l'aumento`, `il calo`, `il picco`, `impennarsi`, `crollare`, `precipitare`, `dimezzare`, `triplicare`, `moltiplicare`, `la proporzione`, `la frazione`, `il totale`, `calcolare`, `arrotondare`, `la cifra`, `la somma`, `ammontare a`, `il conteggio`, `l'eccesso`, `scarso`, `abbondante`, `sufficiente`, `esiguo`, `la carenza`
+
+**u126 · Litigare e fare pace** (24) — `la lite`, `lo scontro`, `rimproverare`, `rinfacciare`, `accusare`, `la tensione`, `ferire`, `l'offesa`, `umiliare`, `ingannare`, `il tradimento`, `calpestare`, `fare pace`, `riconciliarsi`, `chiedere perdono`, `la tregua`, `mediare`, `voltare pagina`, `il malinteso`, `il chiarimento`, `il dialogo`, `sdrammatizzare`, `smorzare`, `la diplomazia`
 
