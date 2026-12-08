@@ -164,5 +164,23 @@ export const IT_UNIT86 = {
           hint: "\"ee-den-tee-TAH\" — stress on the end. Feminine: un'identità. La carta d'identità (u41) is your ID card." },
       ],
     },
+    {
+      id: "it-u86l5",
+      unit: 86,
+      lesson: 5,
+      title: "Parole che servono",
+      cefr: "B1",
+      dominantMode: "recall",
+      canDo: "Give your view and an explanation, say something is unique or unbelievable, and talk about tidiness, prayer and life abroad.",
+      items: [
+        { id: "it-u86l5-ilparere", type: "vocab", front: "il parere", reading: "ilparere", meaning: "view", example: { jp: "Prima di decidere voglio sentire il parere di un avvocato, perché la situazione è complicata.", en: "Before deciding I want to hear a lawyer's view, because the situation is complicated." }, drill: { jp: "Il parere del medico è chiaro", en: "The doctor's view is clear" }, accept: ["point of view","advice","judgement"], hint: "\"pa-REH-reh\" — the infinitive parere (to seem) used as a noun: a mio parere = in my view. More formal than l'opinione." },
+        { id: "it-u86l5-laspiegazione", type: "vocab", front: "la spiegazione", reading: "laspiegazione", meaning: "explanation", example: { jp: "La spiegazione dell'insegnante era così chiara che tutti hanno capito subito.", en: "The teacher's explanation was so clear that everyone understood at once." }, drill: { jp: "La spiegazione è troppo lunga", en: "The explanation is too long" }, accept: ["account","clarification","reason given"], hint: "\"spyeh-ga-TSYOH-neh\" — from spiegare (to explain). Dare una spiegazione = to give an explanation." },
+        { id: "it-u86l5-unico", type: "vocab", front: "unico", reading: "unico", meaning: "unique", example: { jp: "È l'unico treno che va a Napoli stasera, quindi non possiamo perderlo.", en: "It's the only train to Naples tonight, so we can't miss it." }, drill: { jp: "Questo posto è unico", en: "This place is unique" }, accept: ["sole","one of a kind","single"], hint: "\"OO-nee-ko\" — before a noun it means only: l'unico treno = the only train. After it, unique: un posto unico." },
+        { id: "it-u86l5-incredibile", type: "vocab", front: "incredibile", reading: "incredibile", meaning: "unbelievable", example: { jp: "È incredibile che nessuno abbia visto niente, visto che c'era tanta gente.", en: "It's unbelievable that nobody saw anything, given that there were so many people." }, drill: { jp: "La sua storia è incredibile", en: "Her story is unbelievable" }, accept: ["amazing","hard to believe","astonishing"], hint: "\"een-kreh-DEE-bee-leh\" — stress on DEE. È incredibile che + congiuntivo: è incredibile che sia già finito." },
+        { id: "it-u86l5-lordine", type: "vocab", front: "l'ordine", reading: "lordine", meaning: "tidiness", example: { jp: "Quando la casa è in ordine mi sento più tranquillo, perciò pulisco ogni sabato.", en: "When the house is tidy I feel calmer, so I clean every Saturday." }, drill: { jp: "L'ordine in cucina è perfetto", en: "The kitchen is perfectly tidy" }, accept: ["order","neatness","orderliness"], hint: "\"OR-dee-neh\" — mettere in ordine = to tidy up; the opposite is il disordine. Also an order you are given: un ordine del capo." },
+        { id: "it-u86l5-pregare", type: "vocab", front: "pregare", reading: "pregare", meaning: "to pray", example: { jp: "Mia nonna prega ogni sera, anche se non va spesso in chiesa.", en: "My grandmother prays every evening, even though she doesn't often go to church." }, drill: { jp: "La nonna vuole pregare in chiesa", en: "Grandma wants to pray in church" }, accept: ["to beg","to ask kindly","to plead"], hint: "\"preh-GAH-reh\" — to pray, and politely to ask: La prego = please (Lei). Prego! = you're welcome." },
+        { id: "it-u86l5-lestero", type: "vocab", front: "l'estero", reading: "lestero", meaning: "abroad", example: { jp: "Molti giovani vanno a lavorare all'estero, perché in Italia è difficile trovare lavoro.", en: "Many young people go abroad to work, because in Italy it's hard to find a job." }, drill: { jp: "L'estero non mi fa paura", en: "Going abroad doesn't scare me" }, accept: ["foreign countries","overseas","foreign lands"], hint: "\"ES-teh-ro\" — stress on ES. Andare all'estero = to go abroad; dall'estero = from abroad." },
+      ],
+    },
   ],
 };
