@@ -367,6 +367,10 @@ export const useStore = create(
       redeemInvite: async () => ({ error: "Auth isn't configured." }),
       retryAccess: async () => {},
       adminInvites: null,
+      // Feedback (src/lib/feedback.js). Real calls are wired by cloudSync when an
+      // account exists; the stub answers honestly instead of pretending to send.
+      sendFeedback: async () => ({ error: "Sign in to send feedback." }),
+      adminFeedback: null,
 
       // Onboarding profile (persisted + synced via the progress blob). `onboarded`
       // gates the flow. `languages` = the ordered list the learner has STARTED

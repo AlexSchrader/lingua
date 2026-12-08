@@ -10,6 +10,8 @@ import { triggersSupported, notificationsSupported, notificationPermission, requ
 import { C, F } from "../theme.js";
 import { VERSION } from "../version.js";
 import EarlyAccessAdmin from "../components/EarlyAccessAdmin.jsx";
+import FeedbackSheet, { feedbackAvailable } from "../components/FeedbackSheet.jsx";
+import FeedbackInbox from "../components/FeedbackInbox.jsx";
 
 function Section({ title, children }) {
   return (
@@ -154,6 +156,7 @@ export default function Settings() {
     (it) => it.lang === activeLang && (it.type === "kana" || it.type === "kanji")
   );
   const [confirming, setConfirming] = useState(false);
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
   const [code, setCode] = useState("");
   const [codeError, setCodeError] = useState(false);
 
@@ -231,6 +234,28 @@ export default function Settings() {
           <div style={{ fontSize: 13, color: C.inkSoft }}>Signed out.</div>
         )}
       </Section>
+
+      {feedbackAvailable(auth) && (
+        <Section title="Feedback">
+          <div style={{ fontSize: 13, color: C.inkSoft, lineHeight: 1.4, marginBottom: 10 }}>
+            Something confusing, broken or missing? Tell us — every message is read. On a lesson card,
+            the flag at the top sends that exact card.
+          </div>
+          <button
+            onClick={() => setFeedbackOpen(true)}
+            style={{ width: "100%", minHeight: 44, padding: 12, borderRadius: 12, border: `1.5px solid ${C.line}`, background: C.surface, color: C.ink, fontSize: 14, fontWeight: 700, fontFamily: F.body, cursor: "pointer" }}
+          >
+            Send feedback
+          </button>
+          {feedbackOpen && <FeedbackSheet context={{ screen: "settings" }} onClose={() => setFeedbackOpen(false)} />}
+        </Section>
+      )}
+
+      {auth?.isAdmin && (
+        <Section title="Feedback from learners">
+          <FeedbackInbox />
+        </Section>
+      )}
 
       {auth?.isAdmin && (
         <Section title="Early access">

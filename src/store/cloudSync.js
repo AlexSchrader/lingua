@@ -9,6 +9,7 @@ import { testAuthSeed } from "./testAuth.js";
 import { useStore } from "./useStore.js";
 import { PERSIST_VERSION, migrateState } from "./migrate.js";
 import { chooseSource, extractProgress, hasMeaningfulProgress } from "./sync.js";
+import { cleanContext, cleanMessage, sendErrorMessage } from "../lib/feedback.js";
 import {
   accessFromCheck,
   redeemMessage,
@@ -288,6 +289,39 @@ async function adminRpc(fn, args) {
   const { data, error } = await withTimeout(supabase.rpc(fn, args));
   return error ? { error: error.message || "Something went wrong." } : { ok: true, data };
 }
+// --- feedback -----------------------------------------------------------------
+// Saved in Supabase first (supabase/feedback.sql); the Telegram ping is a separate,
+// best-effort call that can never fail or slow the send (api/feedback-notify.js).
+async function sendFeedback(message, context) {
+  if (!currentUser) return { error: sendErrorMessage("sign in") };
+  const msg = cleanMessage(message);
+  if (!msg) return { error: "Write a few words first." };
+  const { data: id, error } = await withTimeout(
+    supabase.rpc("submit_feedback", { p_message: msg, p_context: cleanContext(context) })
+  );
+  if (error) return { error: sendErrorMessage(error) };
+  try {
+    const { data } = await supabase.auth.getSession();
+    const token = data?.session?.access_token;
+    if (token && id) {
+      fetch("/api/feedback-notify", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
+        body: JSON.stringify({ id }),
+        keepalive: true,
+      }).catch(() => {});
+    }
+  } catch {
+    /* the message is saved; the ping is optional */
+  }
+  return { ok: true };
+}
+
+const adminFeedback = {
+  list: () => adminRpc("admin_feedback"),
+  setDone: (id, done) => adminRpc("admin_feedback_done", { p_id: id, p_done: !!done }),
+};
+
 const adminInvites = {
   overview: () => adminRpc("admin_overview"),
   create: (note, email) => adminRpc("admin_create_invite", { p_note: note ?? "", p_email: email ?? "" }),
@@ -424,8 +458,14 @@ export function initCloudSync() {
     // `!PROD` as well, so Vite folds this to `if (false)` in a build and the fake's
     // chunk is never emitted — the seed being null at runtime is not enough for
     // Rollup to drop a dynamic import (measured: it shipped a dead chunk without it).
-    if (!import.meta.env.PROD && testSeed.isAdmin) {
-      import("./testAdminFake.js").then((m) => useStore.setState({ adminInvites: m.fakeAdminInvites({ delayMs: 300 }) }));
+    if (!import.meta.env.PROD && testSeed.user) {
+      import("./testAdminFake.js").then((m) => {
+        const fb = m.fakeFeedback({ delayMs: 300 });
+        useStore.setState({
+          sendFeedback: fb.send,
+          ...(testSeed.isAdmin ? { adminInvites: m.fakeAdminInvites({ delayMs: 300 }), adminFeedback: fb.admin } : {}),
+        });
+      });
     }
     return;
   }
@@ -445,6 +485,8 @@ export function initCloudSync() {
     redeemInvite,
     retryAccess,
     adminInvites,
+    sendFeedback,
+    adminFeedback,
   });
 
   // INITIAL_SESSION / SIGNED_IN / TOKEN_REFRESHED all arrive here. The first
