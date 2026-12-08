@@ -106,7 +106,7 @@
 //     Cognates that would be FREE-PASS cards (front = English gloss: pizza, bar,
 //     sport, film, taxi, hotel, radio, computer, euro) are never carded — they are
 //     FREE instead, because an unvoiced free-pass card fails ship-gate check 1c.
-// FREE: Marco, Giulia, Luca, Sara, Anna, Paolo, Francesca, Matteo, Chiara, Giovanni, Elena, Roberto, Roma, Milano, Napoli, Venezia, Firenze, Torino, Bologna, Sicilia, Italia, Europa, Londra, Parigi | il, lo, la, l, i, gli, le, un, uno, una | moderno, moderna, elegante, importante, interessante, famoso, famosa, enorme, fantastico, fantastica, perfetto, perfetta, normale, naturale, possibile, impossibile, speciale, popolare, romantico, romantica, delizioso, deliziosa, classico, classica, antico, antica, magico, magica, tipico, tipica, centrale | pizza, sport, bar, film, taxi, hotel, radio, computer, euro, internet, email, ok
+// FREE: Marco, Giulia, Luca, Sara, Anna, Paolo, Francesca, Matteo, Chiara, Giovanni, Elena, Roberto, Roma, Milano, Napoli, Venezia, Firenze, Torino, Bologna, Sicilia, Italia, Europa, Londra, Parigi | il, lo, la, l, i, gli, le, un, uno, una | moderno, moderna, elegante, importante, interessante, famoso, famosa, enorme, fantastico, fantastica, perfetto, perfetta, normale, naturale, possibile, impossibile, speciale, popolare, romantico, romantica, delizioso, deliziosa, classico, classica, antico, antica, magico, magica, tipico, tipica, centrale | pizza, sport, bar, film, taxi, hotel, radio, computer, euro, internet, email, ok, no, idea
 //
 // §7. WHAT COUNTS AS ONE CARD. A fixed formula the learner says whole is one card
 //     even when its parts are taught separately: `buongiorno`, `per favore`,

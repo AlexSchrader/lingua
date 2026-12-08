@@ -80,5 +80,25 @@ export const IT_UNIT21 = {
         { id: "it-u21l4-ilfinesettimana", type: "vocab", front: "il fine settimana", reading: "ilfinesettimana", meaning: "weekend", example: { jp: "Cosa fai il fine settimana?", en: "What are you doing at the weekend?" }, drill: { jp: "Il fine settimana vado in montagna.", en: "At the weekend I go to the mountains." }, accept: ["weekends", "end of the week", "Saturday and Sunday"], hint: "\"FEE-neh set-tee-MA-na\" — literally \"end of the week\", and masculine even though settimana is feminine. Many Italians just say il weekend." },
       ],
     },
+    // Lesson 5 (added by the crew lead): the unstressed object pronouns. A1 met
+    // mi/ti/si only inside formulas (mi piace, come ti chiami); from here on the
+    // examples use them freely, so they get cards before the rest of A2 leans on them.
+    {
+      id: "it-u21l5",
+      unit: 21,
+      lesson: 5,
+      title: "I pronomi: mi, ti, lo, la, gli, ci",
+      cefr: "A2",
+      dominantMode: "recall",
+      canDo: "Replace a name with a pronoun and put it before the verb — Sì, la conosco; gli do il libro; ti chiamo domani.",
+      items: [
+        { id: "it-u21l5-mi", type: "vocab", front: "mi", reading: "mi", meaning: "me/to me (unstressed)", example: { jp: "Marco mi chiama ogni sera.", en: "Marco calls me every evening." }, drill: { jp: "Giulia mi aiuta sempre", en: "Giulia always helps me" }, accept: ["me", "to me", "myself", "for me"], hint: "\"mee\" — goes BEFORE the verb: mi chiama = he calls me. The same word is the reflexive myself: mi alzo, mi chiamo." },
+        { id: "it-u21l5-ti", type: "vocab", front: "ti", reading: "ti", meaning: "you/to you (unstressed)", example: { jp: "Ti aspetto alla stazione alle otto.", en: "I'll wait for you at the station at eight." }, drill: { jp: "Domani ti chiamo", en: "I'll call you tomorrow" }, accept: ["you", "to you", "yourself", "for you"], hint: "\"tee\" — the tu form, before the verb: ti chiamo. Also yourself: come ti chiami? = what do you call yourself?" },
+        { id: "it-u21l5-lo", type: "vocab", front: "lo", reading: "lo", meaning: "him/it (object)", example: { jp: "Il libro è bello: lo leggo ogni sera.", en: "The book is good: I read it every evening." }, drill: { jp: "Non lo conosco bene", en: "I don't know him well" }, accept: ["him", "it", "that"], hint: "\"loh\" — same spelling as the article lo, different job: here it replaces a masculine noun and sits before the verb. Before a vowel it becomes l': l'ho visto." },
+        { id: "it-u21l5-la", type: "vocab", front: "la", reading: "la", meaning: "her/it (object)", example: { jp: "Conosci Giulia? Sì, la conosco bene.", en: "Do you know Giulia? Yes, I know her well." }, drill: { jp: "Marco la chiama spesso", en: "Marco calls her often" }, accept: ["her", "it", "she (as object)"], hint: "\"lah\" — the feminine of lo: it replaces a feminine noun. In letters, capital La means you (formal): La ringrazio. Not là, there, which has an accent." },
+        { id: "it-u21l5-gli", type: "vocab", front: "gli", reading: "gli", meaning: "to him", example: { jp: "Vedo Luca domani e gli porto un regalo.", en: "I'm seeing Luca tomorrow and I'm bringing him a present." }, drill: { jp: "Gli do il libro domani", en: "I'll give him the book tomorrow" }, accept: ["for him", "to them", "him"], hint: "\"lyee\" — TO him: gli scrivo = I write to him. In speech it often means to them too. Same spelling as the plural article gli." },
+        { id: "it-u21l5-ci", type: "vocab", front: "ci", reading: "ci", meaning: "us/to us", example: { jp: "Il nonno ci aspetta alla stazione alle sei.", en: "Grandpa is waiting for us at the station at six." }, drill: { jp: "La nonna ci aspetta", en: "Grandma is waiting for us" }, accept: ["us", "to us", "ourselves", "for us"], hint: "\"chee\" — before the verb: ci chiama = he calls us. The same ci is the there of c'è and ci sono." },
+      ],
+    },
   ],
 };
