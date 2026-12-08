@@ -356,3 +356,21 @@ test('"saved to your account" waits for the NEWEST change, not the upload that w
   assert.equal(fake.cloud.data.items[ID].rung, 3);
   await signOut(fake);
 });
+
+test("a real answer given while the first check is still waiting DOES count as new work on this device", async () => {
+  const fake = makeFake();
+  await boot(fake);
+  setRung(1, Date.parse("2026-01-01"));
+  fake.cloud = cloudRow(3, Date.parse("2026-06-01"));
+  let release;
+  fake.fetchHold = new Promise((r) => (release = r));
+  fake.authCb("SIGNED_IN", { user: { id: "u1", email: null } });
+  await settle();
+  useStore.getState().gradeItem(ID, "good"); // studies before the check returns
+  const answered = useStore.getState().items[ID].rung;
+  release();
+  await settle();
+  assert.equal(rung(), answered, "the answer was not pulled over");
+  assert.equal(fake.upserts.length, 1, "this device's work went up");
+  await signOut(fake);
+});

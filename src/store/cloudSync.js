@@ -194,14 +194,28 @@ function retryUnsent() {
 // changed and we're signed in. Ignores changes we caused by applying a pull.
 function onStoreChange() {
   if (!currentUser || applyingCloud) return;
-  const ser = JSON.stringify(blobNow());
+  const blob = blobNow();
+  const ser = JSON.stringify(blob);
   if (ser === lastSerialized) return;
+  const prev = lastSerialized;
   lastSerialized = ser;
-  // Not during the first comparison: see bootSession. Whatever changed is still in
-  // the blob — a push sends it, a pull replaces it with the newer cloud copy.
-  if (bootSession === session) return;
+  // During the first comparison (bootSession), housekeeping does not count: the
+  // daily rollover and deck reconcile leave the items' progress untouched. A real
+  // answer does change it (gradeItem relies on this bump — it sets no timestamp of
+  // its own), so that still counts, and the comparison then rightly sees this device
+  // as having new work.
+  if (bootSession === session && !itemsChanged(prev, blob)) return;
   useStore.getState().bumpModified();
   scheduleUpload();
+}
+
+function itemsChanged(prevSerialized, blob) {
+  if (!prevSerialized) return true;
+  try {
+    return JSON.stringify(JSON.parse(prevSerialized).items ?? {}) !== JSON.stringify(JSON.parse(JSON.stringify(blob.items ?? {})));
+  } catch {
+    return true;
+  }
 }
 
 async function onSignIn(u) {
