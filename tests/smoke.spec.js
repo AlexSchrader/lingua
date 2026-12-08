@@ -1758,6 +1758,84 @@ test("auth gate: onboarding renders behind it, completes, and the language survi
   expect(errors, errors.join("; ")).toEqual([]);
 });
 
+// ── EARLY ACCESS (invite codes) ─────────────────────────────────────────────
+// Alex, 2026-12-08: invite-only, and a forwarded invite must not let a second person
+// in. The one-use rule lives in the database (supabase/early-access.sql) and needs a
+// live Supabase — a TEST-STORIES row. What is asserted here is the GATE: signed in
+// without an invite you see the code screen, never the app, and never a dead end.
+// Same dev-only switch as the auth-gate tests above; `access` defaults to "granted"
+// for a seeded user, so those tests are unchanged.
+
+test("early access: signed in without an invite → the code screen, never the app", async ({ page }) => {
+  test.skip(process.env.SMOKE_MODE === "preview", GATE_ONLY_IN_DEV);
+  const errors = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+
+  await gateOn(page, { user: { ...TEST_USER, username: "newcomer" }, access: "denied" });
+  await page.goto("/");
+
+  await expect(page.getByText("Lingua is invite-only")).toBeVisible();
+  await expect(page.getByText("Invite code", { exact: true })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Unlock" })).toBeVisible();
+  // Not a dead end: who you are, and the way out.
+  await expect(page.getByText(/Signed in as newcomer/)).toBeVisible();
+  await expect(page.getByRole("button", { name: "Log out" })).toBeVisible();
+  // And nothing of the app behind it — not onboarding either.
+  await expect(page.locator("nav")).toHaveCount(0);
+  await expect(page.getByTestId("start-session")).toHaveCount(0);
+  await expect(page.getByText("Which language?")).toHaveCount(0);
+
+  // The box formats as you type, and a short code is caught before any network call.
+  const box = page.getByPlaceholder("ABCD-2345");
+  await box.fill("abcd23");
+  await expect(box).toHaveValue("ABCD-23");
+  await page.getByRole("button", { name: "Unlock" }).click();
+  await expect(page.getByText(/8 letters and numbers/)).toBeVisible();
+
+  expect(errors, errors.join("; ")).toEqual([]);
+});
+
+test("early access: can't reach the server and never let in → a retry, not an accusation", async ({ page }) => {
+  test.skip(process.env.SMOKE_MODE === "preview", GATE_ONLY_IN_DEV);
+  await gateOn(page, { user: TEST_USER, access: "error" });
+  await page.goto("/");
+
+  await expect(page.getByText("Can't check right now")).toBeVisible();
+  await expect(page.getByRole("button", { name: "Try again" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Log out" })).toBeVisible();
+  await expect(page.getByText("Invite code", { exact: true })).toHaveCount(0);
+  await expect(page.locator("nav")).toHaveCount(0);
+});
+
+test("early access: while access is being checked, the splash holds — no flash of the code screen", async ({ page }) => {
+  test.skip(process.env.SMOKE_MODE === "preview", GATE_ONLY_IN_DEV);
+  await gateOn(page, { user: TEST_USER, access: "checking" });
+  await page.goto("/");
+
+  await expect(page.locator('#root img[src*="mascot"], #root video')).toHaveCount(1);
+  await expect(page.getByText("Lingua is invite-only")).toHaveCount(0);
+  await expect(page.locator("nav")).toHaveCount(0);
+});
+
+test("early access: sign-up asks for the code; an invite link fills it in and leaves the address bar", async ({ page }) => {
+  test.skip(process.env.SMOKE_MODE === "preview", GATE_ONLY_IN_DEV);
+  await gateOn(page);
+
+  // Plain visit: login first, and sign-up shows the code field.
+  await page.goto("/");
+  await expect(page.getByText("Welcome back")).toBeVisible();
+  await expect(page.getByText("Invite code", { exact: true })).toHaveCount(0);
+  await page.getByRole("button", { name: "Create an account" }).click();
+  await expect(page.getByText("Invite code", { exact: true })).toBeVisible();
+
+  // From an invite link: straight to sign-up, code filled in, and the code is gone
+  // from the URL so it is not bookmarked or re-shared from the address bar.
+  await page.goto("/?invite=abcd-2345");
+  await expect(page.getByText("Create your account")).toBeVisible();
+  await expect(page.getByPlaceholder("ABCD-2345")).toHaveValue("ABCD-2345");
+  expect(new URL(page.url()).searchParams.get("invite")).toBeNull();
+});
+
 test("auth gate: a learner with a saved profile skips onboarding entirely", async ({ page }) => {
   test.skip(process.env.SMOKE_MODE === "preview", GATE_ONLY_IN_DEV);
   // The returning-learner path. `profile.onboarded` is the only thing standing
@@ -1898,4 +1976,67 @@ test("a cloudSync chunk that never loads must not strand the app on the splash",
   // the bug; an actionable screen is the fix.
   await expect(page.getByRole("button", { name: "Log in" })).toBeVisible({ timeout: 25_000 });
   await expect(page.getByText("Welcome back")).toBeVisible();
+});
+
+test("early access: the admin panel — make an invite, turn it off and back on, remove someone and let them back in", async ({ page }) => {
+  test.skip(process.env.SMOKE_MODE === "preview", GATE_ONLY_IN_DEV);
+  // Alex runs this panel on his phone and does not code. The rules themselves live
+  // in supabase/early-access.sql (exercised against a real Postgres engine); this
+  // drives the SCREEN against the dev-only stand-in, src/store/testAdminFake.js.
+  const errors = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.setViewportSize({ width: 360, height: 780 });
+  await page.addInitScript((json) => localStorage.setItem("lingua-v1", json), JSON.stringify(japaneseLearner()));
+  await gateOn(page, { user: { ...TEST_USER, username: "alex" }, isAdmin: true });
+  await page.goto("/settings");
+
+  await expect(page.getByText("Early access", { exact: true })).toBeVisible();
+  // Loading is said, not shown as an empty list that looks like everything is gone.
+  await expect(page.getByText("Loading…").first()).toBeVisible();
+  await expect(page.getByText("Had an account before invites").first()).toBeVisible();
+  // The forwarding claim is the honest one.
+  await expect(page.getByText(/for whoever uses it first/)).toBeVisible();
+
+  // A name is asked for, kindly, before a code is made.
+  await page.getByRole("button", { name: "Make invite" }).click();
+  await expect(page.getByText(/Add who it's for/)).toBeVisible();
+
+  await page.getByPlaceholder("Who's it for? (e.g. Sam)").fill("Sam");
+  await page.getByPlaceholder(/Their email/).fill("sam@example.invalid");
+  await page.getByRole("button", { name: "Make invite" }).click();
+  const fresh = page.getByTestId("fresh-invite");
+  await expect(fresh).toBeVisible();
+  await expect(fresh.getByText(/only works for sam@example.invalid/)).toBeVisible();
+  await expect(fresh.getByText(/^TEST-/)).toBeVisible();
+  await expect(page.getByText(/Sam \(sam@example.invalid\) · Waiting/)).toBeVisible();
+
+  // Turn off asks once, and can be undone.
+  await page.getByRole("button", { name: "Turn off", exact: true }).click();
+  await page.getByRole("button", { name: "Sure? Turn off" }).click();
+  await expect(page.getByText(/Sam \(sam@example.invalid\) · Turned off/)).toBeVisible();
+  await page.getByRole("button", { name: "Turn back on" }).click();
+  await expect(page.getByText(/Sam \(sam@example.invalid\) · Waiting/)).toBeVisible();
+
+  // Remove asks once, and can be undone. The admin's own row has no Remove.
+  await page.getByRole("button", { name: "Remove", exact: true }).click();
+  await page.getByRole("button", { name: "Sure? Remove" }).click();
+  await expect(page.getByText(/Access off/)).toBeVisible();
+  await page.getByRole("button", { name: "Let back in" }).click();
+  await expect(page.getByText(/Access off/)).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "Remove", exact: true })).toHaveCount(1);
+
+  // Nothing at phone width runs off the side.
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  expect(overflow, "the admin panel must not scroll sideways at 360px").toBeLessThanOrEqual(0);
+
+  expect(errors, errors.join("; ")).toEqual([]);
+});
+
+test("early access: a learner who is not the admin never sees the panel", async ({ page }) => {
+  test.skip(process.env.SMOKE_MODE === "preview", GATE_ONLY_IN_DEV);
+  await page.addInitScript((json) => localStorage.setItem("lingua-v1", json), JSON.stringify(japaneseLearner()));
+  await gateOn(page, { user: TEST_USER });
+  await page.goto("/settings");
+  await expect(page.getByText("Account", { exact: true })).toBeVisible();
+  await expect(page.getByText("Early access", { exact: true })).toHaveCount(0);
 });

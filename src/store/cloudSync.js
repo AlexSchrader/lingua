@@ -9,6 +9,18 @@ import { testAuthSeed } from "./testAuth.js";
 import { useStore } from "./useStore.js";
 import { PERSIST_VERSION, migrateState } from "./migrate.js";
 import { chooseSource, extractProgress, hasMeaningfulProgress } from "./sync.js";
+import {
+  accessFromCheck,
+  redeemMessage,
+  normalizeCode,
+  readPendingInvite,
+  savePendingInvite,
+  clearPendingInvite,
+  readGrant,
+  writeGrant,
+  clearGrant,
+  isMissingFunction,
+} from "../lib/access.js";
 
 const DEBOUNCE_MS = 1500;
 
@@ -111,6 +123,9 @@ async function onSignIn(u) {
   currentUser = u;
   const st = useStore.getState();
   st.setAuth({ user: { id: u.id, email: u.email ?? null }, status: "syncing", error: null });
+  // The invite gate runs beside the sync, not in front of it: it decides what the
+  // learner SEES (App.jsx), and the sync below is the learner's own data either way.
+  checkAccess(u.id);
   // Best-effort: pull the chosen username so the UI can greet by handle.
   try {
     const { data: prof } = await supabase
@@ -202,8 +217,83 @@ function onSignOut() {
   // Local progress stays as the offline cache; next sign-in re-syncs it. Reset
   // initialSyncDone so the next sign-in waits out ITS first pull before the
   // onboarding gate decides anything.
-  useStore.getState().setAuth({ user: null, status: "idle", error: null, initialSyncDone: false });
+  useStore.getState().setAuth({ user: null, status: "idle", error: null, initialSyncDone: false, access: "unknown", isAdmin: false, inviteError: null });
+  clearGrant();
 }
+
+// --- early access (invite codes) ---------------------------------------------
+// The decision is pure and lives in src/lib/access.js; the SQL in
+// supabase/early-access.sql. This is the I/O: ask the server, spend a code from an
+// invite link, and the admin's calls.
+
+const ACCESS_TIMEOUT_MS = 8000;
+
+// A hung request must not hold the splash forever (the main.jsx watchdog only
+// covers auth.ready). Resolves to a Supabase-shaped { data, error }.
+function withTimeout(promise) {
+  return Promise.race([
+    promise,
+    new Promise((resolve) => setTimeout(() => resolve({ data: null, error: { message: "timeout" } }), ACCESS_TIMEOUT_MS)),
+  ]).catch((e) => ({ data: null, error: { message: String(e?.message ?? e) } }));
+}
+
+async function checkAccess(userId, { quiet = false } = {}) {
+  const cached = readGrant(userId);
+  // Let a known learner straight in while we re-check; anyone else waits on the
+  // splash for one round trip. A retry from the gate screen is `quiet`: the screen
+  // stays up showing its own "…" instead of flashing to the splash and back.
+  if (!quiet) useStore.getState().setAuth({ access: cached ? "granted" : "checking", isAdmin: !!cached?.isAdmin, inviteError: null });
+
+  // A code from an invite link: spend it before asking, so the answer includes it.
+  const pending = readPendingInvite();
+  let inviteError = null;
+  if (pending) {
+    const { data, error } = await withTimeout(supabase.rpc("redeem_invite", { p_code: pending }));
+    if (!error) {
+      clearPendingInvite(); // a definite answer either way — never retry a used code forever
+      inviteError = redeemMessage(data);
+    } else if (isMissingFunction(error)) {
+      clearPendingInvite(); // gate not installed: nothing to spend it on
+    } // else: network trouble — keep it for the next launch
+  }
+
+  const { data, error } = await withTimeout(supabase.rpc("my_access"));
+  if (currentUser?.id !== userId) return; // signed out / switched account meanwhile
+  const next = accessFromCheck({ result: data, error, cachedGrant: cached });
+  // Remembered even while the gate is not installed: any account signing in before
+  // the SQL is run exists when it IS run, so the SQL lets it in too — and a learner
+  // whose first launch after that is offline is not locked out by the switch-on.
+  if (next.access === "granted") writeGrant(userId, next.isAdmin);
+  if (next.access === "denied") clearGrant();
+  useStore.getState().setAuth({ access: next.access, isAdmin: next.isAdmin, inviteError });
+}
+
+// Typed into the gate screen. { ok } or { error } like the other auth actions.
+async function redeemInvite(code) {
+  if (!currentUser) return { error: redeemMessage("signed-out") };
+  const { data, error } = await withTimeout(supabase.rpc("redeem_invite", { p_code: normalizeCode(code) }));
+  if (error) return { error: redeemMessage("network") };
+  if (data !== "ok") return { error: redeemMessage(data) };
+  await checkAccess(currentUser.id);
+  return { ok: true };
+}
+
+async function retryAccess() {
+  if (currentUser) await checkAccess(currentUser.id, { quiet: true });
+}
+
+// Admin calls — each is refused by the database for anyone not in `admins`, so the
+// app hiding the screen is convenience, not the lock.
+async function adminRpc(fn, args) {
+  const { data, error } = await withTimeout(supabase.rpc(fn, args));
+  return error ? { error: error.message || "Something went wrong." } : { ok: true, data };
+}
+const adminInvites = {
+  overview: () => adminRpc("admin_overview"),
+  create: (note, email) => adminRpc("admin_create_invite", { p_note: note ?? "", p_email: email ?? "" }),
+  setInvite: (code, on) => adminRpc("admin_set_invite", { p_code: code, p_on: !!on }),
+  setAccess: (userId, on) => adminRpc("admin_set_access", { p_user: userId, p_on: !!on }),
+};
 
 // --- auth actions (username + email + password) ------------------------------
 // All return { ok: true } or { error: "<message>" } so the UI can show a line
@@ -212,10 +302,24 @@ function onSignOut() {
 
 // Sign up needs all three. Supabase auth is keyed on the real email (so reset
 // works); the username lives in `profiles` for login-by-handle.
-async function signUp({ username, email, password }) {
+async function signUp({ username, email, password, invite }) {
   const uname = (username ?? "").trim();
   const mail = (email ?? "").trim();
+  const code = normalizeCode(invite);
   try {
+    // Invite first, so a wrong code never leaves an account behind that cannot get
+    // in. A missing function means the gate is not installed: sign-up stays open.
+    const { data: status, error: invErr } = await supabase.rpc("invite_status", { p_code: code, p_email: mail });
+    if (invErr && !isMissingFunction(invErr)) return { error: invErr.message };
+    if (!invErr && status !== "ok") {
+      // A code from an old link that turned out used/off must not sit pre-filled forever.
+      if (status === "used" || status === "disabled" || status === "unknown") clearPendingInvite();
+      return { error: code ? redeemMessage(status) : "Lingua is invite-only for now. Enter the code from your invite." };
+    }
+    // Spent on the first signed-in launch (checkAccess) — which also covers the
+    // "confirm your email first" path, where there is no session yet.
+    if (code) savePendingInvite(code);
+
     const { data: free, error: rpcErr } = await supabase.rpc("username_available", { p_username: uname });
     if (rpcErr) return { error: rpcErr.message };
     if (!free) return { error: "That username is taken." };
@@ -310,7 +414,19 @@ export function initCloudSync() {
   // Null in every production build — see src/store/testAuth.js.
   const testSeed = testAuthSeed();
   if (testSeed) {
-    useStore.getState().setAuth({ configured: true, ready: true, ...testSeed });
+    // A seeded signed-in user is let in unless the test describes the invite gate
+    // (`access: "denied"` / `"error"` / `"checking"`), so every existing gate test
+    // keeps meaning what it meant before invites existed.
+    useStore.getState().setAuth({ configured: true, ready: true, access: "granted", isAdmin: false, ...testSeed });
+    // A seed marked as the admin gets the in-memory admin calls, so the panel can be
+    // rendered by a test (src/store/testAdminFake.js). Dead in production with the
+    // rest of this branch.
+    // `!PROD` as well, so Vite folds this to `if (false)` in a build and the fake's
+    // chunk is never emitted — the seed being null at runtime is not enough for
+    // Rollup to drop a dynamic import (measured: it shipped a dead chunk without it).
+    if (!import.meta.env.PROD && testSeed.isAdmin) {
+      import("./testAdminFake.js").then((m) => useStore.setState({ adminInvites: m.fakeAdminInvites({ delayMs: 300 }) }));
+    }
     return;
   }
   if (!isCloudConfigured) {
@@ -326,6 +442,9 @@ export function initCloudSync() {
     requestPasswordReset,
     updatePassword,
     signOut: () => supabase.auth.signOut(),
+    redeemInvite,
+    retryAccess,
+    adminInvites,
   });
 
   // INITIAL_SESSION / SIGNED_IN / TOKEN_REFRESHED all arrive here. The first

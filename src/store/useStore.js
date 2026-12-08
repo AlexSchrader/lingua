@@ -355,12 +355,18 @@ export const useStore = create(
       // debounced upload (e.g. the one that fires the instant onboarding writes a
       // synced slice) also sets status "syncing", and gating onboarding on that
       // unmounts the flow mid-step. See App.jsx's onboarding gate.
-      auth: { configured: false, ready: false, user: null, status: "idle", error: null, recovery: false, initialSyncDone: false },
+      // `access` is the invite gate (src/lib/access.js): "unknown" until a user signs
+      // in, then "checking" → "granted" | "denied" | "error". `isAdmin` shows the
+      // early-access controls in Settings; the database is what enforces them.
+      auth: { configured: false, ready: false, user: null, status: "idle", error: null, recovery: false, initialSyncDone: false, access: "unknown", isAdmin: false, inviteError: null },
       signUp: async () => ({ error: "Auth isn't configured." }),
       signIn: async () => ({ error: "Auth isn't configured." }),
       requestPasswordReset: async () => ({ error: "Auth isn't configured." }),
       updatePassword: async () => ({ error: "Auth isn't configured." }),
       signOut: async () => {},
+      redeemInvite: async () => ({ error: "Auth isn't configured." }),
+      retryAccess: async () => {},
+      adminInvites: null,
 
       // Onboarding profile (persisted + synced via the progress blob). `onboarded`
       // gates the flow. `languages` = the ordered list the learner has STARTED

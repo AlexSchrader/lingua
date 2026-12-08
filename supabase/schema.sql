@@ -1,6 +1,7 @@
 -- Lingua — accounts + progress sync schema (Supabase / Postgres)
 -- Run this once in the Supabase project: Dashboard → SQL Editor → paste → Run.
 -- It is idempotent (safe to re-run).
+-- THEN run supabase/early-access.sql (invite codes — Lingua is invite-only).
 --
 -- Design: one row per user holding the whole persisted store blob as JSONB
 -- (mirrors the localStorage "lingua-v1" partialize slice). Last-write-wins by
