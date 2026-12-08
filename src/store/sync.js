@@ -119,3 +119,67 @@ export function chooseSource(local, cloud) {
   const cloudAt = Number(cloud?.updatedAt) || 0;
   return cloudAt > localAt ? "pull" : "push";
 }
+
+// --- upload plumbing ----------------------------------------------------------
+// Also pure: cloudSync.js hands these a Supabase call and a run function. Kept here
+// so the two failure modes they exist for are unit-tested without a network.
+
+// One upload attempt, normalised. A Supabase call reports failure two ways: a
+// RETURNED `{ error }` (the server said no) and a THROWN exception (network down,
+// fetch aborted mid-flight). The old path only handled the first. A throw went to
+// `uploadNow().catch(() => {})`, so the badge stayed on "Syncing…" forever and the
+// "Lesson complete" save toast never got its answer. Never throws.
+export async function attemptUpload(send) {
+  try {
+    const res = await send();
+    const err = res?.error;
+    if (err) return { ok: false, error: describeError(err) };
+    return { ok: true, error: null };
+  } catch (e) {
+    return { ok: false, error: describeError(e) };
+  }
+}
+
+// A readable line for the badge and the toast — never "[object Object]".
+function describeError(e) {
+  if (e == null) return "unknown error";
+  if (typeof e === "string") return e;
+  if (e.message) return String(e.message);
+  try {
+    return JSON.stringify(e);
+  } catch {
+    return String(e);
+  }
+}
+
+// Runs uploads one at a time. A request made while one is in flight is neither
+// dropped nor run beside it — two upserts racing can land the OLDER blob last,
+// which is a silent rollback. It queues ONE follow-up run instead (any number of
+// requests during a flight collapse into it), and that run reads the newest state
+// when it starts. A `run` that throws does not wedge the queue.
+export function createUploadQueue(run) {
+  let running = null;
+  let again = false;
+  function request() {
+    if (running) {
+      again = true;
+      return running;
+    }
+    running = (async () => {
+      try {
+        do {
+          again = false;
+          try {
+            await run();
+          } catch {
+            /* run reports its own failures; the queue must keep working */
+          }
+        } while (again);
+      } finally {
+        running = null;
+      }
+    })();
+    return running;
+  }
+  return { request, busy: () => running !== null };
+}
