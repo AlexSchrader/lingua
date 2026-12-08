@@ -127,11 +127,16 @@ export function chooseSource(local, cloud) {
 // the per-item rule a pull now applies instead: the cloud copy of an item is merged
 // with this device's copy, and the result is never behind either of them.
 //
-//   - rung + srs travel TOGETHER, from whichever copy was reviewed MORE RECENTLY
-//     (srs.last_review). Recency, not max: a real lapse on another device lowers
-//     the rung on purpose (nextRung drops one on "again"), and that is the newer
-//     truth. What must never win is an OLDER copy, and it can't — it is older.
-//     No review stamp on either side (learned, not yet reviewed) → the higher rung.
+//   - rung + srs travel TOGETHER (one FSRS history can't be mixed with another),
+//     from the copy with MORE REVIEWS behind it (srs.reps — a counter that only
+//     goes up). More reviews = the copy that already contains the other's history:
+//       · a real lapse on an up-to-date device has one more review, so it wins —
+//         nextRung drops a rung on "again" on purpose, and that is the truth;
+//       · a STALE device that re-learns a word it never pulled starts that word
+//         over at 1 review, so it loses to the device that had it at rung 5 —
+//         even though its review is newer. (Recency alone got this wrong.)
+//     Equal reviews → the later srs.last_review; still equal → the higher rung.
+//     Counting reviews also keeps device clocks mostly out of it.
 //   - passes: max per kind. Passes only ever go up (recordPass), so the larger
 //     count is the one that has seen more evidence.
 //   - passLog: the later day; same day → the larger n (it is a daily cap, so
@@ -146,6 +151,11 @@ function reviewedAt(srs) {
   if (t == null) return -Infinity;
   const ms = t instanceof Date ? t.getTime() : Date.parse(t);
   return Number.isFinite(ms) ? ms : -Infinity;
+}
+
+function reviewCount(srs) {
+  const n = Number(srs?.reps);
+  return Number.isFinite(n) ? n : 0;
 }
 
 function maxPasses(a, b) {
@@ -167,12 +177,17 @@ function laterPassLog(a, b) {
 // overlay from the blob. Returns the full item with merged progress.
 export function mergeItemProgress(local, cloud) {
   if (!cloud) return local;
-  const lt = reviewedAt(local.srs);
-  const ct = cloud.srs ? reviewedAt(cloud.srs) : -Infinity;
   let rung = local.rung ?? 0;
   let srs = local.srs;
   const cloudRung = cloud.rung ?? rung;
-  if (ct > lt || (ct === lt && cloudRung > rung)) {
+  const lr = reviewCount(local.srs);
+  // A cloud copy with no schedule at all (never written by slimItems) can't out-count
+  // this device; it falls through to the date, then the rung.
+  const cr = cloud.srs ? reviewCount(cloud.srs) : lr;
+  const lt = reviewedAt(local.srs);
+  const ct = cloud.srs ? reviewedAt(cloud.srs) : -Infinity;
+  const cloudWins = cr !== lr ? cr > lr : ct !== lt ? ct > lt : cloudRung > rung;
+  if (cloudWins) {
     rung = cloudRung;
     srs = cloud.srs ?? srs;
   }

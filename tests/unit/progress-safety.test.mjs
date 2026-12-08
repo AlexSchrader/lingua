@@ -22,7 +22,7 @@ const asSent = (state) => JSON.parse(JSON.stringify(extractProgress(state)));
 const withItem = (patch) =>
   useStore.setState((s) => ({ items: { ...s.items, [ID]: { ...s.items[ID], ...patch } } }));
 const item = () => useStore.getState().items[ID];
-const srsAt = (iso, stability = 10) => ({ ...pristine.items[ID].srs, stability, last_review: new Date(iso) });
+const srsAt = (iso, reps, stability = 10) => ({ ...pristine.items[ID].srs, reps, stability, last_review: new Date(iso) });
 
 // Build the blob another device would send: this device's state, with the target
 // item replaced by `patch`, through the real extractProgress → JSON path.
@@ -34,8 +34,8 @@ function cloudWith(patch, extra = {}) {
 
 test("a STALE cloud copy cannot lower a rung this device earned later", () => {
   reset();
-  const stale = cloudWith({ rung: 1, srs: srsAt("2026-12-01T10:00:00Z", 2) });
-  withItem({ rung: 4, srs: srsAt("2026-12-07T10:00:00Z", 30) });
+  const stale = cloudWith({ rung: 1, srs: srsAt("2026-12-01T10:00:00Z", 2, 2) });
+  withItem({ rung: 4, srs: srsAt("2026-12-07T10:00:00Z", 8, 30) });
   useStore.getState().hydrateFromCloud(stale);
   assert.equal(item().rung, 4);
   assert.equal(item().srs.stability, 30);
@@ -43,11 +43,23 @@ test("a STALE cloud copy cannot lower a rung this device earned later", () => {
 
 test("a NEWER review on another device wins, even when it lowered the rung (a real lapse)", () => {
   reset();
-  withItem({ rung: 4, srs: srsAt("2026-12-01T10:00:00Z", 30) });
-  const lapse = cloudWith({ rung: 3, srs: srsAt("2026-12-07T10:00:00Z", 5) });
+  withItem({ rung: 4, srs: srsAt("2026-12-01T10:00:00Z", 8, 30) });
+  const lapse = cloudWith({ rung: 3, srs: srsAt("2026-12-07T10:00:00Z", 9, 5) });
   useStore.getState().hydrateFromCloud(lapse);
   assert.equal(item().rung, 3, "the other device's newer answer is the truth");
   assert.equal(item().srs.stability, 5);
+});
+
+// The case Alex most likely hit: a STALE device (never pulled) re-learns a word
+// from scratch — 1 review, stamped NOW — while this device has it at rung 5. Its
+// review is newer, but it has far less history, and it must not win.
+test("a re-learn on a device that never pulled cannot lower a rung", () => {
+  reset();
+  withItem({ rung: 5, srs: srsAt("2026-12-01T10:00:00Z", 12, 60) });
+  const relearned = cloudWith({ rung: 1, srs: srsAt("2026-12-07T10:00:00Z", 1, 2) });
+  useStore.getState().hydrateFromCloud(relearned);
+  assert.equal(item().rung, 5);
+  assert.equal(item().srs.stability, 60);
 });
 
 test("mastery passes never go down on a pull — each kind keeps the larger count", () => {
@@ -75,6 +87,14 @@ test("same day on both devices: the pass log keeps the larger count (the stricte
   assert.deepEqual(item().passLog, { date: "2026-12-08", n: 3 });
 });
 
+test("same day, this device counted more: its pass log is kept", () => {
+  reset();
+  const cloud = cloudWith({ rung: 2, passes: { [KIND]: 1 }, passLog: { date: "2026-12-08", n: 1 } });
+  withItem({ rung: 2, passes: { [KIND]: 3 }, passLog: { date: "2026-12-08", n: 3 } });
+  useStore.getState().hydrateFromCloud(cloud);
+  assert.deepEqual(item().passLog, { date: "2026-12-08", n: 3 });
+});
+
 test("an item missing from the cloud blob keeps this device's progress", () => {
   reset();
   withItem({ rung: 3, passes: { [KIND]: 6 } });
@@ -97,7 +117,7 @@ test("a milestone earned on this device survives a pull from a device without it
 
 test("a DELIBERATE reset on another device still wipes — the one allowed way down", () => {
   reset();
-  withItem({ rung: 5, passes: { [KIND]: 15 }, srs: srsAt("2026-12-07T10:00:00Z", 60) });
+  withItem({ rung: 5, passes: { [KIND]: 15 }, srs: srsAt("2026-12-07T10:00:00Z", 20, 60) });
   useStore.setState({ resetAt: 1, milestonesEarned: ["local-only"] });
   const wipe = { ...asSent(pristine), resetAt: Date.now(), milestonesEarned: [] };
   useStore.getState().hydrateFromCloud(wipe);
@@ -108,7 +128,7 @@ test("a DELIBERATE reset on another device still wipes — the one allowed way d
 
 test("a reload (slim → reconstruct) keeps rung, schedule and passes", () => {
   reset();
-  withItem({ rung: 4, passes: { [KIND]: 7 }, passLog: { date: "2026-12-08", n: 2 }, srs: srsAt("2026-12-07T10:00:00Z", 30) });
+  withItem({ rung: 4, passes: { [KIND]: 7 }, passLog: { date: "2026-12-08", n: 2 }, srs: srsAt("2026-12-07T10:00:00Z", 8, 30) });
   const back = reconstructItems(JSON.parse(JSON.stringify(slimItems(useStore.getState().items))))[ID];
   assert.equal(back.rung, 4);
   assert.equal(back.passes[KIND], 7);
@@ -118,35 +138,40 @@ test("a reload (slim → reconstruct) keeps rung, schedule and passes", () => {
 
 test("a curriculum re-seed (seedOnce) keeps rung, schedule and passes", () => {
   reset();
-  withItem({ rung: 4, passes: { [KIND]: 7 }, srs: srsAt("2026-12-07T10:00:00Z", 30) });
+  withItem({ rung: 4, passes: { [KIND]: 7 }, srs: srsAt("2026-12-07T10:00:00Z", 8, 30) });
   useStore.getState().seedOnce();
   assert.equal(item().rung, 4);
   assert.equal(item().passes[KIND], 7);
   assert.equal(item().srs.stability, 30);
 });
 
-test("mergeItemProgress: the result is never behind the copy that was reviewed later", () => {
+// An explicit table, written out by hand — NOT recomputed from the function's own
+// rule, so a wrong rule turns this red instead of agreeing with itself.
+test("mergeItemProgress: which copy's rung + schedule wins", () => {
   const base = pristine.items[ID];
-  const cases = [];
-  // Stamp pairs include ONE side stamped and the other not: a reviewed copy beats
-  // an unstamped one (only dev seeders and the pre-FSRS migration raise a rung
-  // without a review stamp).
-  for (const [lr, cr] of [[0, 5], [5, 0], [3, 3], [1, 4]])
-    for (const [lt, ct] of [
-      ["2026-12-01", "2026-12-05"], ["2026-12-05", "2026-12-01"], [null, null],
-      ["2026-12-01", null], [null, "2026-12-01"],
-    ])
-      cases.push([lr, cr, lt, ct]);
-  for (const [lr, cr, lt, ct] of cases) {
-    const local = { ...base, rung: lr, srs: { ...base.srs, last_review: lt ? new Date(lt) : undefined, stability: 100 + lr } };
-    const cloud = { rung: cr, srs: { ...base.srs, last_review: ct ?? undefined, stability: 200 + cr } };
-    const m = mergeItemProgress(local, cloud);
-    const lms = lt ? Date.parse(lt) : -Infinity;
-    const cms = ct ? Date.parse(ct) : -Infinity;
-    const fromCloud = cms > lms || (cms === lms && cr > lr);
-    const label = `local ${lr}@${lt} vs cloud ${cr}@${ct}`;
-    assert.equal(m.rung, fromCloud ? cr : lr, label);
-    // rung and schedule always come from the SAME copy
-    assert.equal(m.srs.stability, fromCloud ? 200 + cr : 100 + lr, label);
+  const mk = (rung, reps, iso, stability) => ({
+    ...base, rung, srs: { ...base.srs, reps, stability, last_review: iso ? new Date(iso) : undefined },
+  });
+  const D1 = "2026-12-01T10:00:00Z", D7 = "2026-12-07T10:00:00Z";
+  // [name, local, cloud, expected rung, expected stability]
+  const table = [
+    ["more reviews on cloud wins", mk(2, 3, D1, 11), mk(4, 6, D1, 22), 4, 22],
+    ["more reviews on local wins", mk(4, 6, D1, 11), mk(2, 3, D7, 22), 4, 11],
+    ["stale re-learn (newer, 1 review) loses", mk(5, 12, D1, 11), mk(1, 1, D7, 22), 5, 11],
+    ["real lapse (one more review) wins", mk(4, 8, D1, 11), mk(3, 9, D7, 22), 3, 22],
+    ["equal reviews → later date (cloud)", mk(3, 5, D1, 11), mk(2, 5, D7, 22), 2, 22],
+    ["equal reviews → later date (local)", mk(2, 5, D7, 11), mk(3, 5, D1, 22), 2, 11],
+    ["no reviews, no stamps → higher rung", mk(1, 0, null, 11), mk(5, 0, null, 22), 5, 22],
+    ["no reviews, no stamps → local keeps higher", mk(5, 0, null, 11), mk(1, 0, null, 22), 5, 11],
+    ["reviewed copy beats an unstamped dev rung", mk(1, 1, D1, 11), mk(5, 0, null, 22), 1, 11],
+  ];
+  for (const [name, local, cloud, rung, stability] of table) {
+    const m = mergeItemProgress(local, { rung: cloud.rung, srs: JSON.parse(JSON.stringify(cloud.srs)) });
+    assert.equal(m.rung, rung, name);
+    assert.equal(m.srs.stability, stability, `${name} — schedule must come from the same copy`);
   }
 });
+
+// `seeded` is progress too, but reconstructItems/seedOnce drop it on reload until
+// PR #130 (claude/keep-seeded-credit) merges. Turn this into a real assertion then.
+test.todo("a reload keeps `seeded` credit (needs PR #130)");
