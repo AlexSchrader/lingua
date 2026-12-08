@@ -134,7 +134,7 @@ export const IT_UNIT87 = {
       canDo: "Talk about jobs at home — melting, burning, heating up, hanging, tying — and about bringing up a family.",
       items: [
         { id: "it-u87l4-sciogliere", type: "vocab", front: "sciogliere", reading: "sciogliere", meaning: "to melt",
-          example: { jp: "Lascia il burro fuori dal frigorifero, così si scioglie prima di preparare il dolce.", en: "Leave the butter out of the fridge, so it melts before you make the dessert." },
+          example: { jp: "Sciogli il burro a fuoco basso prima di preparare il dolce.", en: "Melt the butter over a low heat before you make the dessert." },
           drill: { jp: "Devi sciogliere lo zucchero nell'acqua", en: "You have to dissolve the sugar in the water" },
           accept: ["dissolve", "thaw", "untie"],
           hint: "\"SHOL-yeh-reh\" — sci = sh, gli = lly. Irregular: sciolgo, sciolto. Also to untie a knot, or to dissolve a parliament." },

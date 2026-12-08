@@ -30,7 +30,7 @@ export const IT_UNIT80 = {
           accept: ["afterwards", "subsequently", "further on", "thereafter"],
           hint: "\"een SEH-gwee-toh\" — stress on SE. From seguire. In seguito a = following (an event)." },
         { id: "it-u80l1-dopodiche", type: "vocab", front: "dopodiché", reading: "dopodiche", meaning: "after which",
-          example: { jp: "Abbiamo cenato in piazza, dopodiché siamo andati a ballare fino a tardi.", en: "We had dinner in the square, after which we went dancing until late." },
+          example: { jp: "Abbiamo mangiato in piazza, dopodiché siamo andati a ballare fino a tardi.", en: "We ate in the square, after which we went dancing until late." },
           drill: { jp: "Ha finito il lavoro dopodiché è uscito", en: "He finished work, and then he went out" },
           accept: ["and then", "after that", "whereupon", "following which"],
           hint: "\"doh-poh-dee-KEH\" — dopo + di + ché, with the closed é at the end. Joins two steps in a story." },

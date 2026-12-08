@@ -3,8 +3,8 @@
 // places A1 + u21–u39 never entered (A1 has only la banca and il denaro; u27 has
 // i contanti, il bancomat, il portafoglio, la coda). Relies on u23 il ritardo,
 // u27 la scatola, u30 l'affitto and la spazzatura, u38 imperfetto, u39 futuro.
-// Deferred: firmare (the verb) and richiedere — taught here only through la
-// firma and la richiesta, and named in the hints.
+// firmare is carded in l3 beside la firma; richiedere stays deferred, taught
+// here only through la richiesta.
 export const IT_UNIT41 = {
   id: "it-u41",
   lang: "it",

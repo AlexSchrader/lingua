@@ -26,7 +26,7 @@ export const IT_UNIT76 = {
           hint: "\"GOH-mee-toh\" — stress on the first syllable. Masculine, plural i gomiti. Alzare il gomito = to drink too much." },
         { id: "it-u76l1-ilpolso", type: "vocab", front: "il polso", reading: "ilpolso", meaning: "wrist",
           example: { jp: "Mi sono rotto il polso mentre giocavo a calcio, perciò per un mese non posso scrivere.", en: "I broke my wrist while I was playing football, so I can't write for a month." },
-          drill: { jp: "Il medico controlla il polso", en: "The doctor checks the pulse" },
+          drill: { jp: "Mi fa male il polso", en: "My wrist hurts" },
           accept: ["the wrist", "wrists", "pulse", "the pulse"],
           hint: "\"POHL-soh\" — masculine. It is also the pulse: sentire il polso = to take someone's pulse." },
         { id: "it-u76l1-lacaviglia", type: "vocab", front: "la caviglia", reading: "lacaviglia", meaning: "ankle",

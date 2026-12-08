@@ -40,7 +40,7 @@ export const IT_UNIT82 = {
         { id: "it-u82l1-ilmonumento", type: "vocab", front: "il monumento", reading: "ilmonumento", meaning: "monument",
           example: { jp: "Questo monumento è famoso in tutto il mondo, perciò davanti c'è sempre una coda di turisti.", en: "This monument is famous all over the world, so there's always a queue of tourists in front." },
           drill: { jp: "Abbiamo visitato il monumento ieri", en: "We visited the monument yesterday" },
-          accept: ["memorial", "landmark", "statue"],
+          accept: ["memorial", "landmark", "historic building"],
           hint: "\"mo-noo-MEN-toh\" — Masculine. From the Latin for 'reminder': un monumento ai caduti is a war memorial." },
         { id: "it-u82l1-lafontana", type: "vocab", front: "la fontana", reading: "lafontana", meaning: "fountain",
           example: { jp: "D'estate i bambini giocano vicino alla fontana, mentre i genitori parlano sulle panchine.", en: "In summer the children play near the fountain while their parents chat on the benches." },

@@ -58,7 +58,7 @@ export const IT_UNIT79 = {
       items: [
         { id: "it-u79l2-riccio", type: "vocab", front: "riccio", reading: "riccio", meaning: "curly",
           example: { jp: "Ha i capelli ricci come la madre, ma il colore l'ha preso dal padre.", en: "She has curly hair like her mother, but she got the colour from her father." },
-          drill: { jp: "Ha un cane piccolo e riccio", en: "He has a small curly dog" },
+          drill: { jp: "Mio figlio è riccio come il padre", en: "My son has curly hair like his father" },
           accept: ["curly-haired", "frizzy", "curled", "in curls"],
           hint: "\"REECH-choh\" — plural ricci (one i). Also a noun: il riccio = hedgehog; riccio di mare = sea urchin." },
         { id: "it-u79l2-liscio", type: "vocab", front: "liscio", reading: "liscio", meaning: "smooth",
@@ -69,7 +69,7 @@ export const IT_UNIT79 = {
         { id: "it-u79l2-abbronzato", type: "vocab", front: "abbronzato", reading: "abbronzato", meaning: "tanned",
           example: { jp: "È tornato dalle vacanze tutto abbronzato, anche se dice che è piovuto ogni giorno.", en: "He came back from holiday really tanned, even though he says it rained every day." },
           drill: { jp: "Luca è molto abbronzato", en: "Luca is very tanned" },
-          accept: ["suntanned", "bronzed", "sunburnt", "brown from the sun"],
+          accept: ["suntanned", "bronzed", "with a tan", "brown from the sun"],
           hint: "\"ab-bron-TSAH-toh\" — z is ts here. From abbronzarsi (to get a tan); la crema abbronzante = suntan lotion." },
         { id: "it-u79l2-robusto", type: "vocab", front: "robusto", reading: "robusto", meaning: "sturdy",
           example: { jp: "Ci serve un tavolo robusto, perché la domenica ci mangiamo in dodici.", en: "We need a sturdy table, because on Sundays twelve of us eat at it." },

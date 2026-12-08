@@ -78,7 +78,7 @@ export const IT_UNIT85 = {
           hint: "\"an-noo-AH-leh\" — hold the nn. From l'anno. Same form m/f. Contracts also say annuo: il reddito annuo." },
         { id: "it-u85l2-ilgiornoferiale", type: "vocab", front: "il giorno feriale", reading: "ilgiornoferiale", meaning: "working day",
           example: { jp: "Nei giorni feriali il museo chiude alle sei, mentre la domenica resta aperto fino a tardi.", en: "On working days the museum closes at six, while on Sundays it stays open until late." },
-          drill: { jp: "Il giorno feriale più lungo è lunedì", en: "The longest weekday is Monday" },
+          drill: { jp: "Il giorno feriale non è festa", en: "A weekday is not a holiday" },
           accept: ["weekday", "business day", "workday"],
           hint: "\"fer-YAH-leh\" — FALSE FRIEND: feriale is a WORKING day, Monday to Saturday — the opposite of le ferie (holidays)." },
         { id: "it-u85l2-ilgiornofestivo", type: "vocab", front: "il giorno festivo", reading: "ilgiornofestivo", meaning: "public holiday",

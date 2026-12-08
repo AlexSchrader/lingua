@@ -4,7 +4,7 @@
 // Relies on everything u1–u19 teaches; this is the last A1 unit.
 // Possessives are carded in the masculine singular (mio, tuo, suo, nostro) and
 // TAKE THE ARTICLE (il mio cane) — the hint of each gives all four forms, and the
-// no-article rule for singular family (mio padre). Loro/vostro wait for A2.
+// no-article rule for singular family (mio padre). vostro is carded at u21 l4; loro as "their" lives in the loro hint (u12).
 export const IT_UNIT20 = {
   id: "it-u20",
   lang: "it",

@@ -56,7 +56,7 @@ export const IT_UNIT83 = {
       canDo: "Talk about crime where you live — a theft, the thief, the victim — and say whether someone is guilty or innocent.",
       items: [
         { id: "it-u83l2-ilreato", type: "vocab", front: "il reato", reading: "ilreato", meaning: "criminal offence",
-          example: { jp: "Guidare senza patente è un reato, quindi se la polizia ti ferma paghi una multa enorme.", en: "Driving without a licence is a criminal offence, so if the police stop you, you pay a huge fine." },
+          example: { jp: "Rubare è un reato, quindi chi ruba può finire in tribunale.", en: "Stealing is a crime, so anyone who steals can end up in court." },
           drill: { jp: "Il reato è molto grave", en: "The offence is very serious" },
           accept: ["offence", "offense", "felony"],
           hint: "\"reh-AH-toh\" — three syllables. Masculine. The legal word for any offence: commettere un reato = to commit an offence." },
