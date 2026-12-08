@@ -119,3 +119,69 @@ export function chooseSource(local, cloud) {
   const cloudAt = Number(cloud?.updatedAt) || 0;
   return cloudAt > localAt ? "pull" : "push";
 }
+
+// --- a pull never lowers progress ------------------------------------------
+//
+// Alex lost real progress to sync. Whole-blob last-write-wins meant ONE stale copy
+// — an old phone, an old tab — could replace every item with older values. This is
+// the per-item rule a pull now applies instead: the cloud copy of an item is merged
+// with this device's copy, and the result is never behind either of them.
+//
+//   - rung + srs travel TOGETHER, from whichever copy was reviewed MORE RECENTLY
+//     (srs.last_review). Recency, not max: a real lapse on another device lowers
+//     the rung on purpose (nextRung drops one on "again"), and that is the newer
+//     truth. What must never win is an OLDER copy, and it can't — it is older.
+//     No review stamp on either side (learned, not yet reviewed) → the higher rung.
+//   - passes: max per kind. Passes only ever go up (recordPass), so the larger
+//     count is the one that has seen more evidence.
+//   - passLog: the later day; same day → the larger n (it is a daily cap, so
+//     the larger n is the conservative one).
+//   - seeded: max. It is migration credit that never shrinks.
+//
+// A deliberate reset does not come through here as a merge: hydrateFromCloud
+// starts a wiped pull from a fresh seed, so the reset's own values are the only
+// ones in play.
+function reviewedAt(srs) {
+  const t = srs?.last_review;
+  if (t == null) return -Infinity;
+  const ms = t instanceof Date ? t.getTime() : Date.parse(t);
+  return Number.isFinite(ms) ? ms : -Infinity;
+}
+
+function maxPasses(a, b) {
+  if (!a) return b;
+  if (!b) return a;
+  const out = { ...a };
+  for (const k in b) out[k] = Math.max(Number(a[k]) || 0, Number(b[k]) || 0);
+  return out;
+}
+
+function laterPassLog(a, b) {
+  if (!a) return b;
+  if (!b) return a;
+  if (a.date !== b.date) return String(a.date) > String(b.date) ? a : b;
+  return (Number(b.n) || 0) > (Number(a.n) || 0) ? b : a;
+}
+
+// `local` is this device's full item (content + progress); `cloud` is the slim
+// overlay from the blob. Returns the full item with merged progress.
+export function mergeItemProgress(local, cloud) {
+  if (!cloud) return local;
+  const lt = reviewedAt(local.srs);
+  const ct = cloud.srs ? reviewedAt(cloud.srs) : -Infinity;
+  let rung = local.rung ?? 0;
+  let srs = local.srs;
+  const cloudRung = cloud.rung ?? rung;
+  if (ct > lt || (ct === lt && cloudRung > rung)) {
+    rung = cloudRung;
+    srs = cloud.srs ?? srs;
+  }
+  const next = { ...local, rung, srs };
+  const passes = maxPasses(local.passes, cloud.passes);
+  if (passes) next.passes = passes;
+  const passLog = laterPassLog(local.passLog, cloud.passLog);
+  if (passLog) next.passLog = passLog;
+  const seeded = Math.max(Number(local.seeded) || 0, Number(cloud.seeded) || 0);
+  if (seeded > 0 || local.seeded != null || cloud.seeded != null) next.seeded = seeded;
+  return next;
+}

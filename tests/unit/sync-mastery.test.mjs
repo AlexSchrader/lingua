@@ -1,7 +1,8 @@
 // Mastery evidence crosses devices. slimItems uploads passes / passLog / seeded with
-// every touched item; hydrateFromCloud used to read back only rung and srs, so a pull
-// reset every mastery bar on the receiving device — and its next upload wrote the
-// empty bars back over the cloud's. Each test here builds the blob the way the
+// every touched item; hydrateFromCloud used to read back only rung and srs. On a
+// fresh device every bar read 0; on a device with its own history the other
+// device's passes were ignored; either way the next upload overwrote the cloud's
+// passes. Each test here builds the blob the way the
 // sending device really does (extractProgress → JSON, as it travels) and checks the
 // receiving device ends up with the same mastery the sender had.
 import test from "node:test";
