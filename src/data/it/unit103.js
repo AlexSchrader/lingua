@@ -1,18 +1,85 @@
-// IT Unit 103 — Education and research (slot: education-research) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
-// lang/unit/lesson are stamped in src/data/index.js.
+// IT Unit 103 — Istruzione e ricerca (slot: education) — B2
+// Education as a system and research as a job: the school ladder up to the
+// faculty, university life (enrolling, exam sessions, the thesis supervisor),
+// doing and funding research, and how learning itself works. Relies on A1–A2
+// scuola, università, laurea, esame, corso, lezione, materia, insegnante (u3,
+// u17, u24), u34 scienza/esperimento, u89 dato/fonte and u94 laboratorio.
+// la ricerca stays uncarded here (u33, "search"); the researcher is il ricercatore.
+// Every example joins two clauses with a connective already taught.
 export const IT_UNIT103 = {
   id: "it-u103",
   lang: "it",
-  title: "Education and research",
+  title: "Istruzione e ricerca",
   order: 103,
   stage: "b2",
   lessons: [
-    { id: "it-u103l1", title: "Lesson 1", locked: true },
-    { id: "it-u103l2", title: "Lesson 2", locked: true },
-    { id: "it-u103l3", title: "Lesson 3", locked: true },
-    { id: "it-u103l4", title: "Lesson 4", locked: true },
+    {
+      id: "it-u103l1",
+      unit: 103,
+      lesson: 1,
+      title: "Il sistema scolastico",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Describe how a school system is organised — from the liceo to the university faculty — and who runs each part of it.",
+      items: [
+        { id: "it-u103l1-listruzione", type: "vocab", front: "l'istruzione", reading: "listruzione", meaning: "education", example: { jp: "L'istruzione è un diritto di tutti, perciò lo Stato deve garantire una scuola pubblica di qualità.", en: "Education is everyone's right, so the State must guarantee good-quality state schools." }, drill: { jp: "L'istruzione cambia la vita", en: "Education changes your life" }, accept: ["schooling", "instruction", "teaching", "tuition"], hint: "\"ee-stroo-TSYOH-neh\" — feminine: un'istruzione. The whole system and the schooling you get; in the plural, le istruzioni are also the instructions for a machine." },
+        { id: "it-u103l1-illiceo", type: "vocab", front: "il liceo", reading: "illiceo", meaning: "high school", example: { jp: "Giulia ha scelto il liceo classico perché ama la storia antica, anche se la matematica le piace di più.", en: "Giulia chose the classical high school because she loves ancient history, even though she likes maths more." }, drill: { jp: "Mio fratello frequenta il liceo", en: "My brother goes to high school" }, accept: ["secondary school", "grammar school", "upper school", "senior high"], hint: "\"lee-CHEH-oh\" — stress on CHE. The academic upper school, ages 14 to 19: liceo classico, scientifico, linguistico. Plural: i licei." },
+        { id: "it-u103l1-lafacolta", type: "vocab", front: "la facoltà", reading: "lafacolta", meaning: "faculty", example: { jp: "Mi sono iscritto alla facoltà di Medicina, ma dopo un anno ho capito che non era la mia strada.", en: "I enrolled in the Faculty of Medicine, but after a year I realised it wasn't my path." }, drill: { jp: "La facoltà di Lettere è lontana", en: "The Humanities faculty is far away" }, accept: ["department", "university school", "college", "university department"], hint: "\"fa-kol-TAH\" — stress on the accented end; invariable: le facoltà. Also a mental faculty: le facoltà mentali." },
+        { id: "it-u103l1-ildocente", type: "vocab", front: "il docente", reading: "ildocente", meaning: "lecturer", example: { jp: "Il docente spiega in modo chiaro, però parla così veloce che è difficile seguirlo.", en: "The lecturer explains clearly, but he speaks so fast that it's hard to follow him." }, drill: { jp: "Il docente corregge gli esami", en: "The lecturer marks the exams" }, accept: ["university teacher", "tutor", "professor", "instructor"], hint: "\"doh-CHEN-teh\" — one form for both genders: il docente, la docente. The formal word for anyone who teaches, above all at university; from Latin docere, to teach." },
+        { id: "it-u103l1-ilpreside", type: "vocab", front: "il preside", reading: "ilpreside", meaning: "head teacher", example: { jp: "Il preside ha chiamato i genitori, perché il ragazzo aveva rotto una finestra della scuola.", en: "The head teacher called the parents, because the boy had broken one of the school's windows." }, drill: { jp: "Il preside vuole parlare con te", en: "The head teacher wants to talk to you" }, accept: ["headmaster", "principal", "headteacher", "headmistress"], hint: "\"PREH-zee-deh\" — stress on the first syllable; the s is a z sound. Same form for a woman: la preside. At a university the head of a faculty is also il preside." },
+        { id: "it-u103l1-laborsadistudio", type: "vocab", front: "la borsa di studio", reading: "laborsadistudio", meaning: "scholarship", example: { jp: "Senza la borsa di studio non sarei potuto andare a Parigi, perché la mia famiglia non era ricca.", en: "Without the scholarship I couldn't have gone to Paris, because my family wasn't rich." }, drill: { jp: "Marco ha vinto la borsa di studio", en: "Marco won the scholarship" }, accept: ["grant", "bursary", "study grant", "studentship"], hint: "\"BOR-sa dee STOO-dyoh\" — literally a study purse (la borsa, u16). Vincere una borsa di studio = to win a scholarship." },
+      ],
+    },
+    {
+      id: "it-u103l2",
+      unit: 103,
+      lesson: 2,
+      title: "All'università",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Handle university life in Italian — enrol, pick an exam session, follow a seminar and talk about a doctorate with your supervisor.",
+      items: [
+        { id: "it-u103l2-iscriversi", type: "vocab", front: "iscriversi", reading: "iscriversi", meaning: "to enrol", example: { jp: "Per iscriversi all'università bisogna compilare un modulo e pagare una tassa, che cambia secondo il reddito della famiglia.", en: "To enrol at university you have to fill in a form and pay a fee, which changes according to family income." }, drill: { jp: "Luca deve iscriversi entro venerdì", en: "Luca has to enrol by Friday" }, accept: ["to enroll", "to register", "to sign up", "to matriculate"], hint: "\"ee-SKREE-ver-see\" — reflexive, conjugated like scrivere: mi iscrivo, mi sono iscritto. Iscriversi a = to join (a course, a gym, a party)." },
+        { id: "it-u103l2-ilrelatore", type: "vocab", front: "il relatore", reading: "ilrelatore", meaning: "thesis supervisor", example: { jp: "Il relatore ha letto la mia tesi in una settimana, però mi ha chiesto di cambiare tutta la conclusione.", en: "My supervisor read my thesis in a week, but he asked me to change the whole conclusion." }, drill: { jp: "Devo incontrare il relatore domani", en: "I have to meet my supervisor tomorrow" }, accept: ["supervisor", "thesis advisor", "dissertation adviser", "advisor"], hint: "\"reh-la-TOH-reh\" — the professor who follows your tesi di laurea; the second reader is il correlatore. At a conference, il relatore is the speaker." },
+        { id: "it-u103l2-ildottorato", type: "vocab", front: "il dottorato", reading: "ildottorato", meaning: "doctorate", example: { jp: "Dopo la laurea ha cominciato un dottorato in fisica, perché sognava di diventare ricercatore.", en: "After his degree he started a doctorate in physics, because he dreamed of becoming a researcher." }, drill: { jp: "Il dottorato dura tre anni", en: "The doctorate lasts three years" }, accept: ["PhD", "doctoral degree", "doctoral programme", "research degree"], hint: "\"dot-toh-RAH-toh\" — fare un dottorato = to do a PhD. Careful: in Italy every graduate is called dottore, so dottore does not mean PhD." },
+        { id: "it-u103l2-lappello", type: "vocab", front: "l'appello", reading: "lappello", meaning: "exam session", example: { jp: "Non ho superato l'esame a giugno, ma per fortuna c'è un altro appello a luglio.", en: "I didn't pass the exam in June, but luckily there's another exam session in July." }, drill: { jp: "L'appello di settembre è difficile", en: "The September exam session is hard" }, accept: ["exam sitting", "exam date", "examination session", "roll call"], hint: "\"ap-PEL-loh\" — masculine: un appello. Each university exam has several appelli a year and you choose which to sit. Also an appeal to the public, and the roll call: fare l'appello." },
+        { id: "it-u103l2-ilseminario", type: "vocab", front: "il seminario", reading: "ilseminario", meaning: "seminar", example: { jp: "Il seminario di giovedì è obbligatorio, quindi chi non partecipa non può sostenere l'esame.", en: "Thursday's seminar is compulsory, so anyone who doesn't take part can't sit the exam." }, drill: { jp: "Domani c'è il seminario di storia", en: "Tomorrow there's the history seminar" }, accept: ["workshop", "study group", "tutorial", "seminary"], hint: "\"seh-mee-NAH-ryoh\" — masculine; plural i seminari, with one i. Also a seminary for priests — context decides." },
+        { id: "it-u103l2-lammissione", type: "vocab", front: "l'ammissione", reading: "lammissione", meaning: "admission", example: { jp: "Per entrare a Medicina c'è un esame di ammissione molto difficile, perciò molti studenti si preparano per mesi.", en: "To get into Medicine there's a very difficult admission exam, so many students prepare for months." }, drill: { jp: "L'ammissione dipende dal voto", en: "Admission depends on the mark" }, accept: ["entry", "acceptance", "admittance", "entrance"], hint: "\"am-mees-SYOH-neh\" — feminine: un'ammissione. From ammettere (u51), which means both to admit a fact and to let someone in. L'esame di ammissione = the entrance exam." },
+      ],
+    },
+    {
+      id: "it-u103l3",
+      unit: 103,
+      lesson: 3,
+      title: "La ricerca",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Talk about a research project — who carries it out, who funds it, where it is presented and published, and what field it belongs to.",
+      items: [
+        { id: "it-u103l3-ilricercatore", type: "vocab", front: "il ricercatore", reading: "ilricercatore", meaning: "researcher", example: { jp: "Il ricercatore ha passato dieci anni in laboratorio, ma i risultati del suo lavoro sono arrivati solo adesso.", en: "The researcher spent ten years in the lab, but the results of his work have only arrived now." }, drill: { jp: "Il ricercatore lavora a Bologna", en: "The researcher works in Bologna" }, accept: ["research scientist", "investigator", "scholar", "research fellow"], hint: "\"ree-cher-ka-TOH-reh\" — from la ricerca (search, research). Feminine: la ricercatrice. In Italian universities it is also the first rung of the academic career." },
+        { id: "it-u103l3-ilconvegno", type: "vocab", front: "il convegno", reading: "ilconvegno", meaning: "conference", example: { jp: "Al convegno di Firenze ha presentato i risultati della ricerca, e molti colleghi le hanno fatto domande.", en: "At the Florence conference she presented the results of the research, and many colleagues asked her questions." }, drill: { jp: "Il convegno comincia lunedì mattina", en: "The conference starts on Monday morning" }, accept: ["congress", "symposium", "academic conference", "convention"], hint: "\"kon-VEH-nyoh\" — gn is the ny of canyon. The academic word for a gathering of experts; la conferenza is usually a single talk." },
+        { id: "it-u103l3-ilfinanziamento", type: "vocab", front: "il finanziamento", reading: "ilfinanziamento", meaning: "funding", example: { jp: "Il progetto si è fermato perché il governo ha tagliato il finanziamento, anche se i primi risultati erano molto buoni.", en: "The project stopped because the government cut the funding, even though the first results were very good." }, drill: { jp: "Il finanziamento pubblico non basta", en: "Public funding isn't enough" }, accept: ["financing", "funds", "grant money", "sponsorship"], hint: "\"fee-nan-tsya-MEN-toh\" — from finanziare, to fund. Chiedere un finanziamento = to apply for funding; from a bank, it means a loan." },
+        { id: "it-u103l3-lapubblicazione", type: "vocab", front: "la pubblicazione", reading: "lapubblicazione", meaning: "publication", example: { jp: "Dopo la pubblicazione dell'articolo, il laboratorio ha ricevuto molte richieste da altri ricercatori.", en: "After the article was published, the lab received many requests from other researchers." }, drill: { jp: "La pubblicazione è prevista per marzo", en: "Publication is planned for March" }, accept: ["paper", "published work", "release", "publishing"], hint: "\"poob-blee-ka-TSYOH-neh\" — from pubblicare (u64); hold the bb. Feminine. Also a scientific paper: ha molte pubblicazioni = she has published a lot." },
+        { id: "it-u103l3-lasperimentazione", type: "vocab", front: "la sperimentazione", reading: "lasperimentazione", meaning: "testing", example: { jp: "La sperimentazione del nuovo farmaco è durata tre anni, perché bisognava controllare tutti gli effetti.", en: "Testing of the new drug lasted three years, because every effect had to be checked." }, drill: { jp: "La sperimentazione sugli animali divide la gente", en: "Animal testing divides people" }, accept: ["trial", "experimentation", "clinical trial", "testing phase"], hint: "\"speh-ree-men-ta-TSYOH-neh\" — feminine. A whole programme of tests, usually of a drug or a method; a single test is un esperimento (u34)." },
+        { id: "it-u103l3-lambito", type: "vocab", front: "l'ambito", reading: "lambito", meaning: "sphere", example: { jp: "Nell'ambito della ricerca medica i fondi privati sono importanti, mentre in altri settori conta soprattutto lo Stato.", en: "In the sphere of medical research private funds are important, whereas in other sectors it is mainly the State that counts." }, drill: { jp: "L'ambito del progetto è chiaro", en: "The scope of the project is clear" }, accept: ["field", "area", "domain", "scope"], hint: "\"AHM-bee-toh\" — stress on the FIRST syllable. Masculine: un ambito. Nell'ambito di = within the framework of, a favourite of formal Italian." },
+      ],
+    },
+    {
+      id: "it-u103l4",
+      unit: 103,
+      lesson: 4,
+      title: "Imparare a imparare",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Explain how you learn best — what you memorise, what needs time to sink in and which subjects you want to dig into further.",
+      items: [
+        { id: "it-u103l4-lapprendimento", type: "vocab", front: "l'apprendimento", reading: "lapprendimento", meaning: "learning process", example: { jp: "L'apprendimento di una lingua richiede tempo, perché bisogna incontrare una parola molte volte prima di ricordarla.", en: "Learning a language takes time, because you have to meet a word many times before you remember it." }, drill: { jp: "L'apprendimento non finisce mai", en: "Learning never ends" }, accept: ["learning", "acquisition", "acquiring knowledge", "learning curve"], hint: "\"ap-pren-dee-MEN-toh\" — masculine: un apprendimento. From apprendere, the formal twin of imparare. Difficoltà di apprendimento = learning difficulties." },
+        { id: "it-u103l4-memorizzare", type: "vocab", front: "memorizzare", reading: "memorizzare", meaning: "to memorise", example: { jp: "Se vuoi memorizzare una parola, usala in una frase, perché da sola si dimentica subito.", en: "If you want to memorise a word, use it in a sentence, because on its own it's forgotten at once." }, drill: { jp: "Non riesco a memorizzare i nomi", en: "I can't memorise names" }, accept: ["to memorize", "to learn by heart", "to commit to memory", "to learn off by heart"], hint: "\"meh-moh-reed-DZAH-reh\" — zz is a dz sound here. Regular -are verb. Imparare a memoria = to learn by heart, the everyday alternative." },
+        { id: "it-u103l4-assimilare", type: "vocab", front: "assimilare", reading: "assimilare", meaning: "to assimilate", example: { jp: "Dopo la lezione ci vuole tempo per assimilare i concetti nuovi, quindi è meglio non studiare tutto il giorno prima dell'esame.", en: "After the lesson it takes time to absorb the new concepts, so it's better not to study all day before the exam." }, drill: { jp: "Devo ancora assimilare questa idea", en: "I still have to absorb this idea" }, accept: ["to absorb", "to take in", "to digest", "to internalise"], hint: "\"as-see-mee-LAH-reh\" — stress on LA. Used for knowledge (assimilare una lezione), for food, and for newcomers to a society alike." },
+        { id: "it-u103l4-approfondire", type: "vocab", front: "approfondire", reading: "approfondire", meaning: "to go deeper into", example: { jp: "Il libro presenta solo le basi, ma se vuoi approfondire l'argomento ti consiglio gli articoli del docente.", en: "The book only presents the basics, but if you want to go deeper into the topic I recommend the lecturer's articles." }, drill: { jp: "Vorrei approfondire questo tema", en: "I'd like to explore this theme in depth" }, accept: ["to delve into", "to study in depth", "to explore further", "to deepen"], hint: "\"ap-pro-fon-DEE-reh\" — from profondo (deep, u45); an -isc- verb: approfondisco. The standard academic verb: approfondire un tema." },
+        { id: "it-u103l4-lanozione", type: "vocab", front: "la nozione", reading: "lanozione", meaning: "notion", example: { jp: "Ho solo qualche nozione di chimica, perciò non capisco bene come funziona l'esperimento.", en: "I only have a few notions of chemistry, so I don't really understand how the experiment works." }, drill: { jp: "La nozione di tempo è relativa", en: "The notion of time is relative" }, accept: ["rudiment", "basic knowledge", "smattering", "idea"], hint: "\"noh-TSYOH-neh\" — feminine. Often plural for the basics of a subject: le nozioni di base. Avere qualche nozione di = to know a little about." },
+        { id: "it-u103l4-lautodidatta", type: "vocab", front: "l'autodidatta", reading: "lautodidatta", meaning: "self-taught person", example: { jp: "Mio nonno era un autodidatta: non era mai andato all'università, eppure sapeva tutto di storia.", en: "My grandfather was self-taught: he had never been to university, and yet he knew everything about history." }, drill: { jp: "L'autodidatta impara da solo", en: "The self-taught person learns alone" }, accept: ["autodidact", "self-learner", "self-educated person", "self-taught"], hint: "\"ow-toh-dee-DAHT-ta\" — ends in -a for both genders: un autodidatta, un'autodidatta. Plural gli autodidatti, le autodidatte — like il collega." },
+      ],
+    },
   ],
 };

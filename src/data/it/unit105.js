@@ -1,18 +1,85 @@
-// IT Unit 105 — Emotion, subtle and mixed (slot: emotion-subtle) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
-// lang/unit/lesson are stamped in src/data/index.js.
+// IT Unit 105 — Emozioni sfumate (slot: emotion) — B2
+// Emotion past the basics: mixed and conflicting feelings, what simmers under
+// the surface, quiet contentment, and how a feeling shows on the body. Relies on
+// A2 u22 (the basic emotions, geloso, piangere, arrabbiato) and B1 u57 (ansia,
+// sollievo, rimpianto, nostalgia, rancore, invidia, delusione), whose words these
+// cards are contrasted with in the hints. Every example names a cause or a
+// contrast in a second clause.
+// FREE: l'emozione
 export const IT_UNIT105 = {
   id: "it-u105",
   lang: "it",
-  title: "Emotion, subtle and mixed",
+  title: "Emozioni sfumate",
   order: 105,
   stage: "b2",
   lessons: [
-    { id: "it-u105l1", title: "Lesson 1", locked: true },
-    { id: "it-u105l2", title: "Lesson 2", locked: true },
-    { id: "it-u105l3", title: "Lesson 3", locked: true },
-    { id: "it-u105l4", title: "Lesson 4", locked: true },
+    {
+      id: "it-u105l1",
+      unit: 105,
+      lesson: 1,
+      title: "Sentimenti contrastanti",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Describe mixed feelings honestly — torn, ambivalent, bittersweet — instead of forcing them into simply happy or sad.",
+      items: [
+        { id: "it-u105l1-ambivalente", type: "vocab", front: "ambivalente", reading: "ambivalente", meaning: "ambivalent", example: { jp: "Il mio rapporto con questa città è ambivalente: la amo, però a volte non la sopporto.", en: "My relationship with this city is ambivalent: I love it, but sometimes I can't stand it." }, drill: { jp: "Il suo atteggiamento è ambivalente", en: "His attitude is ambivalent" }, accept: ["mixed", "of two minds", "equivocal", "uncertain"], hint: "\"am-bee-va-LEN-teh\" — one form for both genders. Same root as English; the noun is l'ambivalenza." },
+        { id: "it-u105l1-contrastante", type: "vocab", front: "contrastante", reading: "contrastante", meaning: "conflicting", example: { jp: "Davanti alla notizia ho provato emozioni contrastanti, perché ero felice per lei ma triste per me.", en: "Faced with the news I felt conflicting emotions, because I was happy for her but sad for myself." }, drill: { jp: "Il giudizio dei critici è contrastante", en: "The critics' verdict is mixed" }, accept: ["contrasting", "contradictory", "clashing", "opposing"], hint: "\"kon-tras-TAHN-teh\" — one form for both genders, usually plural: sentimenti contrastanti = mixed feelings. From contrastare, to clash." },
+        { id: "it-u105l1-combattuto", type: "vocab", front: "combattuto", reading: "combattuto", meaning: "torn", example: { jp: "Sono combattuto tra il lavoro a Milano e la mia famiglia, perciò non ho ancora deciso niente.", en: "I'm torn between the job in Milan and my family, so I haven't decided anything yet." }, drill: { jp: "Marco è combattuto tra due scelte", en: "Marco is torn between two choices" }, accept: ["conflicted", "undecided", "in two minds", "torn between"], hint: "\"kom-bat-TOO-toh\" — the past participle of combattere, to fight: the fight is inside you. Agrees: sono combattuta. Combattuto tra … e … = torn between … and …" },
+        { id: "it-u105l1-agrodolce", type: "vocab", front: "agrodolce", reading: "agrodolce", meaning: "bittersweet", example: { jp: "Il finale del film è agrodolce, perché i due si separano ma restano amici.", en: "The film's ending is bittersweet, because the two split up but stay friends." }, drill: { jp: "Il ricordo è agrodolce", en: "The memory is bittersweet" }, accept: ["sweet and sour", "happy-sad", "both happy and sad", "wistful"], hint: "\"ah-groh-DOL-cheh\" — agro (sour) + dolce (sweet); one form for both genders. Also the sweet-and-sour of cooking: in agrodolce." },
+        { id: "it-u105l1-lamalinconia", type: "vocab", front: "la malinconia", reading: "lamalinconia", meaning: "melancholy", example: { jp: "La domenica sera mi prende sempre una certa malinconia, anche se non so spiegare perché.", en: "On Sunday evenings a certain melancholy always comes over me, even though I can't explain why." }, drill: { jp: "La malinconia passa con il sole", en: "Melancholy passes when the sun comes out" }, accept: ["wistfulness", "gloom", "low spirits", "pensive sadness"], hint: "\"ma-leen-koh-NEE-a\" — stress on NI. Feminine. Gentler than la tristezza, and not about home like la nostalgia (u57). Malinconico = melancholic." },
+        { id: "it-u105l1-struggente", type: "vocab", front: "struggente", reading: "struggente", meaning: "poignant", example: { jp: "La lettera era così struggente che, mentre la leggevo, mi è venuto da piangere.", en: "The letter was so poignant that, as I read it, I felt like crying." }, drill: { jp: "Il finale del romanzo è struggente", en: "The novel's ending is heartbreaking" }, accept: ["heart-rending", "moving", "heartbreaking", "achingly sad"], hint: "\"strood-JEN-teh\" — from struggersi, to pine away (literally, to melt). One form for both genders: una canzone struggente." },
+      ],
+    },
+    {
+      id: "it-u105l2",
+      unit: 105,
+      lesson: 2,
+      title: "Sotto la pelle",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Name what simmers under the surface — bitterness, unease, irritation, jealousy — and say what set it off.",
+      items: [
+        { id: "it-u105l2-lamarezza", type: "vocab", front: "l'amarezza", reading: "lamarezza", meaning: "bitterness", example: { jp: "Ha lasciato l'azienda con molta amarezza, perché dopo vent'anni nessuno lo ha ringraziato.", en: "He left the company with a lot of bitterness, because after twenty years nobody thanked him." }, drill: { jp: "L'amarezza resta anche dopo anni", en: "The bitterness stays even after years" }, accept: ["sourness", "rancour", "bitter feeling", "acrimony"], hint: "\"a-ma-RET-tsa\" — from amaro (bitter, u48). Feminine: un'amarezza. The aftertaste of disappointment — quieter than il rancore (u57)." },
+        { id: "it-u105l2-lafrustrazione", type: "vocab", front: "la frustrazione", reading: "lafrustrazione", meaning: "frustration", example: { jp: "La frustrazione cresce quando lavori tanto e i risultati non arrivano.", en: "Frustration grows when you work hard and the results don't come." }, drill: { jp: "La frustrazione mi rende nervoso", en: "Frustration makes me nervous" }, accept: ["exasperation", "discouragement", "dissatisfaction", "thwarted feeling"], hint: "\"froo-stra-TSYOH-neh\" — feminine. Frustrato = frustrated, and it agrees: sono frustrata." },
+        { id: "it-u105l2-ildisagio", type: "vocab", front: "il disagio", reading: "ildisagio", meaning: "unease", example: { jp: "Ho provato un certo disagio quando ha cominciato a parlare di politica, perché a tavola tutti erano d'accordo tranne me.", en: "I felt a certain unease when he started talking politics, because at the table everyone agreed except me." }, drill: { jp: "Il disagio era evidente a tutti", en: "The unease was obvious to everyone" }, accept: ["discomfort", "awkwardness", "uneasiness", "malaise"], hint: "\"dee-ZAH-joh\" — dis- + agio (ease). Masculine. Sentirsi a disagio = to feel uncomfortable; also social hardship: il disagio sociale (disagiato, u99)." },
+        { id: "it-u105l2-lirritazione", type: "vocab", front: "l'irritazione", reading: "lirritazione", meaning: "irritation", example: { jp: "Ha nascosto la sua irritazione con un sorriso, ma si capiva che era arrabbiato.", en: "He hid his irritation behind a smile, but you could tell he was angry." }, drill: { jp: "L'irritazione si vedeva sulla sua faccia", en: "The irritation showed on his face" }, accept: ["annoyance", "vexation", "irritability", "pique"], hint: "\"ee-ree-ta-TSYOH-neh\" — hold the rr. Feminine: un'irritazione. Also a skin irritation; irritato = annoyed, irritante = annoying." },
+        { id: "it-u105l2-lagelosia", type: "vocab", front: "la gelosia", reading: "lagelosia", meaning: "jealousy", example: { jp: "Per colpa della gelosia ha perso la ragazza, perché le controllava sempre il telefono.", en: "Because of his jealousy he lost his girlfriend, since he was always checking her phone." }, drill: { jp: "La gelosia è una forma di paura", en: "Jealousy is a form of fear" }, accept: ["possessiveness", "jealousness", "green-eyed monster", "being jealous"], hint: "\"jeh-loh-ZEE-a\" — stress on SI. Feminine, from geloso (u22). Italian keeps it apart from l'invidia (u57): gelosia guards what you have, invidia wants what others have." },
+        { id: "it-u105l2-linquietudine", type: "vocab", front: "l'inquietudine", reading: "linquietudine", meaning: "disquiet", example: { jp: "Dopo la telefonata mi è rimasta un'inquietudine che non riuscivo a spiegare, anche se tutto sembrava normale.", en: "After the phone call I was left with a disquiet I couldn't explain, even though everything seemed normal." }, drill: { jp: "L'inquietudine non mi lascia dormire", en: "The disquiet won't let me sleep" }, accept: ["restlessness", "unrest", "apprehension", "uneasy feeling"], hint: "\"een-kwyeh-TOO-dee-neh\" — feminine, like every -udine noun: un'inquietudine. From inquieto (u57): a vague, restless worry with no clear object." },
+      ],
+    },
+    {
+      id: "it-u105l3",
+      unit: 105,
+      lesson: 3,
+      title: "Piccole gioie",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Talk about quiet happiness — satisfaction, gratitude, feeling fulfilled or carefree — and say where it comes from.",
+      items: [
+        { id: "it-u105l3-lasoddisfazione", type: "vocab", front: "la soddisfazione", reading: "lasoddisfazione", meaning: "satisfaction", example: { jp: "È una grande soddisfazione vedere i miei studenti superare l'esame, anche se lo stipendio è basso.", en: "It's very satisfying to see my students pass the exam, even if the salary is low." }, drill: { jp: "La soddisfazione è stata enorme", en: "The satisfaction was huge" }, accept: ["gratification", "contentment", "fulfilment", "sense of achievement"], hint: "\"sod-dees-fa-TSYOH-neh\" — feminine; hold the dd. Che soddisfazione! = how satisfying! Soddisfatto = satisfied." },
+        { id: "it-u105l3-leuforia", type: "vocab", front: "l'euforia", reading: "leuforia", meaning: "euphoria", example: { jp: "Dopo la vittoria della squadra la città era in piena euforia, e la gente ha ballato nelle piazze fino all'alba.", en: "After the team's victory the city was in full euphoria, and people danced in the squares until dawn." }, drill: { jp: "L'euforia è durata poco", en: "The euphoria didn't last long" }, accept: ["elation", "exhilaration", "high spirits", "jubilation"], hint: "\"eh-oo-foh-REE-a\" — four syllables, stress on RI. Feminine: un'euforia. Euforico = euphoric." },
+        { id: "it-u105l3-sereno", type: "vocab", front: "sereno", reading: "sereno", meaning: "serene", example: { jp: "Da quando ha cambiato lavoro è molto più sereno, perché finalmente ha tempo per la famiglia.", en: "Since he changed jobs he's much more at peace, because he finally has time for his family." }, drill: { jp: "Mio padre è sereno adesso", en: "My father is at peace now" }, accept: ["calm", "at peace", "tranquil", "peaceful"], hint: "\"seh-REH-noh\" — agrees: una persona serena. Also a clear sky: il cielo è sereno. Stai sereno = don't worry (sometimes ironic)." },
+        { id: "it-u105l3-lagratitudine", type: "vocab", front: "la gratitudine", reading: "lagratitudine", meaning: "gratitude", example: { jp: "Provo una grande gratitudine per i miei insegnanti, perché senza di loro non sarei mai arrivato all'università.", en: "I feel great gratitude to my teachers, because without them I'd never have got to university." }, drill: { jp: "La gratitudine rende felici", en: "Gratitude makes people happy" }, accept: ["thankfulness", "appreciation", "gratefulness", "thanks"], hint: "\"gra-tee-TOO-dee-neh\" — feminine, like every -udine noun. From grato (grateful, u73). Con gratitudine closes a formal letter." },
+        { id: "it-u105l3-appagato", type: "vocab", front: "appagato", reading: "appagato", meaning: "fulfilled", example: { jp: "Non guadagna molto, eppure si sente appagato, perché fa il lavoro che ha sempre sognato.", en: "He doesn't earn much, and yet he feels fulfilled, because he does the job he always dreamed of." }, drill: { jp: "Mio nonno si sente appagato", en: "My grandfather feels fulfilled" }, accept: ["satisfied", "content", "contented", "gratified"], hint: "\"ap-pa-GAH-toh\" — the past participle of appagare, to satisfy a need. Agrees: si sente appagata. Deeper than contento: nothing is missing." },
+        { id: "it-u105l3-spensierato", type: "vocab", front: "spensierato", reading: "spensierato", meaning: "carefree", example: { jp: "Da ragazzo ero spensierato, mentre adesso penso sempre alle bollette e al lavoro.", en: "As a boy I was carefree, whereas now I'm always thinking about bills and work." }, drill: { jp: "Era un ragazzo allegro e spensierato", en: "He was a cheerful, carefree boy" }, accept: ["happy-go-lucky", "light-hearted", "untroubled", "without a care"], hint: "\"spen-syeh-RAH-toh\" — s- (without) + pensiero (thought, u58): free of worries. Agrees: un'estate spensierata." },
+      ],
+    },
+    {
+      id: "it-u105l4",
+      unit: 105,
+      lesson: 4,
+      title: "Come si vede",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Say how a feeling showed — someone blushed, vented, held back, burst into tears or bit their tongue — and why.",
+      items: [
+        { id: "it-u105l4-arrossire", type: "vocab", front: "arrossire", reading: "arrossire", meaning: "to blush", example: { jp: "Quando il docente l'ha chiamata davanti a tutti è arrossita, anche se sapeva la risposta.", en: "When the lecturer called on her in front of everyone she blushed, even though she knew the answer." }, drill: { jp: "Non voglio arrossire davanti a lui", en: "I don't want to blush in front of him" }, accept: ["to go red", "to flush", "to turn red", "to redden"], hint: "\"ar-ros-SEE-reh\" — from rosso; an -isc- verb (arrossisco) whose past takes essere: è arrossita. Far arrossire qualcuno = to make someone blush." },
+        { id: "it-u105l4-sfogarsi", type: "vocab", front: "sfogarsi", reading: "sfogarsi", meaning: "to vent", example: { jp: "Dopo la riunione aveva bisogno di sfogarsi, quindi ha chiamato un'amica e ha parlato per un'ora.", en: "After the meeting she needed to vent, so she called a friend and talked for an hour." }, drill: { jp: "Giulia deve sfogarsi con qualcuno", en: "Giulia needs to let it out with someone" }, accept: ["to let off steam", "to unburden oneself", "to get it off one's chest", "to blow off steam"], hint: "\"sfoh-GAR-see\" — from lo sfogo, an outlet. Reflexive: mi sfogo, si è sfogata. Sfogarsi con qualcuno = to pour your heart out to someone." },
+        { id: "it-u105l4-trattenere", type: "vocab", front: "trattenere", reading: "trattenere", meaning: "to hold back", example: { jp: "Sono riuscito a trattenere un commento, anche se avrei voluto rispondergli subito.", en: "I managed to hold back a comment, even though I'd have liked to answer him straight away." }, drill: { jp: "Non riesco a trattenere la rabbia", en: "I can't hold back my anger" }, accept: ["to restrain", "to hold in", "to suppress", "to keep back"], hint: "\"trat-teh-NEH-reh\" — conjugated like tenere (u38): trattengo, trattiene. Also to detain someone: non ti trattengo = I won't keep you." },
+        { id: "it-u105l4-scoppiareapiangere", type: "vocab", front: "scoppiare a piangere", reading: "scoppiareapiangere", meaning: "to burst into tears", example: { jp: "Quando le hanno dato la notizia è scoppiata a piangere, anche se fino a un attimo prima sorrideva.", en: "When they gave her the news she burst into tears, even though a moment before she had been smiling." }, drill: { jp: "Stava per scoppiare a piangere", en: "She was about to burst into tears" }, accept: ["to break down in tears", "to start crying", "to dissolve into tears", "to burst out crying"], hint: "\"skop-PYAH-reh ah PYAHN-jeh-reh\" — scoppiare = to burst, to explode; it takes essere: è scoppiato a piangere. Its twin: scoppiare a ridere = to burst out laughing." },
+        { id: "it-u105l4-ilnodoallagola", type: "vocab", front: "il nodo alla gola", reading: "ilnodoallagola", meaning: "lump in one's throat", example: { jp: "Avevo un nodo alla gola mentre salutavo i miei genitori all'aeroporto, perché non li avrei visti per un anno.", en: "I had a lump in my throat as I said goodbye to my parents at the airport, because I wouldn't see them for a year." }, drill: { jp: "Il nodo alla gola non passava", en: "The lump in my throat wouldn't go away" }, accept: ["lump in the throat", "choked-up feeling", "tight throat", "knot in the throat"], hint: "\"NOH-doh AL-la GOH-la\" — literally the knot at the throat (la gola, u76). Usually avere un nodo alla gola." },
+        { id: "it-u105l4-mordersilalingua", type: "vocab", front: "mordersi la lingua", reading: "mordersilalingua", meaning: "to bite one's tongue", example: { jp: "Volevo dirgli cosa pensavo, però mi sono morso la lingua per non litigare davanti ai bambini.", en: "I wanted to tell him what I thought, but I bit my tongue so as not to argue in front of the children." }, drill: { jp: "È meglio mordersi la lingua", en: "It's better to bite your tongue" }, accept: ["to hold one's tongue", "to keep quiet", "to stay silent", "to say nothing"], hint: "\"MOR-der-see la LEEN-gwa\" — mordere, to bite: past morso (mi sono morso la lingua). La lingua is both tongue and language (u3)." },
+      ],
+    },
   ],
 };
