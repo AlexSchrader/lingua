@@ -1,18 +1,88 @@
-// NL Unit 16 — Vocabulary 2 (slot: coverage-2) — A1
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
+// NL Unit 16 — Thuis ("At home") — A1
+// Slot u16, coverage strand ("Vocabulary 2"). Theme fixed by the A1 allocation:
+// the home. Conventions are declared in nl/unit1.js and bind every unit.
+//
+// `de bank` is carded here as SOFA, the allocation's call (the commoner home
+// sense); the money bank lives in its hint. Lesson 3 carries the place words
+// op / onder / naast / achter, which no earlier slot owns, and lesson 4 the
+// positional verbs zitten / liggen / staan: Dutch chooses the verb by the thing's
+// shape (shoes and bikes STAND, glasses and books LIE), and an English speaker
+// will otherwise say "is" for all three.
 // lang/unit/lesson are stamped in src/data/index.js.
 export const NL_UNIT16 = {
   id: "nl-u16",
   lang: "nl",
-  title: "Vocabulary 2",
+  title: "Thuis",
   order: 16,
   stage: "a1",
   lessons: [
-    { id: "nl-u16l1", title: "Lesson 1", locked: true },
-    { id: "nl-u16l2", title: "Lesson 2", locked: true },
-    { id: "nl-u16l3", title: "Lesson 3", locked: true },
-    { id: "nl-u16l4", title: "Lesson 4", locked: true },
+    {
+      id: "nl-u16l1",
+      unit: 16,
+      lesson: 1,
+      title: "Rooms",
+      cefr: "A1",
+      dominantMode: "recall",
+      canDo: "Name the rooms of a house and say who is where: Mijn moeder is in de keuken, ik ben thuis.",
+      items: [
+        { id: "nl-u16l1-kamer", type: "vocab", front: "de kamer", reading: "dekamer", meaning: "room", example: { jp: "Mijn kamer is klein, maar ik woon er graag.", en: "My room is small, but I like living there." }, accept: ["rooms", "chamber", "rented room"], drill: { jp: "De kamer is klein maar mooi", en: "The room is small but nice" }, hint: "KAA-mer, long aa. Plural: kamers. Any room — and a student's rented room is also just een kamer. Every room in this lesson is a compound of it." },
+        { id: "nl-u16l1-keuken", type: "vocab", front: "de keuken", reading: "dekeuken", meaning: "kitchen", example: { jp: "Mijn vader maakt soep in de keuken.", en: "My father is making soup in the kitchen." }, accept: ["kitchens", "cuisine", "kitchen area"], drill: { jp: "De keuken is groot en nieuw", en: "The kitchen is big and new" }, hint: "KEU-ken: eu has no English twin — round your lips as for 'oo' and say 'ay'. Plural: keukens. Also 'cuisine': de Nederlandse keuken." },
+        { id: "nl-u16l1-woonkamer", type: "vocab", front: "de woonkamer", reading: "dewoonkamer", meaning: "living room", example: { jp: "We drinken koffie in de woonkamer.", en: "We drink coffee in the living room." }, accept: ["lounge", "sitting room", "front room"], drill: { jp: "Is de woonkamer groot", en: "Is the living room big" }, hint: "WOHN-kaa-mer: woon (from wonen, u3) + kamer — the room you live in. Plural: woonkamers. Dutch living rooms are known for big windows and open curtains." },
+        { id: "nl-u16l1-slaapkamer", type: "vocab", front: "de slaapkamer", reading: "deslaapkamer", meaning: "bedroom", example: { jp: "Het huis heeft drie slaapkamers.", en: "The house has three bedrooms." }, accept: ["bedrooms", "sleeping room", "bedchamber"], drill: { jp: "De slaapkamer is koud", en: "The bedroom is cold" }, hint: "SLAAP-kaa-mer: slaap (from slapen, lesson 4) + kamer. Plural: slaapkamers. Een huis met twee slaapkamers is how a home's size is usually given." },
+        { id: "nl-u16l1-badkamer", type: "vocab", front: "de badkamer", reading: "debadkamer", meaning: "bathroom", example: { jp: "Onze badkamer is klein maar nieuw.", en: "Our bathroom is small but new." }, accept: ["bathrooms", "washroom", "shower room"], drill: { jp: "Waar is de badkamer", en: "Where is the bathroom" }, hint: "BAT-kaa-mer — the d says t. bad = bath. In a Dutch home the toilet is usually a separate little room: de wc (way-SAY). Looking for the loo, ask Waar is de wc?" },
+        { id: "nl-u16l1-thuis", type: "vocab", front: "thuis", reading: "thuis", meaning: "at home", example: { jp: "Vandaag werk ik thuis.", en: "Today I am working from home." }, accept: ["home (at home)", "in the house", "at my place"], drill: { jp: "Is Sanne nu thuis", en: "Is Sanne home now" }, hint: "TOWS — ui again, and the h is silent-ish. thuis is WHERE you are: ik ben thuis. Going home is naar huis: ik ga naar huis. Ben je thuis? is the classic text message." },
+      ],
+    },
+    {
+      id: "nl-u16l2",
+      unit: 16,
+      lesson: 2,
+      title: "Furniture",
+      cefr: "A1",
+      dominantMode: "recall",
+      canDo: "Name the furniture in a room and say what it is like: De bank is oud, maar de tafel is nieuw.",
+      items: [
+        { id: "nl-u16l2-tafel", type: "vocab", front: "de tafel", reading: "detafel", meaning: "table", example: { jp: "We eten in de keuken, want de tafel is groot.", en: "We eat in the kitchen, because the table is big." }, accept: ["tables", "kitchen table", "dining table"], drill: { jp: "Het brood ligt op de tafel", en: "The bread is on the table" }, hint: "TAA-fel, long aa. Plural: tafels. Aan tafel! = Dinner is ready, come to the table." },
+        { id: "nl-u16l2-stoel", type: "vocab", front: "de stoel", reading: "destoel", meaning: "chair", example: { jp: "We hebben vier stoelen en een tafel.", en: "We have four chairs and a table." }, accept: ["chairs", "seat", "dining chair"], drill: { jp: "De stoel is oud en lelijk", en: "The chair is old and ugly" }, hint: "STOOL — oe is 'oo', so it SOUNDS like English stool, but it means chair. Plural: stoelen. A stool is een kruk." },
+        { id: "nl-u16l2-bed", type: "vocab", front: "het bed", reading: "hetbed", meaning: "bed", example: { jp: "Het kind gaat vroeg naar bed.", en: "The child goes to bed early." }, accept: ["beds", "double bed", "single bed"], drill: { jp: "Het bed is heel oud", en: "The bed is very old" }, hint: "BET — the final d says t. A het-word, plural bedden. Naar bed gaan = to go to bed; in bed liggen = to lie in bed — no article in either." },
+        { id: "nl-u16l2-bank", type: "vocab", front: "de bank", reading: "debank", meaning: "sofa", example: { jp: "Mijn opa slaapt op de bank.", en: "My grandad is sleeping on the sofa." }, accept: ["couch", "settee", "lounge sofa"], drill: { jp: "De bank in de woonkamer is blauw", en: "The sofa in the living room is blue" }, hint: "BANK, as in English — but at home it is the SOFA. The money bank is the same word, spelled and said the same; context tells them apart. Plural: banken." },
+        { id: "nl-u16l2-kast", type: "vocab", front: "de kast", reading: "dekast", meaning: "cupboard", example: { jp: "Mijn kleding ligt in de kast.", en: "My clothes are in the wardrobe." }, accept: ["closet", "wardrobe", "cabinet"], drill: { jp: "Wij willen de kast kopen", en: "We want to buy the cupboard" }, hint: "KAST, short a. Plural: kasten. Any cupboard: de kledingkast (wardrobe), de boekenkast (bookcase), de keukenkast." },
+        { id: "nl-u16l2-lamp", type: "vocab", front: "de lamp", reading: "delamp", meaning: "lamp", example: { jp: "De lamp naast het bed is nieuw.", en: "The lamp next to the bed is new." }, accept: ["light", "light bulb", "reading lamp"], drill: { jp: "De lamp is rood en mooi", en: "The lamp is red and pretty" }, hint: "LAMP, as in English. Plural: lampen. Also a light bulb. Doe de lamp aan = switch the light on; doe de lamp uit = switch it off." },
+      ],
+    },
+    {
+      id: "nl-u16l3",
+      unit: 16,
+      lesson: 3,
+      title: "Where is it?",
+      cefr: "A1",
+      dominantMode: "produce",
+      canDo: "Say where something is in the house: Mijn bril ligt op de tafel, de fiets staat achter het huis.",
+      items: [
+        { id: "nl-u16l3-op", type: "vocab", front: "op", reading: "op", meaning: "on (on top of)", example: { jp: "Mijn bril ligt op de tafel.", en: "My glasses are on the table." }, accept: ["on top of", "onto", "upon"], drill: { jp: "Wij zitten graag op de bank", en: "We like sitting on the sofa" }, hint: "OP, short o. The everyday 'on': op de tafel. It also does jobs English gives to 'at': op school, op het station, op kantoor. And it is the particle of separable verbs: opstaan, opbellen." },
+        { id: "nl-u16l3-onder", type: "vocab", front: "onder", reading: "onder", meaning: "under", example: { jp: "Mijn sokken liggen onder het bed.", en: "My socks are under the bed." }, accept: ["underneath", "below", "beneath"], drill: { jp: "Het kind zit onder de tafel", en: "The child is sitting under the table" }, hint: "ON-der. The mirror of op: onder het bed, onder de tafel. Also 'among': onder vrienden." },
+        { id: "nl-u16l3-naast", type: "vocab", front: "naast", reading: "naast", meaning: "next to", example: { jp: "De badkamer is naast de slaapkamer.", en: "The bathroom is next to the bedroom." }, accept: ["beside", "by", "alongside"], drill: { jp: "Sanne zit naast haar broer", en: "Sanne is sitting next to her brother" }, hint: "NAAST, long aa. Naast het bed, naast de deur. It also means 'besides, in addition to'." },
+        { id: "nl-u16l3-achter", type: "vocab", front: "achter", reading: "achter", meaning: "behind", example: { jp: "De fiets staat achter het huis.", en: "The bike is behind the house." }, accept: ["at the back of", "in back of", "to the rear of"], drill: { jp: "Mijn jas ligt achter de bank", en: "My coat is behind the sofa" }, hint: "AKH-ter: ch is the throat sound of Scottish 'loch'. The opposite is voor (in front of). The back garden is de achtertuin." },
+        { id: "nl-u16l3-deur", type: "vocab", front: "de deur", reading: "dedeur", meaning: "door", example: { jp: "Er staat een man voor de deur.", en: "There is a man at the door." }, accept: ["doors", "front door", "doorway"], drill: { jp: "De deur is groen en oud", en: "The door is green and old" }, hint: "DEUR — eu again (lips round, say 'ay'), and the r may roll or fade. Plural: deuren. De voordeur = the front door. Voor de deur = at the door, literally 'before the door'." },
+        { id: "nl-u16l3-raam", type: "vocab", front: "het raam", reading: "hetraam", meaning: "window", example: { jp: "In de woonkamer is het raam heel groot.", en: "In the living room the window is very big." }, accept: ["windows", "windowpane", "window frame"], drill: { jp: "Het raam is niet schoon", en: "The window is not clean" }, hint: "RAAM, long aa. A het-word, plural ramen (one a: the syllable is open). Het venster exists but is formal — say raam." },
+      ],
+    },
+    {
+      id: "nl-u16l4",
+      unit: 16,
+      lesson: 4,
+      title: "Sitting, lying, sleeping, washing",
+      cefr: "A1",
+      dominantMode: "produce",
+      canDo: "Say where things sit, lie and stand — Dutch picks the verb by shape — and talk about sleeping, washing and a clean house.",
+      items: [
+        { id: "nl-u16l4-zitten", type: "vocab", front: "zitten", reading: "zitten", meaning: "to sit", example: { jp: "Opa zit in de woonkamer.", en: "Grandad is sitting in the living room." }, accept: ["be seated", "be sitting", "sit down"], drill: { jp: "Wij willen hier zitten", en: "We want to sit here" }, hint: "ZIT-ten. ik zit, jij zit, hij zit — past zat, zaten — perfect heeft gezeten. Also 'to be inside something': mijn pinpas zit in mijn tas." },
+        { id: "nl-u16l4-liggen", type: "vocab", front: "liggen", reading: "liggen", meaning: "to lie (lie down)", example: { jp: "Ik lig in bed, want ik ben ziek.", en: "I am lying in bed, because I am ill." }, accept: ["be lying", "lie down", "lie flat"], drill: { jp: "Het kind wil op de bank liggen", en: "The child wants to lie on the sofa" }, hint: "LIKH-en, throat g. Past lag, lagen — perfect heeft gelegen. Flat things LIE: mijn bril ligt op de tafel. Not 'to tell a lie' — that is liegen." },
+        { id: "nl-u16l4-staan", type: "vocab", front: "staan", reading: "staan", meaning: "to stand", example: { jp: "Waarom sta jij? Hier is een stoel.", en: "Why are you standing? Here is a chair." }, accept: ["be standing", "be upright", "be placed upright"], drill: { jp: "De schoenen staan onder het bed", en: "The shoes are under the bed" }, hint: "STAAN. Irregular: ik sta, jij staat — but Sta jij? — past stond, stonden — perfect heeft gestaan. Upright things STAND: de fiets staat achter het huis. Opstaan (u13) is to get up." },
+        { id: "nl-u16l4-slapen", type: "vocab", front: "slapen", reading: "slapen", meaning: "to sleep", example: { jp: "Het kind slaapt nog.", en: "The child is still asleep." }, accept: ["be asleep", "doze", "get some sleep"], drill: { jp: "Ik wil vandaag lang slapen", en: "I want to sleep in today" }, hint: "SLAA-pen. ik slaap — aa doubles in the closed syllable; slapen has one a because sla- is open. Past sliep, sliepen — perfect heeft geslapen. Slaap lekker! = Sleep well. De slaapkamer is built on it." },
+        { id: "nl-u16l4-wassen", type: "vocab", front: "wassen", reading: "wassen", meaning: "to wash", example: { jp: "Ik was mijn handen in de badkamer.", en: "I wash my hands in the bathroom." }, accept: ["do the laundry", "rinse", "clean with water"], drill: { jp: "Je moet je handen wassen", en: "You have to wash your hands" }, hint: "WAS-sen. Watch out: ik was = I wash, and ALSO ik was = I was (zijn). Past waste — perfect heeft gewassen. De was doen = to do the laundry." },
+        { id: "nl-u16l4-schoon", type: "vocab", front: "schoon", reading: "schoon", meaning: "clean", example: { jp: "De keuken is nu schoon.", en: "The kitchen is clean now." }, accept: ["tidy", "spotless", "washed"], drill: { jp: "Mijn kamer is niet schoon", en: "My room is not clean" }, hint: "SKHOHN — sch = s + throat g. -e form: een schone broek. Schoonmaken = to clean (a room). The opposite is vies, dirty." },
+      ],
+    },
   ],
 };
