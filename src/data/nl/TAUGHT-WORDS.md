@@ -634,7 +634,6 @@ Snapshot 2026-12-08: **1203 words** across **50 authored unit(s)**, **0 slot(s) 
 - `het excuus` — u48 · apology (excuse)
 - `het feest` — u40 · party (celebration)
 - `het festival` — u35 · festival
-- `het flesje` — u47 · small bottle
 - `het fruit` — u41 · fruit
 - `het gat` — u46 · hole
 - `het geld` — u18 · money
@@ -650,6 +649,7 @@ Snapshot 2026-12-08: **1203 words** across **50 authored unit(s)**, **0 slot(s) 
 - `het glas` — u42 · glass
 - `het gras` — u26 · grass
 - `het haar` — u11 · hair
+- `het hapje` — u47 · snack (bite to eat)
 - `het heelal` — u34 · universe
 - `het hoofd` — u11 · head
 - `het hoofdgerecht` — u42 · main course
@@ -1134,7 +1134,7 @@ Snapshot 2026-12-08: **1203 words** across **50 authored unit(s)**, **0 slot(s) 
 - `voeren` — u26 · to feed (animals)
 - `voetballen` — u44 · to play football
 - `vol` — u10 · full
-- `volgende` — u28 · next
+- `volgend` — u28 · next
 - `volgens` — u29 · according to
 - `voor` — u5 · to (before the hour)
 - `vooraan` — u45 · at the front
@@ -1279,7 +1279,7 @@ Snapshot 2026-12-08: **1203 words** across **50 authored unit(s)**, **0 slot(s) 
 
 **u27 · Winkelen en bestellen** (24) — `de bakker`, `de slager`, `de drogist`, `het winkelcentrum`, `dicht`, `sluiten`, `de rij`, `de beurt`, `de mand`, `het merk`, `de korting`, `uitverkocht`, `de webwinkel`, `bestellen`, `bezorgen`, `het pakketje`, `het adres`, `ruilen`, `sparen`, `uitgeven`, `lenen`, `de portemonnee`, `het bedrag`, `het briefje`
 
-**u28 · Tijd en hoe vaak** (24) — `meteen`, `straks`, `later`, `binnenkort`, `op tijd`, `volgende`, `vroeger`, `onlangs`, `het verleden`, `de toekomst`, `de eeuw`, `ondertussen`, `zelden`, `af en toe`, `steeds`, `telkens`, `tegelijk`, `het moment`, `vanochtend`, `vanavond`, `vannacht`, `overmorgen`, `eergisteren`, `duren`
+**u28 · Tijd en hoe vaak** (24) — `meteen`, `straks`, `later`, `binnenkort`, `op tijd`, `volgend`, `vroeger`, `onlangs`, `het verleden`, `de toekomst`, `de eeuw`, `ondertussen`, `zelden`, `af en toe`, `steeds`, `telkens`, `tegelijk`, `het moment`, `vanochtend`, `vanavond`, `vannacht`, `overmorgen`, `eergisteren`, `duren`
 
 **u29 · Verbindingswoorden** (24) — `daarom`, `daardoor`, `doordat`, `namelijk`, `dankzij`, `anders`, `bovendien`, `daarnaast`, `ten eerste`, `bijvoorbeeld`, `zelfs`, `kortom`, `eigenlijk`, `trouwens`, `ook al`, `ondanks`, `echter`, `tenslotte`, `behalve`, `zonder`, `in plaats van`, `vanwege`, `volgens`, `in elk geval`
 
@@ -1317,7 +1317,7 @@ Snapshot 2026-12-08: **1203 words** across **50 authored unit(s)**, **0 slot(s) 
 
 **u46 · Klussen en gereedschap** (24) — `het plafond`, `de vloer`, `het hout`, `de verf`, `verven`, `de ladder`, `het gereedschap`, `de hamer`, `de spijker`, `de schroef`, `de schroevendraaier`, `de zaag`, `boren`, `zagen`, `vastmaken`, `het touw`, `de lijm`, `plakken`, `kapot`, `repareren`, `de klus`, `het gat`, `lekken`, `de bouwmarkt`
 
-**u47 · Hoeveelheden, verpakkingen en het verkleinwoord** (24) — `de fles`, `de doos`, `het pak`, `de zak`, `het blik`, `de pot`, `de kilo`, `het pond`, `de liter`, `de meter`, `een paar`, `de helft`, `het flesje`, `het zakje`, `het kopje`, `het plakje`, `het snoepje`, `het koekje`, `sommige`, `ongeveer`, `precies`, `de hoeveelheid`, `het aantal`, `allemaal`
+**u47 · Hoeveelheden, verpakkingen en het verkleinwoord** (24) — `de fles`, `de doos`, `het pak`, `de zak`, `het blik`, `de pot`, `de kilo`, `het pond`, `de liter`, `de meter`, `een paar`, `de helft`, `het hapje`, `het zakje`, `het kopje`, `het plakje`, `het snoepje`, `het koekje`, `sommige`, `ongeveer`, `precies`, `de hoeveelheid`, `het aantal`, `allemaal`
 
 **u48 · Afspraken maken** (24) — `de uitnodiging`, `het voorstel`, `het plan`, `kennismaken`, `langskomen`, `akkoord`, `de agenda`, `beschikbaar`, `uitkomen`, `lukken`, `vrijhouden`, `het tijdstip`, `afzeggen`, `verzetten`, `uitstellen`, `helaas`, `zonde`, `het excuus`, `bevestigen`, `juist`, `duidelijk`, `elkaar`, `terugbellen`, `het nummer`
 
