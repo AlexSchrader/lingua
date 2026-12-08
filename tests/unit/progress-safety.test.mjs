@@ -59,12 +59,20 @@ test("mastery passes never go down on a pull — each kind keeps the larger coun
   assert.equal(item().passes.other, 9);
 });
 
-test("today's pass log is not replaced by an older day's (no extra daily passes)", () => {
+test("today's pass log is not replaced by an older day's", () => {
   reset();
   const cloud = cloudWith({ rung: 2, passes: { [KIND]: 1 }, passLog: { date: "2026-12-07", n: 1 } });
   withItem({ rung: 2, passes: { [KIND]: 4 }, passLog: { date: "2026-12-08", n: 4 } });
   useStore.getState().hydrateFromCloud(cloud);
   assert.deepEqual(item().passLog, { date: "2026-12-08", n: 4 });
+});
+
+test("same day on both devices: the pass log keeps the larger count (the stricter cap)", () => {
+  reset();
+  const cloud = cloudWith({ rung: 2, passes: { [KIND]: 3 }, passLog: { date: "2026-12-08", n: 3 } });
+  withItem({ rung: 2, passes: { [KIND]: 1 }, passLog: { date: "2026-12-08", n: 1 } });
+  useStore.getState().hydrateFromCloud(cloud);
+  assert.deepEqual(item().passLog, { date: "2026-12-08", n: 3 });
 });
 
 test("an item missing from the cloud blob keeps this device's progress", () => {
@@ -120,14 +128,25 @@ test("a curriculum re-seed (seedOnce) keeps rung, schedule and passes", () => {
 test("mergeItemProgress: the result is never behind the copy that was reviewed later", () => {
   const base = pristine.items[ID];
   const cases = [];
+  // Stamp pairs include ONE side stamped and the other not: a reviewed copy beats
+  // an unstamped one (only dev seeders and the pre-FSRS migration raise a rung
+  // without a review stamp).
   for (const [lr, cr] of [[0, 5], [5, 0], [3, 3], [1, 4]])
-    for (const [lt, ct] of [["2026-12-01", "2026-12-05"], ["2026-12-05", "2026-12-01"], [null, null]])
+    for (const [lt, ct] of [
+      ["2026-12-01", "2026-12-05"], ["2026-12-05", "2026-12-01"], [null, null],
+      ["2026-12-01", null], [null, "2026-12-01"],
+    ])
       cases.push([lr, cr, lt, ct]);
   for (const [lr, cr, lt, ct] of cases) {
-    const local = { ...base, rung: lr, srs: { ...base.srs, last_review: lt ? new Date(lt) : undefined } };
-    const cloud = { rung: cr, srs: { ...base.srs, last_review: ct ?? undefined } };
+    const local = { ...base, rung: lr, srs: { ...base.srs, last_review: lt ? new Date(lt) : undefined, stability: 100 + lr } };
+    const cloud = { rung: cr, srs: { ...base.srs, last_review: ct ?? undefined, stability: 200 + cr } };
     const m = mergeItemProgress(local, cloud);
-    const newer = lt && ct ? (lt > ct ? lr : cr) : Math.max(lr, cr);
-    assert.equal(m.rung, newer, `local ${lr}@${lt} vs cloud ${cr}@${ct}`);
+    const lms = lt ? Date.parse(lt) : -Infinity;
+    const cms = ct ? Date.parse(ct) : -Infinity;
+    const fromCloud = cms > lms || (cms === lms && cr > lr);
+    const label = `local ${lr}@${lt} vs cloud ${cr}@${ct}`;
+    assert.equal(m.rung, fromCloud ? cr : lr, label);
+    // rung and schedule always come from the SAME copy
+    assert.equal(m.srs.stability, fromCloud ? 200 + cr : 100 + lr, label);
   }
 });
