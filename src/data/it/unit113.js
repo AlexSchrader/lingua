@@ -1,18 +1,85 @@
-// IT Unit 113 — Vocabulary 3 (B2) (slot: coverage-b2-3) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
-// lang/unit/lesson are stamped in src/data/index.js.
+// IT Unit 113 — Verbi con particella (slot: coverage) — B2
+// Verb + particle combinations (tirare fuori, andare avanti, portare via…) and the
+// colloquial verbs with a built-in pronoun (smetterla, fregarsene, cavarsela's
+// cousins). Relies on the base verbs of A1–A2 (tirare u46, mettere u15, portare
+// u16, venire u14, tenere u38) and the earlier pronominal set phrases of u60/u70/
+// u81 (cavarsela, andarsene, prendersela, farcela). Drills keep every front whole:
+// an infinitive after a modal or a frame. Clitic clusters (ce la, se ne) appear in
+// examples only, hinted where they occur (constitution §8).
 export const IT_UNIT113 = {
   id: "it-u113",
   lang: "it",
-  title: "Vocabulary 3 (B2)",
+  title: "Verbi con particella",
   order: 113,
   stage: "b2",
   lessons: [
-    { id: "it-u113l1", title: "Lesson 1", locked: true },
-    { id: "it-u113l2", title: "Lesson 2", locked: true },
-    { id: "it-u113l3", title: "Lesson 3", locked: true },
-    { id: "it-u113l4", title: "Lesson 4", locked: true },
+    {
+      id: "it-u113l1",
+      unit: 113,
+      lesson: 1,
+      title: "Tirare fuori",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Talk about pulling things out, setting things up, putting money aside and knocking buildings down — and use the same verbs for courage, morale and plans.",
+      items: [
+        { id: "it-u113l1-tirarefuori", type: "vocab", front: "tirare fuori", reading: "tirarefuori", meaning: "to pull out", example: { jp: "Quando il cameriere ha portato il conto, Marco ha tirato fuori il portafoglio, ma era vuoto.", en: "When the waiter brought the bill, Marco pulled out his wallet, but it was empty." }, drill: { jp: "Devi tirare fuori il coraggio", en: "You have to find your courage" }, accept: ["to take out", "to bring out", "to get out", "to produce"], hint: "\"tee-RAH-reh FWOH-ree\" — literally pull out: tirare fuori le chiavi. Figurative too: tirare fuori il coraggio (find your nerve), tirare fuori un argomento (bring a subject up)." },
+        { id: "it-u113l1-tiraresu", type: "vocab", front: "tirare su", reading: "tiraresu", meaning: "to cheer up", example: { jp: "Quando sono triste, mia sorella mi telefona per tirarmi su, anche se è molto impegnata.", en: "When I'm sad, my sister phones me to cheer me up, even though she's very busy." }, drill: { jp: "Questa canzone riesce a tirare su chiunque", en: "This song can cheer anyone up" }, accept: ["to lift someone's spirits", "to pick up", "to lift up", "to raise"], hint: "\"tee-RAH-reh SOO\" — literally pull up, lift: tirare su la valigia. Tirare su il morale = lift someone's spirits; tirare su i figli = bring up the kids. The pronoun attaches: tirarmi su." },
+        { id: "it-u113l1-tirarsiindietro", type: "vocab", front: "tirarsi indietro", reading: "tirarsiindietro", meaning: "to back out", example: { jp: "Avevamo promesso di aiutarlo a cambiare casa, quindi adesso non possiamo tirarci indietro.", en: "We had promised to help him move house, so now we can't back out." }, drill: { jp: "Luca non può tirarsi indietro adesso", en: "Luca can't back out now" }, accept: ["to back down", "to pull out", "to withdraw", "to chicken out"], hint: "\"tee-RAR-see een-DYEH-tro\" — reflexive, so the pronoun follows the person: mi tiro indietro, ci tiriamo indietro. Said of a promise, a deal or a challenge." },
+        { id: "it-u113l1-metteresu", type: "vocab", front: "mettere su", reading: "metteresu", meaning: "to set up", example: { jp: "Dopo la laurea Paolo ha messo su una piccola impresa, e adesso ha dieci dipendenti.", en: "After graduating Paolo set up a small business, and now he has ten employees." }, drill: { jp: "Vogliono mettere su un'attività insieme", en: "They want to set up a business together" }, accept: ["to start up", "to establish", "to put together", "to found"], hint: "\"MET-teh-reh SOO\" — a business, a band, a home: mettere su casa, mettere su famiglia. In the kitchen, mettere su l'acqua = put the water on; on the scales, mettere su peso = put on weight." },
+        { id: "it-u113l1-metteredaparte", type: "vocab", front: "mettere da parte", reading: "metteredaparte", meaning: "to set aside", example: { jp: "Se metti da parte un po' di denaro ogni mese, in estate potrai fare un bel viaggio.", en: "If you set aside a bit of money every month, you'll be able to take a nice trip in the summer." }, drill: { jp: "Per ora preferisco mettere da parte il progetto", en: "For now I'd rather set the project aside" }, accept: ["to put aside", "to save up", "to put by", "to lay aside"], hint: "\"MET-teh-reh da PAR-teh\" — literally put to one side: money you save, or a plan you shelve. Il risparmio (u66) is what you end up with." },
+        { id: "it-u113l1-buttaregiu", type: "vocab", front: "buttare giù", reading: "buttaregiu", meaning: "to knock down", example: { jp: "Hanno buttato giù il vecchio palazzo per costruire un parcheggio, e la gente del quartiere ha protestato.", en: "They knocked down the old building to build a car park, and the people in the neighbourhood protested." }, drill: { jp: "Il comune vuole buttare giù il ponte", en: "The council wants to knock the bridge down" }, accept: ["to tear down", "to demolish", "to pull down", "to bring down"], hint: "\"boot-TAH-reh JOO\" — giù = down. Also: buttare giù un boccone (gulp food down), buttare giù due righe (jot something down), and non lasciarti buttare giù = don't let it get you down." },
+      ],
+    },
+    {
+      id: "it-u113l2",
+      unit: 113,
+      lesson: 2,
+      title: "Andare avanti",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Tell how a situation unfolded — someone kept going, the truth came out, a problem turned up, a decision was reversed — and say what you can't accept.",
+      items: [
+        { id: "it-u113l2-andareavanti", type: "vocab", front: "andare avanti", reading: "andareavanti", meaning: "to keep going", example: { jp: "Il progetto è difficile, ma dobbiamo andare avanti perché il cliente aspetta i risultati.", en: "The project is difficult, but we have to keep going because the client is waiting for the results." }, drill: { jp: "Così non possiamo andare avanti", en: "We can't go on like this" }, accept: ["to carry on", "to go on", "to continue", "to move on"], hint: "\"an-DAH-reh a-VAN-tee\" — vai avanti! = go on! Andare avanti con il lavoro = get on with the work. Of a clock, l'orologio va avanti = it's fast." },
+        { id: "it-u113l2-veniremeno", type: "vocab", front: "venire meno", reading: "veniremeno", meaning: "to fall short", example: { jp: "Dopo dieci ore di lavoro mi sono venute meno le forze, perciò sono andato a dormire.", en: "After ten hours of work my strength gave out, so I went to bed." }, drill: { jp: "Non voglio venire meno alla mia parola", en: "I don't want to go back on my word" }, accept: ["to fail", "to give out", "to fade", "to let down"], hint: "\"veh-NEE-reh MEH-no\" — conjugates on venire, with essere. Two uses: strength or courage fails you (mi vengono meno le forze), or you fail a duty (venire meno a una promessa)." },
+        { id: "it-u113l2-venirefuori", type: "vocab", front: "venire fuori", reading: "venirefuori", meaning: "to come out", example: { jp: "Dopo l'indagine è venuto fuori che il direttore sapeva tutto, anche se l'aveva sempre negato.", en: "After the investigation it came out that the director knew everything, even though he had always denied it." }, drill: { jp: "La verità finisce sempre per venire fuori", en: "The truth always ends up coming out" }, accept: ["to emerge", "to come to light", "to surface", "to turn out"], hint: "\"veh-NEE-reh FWOH-ree\" — takes essere: è venuto fuori che … = it turned out that …. Also of a result: com'è venuta fuori la foto?" },
+        { id: "it-u113l2-saltarefuori", type: "vocab", front: "saltare fuori", reading: "saltarefuori", meaning: "to turn up", example: { jp: "Stavo per uscire quando è saltato fuori un problema con il computer, quindi sono rimasto in ufficio.", en: "I was about to leave when a problem with the computer cropped up, so I stayed at the office." }, drill: { jp: "Ogni tanto può saltare fuori una sorpresa", en: "Every so often a surprise can crop up" }, accept: ["to crop up", "to pop up", "to show up", "to spring up"], hint: "\"sal-TAH-reh FWOH-ree\" — literally jump out: whatever appears without warning. Le chiavi sono saltate fuori = the keys turned up. Takes essere." },
+        { id: "it-u113l2-faremarciaindietro", type: "vocab", front: "fare marcia indietro", reading: "faremarciaindietro", meaning: "to backpedal", example: { jp: "Dopo le proteste dei cittadini il sindaco ha fatto marcia indietro e ha rinunciato al progetto.", en: "After the citizens' protests the mayor backpedalled and gave up on the project." }, drill: { jp: "Il governo ha deciso di fare marcia indietro", en: "The government has decided to backpedal" }, accept: ["to reverse course", "to do a U-turn", "to climb down", "to backtrack"], hint: "\"FAH-reh MAR-cha een-DYEH-tro\" — literally go into reverse gear (la marcia = gear). Said of governments and people who drop a decision under pressure." },
+        { id: "it-u113l2-nonmivagiu", type: "vocab", front: "non mi va giù", reading: "nonmivagiu", meaning: "I can't stomach it", example: { jp: "So che voleva solo scherzare, ma il modo in cui mi ha parlato non mi va giù.", en: "I know he only wanted to joke, but the way he spoke to me sticks in my throat." }, drill: { jp: "Questa storia non mi va giù", en: "I can't swallow this business" }, accept: ["I can't accept it", "I can't swallow it", "it sticks in my throat", "I can't stand it"], hint: "\"non mee va JOO\" — literally it won't go down my throat. The pronoun follows the person: non gli va giù (he can't accept it), non ci va giù (we can't)." },
+      ],
+    },
+    {
+      id: "it-u113l3",
+      unit: 113,
+      lesson: 3,
+      title: "Tenere duro",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Encourage someone through a hard stretch — hold on, keep up, stand up to pressure — and say who keeps a project or a family going.",
+      items: [
+        { id: "it-u113l3-portareavanti", type: "vocab", front: "portare avanti", reading: "portareavanti", meaning: "to push forward", example: { jp: "Anche se il finanziamento è finito, vogliamo portare avanti la ricerca, perché i primi risultati sono incoraggianti.", en: "Even though the funding has run out, we want to push the research forward, because the first results are encouraging." }, drill: { jp: "Chi può portare avanti questo progetto", en: "Who can carry this project forward" }, accept: ["to carry forward", "to pursue", "to advance", "to press ahead with"], hint: "\"por-TAH-reh a-VAN-tee\" — you carry SOMETHING forward: a project, a fight, an idea (portare avanti una battaglia). Andare avanti is keeping going yourself." },
+        { id: "it-u113l3-teneretestaa", type: "vocab", front: "tenere testa a", reading: "teneretestaa", meaning: "to stand up to", example: { jp: "Anche se era il più giovane della squadra, ha saputo tenere testa ai colleghi più esperti.", en: "Even though he was the youngest on the team, he managed to hold his own against the more experienced colleagues." }, drill: { jp: "Sa tenere testa a chiunque", en: "She can stand up to anyone" }, accept: ["to hold one's own against", "to stand up against", "to face up to", "to take on"], hint: "\"teh-NEH-reh TES-ta ah\" — no article on testa. The a fuses with what follows: tenere testa al capo, ai colleghi." },
+        { id: "it-u113l3-staredietroa", type: "vocab", front: "stare dietro a", reading: "staredietroa", meaning: "to keep up with", example: { jp: "Il mio capo parla così veloce che non riesco a stargli dietro, quindi gli chiedo di ripetere.", en: "My boss talks so fast that I can't keep up with him, so I ask him to repeat." }, drill: { jp: "È difficile stare dietro a tutto", en: "It's hard to keep on top of everything" }, accept: ["to keep pace with", "to keep track of", "to stay on top of", "to look after"], hint: "\"STAH-reh DYEH-tro ah\" — keep up with someone, or keep on top of things: stare dietro ai figli, alle mail. With a pronoun it attaches: stargli dietro." },
+        { id: "it-u113l3-tenereduro", type: "vocab", front: "tenere duro", reading: "tenereduro", meaning: "to hang in there", example: { jp: "Mancano solo due settimane agli esami, quindi tieni duro e continua a studiare.", en: "There are only two weeks left until the exams, so hang in there and keep studying." }, drill: { jp: "Bisogna tenere duro ancora un po'", en: "We have to hold on a little longer" }, accept: ["to hold on", "to hold out", "to stick it out", "to persevere"], hint: "\"teh-NEH-reh DOO-ro\" — literally hold hard. Tieni duro! is what you say to someone who is struggling; duro never changes, it works as an adverb here." },
+        { id: "it-u113l3-portarevia", type: "vocab", front: "portare via", reading: "portarevia", meaning: "to take away", example: { jp: "Quando sono tornato al parcheggio la macchina non c'era più, perché i vigili l'avevano portata via.", en: "When I got back to the car park the car was gone, because the traffic police had taken it away." }, drill: { jp: "Il cameriere viene a portare via i piatti", en: "The waiter comes to take the plates away" }, accept: ["to carry away", "to carry off", "to remove", "to make off with"], hint: "\"por-TAH-reh VEE-a\" — a dish, a rubbish bag, or a thief's loot. Da portare via = takeaway (food). Il lavoro mi porta via tutto il tempo = work eats all my time." },
+        { id: "it-u113l3-mandareavanti", type: "vocab", front: "mandare avanti", reading: "mandareavanti", meaning: "to keep running", example: { jp: "Da quando il padre è malato, è la figlia a mandare avanti il negozio, anche se ha solo vent'anni.", en: "Since the father has been ill, it's the daughter who keeps the shop running, even though she's only twenty." }, drill: { jp: "Lei sa mandare avanti l'azienda da sola", en: "She can run the company on her own" }, accept: ["to run", "to manage", "to keep afloat", "to keep things running"], hint: "\"man-DAH-reh a-VAN-tee\" — keep a household, a shop or a company going. Also fast-forward a video: manda avanti di due minuti." },
+      ],
+    },
+    {
+      id: "it-u113l4",
+      unit: 113,
+      lesson: 4,
+      title: "Smetterla",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Use the colloquial verbs with a built-in pronoun — tell someone to cut it out, say you don't feel up to something, that someone had it coming, or how a friend is getting on.",
+      items: [
+        { id: "it-u113l4-sentirsela", type: "vocab", front: "sentirsela", reading: "sentirsela", meaning: "to feel up to it", example: { jp: "Dopo l'incidente Anna non se la sente di guidare, quindi la accompagno io al lavoro.", en: "Since the accident Anna doesn't feel up to driving, so I take her to work." }, drill: { jp: "Chi potrebbe sentirsela di parlare per primo", en: "Who could feel up to speaking first" }, accept: ["to feel able", "to be up to it", "to have the heart", "to feel ready"], hint: "\"sen-TEER-seh-la\" — sentire + si + la, and the la refers to nothing. Almost always negative or a question: non me la sento (I don't feel up to it), te la senti? + di + infinitive." },
+        { id: "it-u113l4-smetterla", type: "vocab", front: "smetterla", reading: "smetterla", meaning: "to cut it out", example: { jp: "Se non la smetti di lamentarti, la prossima volta vado in vacanza da solo.", en: "If you don't stop complaining, next time I'm going on holiday on my own." }, drill: { jp: "Dovete smetterla di urlare", en: "You have to stop shouting" }, accept: ["to stop it", "to knock it off", "to quit it", "to pack it in"], hint: "\"SMET-ter-la\" — smettere (u36) + la: smettila! = cut it out!, smettetela! to several people. Smettila di + infinitive = stop …-ing." },
+        { id: "it-u113l4-fregarsene", type: "vocab", front: "fregarsene", reading: "fregarsene", meaning: "not to give a damn", example: { jp: "Gli ho spiegato che era importante, ma lui se ne frega e fa quello che vuole.", en: "I explained to him that it was important, but he doesn't give a damn and does what he wants." }, drill: { jp: "Sembra fregarsene di tutto", en: "He seems not to give a damn about anything" }, accept: ["not care", "couldn't care less", "not give a hoot", "not give a damn"], hint: "\"fre-GAR-seh-neh\" — colloquial and a bit rude: me ne frego = I don't give a damn; fregarsene di qualcosa. Fregare on its own means to cheat or swipe." },
+        { id: "it-u113l4-mettercelatutta", type: "vocab", front: "mettercela tutta", reading: "mettercelatutta", meaning: "to give it one's all", example: { jp: "L'esame sarà difficile, ma ce la metterò tutta perché voglio superarlo al primo tentativo.", en: "The exam will be hard, but I'll give it my all because I want to pass it at the first attempt." }, drill: { jp: "Bisogna mettercela tutta fino alla fine", en: "You have to give it everything until the end" }, accept: ["to give it everything", "to go all out", "to try one's hardest", "to give it all one's got"], hint: "\"MET-ter-cheh-la TOOT-ta\" — mettere + ci + la: ce la metto tutta, ce l'ha messa tutta. Tutta agrees with the invisible la." },
+        { id: "it-u113l4-cercarsela", type: "vocab", front: "cercarsela", reading: "cercarsela", meaning: "to ask for it", example: { jp: "Ha guidato dopo aver bevuto tre birre, quindi se l'è cercata quando la polizia l'ha fermato.", en: "He drove after drinking three beers, so he had it coming when the police stopped him." }, drill: { jp: "Sembra quasi cercarsela apposta", en: "He almost seems to be asking for it on purpose" }, accept: ["to have it coming", "to bring it on oneself", "to look for trouble", "to be asking for it"], hint: "\"cher-KAR-seh-la\" — literally go looking for it. Se l'è cercata = he had it coming; te la sei cercata! = you asked for it!" },
+        { id: "it-u113l4-passarsela", type: "vocab", front: "passarsela", reading: "passarsela", meaning: "to be getting along", example: { jp: "Da quando ha cambiato lavoro se la passa molto meglio, anche se guadagna di meno.", en: "Since he changed jobs he's been getting along much better, even though he earns less." }, drill: { jp: "Marco sembra passarsela bene ultimamente", en: "Marco seems to be doing well lately" }, accept: ["to get by", "to be doing", "to fare", "to be getting on"], hint: "\"pas-SAR-seh-la\" — always with an adverb: passarsela bene, passarsela male. Come te la passi? = How are you getting on?" },
+      ],
+    },
   ],
 };
