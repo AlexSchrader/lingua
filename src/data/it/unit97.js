@@ -1,18 +1,84 @@
-// IT Unit 97 — Ethics and responsibility (slot: ethics) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
-// lang/unit/lesson are stamped in src/data/index.js.
+// IT Unit 97 — Etica e responsabilità (slot: ethics) — B2
+// Ethics and responsibility: moral judgement (l'etica, morale, lecito, lo
+// scrupolo), owning a mistake (assumersi la responsabilità, rendere conto,
+// rimediare, la negligenza), integrity and its opposite (l'onestà, la lealtà,
+// l'ipocrisia, la corruzione) and the common good (il bene comune, l'altruismo,
+// sfruttare, il menefreghismo). Relies on B1 la giustizia, la verità, la dignità,
+// la coscienza, la colpa, la responsabilità (u56), il senso di colpa.
 export const IT_UNIT97 = {
   id: "it-u97",
   lang: "it",
-  title: "Ethics and responsibility",
+  title: "Etica e responsabilità",
   order: 97,
   stage: "b2",
   lessons: [
-    { id: "it-u97l1", title: "Lesson 1", locked: true },
-    { id: "it-u97l2", title: "Lesson 2", locked: true },
-    { id: "it-u97l3", title: "Lesson 3", locked: true },
-    { id: "it-u97l4", title: "Lesson 4", locked: true },
+    {
+      id: "it-u97l1",
+      unit: 97,
+      lesson: 1,
+      title: "Giusto o sbagliato",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Argue whether an action is moral, immoral or merely permissible, and explain the scruples behind a hard choice.",
+      items: [
+        { id: "it-u97l1-letica", type: "vocab", front: "l'etica", reading: "letica", meaning: "ethics", example: { jp: "Non tutto ciò che la legge permette è giusto, ed è proprio lì che entra in gioco l'etica.", en: "Not everything the law allows is right, and that's exactly where ethics comes into play." }, drill: { jp: "L'etica conta anche negli affari", en: "Ethics matter in business too" }, accept: ["morality", "moral philosophy", "ethical code", "code of conduct"], hint: "\"EH-tee-ka\" — stress on EH. Feminine: un'etica. Etico = ethical." },
+        { id: "it-u97l1-morale", type: "vocab", front: "morale", reading: "morale", meaning: "moral", example: { jp: "Anche se nessuno lo avrebbe mai scoperto, sentiva l'obbligo morale di dire la verità.", en: "Even though nobody would ever have found out, he felt a moral obligation to tell the truth." }, drill: { jp: "È un problema morale molto serio", en: "It's a very serious moral problem" }, accept: ["ethical", "principled", "virtuous", "right-minded"], hint: "\"mo-RAH-leh\" — same for both genders. As nouns: la morale = the moral of a story; il morale = morale (il morale è basso)." },
+        { id: "it-u97l1-immorale", type: "vocab", front: "immorale", reading: "immorale", meaning: "immoral", example: { jp: "Sarebbe immorale aumentare il prezzo delle medicine proprio quando la gente ne ha più bisogno.", en: "It would be immoral to raise the price of medicines just when people need them most." }, drill: { jp: "Il suo comportamento è immorale", en: "His behaviour is immoral" }, accept: ["unethical", "wrong", "wicked", "unprincipled"], hint: "\"eem-mo-RAH-leh\" — hold the mm: in- becomes im- before m. Not the same as amorale, which means with no morality at all." },
+        { id: "it-u97l1-ilbivio", type: "vocab", front: "il bivio", reading: "ilbivio", meaning: "fork in the road", example: { jp: "Mi trovo a un bivio: se accetto il lavoro dovrò trasferirmi, se lo rifiuto perderò un'occasione importante.", en: "I'm at a crossroads: if I take the job I'll have to move, if I turn it down I'll lose an important opportunity." }, drill: { jp: "Il bivio è dopo il ponte", en: "The fork is after the bridge" }, accept: ["turning point", "dilemma", "fork", "parting of the ways"], hint: "\"BEE-vyoh\" — stress on BEE. Bi (two) + via (way). Essere a un bivio = to be at a crossroads in life." },
+        { id: "it-u97l1-lecito", type: "vocab", front: "lecito", reading: "lecito", meaning: "permissible", example: { jp: "Mi chiedo se sia lecito nascondere la verità a un malato, quando sapere tutto lo farebbe solo stare peggio.", en: "I wonder whether it's permissible to hide the truth from a sick person, when knowing everything would only make them feel worse." }, drill: { jp: "Non è lecito usare questi dati", en: "It isn't permissible to use this data" }, accept: ["acceptable", "licit", "admissible", "fair"], hint: "\"LEH-chee-toh\" — stress on LEH. Asks whether something is OK morally or legally; its opposite is illecito." },
+        { id: "it-u97l1-loscrupolo", type: "vocab", front: "lo scrupolo", reading: "loscrupolo", meaning: "scruple", example: { jp: "Se avesse avuto qualche scrupolo, non avrebbe mai accettato quel denaro.", en: "If he'd had any scruples, he would never have accepted that money." }, drill: { jp: "Lo scrupolo non lo lascia dormire", en: "His scruple won't let him sleep" }, accept: ["qualm", "misgiving", "moral hesitation", "pang of conscience"], hint: "\"SKROO-po-lo\" — stress on SKROO. Lo, not il. Farsi scrupolo = to have qualms; senza scrupoli = unscrupulous." },
+      ],
+    },
+    {
+      id: "it-u97l2",
+      unit: 97,
+      lesson: 2,
+      title: "Assumersi la responsabilità",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Own a mistake in public — admit it, explain what led to it without making excuses, and say how you will make amends.",
+      items: [
+        { id: "it-u97l2-assumersilaresponsabilita", type: "vocab", front: "assumersi la responsabilità", reading: "assumersilaresponsabilita", meaning: "to take responsibility", example: { jp: "Un buon capo si assume la responsabilità degli errori della squadra, invece di dare la colpa agli altri.", en: "A good boss takes responsibility for the team's mistakes, instead of blaming others." }, drill: { jp: "Il ministro deve assumersi la responsabilità", en: "The minister must take responsibility" }, accept: ["to accept responsibility", "to take the blame", "to own up", "to shoulder the responsibility"], hint: "\"as-SOO-mer-see\" — reflexive: mi assumo, ti assumi. Assumere alone (u24) means to hire, so the -si matters." },
+        { id: "it-u97l2-responsabile", type: "vocab", front: "responsabile", reading: "responsabile", meaning: "responsible", example: { jp: "Chi è responsabile dell'incidente dovrà risarcire tutti i danni, anche se non l'ha fatto apposta.", en: "Whoever is responsible for the accident will have to pay for all the damage, even if they didn't do it on purpose." }, drill: { jp: "Il capo è responsabile del progetto", en: "The boss is responsible for the project" }, accept: ["accountable", "answerable", "in charge", "liable"], hint: "\"res-pon-SAH-bee-leh\" — same for both genders. Also a noun: il responsabile = the person in charge." },
+        { id: "it-u97l2-rendereconto", type: "vocab", front: "rendere conto", reading: "rendereconto", meaning: "to answer for", example: { jp: "Chi è al governo deve rendere conto ai cittadini di come spende il loro denaro.", en: "Whoever is in government has to answer to the citizens for how they spend their money." }, drill: { jp: "Devi rendere conto delle tue scelte", en: "You have to answer for your choices" }, accept: ["to account for", "to be accountable", "to report to", "to justify oneself"], hint: "\"REN-deh-reh KON-toh\" — rendere conto a qualcuno di qualcosa. Not rendersi conto (u47), which means to realise." },
+        { id: "it-u97l2-giustificare", type: "vocab", front: "giustificare", reading: "giustificare", meaning: "to justify", example: { jp: "Niente può giustificare la violenza, neanche una causa che riteniamo giusta.", en: "Nothing can justify violence, not even a cause we believe is just." }, drill: { jp: "Non puoi giustificare tutto così", en: "You can't justify everything like that" }, accept: ["to excuse", "to defend", "to vindicate", "to warrant"], hint: "\"joos-tee-fee-KAH-reh\" — stress on KAH. Giustificarsi = to make excuses. A school absence note is la giustificazione." },
+        { id: "it-u97l2-rimediare", type: "vocab", front: "rimediare", reading: "rimediare", meaning: "to make amends", example: { jp: "Ho sbagliato e lo ammetto, però vorrei rimediare prima che sia troppo tardi.", en: "I got it wrong and I admit it, but I'd like to make amends before it's too late." }, drill: { jp: "Voglio rimediare al mio errore", en: "I want to make up for my mistake" }, accept: ["to make up for", "to remedy", "to put right", "to fix a mistake"], hint: "\"ree-meh-DYAH-reh\" — rimediare a qualcosa. Il rimedio (u60) is the remedy; this is the verb." },
+        { id: "it-u97l2-lanegligenza", type: "vocab", front: "la negligenza", reading: "lanegligenza", meaning: "negligence", example: { jp: "L'incidente non è stato un caso, ma il risultato della negligenza di chi doveva controllare il ponte.", en: "The accident wasn't chance, but the result of negligence by those who were supposed to inspect the bridge." }, drill: { jp: "La negligenza del medico è stata grave", en: "The doctor's negligence was serious" }, accept: ["carelessness", "neglect", "dereliction of duty", "inattention"], hint: "\"neh-glee-JEN-tsa\" — here gl is a hard g + l, as in English, not the lli sound. Negligente = negligent." },
+      ],
+    },
+    {
+      id: "it-u97l3",
+      unit: 97,
+      lesson: 3,
+      title: "Integrità",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Discuss integrity in public life — honesty, loyalty, hypocrisy and corruption — and say what makes someone trustworthy.",
+      items: [
+        { id: "it-u97l3-lintegrita", type: "vocab", front: "l'integrità", reading: "lintegrita", meaning: "integrity", example: { jp: "È una persona di grande integrità: anche quando le hanno offerto molto denaro, ha rifiutato.", en: "She's a person of great integrity: even when they offered her a lot of money, she refused." }, drill: { jp: "L'integrità è una qualità rara", en: "Integrity is a rare quality" }, accept: ["honour", "uprightness", "probity", "rectitude"], hint: "\"een-teh-gree-TAH\" — stress on the final TAH. Feminine: un'integrità. Also wholeness: l'integrità del territorio." },
+        { id: "it-u97l3-lonesta", type: "vocab", front: "l'onestà", reading: "lonesta", meaning: "honesty", example: { jp: "Preferisco l'onestà anche quando fa male, perché prima o poi la verità viene fuori.", en: "I prefer honesty even when it hurts, because sooner or later the truth comes out." }, drill: { jp: "L'onestà paga sempre", en: "Honesty always pays" }, accept: ["truthfulness", "sincerity", "frankness", "candour"], hint: "\"oh-nes-TAH\" — stress on the final TAH. Feminine: un'onestà. The noun of onesto (u31)." },
+        { id: "it-u97l3-lalealta", type: "vocab", front: "la lealtà", reading: "lalealta", meaning: "loyalty", example: { jp: "La lealtà verso un amico non dovrebbe mai spingerti a coprire un reato.", en: "Loyalty to a friend should never push you into covering up a crime." }, drill: { jp: "La lealtà è importante per me", en: "Loyalty is important to me" }, accept: ["faithfulness", "allegiance", "fidelity", "devotion"], hint: "\"leh-al-TAH\" — stress on TAH. From leale, loyal. Fair play in sport is also lealtà." },
+        { id: "it-u97l3-lipocrisia", type: "vocab", front: "l'ipocrisia", reading: "lipocrisia", meaning: "hypocrisy", example: { jp: "È ipocrisia criticare gli altri per gli stessi errori che fai anche tu.", en: "It's hypocrisy to criticise others for the same mistakes you make yourself." }, drill: { jp: "Non sopporto l'ipocrisia", en: "I can't stand hypocrisy" }, accept: ["double standards", "insincerity", "two-facedness", "sanctimony"], hint: "\"ee-po-kree-ZEE-a\" — stress on ZEE. Feminine: un'ipocrisia. L'ipocrita = the hypocrite, same for both genders." },
+        { id: "it-u97l3-lacorruzione", type: "vocab", front: "la corruzione", reading: "lacorruzione", meaning: "corruption", example: { jp: "Finché nessuno verrà punito per la corruzione, i cittadini non si fideranno dello Stato.", en: "As long as nobody is punished for corruption, citizens won't trust the State." }, drill: { jp: "La corruzione fa male a tutti", en: "Corruption hurts everyone" }, accept: ["bribery", "graft", "venality", "dishonesty"], hint: "\"kor-roo-TSYOH-neh\" — double r. Feminine, like every -zione. Also moral decay: la corruzione dei costumi." },
+        { id: "it-u97l3-corrotto", type: "vocab", front: "corrotto", reading: "corrotto", meaning: "corrupt", example: { jp: "Se il giudice è corrotto, nessuna sentenza può essere considerata giusta.", en: "If the judge is corrupt, no verdict can be considered fair." }, drill: { jp: "Il sindaco era corrotto", en: "The mayor was corrupt" }, accept: ["venal", "bent", "crooked", "bribable"], hint: "\"kor-ROT-toh\" — hold both rr and tt. The participle of corrompere, to bribe. Plural corrotti." },
+      ],
+    },
+    {
+      id: "it-u97l4",
+      unit: 97,
+      lesson: 4,
+      title: "Il bene comune",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Argue for the common good against self-interest — when sacrifice is fair, who is being exploited and why indifference does damage.",
+      items: [
+        { id: "it-u97l4-ilbenecomune", type: "vocab", front: "il bene comune", reading: "ilbenecomune", meaning: "common good", example: { jp: "Pagare le tasse è un dovere, perché senza il denaro di tutti non esisterebbe il bene comune.", en: "Paying taxes is a duty, because without everyone's money there would be no common good." }, drill: { jp: "Il bene comune viene prima", en: "The common good comes first" }, accept: ["public good", "general good", "public interest", "welfare of all"], hint: "\"BEH-neh ko-MOO-neh\" — il bene, the good, is bene (u2) used as a noun. Masculine. I beni comuni = the commons." },
+        { id: "it-u97l4-laltruismo", type: "vocab", front: "l'altruismo", reading: "laltruismo", meaning: "altruism", example: { jp: "Non so se sia altruismo o solo il desiderio di sentirsi utile, ma aiuta gli altri da vent'anni.", en: "I don't know if it's altruism or just the wish to feel useful, but she's been helping others for twenty years." }, drill: { jp: "L'altruismo esiste davvero secondo te", en: "Does altruism really exist, in your view" }, accept: ["selflessness", "unselfishness", "generosity", "benevolence"], hint: "\"al-troo-EEZ-mo\" — stress on EEZ. Masculine: un altruismo. From altrui, of others. Opposite: l'egoismo (egoista, u31)." },
+        { id: "it-u97l4-ilsacrificio", type: "vocab", front: "il sacrificio", reading: "ilsacrificio", meaning: "sacrifice", example: { jp: "I miei genitori hanno fatto molti sacrifici affinché io potessi studiare all'università.", en: "My parents made a lot of sacrifices so that I could study at university." }, drill: { jp: "Il sacrificio è stato inutile", en: "The sacrifice was in vain" }, accept: ["self-denial", "sacrifices", "giving up", "offering"], hint: "\"sa-kree-FEE-choh\" — stress on FEE. Plural i sacrifici. Fare sacrifici = to make sacrifices; sacrificarsi = to sacrifice oneself." },
+        { id: "it-u97l4-sfruttare", type: "vocab", front: "sfruttare", reading: "sfruttare", meaning: "to exploit", example: { jp: "Le aziende che sfruttano i dipendenti dovrebbero essere punite, anche se rispettano la legge.", en: "Companies that exploit their employees should be punished, even if they're within the law." }, drill: { jp: "Non devi sfruttare la sua gentilezza", en: "You mustn't take advantage of her kindness" }, accept: ["to take advantage of", "to abuse", "to make use of", "to capitalize on"], hint: "\"sfroot-TAH-reh\" — hold the tt. Neutral too: sfruttare l'occasione = to make the most of the chance. Lo sfruttamento = exploitation." },
+        { id: "it-u97l4-ilmenefreghismo", type: "vocab", front: "il menefreghismo", reading: "ilmenefreghismo", meaning: "couldn't-care-less attitude", example: { jp: "Il menefreghismo di chi lascia i rifiuti per strada fa male a tutti, anche a chi non se ne accorge.", en: "The couldn't-care-less attitude of people who leave rubbish in the street harms everyone, even those who don't notice." }, drill: { jp: "Il menefreghismo è il vero problema", en: "Not caring is the real problem" }, accept: ["indifference", "apathy", "not giving a damn", "callousness"], hint: "\"meh-neh-freh-GEEZ-mo\" — from me ne frego, 'I don't give a damn'. Colloquial in origin, but used in serious commentary." },
+        { id: "it-u97l4-equo", type: "vocab", front: "equo", reading: "equo", meaning: "equitable", example: { jp: "Un sistema è equo solo se chi guadagna di più paga anche più tasse.", en: "A system is equitable only if those who earn more also pay more tax." }, drill: { jp: "Il prezzo mi sembra equo", en: "The price seems fair to me" }, accept: ["fair", "just", "even-handed", "impartial"], hint: "\"EH-kwo\" — stress on EH. Equo e solidale = fair trade. L'equità = fairness." },
+      ],
+    },
   ],
 };

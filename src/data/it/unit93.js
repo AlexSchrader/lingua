@@ -1,18 +1,85 @@
-// IT Unit 93 — Business and negotiation (slot: business) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
-// lang/unit/lesson are stamped in src/data/index.js.
+// IT Unit 93 — Affari e trattative (slot: business) — B2
+// Business and negotiation: the market (il fatturato, la concorrenza, il marchio),
+// the negotiation itself (la trattativa, la controproposta, venire incontro a),
+// closing the deal (l'accordo, vincolante, rescindere, la penale) and company
+// finance and premises (il ricavo, la perdita, la quota di mercato, la sede).
+// Relies on A2/B1 l'azienda, l'impresa, il contratto, la fattura, il preventivo,
+// il bilancio, il cliente, il settore. la domanda (demand) is NOT carded: taken as "question".
+// FREE: Londra
 export const IT_UNIT93 = {
   id: "it-u93",
   lang: "it",
-  title: "Business and negotiation",
+  title: "Affari e trattative",
   order: 93,
   stage: "b2",
   lessons: [
-    { id: "it-u93l1", title: "Lesson 1", locked: true },
-    { id: "it-u93l2", title: "Lesson 2", locked: true },
-    { id: "it-u93l3", title: "Lesson 3", locked: true },
-    { id: "it-u93l4", title: "Lesson 4", locked: true },
+    {
+      id: "it-u93l1",
+      unit: 93,
+      lesson: 1,
+      title: "Il mercato",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Describe a company's position in its market — turnover, profit, rivals and suppliers — and argue what it should change.",
+      items: [
+        { id: "it-u93l1-ilfatturato", type: "vocab", front: "il fatturato", reading: "ilfatturato", meaning: "turnover", example: { jp: "Sebbene il fatturato sia cresciuto del dieci per cento, l'azienda non ha ancora raggiunto i suoi obiettivi.", en: "Although turnover grew by ten percent, the company still hasn't reached its targets." }, drill: { jp: "Il fatturato è aumentato quest'anno", en: "Turnover went up this year" }, accept: ["sales revenue", "annual sales", "total sales", "gross sales"], hint: "\"fat-too-RAH-toh\" — hold the tt. From fatturare, to invoice, like la fattura (u66): everything a firm has billed in a year." },
+        { id: "it-u93l1-ilprofitto", type: "vocab", front: "il profitto", reading: "ilprofitto", meaning: "profit", example: { jp: "Se l'azienda pensasse solo al profitto, i suoi dipendenti migliori se ne andrebbero.", en: "If the company thought only about profit, its best employees would leave." }, drill: { jp: "Il profitto non è tutto", en: "Profit isn't everything" }, accept: ["gain", "earnings", "net gain", "bottom line"], hint: "\"pro-FEET-toh\" — hold the tt. Trarre profitto da = to profit from something." },
+        { id: "it-u93l1-laconcorrenza", type: "vocab", front: "la concorrenza", reading: "laconcorrenza", meaning: "market competition", example: { jp: "La concorrenza è così forte che molti piccoli negozi hanno dovuto chiudere.", en: "Competition is so fierce that many small shops have had to close." }, drill: { jp: "La concorrenza fa bene ai consumatori", en: "Competition is good for consumers" }, accept: ["competition", "rivalry", "competitors", "commercial rivalry"], hint: "\"kon-kor-REN-tsa\" — double r, and z sounds ts. Feminine. A sports or school competition is la gara (u64), not la concorrenza." },
+        { id: "it-u93l1-ilconcorrente", type: "vocab", front: "il concorrente", reading: "ilconcorrente", meaning: "competitor", example: { jp: "Il nostro principale concorrente ha ridotto i prezzi, perciò dobbiamo reagire in fretta.", en: "Our main competitor has cut its prices, so we have to react quickly." }, drill: { jp: "Il concorrente ha un prodotto migliore", en: "The competitor has a better product" }, accept: ["rival", "contender", "competing firm", "contestant"], hint: "\"kon-kor-REN-teh\" — same root as la concorrenza. Also a contestant on a TV quiz. Feminine: la concorrente." },
+        { id: "it-u93l1-ilmarchio", type: "vocab", front: "il marchio", reading: "ilmarchio", meaning: "brand", example: { jp: "È un marchio che tutti conoscono, eppure negli ultimi anni ha perso molti clienti.", en: "It's a brand everybody knows, and yet in recent years it has lost a lot of customers." }, drill: { jp: "Il marchio è famoso in tutto il mondo", en: "The brand is famous all over the world" }, accept: ["trademark", "label", "brand name", "logo"], hint: "\"MAR-kyoh\" — ch is a hard k. Plural i marchi. Il marchio registrato = registered trademark." },
+        { id: "it-u93l1-ilfornitore", type: "vocab", front: "il fornitore", reading: "ilfornitore", meaning: "supplier", example: { jp: "Abbiamo cambiato fornitore perché quello vecchio non rispettava mai le scadenze.", en: "We changed supplier because the old one never met the deadlines." }, drill: { jp: "Il fornitore ci ha mandato il preventivo", en: "The supplier sent us the quote" }, accept: ["provider", "vendor", "purveyor", "supply company"], hint: "\"for-nee-TOH-reh\" — stress on TOH. From fornire (u73), to supply. Feminine: la fornitrice." },
+      ],
+    },
+    {
+      id: "it-u93l2",
+      unit: 93,
+      lesson: 2,
+      title: "La trattativa",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Negotiate a deal — make a counteroffer, offer to meet the other side halfway and agree which clauses go into the contract.",
+      items: [
+        { id: "it-u93l2-latrattativa", type: "vocab", front: "la trattativa", reading: "latrattativa", meaning: "negotiation", example: { jp: "La trattativa è durata tre mesi, ma alla fine le due aziende hanno trovato un accordo.", en: "The negotiation lasted three months, but in the end the two companies reached an agreement." }, drill: { jp: "La trattativa continua anche domani", en: "The negotiation continues tomorrow too" }, accept: ["negotiations", "talks", "bargaining", "dealings"], hint: "\"trat-ta-TEE-va\" — stress on TEE. From trattare (u75), to deal with. In the news it is usually plural: le trattative." },
+        { id: "it-u93l2-negoziare", type: "vocab", front: "negoziare", reading: "negoziare", meaning: "to negotiate", example: { jp: "Se avessimo negoziato meglio, avremmo ottenuto un prezzo molto più basso.", en: "If we had negotiated better, we would have got a much lower price." }, drill: { jp: "Dobbiamo negoziare un prezzo migliore", en: "We have to negotiate a better price" }, accept: ["to bargain", "to haggle", "to broker", "to work out a deal"], hint: "\"neh-goh-TSYAH-reh\" — stress on TSYAH. Careful: io negozio (I negotiate) is spelled exactly like il negozio (the shop)." },
+        { id: "it-u93l2-lacontroproposta", type: "vocab", front: "la controproposta", reading: "lacontroproposta", meaning: "counteroffer", example: { jp: "Abbiamo respinto la loro offerta e abbiamo fatto una controproposta che tenesse conto delle nostre spese.", en: "We rejected their offer and made a counteroffer that took our costs into account." }, drill: { jp: "Aspettiamo la controproposta del fornitore", en: "We're waiting for the supplier's counteroffer" }, accept: ["counterproposal", "counterbid", "alternative offer", "rival offer"], hint: "\"kon-tro-pro-POS-ta\" — contro + la proposta (lesson 3). Fare una controproposta = to make a counteroffer." },
+        { id: "it-u93l2-venireincontroa", type: "vocab", front: "venire incontro a", reading: "venireincontroa", meaning: "to meet halfway", example: { jp: "Se il cliente ci viene incontro sul prezzo, noi siamo pronti a venirgli incontro sulle scadenze.", en: "If the client meets us halfway on price, we're ready to meet them halfway on the deadlines." }, drill: { jp: "Cerchiamo di venire incontro a tutti", en: "We try to meet everyone halfway" }, accept: ["to compromise", "to accommodate", "to meet someone halfway", "to make concessions"], hint: "\"veh-NEE-reh een-KON-tro\" — literally 'to come towards'. The pronoun goes first: mi viene incontro = he meets me halfway." },
+        { id: "it-u93l2-laclausola", type: "vocab", front: "la clausola", reading: "laclausola", meaning: "clause", example: { jp: "C'è una clausola che permette di rescindere il contratto qualora i prezzi aumentino troppo.", en: "There's a clause that allows the contract to be terminated should prices rise too much." }, drill: { jp: "Non accetto la clausola sui prezzi", en: "I don't accept the clause on prices" }, accept: ["contract clause", "provision", "stipulation", "term"], hint: "\"KLAU-zo-la\" — stress on KLAU; the s between vowels is a z. Feminine. Also a clause in grammar." },
+        { id: "it-u93l2-stipulare", type: "vocab", front: "stipulare", reading: "stipulare", meaning: "to draw up (a contract)", example: { jp: "Prima di stipulare il contratto, è meglio che un avvocato legga tutte le clausole.", en: "Before drawing up the contract, it's better for a lawyer to read all the clauses." }, drill: { jp: "Dobbiamo stipulare un nuovo contratto", en: "We need to draw up a new contract" }, accept: ["to draw up", "to stipulate", "to conclude", "to enter into"], hint: "\"stee-poo-LAH-reh\" — stress on LAH. Half a false friend: stipulare un contratto means to draw up and conclude it, not just to set a condition." },
+      ],
+    },
+    {
+      id: "it-u93l3",
+      unit: 93,
+      lesson: 3,
+      title: "L'accordo",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Explain what a signed agreement commits each side to — what is binding, what a penalty costs and how a party can terminate it.",
+      items: [
+        { id: "it-u93l3-laccordo", type: "vocab", front: "l'accordo", reading: "laccordo", meaning: "agreement", example: { jp: "Anche se l'accordo non è perfetto, è il migliore che potessimo ottenere.", en: "Even though the agreement isn't perfect, it's the best we could get." }, drill: { jp: "L'accordo scade a dicembre", en: "The agreement expires in December" }, accept: ["deal", "arrangement", "accord", "pact"], hint: "\"ak-KOR-doh\" — masculine: un accordo. Essere d'accordo (u43) is the same word: to be in agreement." },
+        { id: "it-u93l3-vincolante", type: "vocab", front: "vincolante", reading: "vincolante", meaning: "binding", example: { jp: "La proposta non è vincolante, a meno che entrambe le parti non la accettino.", en: "The proposal isn't binding unless both parties accept it." }, drill: { jp: "Il contratto è vincolante per tutti", en: "The contract is binding on everyone" }, accept: ["legally binding", "obligatory", "enforceable", "compulsory"], hint: "\"veen-ko-LAN-teh\" — from il vincolo, a tie or bond. Same form for both genders: una promessa vincolante." },
+        { id: "it-u93l3-rescindere", type: "vocab", front: "rescindere", reading: "rescindere", meaning: "to terminate (a contract)", example: { jp: "Se il fornitore non rispetta le scadenze, abbiamo il diritto di rescindere il contratto.", en: "If the supplier doesn't meet the deadlines, we have the right to terminate the contract." }, drill: { jp: "Vogliono rescindere il contratto subito", en: "They want to terminate the contract at once" }, accept: ["to terminate", "to cancel", "to rescind", "to break off"], hint: "\"reh-SHEEN-deh-reh\" — sc before i is sh; stress on SHEEN. Past participle rescisso: il contratto è stato rescisso." },
+        { id: "it-u93l3-lapenale", type: "vocab", front: "la penale", reading: "lapenale", meaning: "penalty clause", example: { jp: "Chi rescinde il contratto prima della scadenza deve pagare una penale piuttosto alta.", en: "Whoever terminates the contract before it expires has to pay a fairly high penalty." }, drill: { jp: "La penale è di mille euro", en: "The penalty is a thousand euros" }, accept: ["penalty", "penalty fee", "forfeit", "contractual penalty"], hint: "\"peh-NAH-leh\" — a feminine noun that looks like an adjective (il diritto penale = criminal law). Pagare la penale = to pay the penalty." },
+        { id: "it-u93l3-ilsocio", type: "vocab", front: "il socio", reading: "ilsocio", meaning: "business partner", example: { jp: "Ho fondato l'azienda con un socio di cui mi fidavo, ma poi mi ha tradito.", en: "I founded the company with a partner I trusted, but then he betrayed me." }, drill: { jp: "Il socio non era d'accordo", en: "The partner didn't agree" }, accept: ["partner", "associate", "co-owner", "shareholder"], hint: "\"SOH-cho\" — stress on SOH. Also a member of a club: i soci del circolo. Feminine: la socia." },
+        { id: "it-u93l3-laproposta", type: "vocab", front: "la proposta", reading: "laproposta", meaning: "proposal", example: { jp: "La proposta che ci hanno fatto è interessante, purché il prezzo resti quello concordato.", en: "The proposal they've made us is interesting, as long as the price stays the one we agreed." }, drill: { jp: "La proposta mi sembra giusta", en: "The proposal seems fair to me" }, accept: ["offer", "suggestion", "proposition", "bid"], hint: "\"pro-POS-ta\" — the participle of proporre (u75) used as a noun: ho proposto → la proposta. Fare una proposta = to make an offer." },
+      ],
+    },
+    {
+      id: "it-u93l4",
+      unit: 93,
+      lesson: 4,
+      title: "Conti e sedi",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Read a company's year in figures — revenue, losses, return and market share — and say where it is based and where its branches are.",
+      items: [
+        { id: "it-u93l4-ilricavo", type: "vocab", front: "il ricavo", reading: "ilricavo", meaning: "revenue", example: { jp: "I ricavi sono aumentati, ma le spese sono cresciute ancora di più, quindi il profitto è diminuito.", en: "Revenue went up, but costs grew even more, so profit fell." }, drill: { jp: "Il ricavo copre appena le spese", en: "The revenue barely covers the costs" }, accept: ["takings", "proceeds", "income from sales", "receipts"], hint: "\"ree-KAH-voh\" — stress on KAH. Ricavi minus spese = profitto. Usually plural: i ricavi." },
+        { id: "it-u93l4-laperdita", type: "vocab", front: "la perdita", reading: "laperdita", meaning: "loss", example: { jp: "Benché l'azienda abbia chiuso l'anno in perdita, i soci hanno deciso di non licenziare nessuno.", en: "Although the company ended the year at a loss, the partners decided not to lay anyone off." }, drill: { jp: "La perdita è stata enorme", en: "The loss was huge" }, accept: ["deficit", "financial loss", "losses", "shortfall"], hint: "\"PER-dee-ta\" — stress on PER. From perdere (u35). In perdita = at a loss; una perdita di tempo = a waste of time." },
+        { id: "it-u93l4-ilrendimento", type: "vocab", front: "il rendimento", reading: "ilrendimento", meaning: "investment return", example: { jp: "Se il rendimento fosse più alto, investirei tutti i miei risparmi in questo fondo.", en: "If the return were higher, I would invest all my savings in this fund." }, drill: { jp: "Il rendimento è troppo basso", en: "The return is too low" }, accept: ["return", "yield", "performance", "returns"], hint: "\"ren-dee-MEN-toh\" — from rendere (u87). Also performance: il rendimento scolastico = school performance." },
+        { id: "it-u93l4-laquotadimercato", type: "vocab", front: "la quota di mercato", reading: "laquotadimercato", meaning: "market share", example: { jp: "Il nostro marchio ha perso quote di mercato da quando un concorrente straniero è arrivato in Italia.", en: "Our brand has lost market share since a foreign competitor arrived in Italy." }, drill: { jp: "La quota di mercato è cresciuta", en: "The market share has grown" }, accept: ["share of the market", "market slice", "share", "market position"], hint: "\"KWOH-ta dee mer-KAH-toh\" — la quota = share, portion. Also a fee: la quota d'iscrizione." },
+        { id: "it-u93l4-lasede", type: "vocab", front: "la sede", reading: "lasede", meaning: "head office", example: { jp: "L'azienda ha la sede a Milano, ma la maggior parte dei dipendenti lavora a Torino.", en: "The company has its head office in Milan, but most of its employees work in Turin." }, drill: { jp: "La sede è in centro", en: "The head office is in the centre" }, accept: ["headquarters", "main office", "seat", "base"], hint: "\"SEH-deh\" — stress on SEH. La sede legale = registered office. Also the seat of an institution: la sede del governo." },
+        { id: "it-u93l4-lafiliale", type: "vocab", front: "la filiale", reading: "lafiliale", meaning: "branch office", example: { jp: "Hanno aperto una filiale a Londra, così che possano seguire meglio i clienti inglesi.", en: "They've opened a branch in London so that they can look after their English clients better." }, drill: { jp: "La filiale di Napoli chiude domani", en: "The Naples branch closes tomorrow" }, accept: ["branch", "subsidiary", "local branch", "outlet"], hint: "\"fee-LYAH-leh\" — stress on LYAH. From figlio: a 'daughter' company. A bank branch is also una filiale." },
+      ],
+    },
   ],
 };

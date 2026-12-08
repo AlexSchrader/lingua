@@ -1,18 +1,85 @@
-// IT Unit 96 — Arts and criticism (slot: arts-criticism) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
-// lang/unit/lesson are stamped in src/data/index.js.
+// IT Unit 96 — Arte e critica (slot: arts) — B2
+// Arts and criticism: the art forms (la scultura, la pittura, l'affresco,
+// il capolavoro), style and movements (lo stile, l'avanguardia, figurativo,
+// la natura morta), criticism (il critico, stroncare, elogiare, banale) and
+// interpretation (interpretare, il simbolo, la metafora, raffigurare).
+// Relies on A2 u35 + B1 u64 il quadro, la mostra, il museo, l'artista, il romanzo,
+// la poesia, la trama, la recensione. l'opera alone is NOT carded (free pass "opera").
+// FREE: Leonardo, Caravaggio, Futurismo
 export const IT_UNIT96 = {
   id: "it-u96",
   lang: "it",
-  title: "Arts and criticism",
+  title: "Arte e critica",
   order: 96,
   stage: "b2",
   lessons: [
-    { id: "it-u96l1", title: "Lesson 1", locked: true },
-    { id: "it-u96l2", title: "Lesson 2", locked: true },
-    { id: "it-u96l3", title: "Lesson 3", locked: true },
-    { id: "it-u96l4", title: "Lesson 4", locked: true },
+    {
+      id: "it-u96l1",
+      unit: 96,
+      lesson: 1,
+      title: "Le arti",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Tell painting, sculpture and fresco apart, and explain why a particular work counts as a masterpiece.",
+      items: [
+        { id: "it-u96l1-lascultura", type: "vocab", front: "la scultura", reading: "lascultura", meaning: "sculpture", example: { jp: "La scultura che si trova al centro della piazza è stata rubata due volte, perciò adesso la polizia la controlla giorno e notte.", en: "The sculpture in the middle of the square has been stolen twice, so now the police watch it day and night." }, drill: { jp: "La scultura è di marmo bianco", en: "The sculpture is made of white marble" }, accept: ["statue", "carving", "sculpting", "sculptural art"], hint: "\"skool-TOO-ra\" — stress on TOO. Both the art and one piece; scolpire = to sculpt." },
+        { id: "it-u96l1-lapittura", type: "vocab", front: "la pittura", reading: "lapittura", meaning: "art of painting", example: { jp: "Preferisco la pittura alla scultura, perché i colori mi dicono più delle forme.", en: "I prefer painting to sculpture, because colours say more to me than shapes do." }, drill: { jp: "La pittura italiana è famosa ovunque", en: "Italian painting is famous everywhere" }, accept: ["painting", "paint", "painting as an art", "painted art"], hint: "\"peet-TOO-ra\" — hold the tt. The art, or wall paint (pittura fresca = wet paint); one framed painting is un quadro (u35)." },
+        { id: "it-u96l1-laffresco", type: "vocab", front: "l'affresco", reading: "laffresco", meaning: "fresco", example: { jp: "Gli affreschi di questa chiesa sono stati puliti, quindi adesso i colori sembrano nuovi.", en: "The frescoes in this church have been cleaned, so now the colours look new." }, drill: { jp: "L'affresco copre tutto il muro", en: "The fresco covers the whole wall" }, accept: ["wall painting", "mural", "fresco painting", "frescoes"], hint: "\"af-FRES-ko\" — hold the ff. Masculine: un affresco. Painted 'a fresco', on fresh plaster, before it dries." },
+        { id: "it-u96l1-ilcapolavoro", type: "vocab", front: "il capolavoro", reading: "ilcapolavoro", meaning: "masterpiece", example: { jp: "È considerato il capolavoro di Leonardo, benché lui stesso non lo ritenesse finito.", en: "It's considered Leonardo's masterpiece, although he himself didn't consider it finished." }, drill: { jp: "Tutti vogliono vedere il capolavoro", en: "Everyone wants to see the masterpiece" }, accept: ["masterwork", "magnum opus", "great work", "chef-d'oeuvre"], hint: "\"ka-po-la-VOH-ro\" — capo (head) + lavoro (work). Plural i capolavori." },
+        { id: "it-u96l1-loperadarte", type: "vocab", front: "l'opera d'arte", reading: "loperadarte", meaning: "artwork", example: { jp: "Un'opera d'arte non deve per forza essere bella, purché ci faccia pensare.", en: "A work of art doesn't necessarily have to be beautiful, as long as it makes us think." }, drill: { jp: "L'opera d'arte vale milioni", en: "The artwork is worth millions" }, accept: ["work of art", "art piece", "piece of art", "artistic work"], hint: "\"LOH-peh-ra DAR-teh\" — feminine: un'opera d'arte. L'opera alone is also opera, the music." },
+        { id: "it-u96l1-loscultore", type: "vocab", front: "lo scultore", reading: "loscultore", meaning: "sculptor", example: { jp: "Lo scultore lavorava il marmo con tanta pazienza che ogni opera richiedeva anni.", en: "The sculptor worked the marble with such patience that every piece took years." }, drill: { jp: "Lo scultore lavora il marmo", en: "The sculptor works the marble" }, accept: ["carver", "statue maker", "sculptress", "stone carver"], hint: "\"skool-TOH-reh\" — lo, not il (s + consonant). Feminine: la scultrice." },
+      ],
+    },
+    {
+      id: "it-u96l2",
+      unit: 96,
+      lesson: 2,
+      title: "Lo stile",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Describe an artist's style — figurative or abstract, traditional or avant-garde — and say what a portrait or still life shows.",
+      items: [
+        { id: "it-u96l2-lostile", type: "vocab", front: "lo stile", reading: "lostile", meaning: "style", example: { jp: "Riconosci subito lo stile di Caravaggio, perché usa la luce come nessun altro.", en: "You recognise Caravaggio's style at once, because he uses light like nobody else." }, drill: { jp: "Lo stile è molto personale", en: "The style is very personal" }, accept: ["manner", "fashion", "look", "artistic manner"], hint: "\"STEE-leh\" — lo, not il (s + consonant). Lo stile di vita (u67) = lifestyle." },
+        { id: "it-u96l2-lavanguardia", type: "vocab", front: "l'avanguardia", reading: "lavanguardia", meaning: "avant-garde", example: { jp: "Il Futurismo era un'avanguardia che voleva cancellare il passato, perciò odiava i musei.", en: "Futurism was an avant-garde movement that wanted to wipe out the past, so it hated museums." }, drill: { jp: "L'avanguardia rifiuta la tradizione", en: "The avant-garde rejects tradition" }, accept: ["vanguard", "experimental art", "cutting edge", "forefront"], hint: "\"a-van-GWAR-dya\" — feminine: un'avanguardia. Also the front line of an army. All'avanguardia = cutting-edge." },
+        { id: "it-u96l2-lestetica", type: "vocab", front: "l'estetica", reading: "lestetica", meaning: "aesthetics", example: { jp: "Per lui l'estetica conta più di tutto, quindi le sue sedie sono belle ma poco comode.", en: "For him aesthetics matter more than anything, so his chairs are beautiful but not very comfortable." }, drill: { jp: "L'estetica non è tutto", en: "Aesthetics aren't everything" }, accept: ["aesthetic", "philosophy of art", "visual appeal", "appearance"], hint: "\"es-TEH-tee-ka\" — feminine: un'estetica. Estetico = aesthetic; un centro estetico is a beauty salon." },
+        { id: "it-u96l2-figurativo", type: "vocab", front: "figurativo", reading: "figurativo", meaning: "figurative", example: { jp: "Benché abbia cominciato con l'arte figurativa, negli ultimi anni è passato all'astratto.", en: "Although he started out with figurative art, in recent years he has moved to abstraction." }, drill: { jp: "Il suo stile è figurativo", en: "His style is figurative" }, accept: ["representational", "realistic", "pictorial", "non-abstract"], hint: "\"fee-goo-ra-TEE-vo\" — stress on TEE. Art that shows recognisable things; its opposite is l'arte astratta." },
+        { id: "it-u96l2-ilritratto", type: "vocab", front: "il ritratto", reading: "ilritratto", meaning: "portrait", example: { jp: "Nel ritratto la donna sorride appena, eppure sembra che sappia qualcosa che noi non sappiamo.", en: "In the portrait the woman barely smiles, and yet she seems to know something we don't." }, drill: { jp: "Il ritratto è appeso in soggiorno", en: "The portrait hangs in the living room" }, accept: ["likeness", "portraiture", "picture of a person", "painted portrait"], hint: "\"ree-TRAT-to\" — hold the tt. From ritrarre, to portray. Un autoritratto = a self-portrait." },
+        { id: "it-u96l2-lanaturamorta", type: "vocab", front: "la natura morta", reading: "lanaturamorta", meaning: "still life", example: { jp: "In una natura morta anche un limone può diventare interessante, se l'artista sa usare la luce.", en: "In a still life even a lemon can become interesting, if the artist knows how to use light." }, drill: { jp: "La natura morta non mi interessa", en: "Still life doesn't interest me" }, accept: ["still-life painting", "painting of objects", "nature morte", "still life picture"], hint: "\"na-TOO-ra MOR-ta\" — literally 'dead nature'. Feminine; plural le nature morte." },
+      ],
+    },
+    {
+      id: "it-u96l3",
+      unit: 96,
+      lesson: 3,
+      title: "La critica",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Give a critical judgement of a work — praise what deserves it, pan what is trite — and back the verdict with reasons.",
+      items: [
+        { id: "it-u96l3-ilcritico", type: "vocab", front: "il critico", reading: "ilcritico", meaning: "critic", example: { jp: "Il critico che ha scritto la recensione non ha neanche visto lo spettacolo, o almeno così sembra.", en: "The critic who wrote the review didn't even see the show, or at least that's how it looks." }, drill: { jp: "Il critico non ha capito niente", en: "The critic didn't understand a thing" }, accept: ["reviewer", "art critic", "commentator", "pundit"], hint: "\"KREE-tee-ko\" — stress on KREE; plural i critici, with a soft c. Also an adjective: un momento critico = a critical moment." },
+        { id: "it-u96l3-lacritica", type: "vocab", front: "la critica", reading: "lacritica", meaning: "critique", example: { jp: "Accetto qualsiasi critica, purché sia onesta e mi aiuti a migliorare.", en: "I accept any criticism, as long as it's honest and helps me improve." }, drill: { jp: "La critica ha elogiato il film", en: "The critics praised the film" }, accept: ["criticism", "critical review", "appraisal", "critical analysis"], hint: "\"KREE-tee-ka\" — stress on KREE. One critical comment, or the critics as a body: la critica è divisa = the critics are split." },
+        { id: "it-u96l3-stroncare", type: "vocab", front: "stroncare", reading: "stroncare", meaning: "to pan (a work)", example: { jp: "I giornali hanno stroncato il film, eppure al pubblico è piaciuto moltissimo.", en: "The papers panned the film, and yet the public loved it." }, drill: { jp: "Hanno deciso di stroncare il romanzo", en: "They decided to pan the novel" }, accept: ["to pan", "to slate", "to tear apart", "to savage"], hint: "\"stron-KAH-reh\" — stress on KAH. Literally to cut off: stroncare una carriera = to cut a career short. Una stroncatura = a savage review." },
+        { id: "it-u96l3-elogiare", type: "vocab", front: "elogiare", reading: "elogiare", meaning: "to commend", example: { jp: "Il capo ha elogiato il lavoro della squadra, anche se il progetto era in ritardo.", en: "The boss commended the team's work, even though the project was running late." }, drill: { jp: "Tutti vogliono elogiare il suo coraggio", en: "Everyone wants to praise his courage" }, accept: ["to praise", "to extol", "to compliment", "to speak highly of"], hint: "\"eh-loh-JAH-reh\" — g before i is a soft j, and the i is silent: elogio, elogi. L'elogio = the praise, the eulogy." },
+        { id: "it-u96l3-banale", type: "vocab", front: "banale", reading: "banale", meaning: "trite", example: { jp: "La trama è così banale che dopo dieci minuti avevo già capito come sarebbe finita.", en: "The plot is so trite that after ten minutes I'd already worked out how it would end." }, drill: { jp: "Il discorso era piuttosto banale", en: "The speech was rather trite" }, accept: ["banal", "trivial", "commonplace", "unoriginal"], hint: "\"ba-NAH-leh\" — stress on NAH; same for both genders. In speech also 'obvious': non è banale = it's not as simple as it looks." },
+        { id: "it-u96l3-ilgiudizio", type: "vocab", front: "il giudizio", reading: "ilgiudizio", meaning: "judgement", example: { jp: "Prima di dare un giudizio sul romanzo, vorrei leggerlo fino alla fine.", en: "Before passing judgement on the novel, I'd like to read it to the end." }, drill: { jp: "Il giudizio del critico è severo", en: "The critic's judgement is harsh" }, accept: ["judgment", "verdict", "assessment", "evaluation"], hint: "\"joo-DEE-tsyoh\" — gi before u is a soft j. From il giudice (u83). Il Giudizio Universale = the Last Judgement in the Sistine Chapel." },
+      ],
+    },
+    {
+      id: "it-u96l4",
+      unit: 96,
+      lesson: 4,
+      title: "Interpretare",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Interpret a work of art — say what it depicts, what its symbols and metaphors mean, and where the artist's inspiration came from.",
+      items: [
+        { id: "it-u96l4-interpretare", type: "vocab", front: "interpretare", reading: "interpretare", meaning: "to interpret", example: { jp: "Ogni lettore può interpretare la poesia a modo suo, purché sappia spiegare perché.", en: "Every reader can interpret the poem in their own way, as long as they can explain why." }, drill: { jp: "Non è facile interpretare questo quadro", en: "It isn't easy to interpret this painting" }, accept: ["to construe", "to make sense of", "to explain the meaning of", "to play a role"], hint: "\"een-ter-preh-TAH-reh\" — stress on TAH. Also to act a role: interpreta Amleto. L'interprete = the interpreter." },
+        { id: "it-u96l4-ilsimbolo", type: "vocab", front: "il simbolo", reading: "ilsimbolo", meaning: "symbol", example: { jp: "Nel quadro l'uccello bianco è un simbolo di pace, ma alcuni critici pensano che rappresenti l'anima.", en: "In the painting the white bird is a symbol of peace, but some critics think it represents the soul." }, drill: { jp: "Il simbolo della città è il lupo", en: "The symbol of the city is the wolf" }, accept: ["emblem", "sign", "token", "icon"], hint: "\"SEEM-bo-lo\" — stress on SEEM. Plural i simboli. Simbolico = symbolic." },
+        { id: "it-u96l4-lametafora", type: "vocab", front: "la metafora", reading: "lametafora", meaning: "metaphor", example: { jp: "Quando diciamo che la vita è un viaggio, usiamo una metafora che tutti capiscono.", en: "When we say that life is a journey, we're using a metaphor everyone understands." }, drill: { jp: "La metafora del viaggio è molto comune", en: "The journey metaphor is very common" }, accept: ["figure of speech", "image", "trope", "imagery"], hint: "\"meh-TAH-fo-ra\" — stress on TAH, not FO. Feminine; plural le metafore. Fuor di metafora = to put it plainly." },
+        { id: "it-u96l4-raffigurare", type: "vocab", front: "raffigurare", reading: "raffigurare", meaning: "to depict", example: { jp: "L'affresco raffigura una battaglia, anche se a prima vista sembra una festa.", en: "The fresco depicts a battle, even though at first sight it looks like a party." }, drill: { jp: "L'artista voleva raffigurare la guerra", en: "The artist wanted to depict war" }, accept: ["to portray", "to picture", "to illustrate", "to render"], hint: "\"raf-fee-goo-RAH-reh\" — hold the ff. Built on la figura. Cosa raffigura? = what does it show?" },
+        { id: "it-u96l4-suggestivo", type: "vocab", front: "suggestivo", reading: "suggestivo", meaning: "evocative", example: { jp: "Il paesaggio al tramonto è così suggestivo che molti artisti l'hanno dipinto.", en: "The landscape at sunset is so evocative that many artists have painted it." }, drill: { jp: "È un posto molto suggestivo", en: "It's a very atmospheric place" }, accept: ["atmospheric", "striking", "haunting", "moving"], hint: "\"sood-jes-TEE-vo\" — false friend: evocative, atmospheric, NOT 'suggestive' in the risqué sense." },
+        { id: "it-u96l4-lispirazione", type: "vocab", front: "l'ispirazione", reading: "lispirazione", meaning: "inspiration", example: { jp: "Molti artisti cercano l'ispirazione nella natura, mentre altri la trovano nel dolore.", en: "Many artists look for inspiration in nature, while others find it in pain." }, drill: { jp: "L'ispirazione arriva quando vuole", en: "Inspiration comes when it pleases" }, accept: ["muse", "creative spark", "stimulus", "creative impulse"], hint: "\"ees-pee-ra-TSYOH-neh\" — feminine: un'ispirazione. Ispirarsi a = to draw inspiration from." },
+      ],
+    },
   ],
 };
