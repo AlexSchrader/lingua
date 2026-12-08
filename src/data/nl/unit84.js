@@ -1,18 +1,84 @@
-// NL Unit 84 — Vocabulary 11 (B1) (slot: coverage-b1-11) — B1
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
+// NL Unit 84 — Feestdagen en tradities ("Holidays and traditions") — B1
+// Slot u84, coverage strand: the Dutch year — Sinterklaas, Christmas and New Year,
+// 4 and 5 May, carnival and other ways people celebrate. Already carded and used
+// freely: het vuurwerk, de oliebol, de kerst, oud en nieuw, Koningsdag (u40);
+// de oorlog and de vrede are u55's. Refills: de pepernoot, de chocoladeletter,
+// de surprise, de kerstboom, de jaarwisseling, de stilte, het monument, vasten…
 // lang/unit/lesson are stamped in src/data/index.js.
 export const NL_UNIT84 = {
   id: "nl-u84",
   lang: "nl",
-  title: "Vocabulary 11 (B1)",
+  title: "Feestdagen en tradities",
   order: 84,
   stage: "b1",
   lessons: [
-    { id: "nl-u84l1", title: "Lesson 1", locked: true },
-    { id: "nl-u84l2", title: "Lesson 2", locked: true },
-    { id: "nl-u84l3", title: "Lesson 3", locked: true },
-    { id: "nl-u84l4", title: "Lesson 4", locked: true },
+    {
+      id: "nl-u84l1",
+      unit: 84,
+      lesson: 1,
+      title: "Sinterklaas: presents, poems and pepernoten",
+      cefr: "B1",
+      dominantMode: "recognize",
+      canDo: "Take part in Sinterklaas: talk about the evening of presents, the sweets, the home-made surprises and the poems.",
+      items: [
+        { id: "nl-u84l1-pakjesavond", type: "vocab", front: "de pakjesavond", reading: "depakjesavond", meaning: "Sinterklaas present evening", example: { jp: "Op pakjesavond zingen we liedjes, en daarna staat er een zak met cadeaus voor de deur.", en: "On present evening we sing songs, and then there's a sack of presents at the door." }, accept: ["present evening", "evening of presents", "St Nicholas' Eve"], drill: { jp: "De pakjesavond was erg gezellig", en: "Present evening was really cosy" }, hint: "PAK-yes-aa-vont. Plural: pakjesavonden. pakjes (parcels) + de avond. 5 December, the eve of Sinterklaas's birthday — the big present night for Dutch children, not Christmas." },
+        { id: "nl-u84l1-pepernoot", type: "vocab", front: "de pepernoot", reading: "depepernoot", meaning: "spiced Sinterklaas biscuit", example: { jp: "Weken voor Sinterklaas liggen de pepernoten al in de supermarkt, en veel mensen vinden dat te vroeg.", en: "Weeks before Sinterklaas the pepernoten are already in the supermarket, and lots of people think that's too early." }, accept: ["spiced biscuit", "spice nut", "small gingerbread biscuit"], drill: { jp: "De pepernoot is klein en rond", en: "The pepernoot is small and round" }, hint: "PAY-per-noht. Plural: pepernoten, and mostly used in the plural. Strictly the soft square ones; the little crunchy round ones are kruidnoten — but nearly everyone calls those pepernoten too." },
+        { id: "nl-u84l1-chocoladeletter", type: "vocab", front: "de chocoladeletter", reading: "dechocoladeletter", meaning: "chocolate letter", example: { jp: "Iedereen krijgt van Sinterklaas een chocoladeletter, meestal de letter van zijn eigen naam.", en: "Everyone gets a chocolate letter from Sinterklaas, usually the letter of their own name." }, accept: ["letter made of chocolate", "chocolate initial", "Sinterklaas chocolate letter"], drill: { jp: "De chocoladeletter is al op", en: "The chocolate letter is already finished" }, hint: "sho-ko-LAA-de-let-ter, ch said sh. Plural: chocoladeletters. The classic gift: the first letter of your name in chocolate. Op = all gone: de chocola is op." },
+        { id: "nl-u84l1-surprise", type: "vocab", front: "de surprise", reading: "desurprise", meaning: "surprise (home-made disguised gift)", example: { jp: "Voor mijn surprise heb ik van een oude doos een kleine fiets gemaakt, en het cadeau zit erin.", en: "For my surprise I made a little bike out of an old box, and the present is inside." }, accept: ["disguised present", "home-made gift wrapping", "crafted gift (Sinterklaas)"], drill: { jp: "De surprise is een grote vis", en: "The surprise is a big fish" }, hint: "suur-PREE-ze, French-style. Plural: surprises. Not just any surprise (that's de verrassing, u40): a home-made disguise around a gift for the person whose name you drew (lootjes trekken) — always with a poem." },
+        { id: "nl-u84l1-schoorsteen", type: "vocab", front: "de schoorsteen", reading: "deschoorsteen", meaning: "chimney", example: { jp: "Kinderen zetten hun schoen bij de schoorsteen en hopen dat er de volgende ochtend iets in zit.", en: "Children put their shoe by the chimney and hope there'll be something in it the next morning." }, accept: ["smokestack", "flue", "fireplace chimney"], drill: { jp: "De schoorsteen is erg vies", en: "The chimney is very dirty" }, hint: "SKHOHR-stayn, sch = s + throat g. Plural: schoorstenen. No fireplace? The shoe goes by the radiator or the back door instead." },
+        { id: "nl-u84l1-gedicht", type: "vocab", front: "het gedicht", reading: "hetgedicht", meaning: "poem", example: { jp: "Bij elke surprise hoort een gedicht, en dat lees je voor terwijl iedereen luistert.", en: "Every surprise comes with a poem, and you read it aloud while everyone listens." }, accept: ["verse", "rhyme", "piece of poetry"], drill: { jp: "Het gedicht rijmt helemaal niet", en: "The poem doesn't rhyme at all" }, hint: "khe-DICHT, throat g and ch. A het-word; plural gedichten. From dichten = to write poetry; de dichter = poet. Sinterklaas poems rhyme badly on purpose and gently tease the receiver." },
+      ],
+    },
+    {
+      id: "nl-u84l2",
+      unit: 84,
+      lesson: 2,
+      title: "Christmas and New Year's Eve",
+      cefr: "B1",
+      dominantMode: "recall",
+      canDo: "Talk about Christmas and New Year's Eve in the Netherlands: the tree, the decorations, the work hamper, the countdown and the fireworks.",
+      items: [
+        { id: "nl-u84l2-kerstboom", type: "vocab", front: "de kerstboom", reading: "dekerstboom", meaning: "Christmas tree", example: { jp: "Zodra Sinterklaas weg is, zetten veel mensen de kerstboom in de kamer.", en: "As soon as Sinterklaas has gone, lots of people put the Christmas tree up in the living room." }, accept: ["xmas tree", "fir tree (Christmas)", "Christmas fir"], drill: { jp: "De kerstboom staat bij het raam", en: "The Christmas tree is by the window" }, hint: "KERST-bohm. Plural: kerstbomen. de kerst (u40) + de boom. Most Dutch families wait until Sinterklaas is over, on 6 December." },
+        { id: "nl-u84l2-versieren", type: "vocab", front: "versieren", reading: "versieren", meaning: "to decorate", example: { jp: "We gaan vanavond de kerstboom versieren, en de kinderen mogen helpen.", en: "We're going to decorate the Christmas tree tonight, and the children are allowed to help." }, accept: ["adorn", "trim (a tree)", "deck out"], drill: { jp: "Wie gaat de kamer versieren", en: "Who's going to decorate the room" }, hint: "fer-SEE-ren. versierde, heeft versierd. de versiering = decoration. Slang: iemand versieren = to chat someone up." },
+        { id: "nl-u84l2-kerstpakket", type: "vocab", front: "het kerstpakket", reading: "hetkerstpakket", meaning: "Christmas hamper (from your employer)", example: { jp: "Elk jaar krijgen alle werknemers een kerstpakket, maar dit jaar was het een cadeaubon.", en: "Every year all employees get a Christmas hamper, but this year it was a gift voucher." }, accept: ["Christmas box", "Christmas gift box", "hamper"], drill: { jp: "Het kerstpakket is erg groot", en: "The Christmas hamper is very big" }, hint: "KERST-pa-ket. A het-word (het pakket); plural kerstpakketten. A Dutch workplace tradition: food, wine or a gift card from your employer in December." },
+        { id: "nl-u84l2-jaarwisseling", type: "vocab", front: "de jaarwisseling", reading: "dejaarwisseling", meaning: "turn of the year", example: { jp: "Tijdens de jaarwisseling zijn veel huisdieren bang, omdat er overal vuurwerk is.", en: "Around the turn of the year many pets are scared, because there are fireworks everywhere." }, accept: ["changing of the year", "year's end", "New Year changeover"], drill: { jp: "De jaarwisseling was dit jaar rustig", en: "New Year was quiet this year" }, hint: "YAAR-wis-se-ling. Plural: jaarwisselingen. het jaar + wisselen (to change). The news word; at home you say oud en nieuw (u40)." },
+        { id: "nl-u84l2-aftellen", type: "vocab", front: "aftellen", reading: "aftellen", meaning: "to count down", example: { jp: "Om twaalf uur 's nachts tellen we samen af, en daarna wenst iedereen elkaar gelukkig nieuwjaar.", en: "At midnight we count down together, and after that everyone wishes each other a happy New Year." }, accept: ["do the countdown", "count backwards", "count the days"], drill: { jp: "We gaan samen aftellen", en: "We're going to count down together" }, hint: "AF-tel-len, separable: we tellen af, we hebben afgeteld. tellen (u38) + af. Also = to count the days: ik tel af tot de vakantie." },
+        { id: "nl-u84l2-afsteken", type: "vocab", front: "afsteken", reading: "afsteken", meaning: "to set off (fireworks)", example: { jp: "In steeds meer gemeenten mag je zelf geen vuurwerk meer afsteken, omdat er elk jaar ongelukken gebeuren.", en: "In more and more municipalities you're no longer allowed to set off fireworks yourself, because accidents happen every year." }, accept: ["let off", "light (fireworks)", "launch (fireworks)"], drill: { jp: "Mogen we het vuurwerk nu afsteken", en: "Can we set the fireworks off now" }, hint: "AF-stay-ken, separable: we steken af, we hebben afgestoken. Used for fireworks — and for speeches: een speech afsteken." },
+      ],
+    },
+    {
+      id: "nl-u84l3",
+      unit: 84,
+      lesson: 3,
+      title: "4 and 5 May: remembrance and liberation",
+      cefr: "B1",
+      dominantMode: "recognize",
+      canDo: "Understand 4 and 5 May: remembering the war dead with two minutes of silence, the flag at half mast, and celebrating liberation.",
+      items: [
+        { id: "nl-u84l3-herdenken", type: "vocab", front: "herdenken", reading: "herdenken", meaning: "to commemorate", example: { jp: "Elk jaar herdenken we de mensen die in de oorlog zijn gestorven, ook de mensen die we niet kenden.", en: "Every year we commemorate the people who died in the war, including the people we never knew." }, accept: ["remember (the dead)", "honour the memory of", "pay tribute to"], drill: { jp: "Morgen gaan we de doden herdenken", en: "Tomorrow we're going to remember the dead" }, hint: "her-DEN-ken. herdacht, heeft herdacht — like denken. Not separable: her- stays put. Dodenherdenking is 4 May at 8 pm." },
+        { id: "nl-u84l3-herdenking", type: "vocab", front: "de herdenking", reading: "deherdenking", meaning: "commemoration", example: { jp: "De herdenking op de Dam is elk jaar op televisie, en veel mensen kijken thuis.", en: "The commemoration on the Dam is on television every year, and lots of people watch at home." }, accept: ["memorial service", "remembrance", "remembrance ceremony"], drill: { jp: "De herdenking begint om acht uur", en: "The commemoration starts at eight" }, hint: "her-DEN-king. Plural: herdenkingen. The national one is on the Dam in Amsterdam on 4 May, with the king there." },
+        { id: "nl-u84l3-stilte", type: "vocab", front: "de stilte", reading: "destilte", meaning: "silence", example: { jp: "Om acht uur houdt het hele land twee minuten stilte, en zelfs de treinen stoppen.", en: "At eight o'clock the whole country keeps two minutes' silence, and even the trains stop." }, accept: ["quiet", "stillness", "hush"], drill: { jp: "De stilte duurde twee minuten", en: "The silence lasted two minutes" }, hint: "STIL-te. Plural: stiltes. From stil = quiet, still. Twee minuten stilte = two minutes' silence. In stilte = quietly, in private." },
+        { id: "nl-u84l3-vlag", type: "vocab", front: "de vlag", reading: "devlag", meaning: "flag", example: { jp: "Tijdens de herdenking hangt de vlag halfstok, en de volgende ochtend hangt hij weer bovenaan.", en: "During the commemoration the flag hangs at half mast, and the next morning it's back at the top." }, accept: ["banner", "national flag", "standard (flag)"], drill: { jp: "De vlag hangt uit het raam", en: "The flag is hanging out of the window" }, hint: "VLAKH, final g said like ch. Plural: vlaggen. Red, white and blue — plus an orange pennant on Koningsdag. Halfstok = at half mast." },
+        { id: "nl-u84l3-monument", type: "vocab", front: "het monument", reading: "hetmonument", meaning: "monument (memorial)", example: { jp: "Bij het monument in ons dorp leggen de kinderen van de basisschool elk jaar bloemen.", en: "Every year the children from the primary school lay flowers at the monument in our village." }, accept: ["memorial", "war memorial", "commemorative statue"], drill: { jp: "Het monument staat op het plein", en: "The monument is in the square" }, hint: "mo-nuu-MENT, stress at the end. A het-word; plural monumenten. Also a protected old building: een rijksmonument." },
+        { id: "nl-u84l3-bevrijding", type: "vocab", front: "de bevrijding", reading: "debevrijding", meaning: "liberation", example: { jp: "Na de herdenking vieren we de volgende dag de bevrijding, met festivals in het hele land.", en: "After the commemoration we celebrate the liberation the next day, with festivals all over the country." }, accept: ["release", "being set free", "emancipation (freeing)"], drill: { jp: "De bevrijding kwam in de lente", en: "The liberation came in the spring" }, hint: "be-FRAY-ding. bevrijden = to set free; vrij (u20) = free. 5 May is Bevrijdingsdag — a national holiday, though many employers only give the day off every five years." },
+      ],
+    },
+    {
+      id: "nl-u84l4",
+      unit: 84,
+      lesson: 4,
+      title: "Celebrating together: carnival, parades, fasting",
+      cefr: "B1",
+      dominantMode: "produce",
+      canDo: "Talk about the holidays and traditions you celebrate — public holidays, carnival, parades, dressing up and fasting.",
+      items: [
+        { id: "nl-u84l4-traditie", type: "vocab", front: "de traditie", reading: "detraditie", meaning: "tradition", example: { jp: "Bij ons is het een traditie dat de hele familie met kerst bij oma eet.", en: "In our family it's a tradition that the whole family eats at grandma's at Christmas." }, accept: ["custom", "convention", "age-old practice"], drill: { jp: "De traditie is heel oud", en: "The tradition is very old" }, hint: "tra-DEE-tsee, -tie said tsee. Plural: tradities. traditioneel = traditional." },
+        { id: "nl-u84l4-feestdag", type: "vocab", front: "de feestdag", reading: "defeestdag", meaning: "public holiday", example: { jp: "Op een feestdag zijn veel winkels gewoon open, maar de gemeente en de post zijn dicht.", en: "On a public holiday lots of shops are open as usual, but the town hall and the post office are closed." }, accept: ["bank holiday", "festive day", "day of celebration"], drill: { jp: "De feestdag valt dit jaar op zaterdag", en: "The holiday falls on a Saturday this year" }, hint: "FAYST-dakh. Plural: feestdagen. het feest (u40) + de dag. Fijne feestdagen! = Happy holidays! — the December card wish." },
+        { id: "nl-u84l4-carnaval", type: "vocab", front: "het carnaval", reading: "hetcarnaval", meaning: "carnival", example: { jp: "Met carnaval is het in Maastricht drie dagen feest, terwijl het in Amsterdam een gewone week is.", en: "At carnival it's party time in Maastricht for three days, while in Amsterdam it's an ordinary week." }, accept: ["Mardi Gras", "carnival season", "Shrovetide festival"], drill: { jp: "Het carnaval van Maastricht is beroemd", en: "The Maastricht carnival is famous" }, hint: "KAR-naa-val. A het-word, mostly without the article: met carnaval. Big in the Catholic south (Brabant, Limburg) — 'below the rivers'. Up north most people barely notice it." },
+        { id: "nl-u84l4-optocht", type: "vocab", front: "de optocht", reading: "deoptocht", meaning: "parade (procession)", example: { jp: "De optocht komt om twee uur door onze straat, dus we gaan vroeg buiten staan.", en: "The parade comes through our street at two o'clock, so we'll go and stand outside early." }, accept: ["procession", "street parade", "march (festive)"], drill: { jp: "De optocht was erg lang", en: "The parade was very long" }, hint: "OP-tokht, two throat sounds. Plural: optochten. Carnival has one, and so does Sinterklaas's arrival (de intocht)." },
+        { id: "nl-u84l4-zichverkleden", type: "vocab", front: "zich verkleden", reading: "zichverkleden", meaning: "to dress up (in costume)", example: { jp: "Met carnaval verkleedt bijna iedereen zich, en sommige mensen werken het hele jaar aan hun pak.", en: "At carnival almost everyone dresses up, and some people work on their costume all year." }, accept: ["put on a costume", "dress up", "disguise yourself"], drill: { jp: "Hij wil zich verkleden als piraat", en: "He wants to dress up as a pirate" }, hint: "fer-KLAY-den, reflexive: ik verkleed me, hij verkleedt zich, hij heeft zich verkleed. Also simply = to change clothes. Verkleed als = dressed up as." },
+        { id: "nl-u84l4-vasten", type: "vocab", front: "vasten", reading: "vasten", meaning: "to fast", example: { jp: "Tijdens de ramadan vasten veel moslims de hele dag, en 's avonds eten ze samen met familie.", en: "During Ramadan many Muslims fast all day, and in the evening they eat together with family." }, accept: ["go without food", "not eat (fasting)", "abstain from food"], drill: { jp: "Mijn buurman gaat morgen vasten", en: "My neighbour is going to fast tomorrow" }, hint: "FAS-ten, v ≈ f. vastte, heeft gevast. Ramadan ends with het Suikerfeest; many Christians traditionally fast in the weeks before Pasen (u40)." },
+      ],
+    },
   ],
 };
