@@ -1,18 +1,90 @@
-// IT Unit 110 — Register 4 — written, public and institutional voice (slot: register-4) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
-// lang/unit/lesson are stamped in src/data/index.js.
+// IT Unit 110 — Registro 4 — la voce scritta (slot: register) — B2
+// The written, public voice. Lessons 1–2 are new verbs of history and biography
+// whose EXAMPLES are narrative prose in the PASSATO REMOTO (regnò, sconfissero,
+// giunse, sorse, scomparve, intraprese…) — the tense the learner meets in every
+// history book, encyclopedia and novel, taught here for recognition; the drills
+// keep the infinitive. Lessons 3–4 are burocratese: the notices and forms of an
+// Italian office. B1 u73/u83 own recarsi, effettuare, fornire, usufruire,
+// provvedere; u41 owns il modulo, la domanda, lo sportello, la firma.
+// FREE: Augusto, Garibaldi, Cartagine, Mediterraneo, Tevere, Francia, Polo, Cina, Oscar, India
 export const IT_UNIT110 = {
   id: "it-u110",
   lang: "it",
-  title: "Register 4 — written, public and institutional voice",
+  title: "Registro 4 — la voce scritta",
   order: 110,
   stage: "b2",
   lessons: [
-    { id: "it-u110l1", title: "Lesson 1", locked: true },
-    { id: "it-u110l2", title: "Lesson 2", locked: true },
-    { id: "it-u110l3", title: "Lesson 3", locked: true },
-    { id: "it-u110l4", title: "Lesson 4", locked: true },
+    // Lesson 1: history in the passato remoto.
+    {
+      id: "it-u110l1",
+      unit: 110,
+      lesson: 1,
+      title: "C'era una volta",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Read a paragraph of Italian history written in the passato remoto — who reigned, who was defeated, where a city arose — and recognise the irregular forms (sconfisse, giunse, sorse, scomparve).",
+      items: [
+        { id: "it-u110l1-regnare", type: "vocab", front: "regnare", reading: "regnare", meaning: "to reign", example: { jp: "Augusto regnò su Roma per oltre quarant'anni, e durante il suo regno l'impero conobbe un lungo periodo di pace.", en: "Augustus reigned over Rome for more than forty years, and during his reign the empire knew a long period of peace." }, drill: { jp: "Il re vuole regnare per sempre", en: "The king wants to reign forever" }, accept: ["to rule", "to be on the throne", "to be king", "to be queen"], hint: "\"reh-NYAH-reh\" — gn as in bagno. Passato remoto: regnò, regnarono. Il regno (u95) is the kingdom; figuratively, regnava il silenzio = silence reigned." },
+        { id: "it-u110l1-sconfiggere", type: "vocab", front: "sconfiggere", reading: "sconfiggere", meaning: "to vanquish", example: { jp: "Dopo una lunga guerra i Romani sconfissero Cartagine, e così il Mediterraneo diventò un mare romano.", en: "After a long war the Romans defeated Carthage, and so the Mediterranean became a Roman sea." }, drill: { jp: "È difficile sconfiggere la paura", en: "It's hard to defeat fear" }, accept: ["to defeat", "to beat", "to conquer", "to overcome"], hint: "\"skon-FEED-jeh-reh\" — conjugates like friggere: sconfisse, sconfissero, past participle sconfitto. La sconfitta = defeat. Stronger than battere." },
+        { id: "it-u110l1-giungere", type: "vocab", front: "giungere", reading: "giungere", meaning: "to come to", example: { jp: "Garibaldi giunse in Sicilia nel 1860 con mille uomini, e in pochi mesi conquistò l'isola.", en: "Garibaldi reached Sicily in 1860 with a thousand men, and in a few months he conquered the island." }, drill: { jp: "La notizia deve giungere a tutti", en: "The news must reach everyone" }, accept: ["to arrive", "to reach", "to get to", "to come"], hint: "\"JOON-jeh-reh\" — the written arrivare: giunse, giunsero, è giunto. Giungere a una conclusione = to come to a conclusion. Rare in casual speech." },
+        { id: "it-u110l1-sorgere", type: "vocab", front: "sorgere", reading: "sorgere", meaning: "to rise up", example: { jp: "Roma sorse vicino al Tevere, e in pochi secoli diventò la città più importante del mondo antico.", en: "Rome arose near the Tiber, and within a few centuries it became the most important city of the ancient world." }, drill: { jp: "Ogni mattina vedo sorgere il sole", en: "Every morning I watch the sun rise" }, accept: ["to rise", "to arise", "to spring up", "to stand (of a town)"], hint: "\"SOR-jeh-reh\" — sorse, sorsero, è sorto. The sun rises (sorge), a town stands (sorge sul fiume), a doubt arises (sorge un dubbio)." },
+        { id: "it-u110l1-scomparire", type: "vocab", front: "scomparire", reading: "scomparire", meaning: "to pass away", example: { jp: "Leonardo scomparve in Francia nel 1519, dove aveva passato gli ultimi anni della sua vita.", en: "Leonardo passed away in France in 1519, where he had spent the last years of his life." }, drill: { jp: "Non voglio scomparire dalla tua vita", en: "I don't want to vanish from your life" }, accept: ["to disappear", "to vanish", "to die", "to be gone"], hint: "\"skom-pa-REE-reh\" — scomparve (or scomparì), è scomparso. Of things it means to vanish; of people in the news, to pass away: è scomparso ieri il poeta." },
+        { id: "it-u110l1-proclamare", type: "vocab", front: "proclamare", reading: "proclamare", meaning: "to proclaim", example: { jp: "Nel 1946 gli italiani votarono al referendum, e pochi giorni dopo fu proclamata la Repubblica.", en: "In 1946 Italians voted in the referendum, and a few days later the Republic was proclaimed." }, drill: { jp: "Il presidente vuole proclamare la vittoria", en: "The president wants to proclaim victory" }, accept: ["to declare", "to announce", "to pronounce", "to declare officially"], hint: "\"pro-kla-MAH-reh\" — proclamò, fu proclamato. To announce officially: proclamare il vincitore. Proclamare uno sciopero = to call a strike." },
+      ],
+    },
+    // Lesson 2: a life story in the passato remoto.
+    {
+      id: "it-u110l2",
+      unit: 110,
+      lesson: 2,
+      title: "Una vita",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Follow a biography written in the passato remoto — where someone emigrated and settled, what they undertook, when they made their debut and when they withdrew.",
+      items: [
+        { id: "it-u110l2-emigrare", type: "vocab", front: "emigrare", reading: "emigrare", meaning: "to emigrate", example: { jp: "Mio nonno emigrò in America nel 1920, perché in Sicilia non c'era lavoro per tutti.", en: "My grandfather emigrated to America in 1920, because in Sicily there wasn't work for everyone." }, drill: { jp: "Molti giovani pensano di emigrare", en: "Many young people are thinking of emigrating" }, accept: ["to move abroad", "to leave one's country", "to migrate", "to relocate abroad"], hint: "\"eh-mee-GRAH-reh\" — emigrò; perfect with essere: è emigrato. Seen from the country left behind; immigrare is the view from the arrival." },
+        { id: "it-u110l2-stabilirsi", type: "vocab", front: "stabilirsi", reading: "stabilirsi", meaning: "to settle", example: { jp: "Dopo la guerra la famiglia si stabilì a Torino, dove il padre trovò lavoro in una fabbrica.", en: "After the war the family settled in Turin, where the father found work in a factory." }, drill: { jp: "Luca deve stabilirsi a Milano", en: "Luca has to settle in Milan" }, accept: ["to settle down", "to establish oneself", "to set up home", "to take up residence"], hint: "\"sta-bee-LEER-see\" — si stabilì, si stabilirono. To settle somewhere for good. Without -si, stabilire = to establish, to fix (a rule, a date)." },
+        { id: "it-u110l2-intraprendere", type: "vocab", front: "intraprendere", reading: "intraprendere", meaning: "to undertake", example: { jp: "Nel 1271 Marco Polo intraprese un lungo viaggio verso la Cina, che poi raccontò in un libro famoso.", en: "In 1271 Marco Polo undertook a long journey to China, which he later told in a famous book." }, drill: { jp: "Vorrei intraprendere una nuova carriera", en: "I'd like to embark on a new career" }, accept: ["to embark on", "to take up", "to set out on", "to begin"], hint: "\"een-tra-PREN-deh-reh\" — like prendere: intraprese, intrapreso. A career, a journey, a course of study. L'imprenditore (entrepreneur) shares the root." },
+        { id: "it-u110l2-esordire", type: "vocab", front: "esordire", reading: "esordire", meaning: "to make one's debut", example: { jp: "Fellini esordì come regista nel 1950, e pochi anni dopo vinse il suo primo Oscar.", en: "Fellini made his debut as a director in 1950, and a few years later he won his first Oscar." }, drill: { jp: "Vuole esordire con un romanzo", en: "She wants to debut with a novel" }, accept: ["to debut", "to make a debut", "to start out", "to begin a career"], hint: "\"eh-zor-DEE-reh\" — an -isc- verb: esordisco, esordì. L'esordio = debut. Also how a speech opens: esordì dicendo che … = he began by saying that …" },
+        { id: "it-u110l2-ritirarsi", type: "vocab", front: "ritirarsi", reading: "ritirarsi", meaning: "to retire from", example: { jp: "Dopo quarant'anni di carriera il cantante si ritirò dalle scene, e da allora vive in campagna.", en: "After forty years in the business the singer retired from the stage, and since then he has lived in the country." }, drill: { jp: "Paolo deve ritirarsi dalla gara", en: "Paolo has to withdraw from the race" }, accept: ["to withdraw", "to retire", "to pull out", "to step down"], hint: "\"ree-tee-RAR-see\" — si ritirò. From the stage, a race, public life (to withdraw). Andare in pensione is the everyday \"to retire\" on a pension." },
+        { id: "it-u110l2-compiere", type: "vocab", front: "compiere", reading: "compiere", meaning: "to accomplish", example: { jp: "Colombo compì il suo primo viaggio nel 1492, quando giunse in America credendo di essere in India.", en: "Columbus made his first voyage in 1492, when he reached America believing he was in India." }, drill: { jp: "Spero di compiere un buon lavoro", en: "I hope to accomplish good work" }, accept: ["to carry out", "to complete", "to fulfil", "to perform"], hint: "\"KOM-pyeh-reh\" — irregular: compio, compì, compiuto. Compiere un dovere, un viaggio; compiere gli anni = to have a birthday: compio trent'anni." },
+      ],
+    },
+    // Lesson 3: burocratese — the verbs and formulas of an official notice.
+    {
+      id: "it-u110l3",
+      unit: 110,
+      lesson: 3,
+      title: "Burocratese",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Read an official notice and do what it actually asks — when your application must arrive, what rule you must comply with, where to sign and by which date.",
+      items: [
+        { id: "it-u110l3-pervenire", type: "vocab", front: "pervenire", reading: "pervenire", meaning: "to be received", example: { jp: "La domanda deve pervenire all'ufficio entro e non oltre il 30 giugno, altrimenti non sarà considerata.", en: "The application must reach the office by 30 June at the latest, otherwise it will not be considered." }, drill: { jp: "La lettera deve pervenire entro lunedì", en: "The letter must be received by Monday" }, accept: ["to reach", "to arrive", "to be delivered", "to come in"], hint: "\"per-veh-NEE-reh\" — like venire: perviene, pervenne, è pervenuto. The office word for arrivare: ci è pervenuta la Sua richiesta = we have received your request." },
+        { id: "it-u110l3-ottemperare", type: "vocab", front: "ottemperare", reading: "ottemperare", meaning: "to comply with", example: { jp: "Chi non ottempera alle norme di sicurezza rischia una multa salata, perciò è meglio controllare tutto.", en: "Anyone who doesn't comply with the safety rules risks a hefty fine, so it's worth checking everything." }, drill: { jp: "Bisogna ottemperare alla legge", en: "One must comply with the law" }, accept: ["to obey", "to comply", "to conform to", "to abide by"], hint: "\"ot-tem-peh-RAH-reh\" — always with a: ottemperare a un obbligo, a un ordine. Officialese for rispettare; nobody says it aloud." },
+        { id: "it-u110l3-suddetto", type: "vocab", front: "suddetto", reading: "suddetto", meaning: "aforementioned", example: { jp: "Il suddetto modulo va compilato e portato allo sportello, insieme al passaporto.", en: "The aforementioned form must be filled in and brought to the counter, together with your passport." }, drill: { jp: "Il suddetto documento è scaduto", en: "The above-mentioned document has expired" }, accept: ["above-mentioned", "aforesaid", "said", "previously mentioned"], hint: "\"sood-DET-toh\" — su + detto, \"said above\". It precedes the noun and agrees: la suddetta domanda, i suddetti signori." },
+        { id: "it-u110l3-incalce", type: "vocab", front: "in calce", reading: "incalce", meaning: "at the foot of the page", example: { jp: "Metta la firma in calce al modulo, altrimenti l'ufficio non potrà accettare la domanda.", en: "Put your signature at the foot of the form, otherwise the office won't be able to accept the application." }, drill: { jp: "La firma va messa in calce", en: "The signature goes at the bottom" }, accept: ["at the bottom", "at the foot", "below", "at the end of the document"], hint: "\"een KAL-cheh\" — calce here is the foot of a page (it also means lime, the building material). In calce al documento = at the bottom of it." },
+        { id: "it-u110l3-entroenonoltre", type: "vocab", front: "entro e non oltre", reading: "entroenonoltre", meaning: "no later than", example: { jp: "La tassa va pagata entro e non oltre il 15 marzo, altrimenti si paga anche una multa.", en: "The tax must be paid no later than 15 March, otherwise you also pay a fine." }, drill: { jp: "Pagare entro e non oltre venerdì", en: "Pay no later than Friday" }, accept: ["by and no later than", "not later than", "at the latest by", "by the deadline of"], hint: "\"EN-tro eh non OL-treh\" — entro (by) + non oltre (not beyond): the double lock on every deadline in an Italian form." },
+        { id: "it-u110l3-sipregadi", type: "vocab", front: "si prega di", reading: "sipregadi", meaning: "you are kindly requested to", example: { jp: "Si prega di spegnere il cellulare prima di entrare, visto che durante la lezione è vietato usarlo.", en: "You are kindly requested to switch off your phone before entering, since using it during the lesson is forbidden." }, drill: { jp: "Si prega di chiudere la porta", en: "Please close the door" }, accept: ["please", "kindly", "you are asked to", "you are requested to"], hint: "\"see PREH-ga dee\" — impersonal pregare: nobody asks, the notice does. Signs and forms; a person would say per favore." },
+      ],
+    },
+    // Lesson 4: forms and official notices — the nouns and verbs of an application.
+    {
+      id: "it-u110l4",
+      unit: 110,
+      lesson: 4,
+      title: "Moduli e avvisi",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Put together a formal application to an Italian office — the petition, what the applicant must enclose, the revenue stamp, the rules in force and the right you can make use of.",
+      items: [
+        { id: "it-u110l4-listanza", type: "vocab", front: "l'istanza", reading: "listanza", meaning: "formal petition", example: { jp: "Il cittadino ha presentato un'istanza al Comune, ma dopo tre mesi non ha ancora ricevuto risposta.", en: "The citizen submitted a formal petition to the council, but after three months he still hasn't had a reply." }, drill: { jp: "L'istanza è stata respinta", en: "The petition was rejected" }, accept: ["application", "petition", "formal request", "appeal"], hint: "\"ee-STAN-tsa\" — feminine: un'istanza. A written request to an authority. In prima istanza = in the first instance (also in court)." },
+        { id: "it-u110l4-ilrichiedente", type: "vocab", front: "il richiedente", reading: "ilrichiedente", meaning: "applicant", example: { jp: "Il richiedente deve avere almeno diciotto anni, altrimenti la domanda non viene accettata.", en: "The applicant must be at least eighteen, otherwise the application is not accepted." }, drill: { jp: "Il richiedente deve compilare il modulo", en: "The applicant must fill in the form" }, accept: ["claimant", "requester", "petitioner", "the person applying"], hint: "\"ree-kyeh-DEN-teh\" — the present participle of richiedere: \"the one requesting\". Same form for a woman: la richiedente." },
+        { id: "it-u110l4-allegare", type: "vocab", front: "allegare", reading: "allegare", meaning: "to enclose", example: { jp: "Alleghiamo il contratto a questa email, e Vi chiediamo di restituirlo entro una settimana.", en: "We enclose the contract with this email, and we ask you to return it within a week." }, drill: { jp: "Devo allegare una fotografia recente", en: "I have to enclose a recent photo" }, accept: ["to attach", "to append", "to include"], hint: "\"al-leh-GAH-reh\" — allego, alleghi (keep the h). Also for email: in allegato = attached; l'allegato = the attachment." },
+        { id: "it-u110l4-vigente", type: "vocab", front: "vigente", reading: "vigente", meaning: "in force", example: { jp: "Secondo la legge vigente chi guida con il cellulare in mano rischia una multa, anche se pochi lo sanno.", en: "Under the law in force, anyone who drives with a phone in their hand risks a fine, even though few people know it." }, drill: { jp: "Il regolamento vigente non lo permette", en: "The current regulations don't allow it" }, accept: ["current", "in effect", "valid", "applicable"], hint: "\"vee-JEN-teh\" — from vigere, to be in force. It follows the noun: la legge vigente, le norme vigenti. One form for both genders." },
+        { id: "it-u110l4-lamarcadabollo", type: "vocab", front: "la marca da bollo", reading: "lamarcadabollo", meaning: "revenue stamp", example: { jp: "Per la domanda serve una marca da bollo da sedici euro, che si può comprare anche alla posta.", en: "The application needs a sixteen-euro revenue stamp, which you can also buy at the post office." }, drill: { jp: "Ho comprato la marca da bollo", en: "I bought the revenue stamp" }, accept: ["tax stamp", "duty stamp", "official stamp", "stamp duty"], hint: "\"la MAR-ka da BOL-lo\" — a sticker sold at the tobacconist that pays the duty on official papers. Feminine. Not a postage stamp: that is il francobollo." },
+        { id: "it-u110l4-avvalersidi", type: "vocab", front: "avvalersi di", reading: "avvalersidi", meaning: "to avail oneself of", example: { jp: "Per questo lavoro ci siamo avvalsi di un esperto, perché nessuno di noi conosceva bene la legge.", en: "For this job we made use of an expert, because none of us knew the law well." }, drill: { jp: "Marco può avvalersi di un avvocato", en: "Marco can make use of a lawyer" }, accept: ["to make use of", "to use", "to take advantage of", "to exercise (a right)"], hint: "\"av-va-LER-see dee\" — like valere: mi avvalgo, si avvalse, avvalso. Legal register for usare: avvalersi della facoltà di non rispondere = to exercise the right not to answer." },
+      ],
+    },
   ],
 };
