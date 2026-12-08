@@ -199,18 +199,15 @@ function splitSenses(gloss) {
   // and splitting inside one left fragments like "plural)" as accepted answers.
   const g = String(gloss).replace(/\(.*?\)/g, " ");
   const out = [];
-  for (const part of g.split(/\s*[/,;]\s*/)) {
-    const m = part.trim().match(/^(.+?)\s+or\s+(.+)$/i);
-    if (m) {
-      const a = normalizeMeaning(m[1]);
-      const b = normalizeMeaning(m[2]);
-      if (ONE_WORD.test(a) && ONE_WORD.test(b) && !OR_FIXED.has(a) && !OR_FIXED.has(b)) {
-        out.push(a, b);
-        continue;
-      }
-    }
-    out.push(part);
-  }
+  g.split(/\s*[/,;]\s*/).forEach((raw, i) => {
+    let part = raw.trim();
+    // "legal standing, or a legal body": a later part may open with "or".
+    const lead = part.match(/^or\s+(.+)$/i);
+    if (i > 0 && lead && !OR_FIXED.has(normalizeMeaning(lead[1]))) part = lead[1];
+    const words = part.split(/\s+or\s+/i).map(normalizeMeaning);
+    if (words.length > 1 && words.every((w) => ONE_WORD.test(w) && !OR_FIXED.has(w))) out.push(...words);
+    else out.push(part);
+  });
   return out;
 }
 
@@ -240,10 +237,10 @@ const SPELLING_WORDS = new Map([
   ["plough", "plow"], ["sceptical", "skeptical"], ["judgement", "judgment"], ["ageing", "aging"],
   ["manoeuvre", "maneuver"], ["enrol", "enroll"], ["fulfil", "fulfill"], ["skilful", "skillful"],
   ["instalment", "installment"], ["mould", "mold"], ["smoulder", "smolder"], ["cosy", "cozy"],
-  ["moustache", "mustache"], ["jewellery", "jewelry"], ["cheque", "check"], ["tyre", "tire"],
+  ["moustache", "mustache"], ["jewellery", "jewelry"], ["fulfilment", "fulfillment"],
+  ["enrolment", "enrollment"], ["instalments", "installments"],
 ]);
-// "cheque"/"tyre" fold onto real words, but only ever on BOTH sides of one card's
-// comparison, so "check" can only pass on a card that already accepts "cheque".
+// Not folded on purpose: cheque/check and tyre/tire are different English words.
 // -re → -er only for the English words that actually have it. A general rule
 // turned French "septembre" into "september", letting the front pass as its own
 // meaning.
@@ -255,13 +252,18 @@ function foldWord(w) {
     .replace(/^(\p{L}{3,})our(s|ed|ing|ite|ites|able|ful|less|er|ers|ism)?$/u, "$1or$2")
     .replace(/^(\p{L}{3,})is(e|es|ed|ing|ation|ations|er|ers)$/u, "$1iz$2")
     .replace(/^(\p{L}{3,})ys(e|es|ed|ing)$/u, "$1yz$2")
-    .replace(RE_WORDS, (_, stem, suf = "") => `${stem}er${suf}`)
-    .replace(/^(\p{L}{2,}e)ll(ed|ing|er|ers)$/u, "$1l$2");
+    .replace(RE_WORDS, (_, stem, suf = "") => `${stem}er${suf === "d" ? "ed" : suf}`)
+    // travelled, signalled, dialled, totalled → one l. Only after a or e, so
+    // "filled" never becomes "filed".
+    .replace(/^(\p{L}{2,}[ae])ll(ed|ing|er|ers)$/u, "$1l$2");
 }
 export function foldSpelling(s = "") {
   return String(s)
-    .replace(/['’]/g, "")
-    .replace(/-/g, " ")
+    // driver's licence = drivers licence. Only a possessive 's on a 3+ letter word:
+    // dropping every apostrophe merged were/we're and its/it's.
+    .replace(/(\p{L}{3,})['’]s\b/gu, "$1s")
+    // full-time = full time; a leading "-fold"/"-er" suffix gloss is left alone.
+    .replace(/(\p{L})-(?=\p{L})/gu, "$1 ")
     .replace(/\s+/g, " ")
     .trim()
     .replace(/\p{L}+/gu, foldWord);

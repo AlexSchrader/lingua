@@ -182,6 +182,9 @@ test("checkMeaning: 'or' splits only a plain 'X or Y' — never a fixed phrase (
   assert.ok(!checkMeaning("therapy", m("to prescribe (a medicine or therapy)")));
   assert.ok(checkMeaning("prescribe", m("to prescribe (a medicine or therapy)")));
   assert.deepEqual(meaningVariants(m("to sign (formally, in an official act)")), ["sign"]);
+  assert.ok(checkMeaning("rat", m("a mouse or a rat or a squirrel")), "three single words still split");
+  assert.ok(checkMeaning("legal standing", m("founding rules, or legal standing")), "a later part may open with 'or'");
+  assert.ok(checkMeaning("otherwise", m("otherwise, or else")) && !checkMeaning("else", m("otherwise, or else")));
 });
 
 test("checkMeaning: UK/US spelling, hyphens and apostrophes are not graded (teaching scan 2026-12-08)", () => {
@@ -198,6 +201,15 @@ test("checkMeaning: UK/US spelling, hyphens and apostrophes are not graded (teac
   assert.ok(!checkMeaning("for", m("four")));
   assert.ok(!checkMeaning("our", m("or")));
   assert.ok(!checkMeaning("septembre", m("September")), "a French front must not pass as its own meaning");
+  assert.ok(checkMeaning("self-centered", m("self-centred")));
+  assert.ok(checkMeaning("signaled", m("signalled")));
+  assert.ok(checkMeaning("fulfillment", m("fulfilment")));
+  assert.ok(!checkMeaning("filed", m("filled")));
+  // Apostrophes are only forgiven on a possessive, never between different words.
+  assert.ok(!checkMeaning("we're", m("were")));
+  assert.ok(!checkMeaning("it's", m("its")));
+  assert.ok(!checkMeaning("fold", m("-fold")));
+  assert.ok(!checkMeaning("check", m("cheque")));
   // Display is untouched: variants keep the author's spelling.
   assert.deepEqual(meaningVariants(m("colour")), ["colour"]);
 });
