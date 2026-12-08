@@ -36,7 +36,7 @@ export const IT_UNIT77 = {
         { id: "it-u77l1-chiacchierare", type: "vocab", front: "chiacchierare", reading: "chiacchierare", meaning: "to chat",
           example: { jp: "Ci siamo seduti al bar a chiacchierare e, senza accorgercene, abbiamo perso il treno.", en: "We sat down in the café to chat and, without noticing, we missed the train." },
           drill: { jp: "Mi piace chiacchierare con le amiche", en: "I like chatting with my friends" },
-          accept: ["natter", "gossip", "have a chat", "chatter"],
+          accept: ["natter", "have a chat", "chatter"],
           hint: "\"kyak-kyeh-RAH-reh\" — chi is ky, twice. Le chiacchiere = idle talk; fare due chiacchiere = to have a quick chat." },
         { id: "it-u77l1-brontolare", type: "vocab", front: "brontolare", reading: "brontolare", meaning: "to grumble",
           example: { jp: "Il nonno brontola sempre quando piove, anche se poi non esce mai di casa.", en: "Grandpa always grumbles when it rains, even though he never leaves the house anyway." },

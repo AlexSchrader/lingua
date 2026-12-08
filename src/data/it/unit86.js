@@ -69,7 +69,7 @@ export const IT_UNIT86 = {
         { id: "it-u86l2-ilbeneficio", type: "vocab", front: "il beneficio", reading: "ilbeneficio", meaning: "benefit",
           example: { jp: "Fare sport ha molti benefici per la salute, anche se si comincia tardi.", en: "Doing sport has many health benefits, even if you start late." },
           drill: { jp: "Il beneficio è evidente", en: "The benefit is evident" },
-          accept: ["gain", "perk", "profit"],
+          accept: ["gain", "perk"],
           hint: "\"beh-neh-FEE-cho\" — ci before o = cho. Masculine. La beneficenza (charity, u68) is from the same root." },
         { id: "it-u86l2-ildanno", type: "vocab", front: "il danno", reading: "ildanno", meaning: "damage",
           example: { jp: "La grandine ha fatto molti danni alle macchine, ma per fortuna l'assicurazione li paga.", en: "The hail did a lot of damage to the cars, but luckily the insurance pays for it." },

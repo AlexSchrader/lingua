@@ -74,7 +74,7 @@ export const IT_UNIT59 = {
         { id: "it-u59l2-recente", type: "vocab", front: "recente", reading: "recente", meaning: "recent",
           example: { jp: "Il problema è recente, perché fino all'anno scorso tutto funzionava bene.", en: "The problem is recent, because until last year everything worked fine." },
           drill: { jp: "Il libro è abbastanza recente", en: "The book is fairly recent" },
-          accept: ["latest", "fresh", "up-to-date"],
+          accept: ["latest", "up-to-date"],
           hint: "\"reh-CHEN-teh\" — soft c. One form for both genders. Di recente = recently." },
         { id: "it-u59l2-precedente", type: "vocab", front: "precedente", reading: "precedente", meaning: "previous",
           example: { jp: "Il capo precedente era più gentile, anche se lavorava meno.", en: "The previous boss was kinder, even though he worked less." },

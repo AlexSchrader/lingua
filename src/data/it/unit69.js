@@ -60,7 +60,7 @@ export const IT_UNIT69 = {
         { id: "it-u69l2-affinche", type: "vocab", front: "affinché", reading: "affinche", meaning: "so that",
           example: { jp: "Ti mando il documento stasera, affinché tu possa leggerlo prima della riunione.", en: "I'll send you the document tonight, so that you can read it before the meeting." },
           drill: { jp: "Lo dico affinché tu capisca", en: "I'm saying it so that you understand" },
-          accept: ["in order that", "so", "so as"],
+          accept: ["in order that", "so as"],
           hint: "\"af-feen-KEH\" — closed é. + congiuntivo, when the two clauses have different subjects. Same subject? Use per + infinitive: lo dico per aiutarti." },
         { id: "it-u69l2-purche", type: "vocab", front: "purché", reading: "purche", meaning: "provided that",
           example: { jp: "Puoi prendere la macchina, purché tu torni prima delle dieci.", en: "You can take the car, provided that you're back before ten." },
