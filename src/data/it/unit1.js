@@ -131,7 +131,13 @@
 //       • Congiuntivo: B1 Grammar 6–7. Passato remoto: B2 Register 4 (written voice).
 //       • Formal Lei: introduced in u2 greetings as formulas (Come sta?), contrasted
 //         properly in B1 Register 1.
-//       • Clitic clusters (glielo, me ne) and ne/ci as pronouns: B1 Grammar 7.
+//       • Object pronouns mi ti lo la gli ci: carded in u21 lesson 5 (A2).
+//       • ne/ci set phrases (ce l'ho, se n'è andato, andarsene, farcela): B1 u70
+//         and the B1/B2 pronominal-verb units. Clitic CLUSTERS (glielo, me ne)
+//         are not carded — no cluster is a word of its own; they appear in B1+
+//         examples only, hinted where they occur.
+//         ⚠️ SUPERSEDED: "Clitic clusters (glielo, me ne) and ne/ci as pronouns:
+//         B1 Grammar 7" — the B1 plan gave u70 set phrases, not cluster cards.
 //
 // §9. THE SHAPE OF THIS UNIT (accent standard, RUNBOOK §4). Lessons 1–3 put every
 //     special letter/cluster FIRST as a `glyph` card (hear, say, type it), then a
