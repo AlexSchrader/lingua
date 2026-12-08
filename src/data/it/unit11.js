@@ -73,7 +73,7 @@ export const IT_UNIT11 = {
       title: "Mi sento meglio",
       cefr: "A1",
       dominantMode: "recall",
-      canDo: "Say how you feel — mi sento bene, mi sento male — and that you need to sleep and rest.",
+      canDo: "Say how you feel — mi sento bene, mi sento male — where it hurts (heart, back, neck), and that you need to sleep and rest.",
       items: [
         { id: "it-u11l4-ilcuore", type: "vocab", front: "il cuore", reading: "ilcuore", meaning: "heart", example: { jp: "Il cuore è forte e la salute è buona.", en: "The heart is strong and the health is good." }, drill: { jp: "Il cuore è giovane", en: "The heart is young" }, accept: ["hearts", "core", "centre"], hint: "\"KWOH-reh\" — masculine despite the -e. Also the centre: il cuore della città." },
         { id: "it-u11l4-laschiena", type: "vocab", front: "la schiena", reading: "laschiena", meaning: "back", example: { jp: "Mi fa male la schiena: il letto è vecchio.", en: "My back hurts: the bed is old." }, drill: { jp: "La schiena è forte", en: "The back is strong" }, accept: ["spine", "lower back", "backbone"], hint: "\"SKYEH-na\" — sch is sk, never sh. Feminine. Mal di schiena = backache." },
