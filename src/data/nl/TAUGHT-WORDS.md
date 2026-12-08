@@ -1,7 +1,7 @@
 # NL — words already taught
 
 **Generated file — do not hand-edit.** Regenerate with `npm run taught:words -- nl`.
-Snapshot 2026-12-08: **1203 words** across **50 authored unit(s)**, **0 slot(s) still stubs**.
+Snapshot 2026-12-08: **1203 words** across **50 authored unit(s)**, **37 slot(s) still stubs**.
 
 ## How to use this (RUNBOOK §4)
 
@@ -14,6 +14,58 @@ Snapshot 2026-12-08: **1203 words** across **50 authored unit(s)**, **0 slot(s) 
 - **It does not contain the words your sibling blocks are writing right now.** They do not exist yet, in this tree or any other. If you need a word a *later* slot will plainly own (a grammar unit's tense, a themed unit's domain), assume it is theirs and teach around it.
 - **It is a snapshot.** Regenerate after any merge; the merge seat should regenerate as the last step so the next band starts from the truth.
 - **A word being listed is not a licence to use it in *any* unit** — the rule is taught *at or before* your unit. Check the slot number in the index, not just the presence.
+
+## Who owns which slots this band
+
+The block split the scaffold assigned. A word a **later** block will obviously own (its grammar tense, its themed domain) is theirs — use it in an example if you must, do not teach it. A word an **earlier** block owns is already decided: lower slot wins.
+
+| block | slots |
+|---|---|
+| 1 | u51–u63 |
+| 2 | u64–u76 |
+| 3 | u77–u87 |
+
+## Slots still stubs — not yours unless you were assigned them
+
+| slot | unit | title |
+|---|---|---|
+| 51 | `nl-u51` | Opinion and agreement |
+| 52 | `nl-u52` | Cause and consequence |
+| 53 | `nl-u53` | Comparison and degree |
+| 54 | `nl-u54` | Hedging and uncertainty |
+| 55 | `nl-u55` | News and society |
+| 56 | `nl-u56` | Work and process |
+| 57 | `nl-u57` | Emotion, finer shades |
+| 58 | `nl-u58` | Abstract ideas |
+| 59 | `nl-u59` | Change over time |
+| 60 | `nl-u60` | Problems and solutions |
+| 61 | `nl-u61` | Rules, permission, obligation |
+| 62 | `nl-u62` | Plans and intentions |
+| 63 | `nl-u63` | Experience and memory |
+| 64 | `nl-u64` | Media and entertainment |
+| 65 | `nl-u65` | Environment and place |
+| 66 | `nl-u66` | Money and the economy |
+| 67 | `nl-u67` | Health and wellbeing |
+| 68 | `nl-u68` | Relationships and society |
+| 69 | `nl-u69` | Grammar 6 — linked and subordinate clauses |
+| 70 | `nl-u70` | Grammar 7 — passive, causative, indirect |
+| 71 | `nl-u71` | Grammar 8 — nuance, evidentiality, nominalization |
+| 72 | `nl-u72` | Register 1 — polite vs plain |
+| 73 | `nl-u73` | Register 2 — softening and formality |
+| 74 | `nl-u74` | Vocabulary 1 (B1) |
+| 75 | `nl-u75` | Vocabulary 2 (B1) |
+| 76 | `nl-u76` | Vocabulary 3 (B1) |
+| 77 | `nl-u77` | Vocabulary 4 (B1) |
+| 78 | `nl-u78` | Vocabulary 5 (B1) |
+| 79 | `nl-u79` | Vocabulary 6 (B1) |
+| 80 | `nl-u80` | Vocabulary 7 (B1) |
+| 81 | `nl-u81` | Vocabulary 8 (B1) |
+| 82 | `nl-u82` | Vocabulary 9 (B1) |
+| 83 | `nl-u83` | Vocabulary 10 (B1) |
+| 84 | `nl-u84` | Vocabulary 11 (B1) |
+| 85 | `nl-u85` | Vocabulary 12 (B1) |
+| 86 | `nl-u86` | Vocabulary 13 (B1) |
+| 87 | `nl-u87` | Vocabulary 14 (B1) |
 
 ## Index — every taught word, alphabetical
 
