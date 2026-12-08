@@ -84,6 +84,11 @@
 //           ✓ VERBS: the infinitive survives after a modal or a frame — "Voglio
 //             parlare italiano", "Mi piace cucinare", "Devo partire domani",
 //             "È difficile alzarsi presto" (the only natural home of a -si front).
+//           ✓ REFLEXIVE -si FRONTS survive ONLY in an impersonal frame ("È
+//             importante lavarsi") or after a 3rd-person modal ("Luca deve
+//             prepararsi"). "Voglio prepararmi" changes the front and kills the card.
+//           ✓ BEFORE u13 the "È + FREE adjective + infinitive" frame works too:
+//             "È importante studiare", "È normale volere un gelato".
 //             A frame is only usable once ITS words are taught at or before your
 //             unit: `mi piace` and `volere` are u3, `potere`/`dovere` are u13.
 //           ✓ ADJECTIVES: the front is masculine singular, so the drill's noun must
