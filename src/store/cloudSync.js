@@ -8,9 +8,13 @@ import { isPreview } from "./preview.js";
 import { testAuthSeed } from "./testAuth.js";
 import { useStore } from "./useStore.js";
 import { PERSIST_VERSION, migrateState } from "./migrate.js";
-import { attemptUpload, chooseSource, createUploadQueue, extractProgress, hasMeaningfulProgress } from "./sync.js";
+import { attemptUpload, chooseSource, createUploadQueue, extractProgress, hasMeaningfulProgress, sameProgress } from "./sync.js";
 
 const DEBOUNCE_MS = 1500;
+// How long the sign-in comparison waits for the cloud before giving up for now. A
+// hung request must not leave the device unable to upload for the whole session;
+// it is retried on the next change, return to the app, or reconnect.
+const DECIDE_TIMEOUT_MS = 8000;
 
 let currentUser = null;
 let lastSerialized = null; // last blob SEEN by onStoreChange (change-detection dedupe)
@@ -20,6 +24,11 @@ let lastSerialized = null; // last blob SEEN by onStoreChange (change-detection 
 // to look finished and nothing ever retried it.
 let settledSerialized = null;
 let inFlightSerialized = null; // the blob an upload is sending right now
+// True while the FIRST comparison after sign-in is waiting on the cloud. Store changes
+// in that window are boot housekeeping — the app shell's daily rollover on the first
+// open of a new day, the deck reconciling with new content — and must not stamp this
+// device as "just changed", or the comparison sees a stale phone as the newest copy.
+let bootDeciding = false;
 // True once this sign-in's push-or-pull decision actually ran. A flush before that
 // would push local over a cloud nobody has compared it with — the exact overwrite
 // chooseSource exists to prevent — so uploadNow refuses until it has run.
@@ -134,8 +143,16 @@ function scheduleUpload() {
   clearTimeout(uploadTimer);
   uploadTimer = setTimeout(() => {
     uploadTimer = null;
-    uploads.request();
+    sendOrDecide();
   }, DEBOUNCE_MS);
+}
+
+// Upload — or, if this sign-in has not compared with the cloud yet (it opened
+// offline, or the check timed out), run that comparison instead. It ends in a push
+// or a pull and always settles the badge, so it can never sit on "Syncing…".
+function sendOrDecide() {
+  if (signInDecided) uploads.request();
+  else decideSource();
 }
 
 // The app is being hidden or closed: fire a PENDING debounce now instead of letting
@@ -155,7 +172,7 @@ function flushPending() {
   if (!uploadTimer || !currentUser) return;
   clearTimeout(uploadTimer);
   uploadTimer = null;
-  uploads.request();
+  sendOrDecide();
 }
 
 // Push whatever is still unsent — ONLY after the cloud has been checked (see catchUp).
@@ -173,6 +190,9 @@ function onStoreChange() {
   const ser = JSON.stringify(blobNow());
   if (ser === lastSerialized) return;
   lastSerialized = ser;
+  // Not during the first comparison: see bootDeciding. Whatever changed is still in
+  // the blob — a push sends it, a pull replaces it with the newer cloud copy.
+  if (bootDeciding) return;
   useStore.getState().bumpModified();
   scheduleUpload();
 }
@@ -194,20 +214,39 @@ async function onSignIn(u) {
   seenResetAt = Number(useStore.getState().resetAt) || 0;
   const st = useStore.getState();
   st.setAuth({ user: { id: u.id, email: u.email ?? null }, status: "syncing", error: null });
-  // Best-effort: pull the chosen username so the UI can greet by handle.
+  // Best-effort: pull the chosen username so the UI can greet by handle. Not
+  // awaited — the progress comparison below should not wait a round trip on it.
+  loadUsername(u);
+  bootDeciding = true;
+  try {
+    await decideSource();
+  } finally {
+    bootDeciding = false;
+  }
+}
+
+async function loadUsername(u) {
   try {
     const { data: prof } = await supabase
       .from("profiles")
       .select("username")
       .eq("id", u.id)
       .maybeSingle();
-    if (prof?.username)
+    if (prof?.username && currentUser?.id === u.id)
       useStore.getState().setAuth({ user: { id: u.id, email: u.email ?? null, username: prof.username } });
   } catch {
     /* non-fatal — greeting just falls back to the display name */
   }
-  if (currentUser?.id !== u.id) return; // signed out / switched account meanwhile
-  await decideSource();
+}
+
+function withTimeout(promise, ms) {
+  let timer;
+  return Promise.race([
+    promise,
+    new Promise((_, reject) => {
+      timer = setTimeout(() => reject(new Error("timed out")), ms);
+    }),
+  ]).finally(() => clearTimeout(timer));
 }
 
 // This sign-in's one comparison of local with the cloud: push, or pull. Runs at
@@ -219,12 +258,21 @@ async function decideSource() {
   if (!u || signInDecided || deciding) return;
   deciding = true;
   try {
-    const cloud = await fetchCloud(u.id);
+    const cloud = await withTimeout(fetchCloud(u.id), DECIDE_TIMEOUT_MS);
     if (currentUser?.id !== u.id) return; // signed out / switched account meanwhile
     // Seed the safety interlock from the real cloud state BEFORE any local write can
     // fire an upload — this is what protects a real cloud from a torn local.
     cloudHasProgress = hasMeaningfulProgress(cloud?.blob);
     const local = { updatedAt: useStore.getState().lastModified ?? 0, blob: blobNow() };
+    // Already identical (the usual reopen on one device): nothing to move either way.
+    // Without this, every same-device reopen pulled back its own last upload — the
+    // server stamps the row after the change it carries, so the cloud always looks newer.
+    if (cloud && sameProgress(cloud.blob, local.blob)) {
+      settledSerialized = JSON.stringify(local.blob);
+      signInDecided = true;
+      useStore.getState().setAuth({ status: "synced", error: null });
+      return;
+    }
     const decision = chooseSource(local, cloud);
     if (decision === "pull" && cloud) {
       let blob = cloud.blob;
@@ -242,7 +290,11 @@ async function decideSource() {
       await uploads.request(); // push — also creates the row on first sign-in
     }
   } catch (e) {
-    if (currentUser?.id === u.id) useStore.getState().setAuth({ status: "error", error: String(e?.message ?? e) });
+    if (currentUser?.id === u.id) {
+      const error = String(e?.message ?? e);
+      useStore.getState().setAuth({ status: "error", error });
+      useStore.getState().resolveSyncNotice(false, error);
+    }
   } finally {
     deciding = false;
     // The initial post-sign-in pull is now resolved (pulled, pushed, or errored).
@@ -266,6 +318,11 @@ async function pullFromCloud() {
     const cloud = await fetchCloud(u.id);
     if (currentUser?.id !== u.id) return false; // signed out / switched account meanwhile
     if (!cloud || cloud.blob == null) return true;
+    // The cloud holds exactly what this device last sent or received: nothing new
+    // from another device. Do not pull it back — the server's timestamp is later than
+    // the change it carries, so the time check below would call it "newer" and
+    // overwrite anything made here since (an answer given mid-upload, then not sent).
+    if (settledSerialized && sameProgress(cloud.blob, JSON.parse(settledSerialized))) return true;
     const localAt = Number(useStore.getState().lastModified) || 0;
     const cloudAt = Number(cloud.updatedAt) || 0;
     if (cloudAt <= localAt) return true; // local is same-or-newer — nothing to pull

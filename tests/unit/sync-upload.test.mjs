@@ -102,3 +102,22 @@ test("attemptUpload: an error object with no message reads as text, not [object 
   assert.equal(r.ok, false);
   assert.equal(r.error, '{"code":"PGRST301"}');
 });
+
+test("sameProgress: key order does not matter (Postgres jsonb reorders keys)", async () => {
+  const { sameProgress } = await import("../../src/store/sync.js");
+  assert.equal(sameProgress({ a: 1, bb: { x: 1, y: 2 } }, { bb: { y: 2, x: 1 }, a: 1 }), true);
+  assert.equal(sameProgress({ a: 1 }, { a: 2 }), false);
+});
+
+test("sameProgress: a local Date equals the ISO string the cloud sends back", async () => {
+  const { sameProgress } = await import("../../src/store/sync.js");
+  const due = new Date("2026-12-08T10:00:00.000Z");
+  assert.equal(sameProgress({ srs: { due } }, { srs: { due: "2026-12-08T10:00:00.000Z" } }), true);
+  assert.equal(sameProgress({ srs: { due } }, { srs: { due: "2026-12-09T10:00:00.000Z" } }), false);
+});
+
+test("sameProgress: undefined fields are ignored, as JSON drops them on the wire", async () => {
+  const { sameProgress } = await import("../../src/store/sync.js");
+  assert.equal(sameProgress({ a: 1, b: undefined }, { a: 1 }), true);
+  assert.equal(sameProgress(null, undefined), true);
+});

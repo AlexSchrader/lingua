@@ -124,11 +124,11 @@ export function chooseSource(local, cloud) {
 // Also pure: cloudSync.js hands these a Supabase call and a run function. Kept here
 // so the two failure modes they exist for are unit-tested without a network.
 
-// One upload attempt, normalised. A Supabase call reports failure two ways: a
-// RETURNED `{ error }` (the server said no) and a THROWN exception (network down,
-// fetch aborted mid-flight). The old path only handled the first. A throw went to
-// `uploadNow().catch(() => {})`, so the badge stayed on "Syncing…" forever and the
-// "Lesson complete" save toast never got its answer. Never throws.
+// One upload attempt, normalised to { ok, error }. Never throws. The supabase-js
+// client in use returns network failures as `{ error, status: 0 }` rather than
+// throwing (postgrest-js 2.108), so in practice this is the returned-error path —
+// the catch is a safety net, because the old path sent any throw to
+// `.catch(() => {})`, which would have left the badge on "Syncing…" for good.
 export async function attemptUpload(send) {
   try {
     const res = await send();
@@ -182,4 +182,31 @@ export function createUploadQueue(run) {
     return running;
   }
   return { request, busy: () => running !== null };
+}
+
+// Do two progress blobs hold the same thing? Compared by CONTENT, not by text:
+// Postgres stores the blob as jsonb, which reorders object keys, so the copy that
+// comes back from the server never string-matches the one that was sent. Used to
+// tell "the cloud is exactly what this device last sent or received" (nothing new
+// from anywhere else) from "another device changed it".
+export function sameProgress(a, b) {
+  return canonicalJSON(asSent(a)) === canonicalJSON(asSent(b));
+}
+
+// The blob as it travels: Dates (FSRS `due`, `last_review`) become ISO strings,
+// undefined disappears. A local blob still holds Date objects; the cloud copy never
+// does — comparing them raw would call every device "different".
+function asSent(v) {
+  return v == null ? null : JSON.parse(JSON.stringify(v));
+}
+
+function canonicalJSON(v) {
+  if (Array.isArray(v)) return `[${v.map(canonicalJSON).join(",")}]`;
+  if (v && typeof v === "object") {
+    const keys = Object.keys(v)
+      .filter((k) => v[k] !== undefined)
+      .sort();
+    return `{${keys.map((k) => `${JSON.stringify(k)}:${canonicalJSON(v[k])}`).join(",")}}`;
+  }
+  return JSON.stringify(v ?? null);
 }
