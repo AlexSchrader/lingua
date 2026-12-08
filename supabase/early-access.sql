@@ -8,10 +8,13 @@
 --   * An invite code works ONCE, for whoever uses it first; anyone after is told it
 --     has been used, and the admin's list shows who used it.
 --   * A code can be LOCKED TO AN EMAIL. Then only an account with that email can use
---     it — a forwarded code does not work for anyone else at all. Optional, because
---     the admin will not always know the email.
+--     it. Optional, because the admin will not always know the email. This holds
+--     ONLY while Supabase checks that people own their email (Authentication →
+--     Sign In / Providers → Email → "Confirm email" ON). With it off, anyone can sign
+--     up claiming the invitee's email, and the lock stops nobody.
 --   * Every account that exists when this is first run keeps its access (Alex,
---     and anyone he already let in). That happens ONCE only — re-running this file
+--     and anyone he already let in — and anyone else who had made an account; check
+--     Settings → Early access → People afterwards and remove strangers). That happens ONCE only — re-running this file
 --     never re-opens the door for accounts made later without a code.
 --   * The admin (Alex) makes codes, sees who used each one, and can switch a
 --     person's access off and on again — all from Settings in the app.
