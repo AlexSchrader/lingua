@@ -44,7 +44,7 @@ export const IT_UNIT59 = {
           accept: ["advancement", "development", "headway"],
           hint: "\"pro-GRES-so\" — held ss. Countable in Italian: fare dei progressi = to make progress." },
         { id: "it-u59l1-rinnovare", type: "vocab", front: "rinnovare", reading: "rinnovare", meaning: "to renew",
-          example: { jp: "Devo rinnovare il passaporto prima di partire, perché scade a marzo.", en: "I have to renew my passport before I leave, because it expires in March." },
+          example: { jp: "Devo rinnovare il passaporto prima di partire, perché è troppo vecchio.", en: "I have to renew my passport before I leave, because it's too old." },
           drill: { jp: "Vogliamo rinnovare tutta la cucina", en: "We want to redo the whole kitchen" },
           accept: ["renovate", "refresh", "update"],
           hint: "\"reen-no-VAH-reh\" — held nn. Both to renew a document and to renovate a room: ri + nuovo, make new again." },

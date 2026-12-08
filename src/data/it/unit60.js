@@ -120,7 +120,7 @@ export const IT_UNIT60 = {
           accept: ["urgent situation", "critical moment", "exigency"],
           hint: "\"eh-mer-JEN-tsa\" — soft g, z is ts. Feminine: un'emergenza." },
         { id: "it-u60l3-ilsoccorso", type: "vocab", front: "il soccorso", reading: "ilsoccorso", meaning: "rescue",
-          example: { jp: "Dopo l'incidente il soccorso è arrivato in dieci minuti, e per fortuna nessuno si è fatto male.", en: "After the accident the rescue team arrived in ten minutes, and luckily nobody was hurt." },
+          example: { jp: "Dopo l'incidente i soccorsi sono arrivati in dieci minuti, e per fortuna nessuno si è fatto male.", en: "After the accident the rescue team arrived in ten minutes, and luckily nobody was hurt." },
           drill: { jp: "Il soccorso arriva subito", en: "Help is coming right away" },
           accept: ["emergency help", "relief team", "rescuers"],
           hint: "\"sok-KOR-so\" — held cc and rr. Il pronto soccorso = the emergency department (A&E)." },

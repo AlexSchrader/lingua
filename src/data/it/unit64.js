@@ -41,7 +41,7 @@ export const IT_UNIT64 = {
           example: { jp: "Il conduttore del telegiornale parla molto chiaro, quindi lo guardo anche per imparare l'italiano.", en: "The news presenter speaks very clearly, so I watch him to learn Italian too." },
           drill: { jp: "Il conduttore fa troppe domande", en: "The presenter asks too many questions" },
           accept: ["host", "TV host", "anchor"],
-          hint: "\"kon-doot-TOH-reh\" — a woman is la conduttrice. Also a train conductor, or an electrical conductor." },
+          hint: "\"kon-doot-TOH-reh\" — a woman is la conduttrice. Also an electrical conductor; on a train you meet il controllore." },
         { id: "it-u64l1-lospettatore", type: "vocab", front: "lo spettatore", reading: "lospettatore", meaning: "viewer",
           example: { jp: "Gli spettatori hanno votato da casa, e così ha vinto il cantante più giovane.", en: "The viewers voted from home, and so the youngest singer won." },
           drill: { jp: "Lo spettatore resta senza parole", en: "The viewer is left speechless" },

@@ -153,7 +153,7 @@ export const IT_UNIT58 = {
           example: { jp: "Ci siamo incontrati per caso, ma lei dice che è stato il destino.", en: "We met by chance, but she says it was fate." },
           drill: { jp: "Il destino ha deciso per noi", en: "Fate decided for us" },
           accept: ["destiny", "fortune", "lot in life"],
-          hint: "\"des-TEE-no\" — masculine. In travel it also means destination: il treno con destino Roma." },
+          hint: "\"des-TEE-no\" — masculine. For a train's destination, use destinazione: il treno con destinazione Roma." },
         { id: "it-u58l4-lanatura", type: "vocab", front: "la natura", reading: "lanatura", meaning: "nature",
           example: { jp: "Mi piace camminare nella natura, perché mi aiuta a pensare.", en: "I like walking in nature, because it helps me think." },
           drill: { jp: "La natura umana è complicata", en: "Human nature is complicated" },

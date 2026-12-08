@@ -4,7 +4,7 @@
 // fare / lasciare + infinitive in the set phrases people actually say, ne and ci
 // inside fixed expressions, and the reporting verbs of indirect speech, whose
 // examples shift the tense back (ha detto che sarebbe partito).
-// Bare ne and bare ci are NOT carded (ne folds to né, lì owns "there");
+// Bare ne and ci = "there" are NOT carded (ne folds to né, lì owns "there"; ci = "us" is u21);
 // clitic clusters beyond ce l'ho / se n'è are left to B2.
 // FREE: Guglielmo, Marconi
 export const IT_UNIT70 = {

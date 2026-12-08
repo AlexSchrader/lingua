@@ -57,7 +57,7 @@ export const IT_UNIT66 = {
       canDo: "Describe how a country's economy is doing — trade, industry, inflation and growth — and who it is making rich.",
       items: [
         { id: "it-u66l2-leconomia", type: "vocab", front: "l'economia", reading: "leconomia", meaning: "economy",
-          example: { jp: "L'economia del paese cresce poco, ma la disoccupazione è ancora alta.", en: "The country's economy is growing slowly, but unemployment is still high." },
+          example: { jp: "L'economia del paese cresce poco, e la disoccupazione è ancora alta.", en: "The country's economy is growing slowly, and unemployment is still high." },
           drill: { jp: "L'economia italiana va meglio", en: "The Italian economy is doing better" },
           accept: ["economics", "economic system", "national economy"],
           hint: "\"eh-ko-no-MEE-a\" — stress on MEE. Feminine: un'economia. The adjective is economico, which also means cheap." },
@@ -120,7 +120,7 @@ export const IT_UNIT66 = {
           accept: ["interest rate", "percentage rate", "ratio"],
           hint: "\"TAHS-so\" — held ss. Il tasso di + noun: di interesse, di disoccupazione. It is also a badger." },
         { id: "it-u66l3-lavaluta", type: "vocab", front: "la valuta", reading: "lavaluta", meaning: "currency",
-          example: { jp: "Prima di partire per Londra ho cambiato un po' di valuta, perché lì non usano l'euro.", en: "Before leaving for London I changed some currency, because they don't use the euro there." },
+          example: { jp: "Prima di partire per Londra ho cambiato cento euro in valuta inglese, perché lì non usano l'euro.", en: "Before leaving for London I changed a hundred euros into British currency, because they don't use the euro there." },
           drill: { jp: "Devo cambiare la valuta in aeroporto", en: "I have to change the currency at the airport" },
           accept: ["foreign currency", "legal tender", "foreign money"],
           hint: "\"va-LOO-ta\" — stress on LOO. Not \"value\" (that is il valore): la valuta is the money a country uses." },
