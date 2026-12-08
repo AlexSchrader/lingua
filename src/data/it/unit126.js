@@ -1,18 +1,86 @@
-// IT Unit 126 — Vocabulary 16 (B2) (slot: coverage-b2-16) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
-// lang/unit/lesson are stamped in src/data/index.js.
+// IT Unit 126 — Litigare e fare pace (slot: coverage) — B2
+// THE LAST UNIT OF THE ITALIAN COURSE. Conflict and reconciliation: falling out
+// (la lite, lo scontro, rimproverare, rinfacciare, accusare, la tensione), hurting
+// and betraying (ferire, l'offesa, umiliare, ingannare, il tradimento, calpestare),
+// making up (fare pace, riconciliarsi, chiedere perdono, la tregua, mediare,
+// voltare pagina) and defusing conflict (il malinteso, il chiarimento, il dialogo,
+// sdrammatizzare, smorzare, la diplomazia). Relies on litigare, perdonare,
+// tradire, la pace, offendersi, la ferita and u123 la discussione. la lite is
+// glossed "falling-out": la fila owns "row" and litigare owns "quarrel".
 export const IT_UNIT126 = {
   id: "it-u126",
   lang: "it",
-  title: "Vocabulary 16 (B2)",
+  title: "Litigare e fare pace",
   order: 126,
   stage: "b2",
   lessons: [
-    { id: "it-u126l1", title: "Lesson 1", locked: true },
-    { id: "it-u126l2", title: "Lesson 2", locked: true },
-    { id: "it-u126l3", title: "Lesson 3", locked: true },
-    { id: "it-u126l4", title: "Lesson 4", locked: true },
+    {
+      id: "it-u126l1",
+      unit: 126,
+      lesson: 1,
+      title: "La lite",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Describe a falling-out — the clash, the telling-off, the old grievances thrown back, the accusations — and the tension it leaves behind.",
+      items: [
+        { id: "it-u126l1-lalite", type: "vocab", front: "la lite", reading: "lalite", meaning: "falling-out", example: { jp: "Dopo l'ultima lite non si sono più parlati per mesi, anche se abitano nello stesso palazzo.", en: "After their last falling-out they didn't speak to each other for months, even though they live in the same building." }, drill: { jp: "La lite è cominciata per niente", en: "The quarrel started over nothing" }, accept: ["row", "fight", "quarrel", "dispute"], hint: "\"LEE-teh\" — plural le liti. Stronger than una discussione; in law, una lite is a lawsuit. The verb is litigare; litigioso = quarrelsome." },
+        { id: "it-u126l1-loscontro", type: "vocab", front: "lo scontro", reading: "loscontro", meaning: "clash", example: { jp: "In riunione c'è stato uno scontro durissimo tra i due direttori, e alla fine uno se n'è andato senza salutare nessuno.", en: "There was a very bitter clash between the two directors in the meeting, and in the end one of them left without saying goodbye to anyone." }, drill: { jp: "Lo scontro tra i partiti continua", en: "The clash between the parties goes on" }, accept: ["confrontation", "collision", "crash", "showdown"], hint: "\"SKON-troh\" — lo, because of sc. A verbal clash or a road crash: uno scontro frontale = a head-on collision. Scontrarsi = to collide." },
+        { id: "it-u126l1-rimproverare", type: "vocab", front: "rimproverare", reading: "rimproverare", meaning: "to scold", example: { jp: "L'insegnante l'ha rimproverato davanti a tutta la classe, e lui ci è rimasto così male che non voleva più tornare a scuola.", en: "The teacher told him off in front of the whole class, and he was so hurt that he didn't want to go back to school." }, drill: { jp: "Non serve rimproverare un bambino stanco", en: "There's no point scolding a tired child" }, accept: ["to tell off", "to reprimand", "to rebuke", "to reproach"], hint: "\"reem-pro-veh-RAH-reh\" — rimproverare qualcuno per qualcosa. Il rimprovero = the telling-off." },
+        { id: "it-u126l1-rinfacciare", type: "vocab", front: "rinfacciare", reading: "rinfacciare", meaning: "to throw back at someone", example: { jp: "Ogni volta che litighiamo mi rinfaccia tutti i favori che mi ha fatto, come se gli dovessi qualcosa.", en: "Every time we argue he throws back at me all the favours he has done me, as if I owed him something." }, drill: { jp: "Non devi rinfacciare il passato a nessuno", en: "You mustn't throw the past back at anyone" }, accept: ["to hold against someone", "to throw in someone's face", "to rub in", "to bring up"], hint: "\"reen-fat-CHAH-reh\" — in + faccia: to throw something in someone's face. Rinfacciare qualcosa a qualcuno — always a past favour or fault." },
+        { id: "it-u126l1-accusare", type: "vocab", front: "accusare", reading: "accusare", meaning: "to accuse", example: { jp: "L'hanno accusato di aver rubato il denaro della cassa, anche se non c'era nessuna prova contro di lui.", en: "They accused him of stealing the money from the till, even though there was no proof against him." }, drill: { jp: "Non puoi accusare qualcuno senza prove", en: "You can't accuse someone without proof" }, accept: ["to charge", "to blame", "to indict", "to point the finger at"], hint: "\"ak-koo-ZAH-reh\" — accusare qualcuno DI qualcosa, with an infinitive: di aver rubato. L'accusa = the charge." },
+        { id: "it-u126l1-latensione", type: "vocab", front: "la tensione", reading: "latensione", meaning: "tension", example: { jp: "A cena la tensione si tagliava col coltello, perché nessuno voleva essere il primo a parlare della lite.", en: "At dinner you could cut the tension with a knife, because nobody wanted to be the first to mention the quarrel." }, drill: { jp: "La tensione in famiglia è altissima", en: "Tension in the family is running very high" }, accept: ["strain", "stress", "friction", "voltage"], hint: "\"ten-SYOH-neh\" — also electrical voltage: alta tensione. Teso = tense, on edge." },
+      ],
+    },
+    {
+      id: "it-u126l2",
+      unit: 126,
+      lesson: 2,
+      title: "Ferite",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Talk about how people hurt each other — offence, humiliation, deceit, betrayal — and say when someone has trampled on your rights or your dignity.",
+      items: [
+        { id: "it-u126l2-ferire", type: "vocab", front: "ferire", reading: "ferire", meaning: "to injure", example: { jp: "Le sue parole mi hanno ferito più di qualsiasi altra cosa, perché venivano dalla persona di cui mi fidavo di più.", en: "His words hurt me more than anything else, because they came from the person I trusted most." }, drill: { jp: "Non volevo ferire tua sorella", en: "I didn't mean to hurt your sister" }, accept: ["to wound", "to hurt", "to harm", "to offend"], hint: "\"feh-REE-reh\" — an -isc- verb: ferisco, ferisci. Body or feelings: è rimasto ferito nell'incidente. La ferita is the wound." },
+        { id: "it-u126l2-loffesa", type: "vocab", front: "l'offesa", reading: "loffesa", meaning: "offence", example: { jp: "Non voleva essere un'offesa, ma lui l'ha presa male e da allora non mi saluta più.", en: "It wasn't meant as an insult, but he took it badly and hasn't said hello to me since." }, drill: { jp: "L'offesa è stata molto grave", en: "The insult was very serious" }, accept: ["insult", "affront", "slight", "offense"], hint: "\"of-FEH-za\" — Feminine: un'offesa. Offendere = to offend; offendersi = to take offence." },
+        { id: "it-u126l2-umiliare", type: "vocab", front: "umiliare", reading: "umiliare", meaning: "to humiliate", example: { jp: "Il capo lo ha umiliato davanti ai colleghi, eppure lui non ha detto una parola per paura di perdere il lavoro.", en: "The boss humiliated him in front of his colleagues, and yet he didn't say a word for fear of losing his job." }, drill: { jp: "Non bisogna mai umiliare un collega", en: "You must never humiliate a colleague" }, accept: ["to shame", "to demean", "to belittle", "to mortify"], hint: "\"oo-mee-LYAH-reh\" — the i of -iare glides: umilio, umili. From umile, humble. L'umiliazione = humiliation." },
+        { id: "it-u126l2-ingannare", type: "vocab", front: "ingannare", reading: "ingannare", meaning: "to deceive", example: { jp: "Ci ha ingannati per anni con promesse che non intendeva mantenere, e noi gli abbiamo sempre creduto.", en: "He deceived us for years with promises he never intended to keep, and we always believed him." }, drill: { jp: "Non è giusto ingannare un amico", en: "It isn't right to deceive a friend" }, accept: ["to fool", "to trick", "to mislead", "to cheat"], hint: "\"een-gan-NAH-reh\" — double nn. L'inganno = the deceit. L'apparenza inganna = looks can deceive." },
+        { id: "it-u126l2-iltradimento", type: "vocab", front: "il tradimento", reading: "iltradimento", meaning: "betrayal", example: { jp: "Per lei il tradimento che ha fatto più male non è stato quello del marito, ma quello della sua migliore amica.", en: "For her the betrayal that hurt most wasn't her husband's, but her best friend's." }, drill: { jp: "Il tradimento di un amico fa male", en: "A friend's betrayal hurts" }, accept: ["treachery", "infidelity", "treason", "cheating"], hint: "\"tra-dee-MEN-toh\" — the noun of tradire. Infidelity in a couple too, and treason: alto tradimento." },
+        { id: "it-u126l2-calpestare", type: "vocab", front: "calpestare", reading: "calpestare", meaning: "to trample on", example: { jp: "Ha calpestato la dignità di tutti pur di ottenere quel posto, e adesso si lamenta di essere rimasto solo.", en: "He trampled on everyone's dignity just to get that job, and now he complains that he's been left on his own." }, drill: { jp: "Nessuno deve calpestare i tuoi diritti", en: "Nobody should trample on your rights" }, accept: ["to tread on", "to stamp on", "to walk all over", "to trample"], hint: "\"kal-pes-TAH-reh\" — literally with your feet (vietato calpestare l'erba = keep off the grass) and figuratively: calpestare i diritti di qualcuno." },
+      ],
+    },
+    {
+      id: "it-u126l3",
+      unit: 126,
+      lesson: 3,
+      title: "Fare pace",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Make up after a quarrel — ask forgiveness, call a truce, mediate between two people, and agree to turn the page.",
+      items: [
+        { id: "it-u126l3-farepace", type: "vocab", front: "fare pace", reading: "farepace", meaning: "to make up", example: { jp: "Dopo una settimana senza parlarci abbiamo finalmente fatto pace, anche se nessuno dei due ha voluto ammettere di avere torto.", en: "After a week of not speaking we finally made up, even though neither of us would admit to being wrong." }, drill: { jp: "Dobbiamo fare pace prima di partire", en: "We have to make up before we leave" }, accept: ["to make peace", "to patch things up", "to bury the hatchet", "to make it up"], hint: "\"FAH-reh PAH-cheh\" — fare pace CON qualcuno: ho fatto pace con mia sorella. Fare la pace means the same." },
+        { id: "it-u126l3-riconciliarsi", type: "vocab", front: "riconciliarsi", reading: "riconciliarsi", meaning: "to be reconciled", example: { jp: "I due fratelli si sono riconciliati solo quando il padre è finito in ospedale, e allora hanno capito quanto tempo avevano perso.", en: "The two brothers were only reconciled when their father ended up in hospital, and then they realised how much time they had wasted." }, drill: { jp: "I due fratelli devono riconciliarsi", en: "The two brothers must be reconciled" }, accept: ["to reconcile", "to become reconciled", "to settle differences", "to be reunited"], hint: "\"ree-kon-chee-LYAR-see\" — reflexive, with essere: ci siamo riconciliati. More formal than fare pace. La riconciliazione = reconciliation." },
+        { id: "it-u126l3-chiedereperdono", type: "vocab", front: "chiedere perdono", reading: "chiedereperdono", meaning: "to ask forgiveness", example: { jp: "Gli ho chiesto perdono per quello che avevo detto, però so che ci vorrà tempo prima che si fidi di nuovo di me.", en: "I asked his forgiveness for what I had said, but I know it will take time before he trusts me again." }, drill: { jp: "Voglio chiedere perdono a mia madre", en: "I want to ask my mother's forgiveness" }, accept: ["to beg forgiveness", "to ask for forgiveness", "to apologise", "to say sorry"], hint: "\"KYEH-deh-reh per-DOH-noh\" — stronger and more personal than chiedere scusa. Perdonare = to forgive; il perdono = forgiveness." },
+        { id: "it-u126l3-latregua", type: "vocab", front: "la tregua", reading: "latregua", meaning: "truce", example: { jp: "I due vicini hanno fatto una specie di tregua, ma basta che il cane abbai una volta perché tornino a urlare.", en: "The two neighbours have made a sort of truce, but the dog only has to bark once for them to start shouting again." }, drill: { jp: "La tregua è durata solo tre giorni", en: "The truce lasted only three days" }, accept: ["ceasefire", "respite", "armistice", "break"], hint: "\"TREH-gwa\" — stress on TREH; the u glides. Also a break from anything: il tempo ci ha dato una tregua = the weather gave us a respite." },
+        { id: "it-u126l3-mediare", type: "vocab", front: "mediare", reading: "mediare", meaning: "to mediate", example: { jp: "Quando i due soci hanno smesso di parlarsi, è stato l'avvocato a mediare, e alla fine hanno trovato un accordo.", en: "When the two partners stopped speaking to each other, it was the lawyer who mediated, and in the end they reached an agreement." }, drill: { jp: "Qualcuno deve mediare tra loro due", en: "Someone has to mediate between the two of them" }, accept: ["to act as a go-between", "to arbitrate", "to broker", "to intercede"], hint: "\"meh-DYAH-reh\" — stress on DYAH: medio, medi. Il mediatore = the mediator (and an estate agent)." },
+        { id: "it-u126l3-voltarepagina", type: "vocab", front: "voltare pagina", reading: "voltarepagina", meaning: "to turn the page", example: { jp: "Dopo il divorzio ha deciso di voltare pagina, così ha cambiato città e ha cominciato una vita nuova.", en: "After the divorce she decided to turn the page, so she moved to another city and started a new life." }, drill: { jp: "È arrivato il momento di voltare pagina", en: "The time has come to move on" }, accept: ["to move on", "to make a fresh start", "to start afresh", "to turn over a new leaf"], hint: "\"vol-TAH-reh PAH-jee-na\" — literally turn the page: put the past behind you. Girare pagina means the same." },
+      ],
+    },
+    {
+      id: "it-u126l4",
+      unit: 126,
+      lesson: 4,
+      title: "Gestire i conflitti",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Defuse a conflict — clear up a misunderstanding, keep the dialogue open, play the drama down and tone the argument down with diplomacy.",
+      items: [
+        { id: "it-u126l4-ilmalinteso", type: "vocab", front: "il malinteso", reading: "ilmalinteso", meaning: "misunderstanding", example: { jp: "È stato tutto un malinteso: io parlavo di sabato prossimo, mentre lei pensava che intendessi questo sabato.", en: "It was all a misunderstanding: I was talking about next Saturday, whereas she thought I meant this Saturday." }, drill: { jp: "Il malinteso è stato chiarito subito", en: "The misunderstanding was cleared up at once" }, accept: ["misconception", "mix-up", "misapprehension", "crossed wires"], hint: "\"ma-leen-TEH-zoh\" — male + inteso, understood, from intendere. C'è stato un malinteso = there's been a misunderstanding." },
+        { id: "it-u126l4-ilchiarimento", type: "vocab", front: "il chiarimento", reading: "ilchiarimento", meaning: "clarification", example: { jp: "Dopo la riunione ho chiesto un chiarimento al capo, perché le sue istruzioni non erano per niente chiare.", en: "After the meeting I asked the boss for clarification, because his instructions weren't clear at all." }, drill: { jp: "Il chiarimento è arrivato troppo tardi", en: "The clarification came too late" }, accept: ["explanation", "clearing the air", "elucidation", "talk to clear things up"], hint: "\"kyah-ree-MEN-toh\" — from chiaro and chiarire. Between two people it is the talk that clears the air: abbiamo avuto un chiarimento." },
+        { id: "it-u126l4-ildialogo", type: "vocab", front: "il dialogo", reading: "ildialogo", meaning: "dialogue", example: { jp: "Senza dialogo non si risolve niente, perché ognuno resta convinto di avere ragione.", en: "Without dialogue nothing gets solved, because each side stays convinced it is right." }, drill: { jp: "Il dialogo è sempre la strada migliore", en: "Dialogue is always the best way" }, accept: ["dialog", "conversation", "talks", "exchange"], hint: "\"dee-AH-lo-go\" — stress on AH. Plural dialoghi: the h keeps the g hard. Aprire un dialogo = to open talks." },
+        { id: "it-u126l4-sdrammatizzare", type: "vocab", front: "sdrammatizzare", reading: "sdrammatizzare", meaning: "to play down", example: { jp: "Quando ha visto che mia madre stava per piangere, mio padre ha cercato di sdrammatizzare con una battuta.", en: "When he saw that my mother was about to cry, my father tried to lighten things up with a joke." }, drill: { jp: "Cerca sempre di sdrammatizzare tutto", en: "He always tries to make light of everything" }, accept: ["to downplay", "to defuse", "to make light of", "to lighten the mood"], hint: "\"zdram-ma-teed-DZAH-reh\" — the s- undoes dramma: to take the drama out. The opposite is drammatizzare, to dramatise." },
+        { id: "it-u126l4-smorzare", type: "vocab", front: "smorzare", reading: "smorzare", meaning: "to tone down", example: { jp: "Ha provato a smorzare i toni con una battuta, ma ormai la discussione era troppo accesa.", en: "He tried to calm things down with a joke, but by then the argument had got too heated." }, drill: { jp: "È meglio smorzare la tensione subito", en: "It's better to defuse the tension straight away" }, accept: ["to soften", "to dampen", "to muffle", "to damp down"], hint: "\"zmor-TSAH-reh\" — s before m sounds like z. Sound, light, enthusiasm or a quarrel: smorzare i toni = to calm things down." },
+        { id: "it-u126l4-ladiplomazia", type: "vocab", front: "la diplomazia", reading: "ladiplomazia", meaning: "diplomacy", example: { jp: "Ci vuole molta diplomazia per dire a un collega che ha sbagliato senza offenderlo, ma alla fine l'onestà paga sempre.", en: "It takes a lot of diplomacy to tell a colleague they got it wrong without offending them, but in the end honesty always pays." }, drill: { jp: "La diplomazia risolve più problemi della forza", en: "Diplomacy solves more problems than force" }, accept: ["tact", "diplomatic skill", "statesmanship", "finesse"], hint: "\"dee-plo-ma-TSEE-a\" — stress on TSEE. Also the diplomatic service itself. Diplomatico = diplomatic." },
+      ],
+    },
   ],
 };
