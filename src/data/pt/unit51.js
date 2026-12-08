@@ -248,7 +248,7 @@ export const PT_UNIT51 = {
           meaning: "to acknowledge",
           example: { jp: "É preciso reconhecer o direito dos vizinhos, quando a lei demora a mudar.", en: "It's necessary to acknowledge the neighbours' right, when the law is slow to change." },
           drill: { jp: "O juiz vai reconhecer a certidão", en: "The judge will acknowledge the certificate" },
-          accept: ["acknowledge", "to recognise", "to recognize", "recognise"],
+          accept: ["acknowledge", "to recognise", "to recognize", "recognise", "to admit"],
           hint: "Also the everyday 'to recognise a face' — re + conhecer, to know something again. Admitir concedes a point against you; reconhecer grants one that was already true.",
         },
         {
@@ -292,7 +292,7 @@ export const PT_UNIT51 = {
           meaning: "to take on",
           example: { jp: "A empresa vai assumir o problema, e depois o chefe vai explicar tudo aos empregados.", en: "The company is going to take on the problem, and afterwards the boss will explain everything to the employees." },
           drill: { jp: "O treinador vai assumir a derrota", en: "The coach will take responsibility for the defeat" },
-          accept: ["to take responsibility for", "to take charge of", "take on", "to own up to"],
+          accept: ["to take responsibility for", "to take charge of", "take on", "to own up to", "to assume"],
           hint: "FALSE FRIEND, half the time. Portuguese assumir is to take something on or own up to it — assumir um cargo, assumir um erro. English 'assume' in the sense of supposing is supor or partir do princípio.",
         },
       ],
