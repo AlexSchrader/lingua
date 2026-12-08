@@ -16,6 +16,7 @@ register("./fixtures/cloudsync-hooks.mjs", import.meta.url);
 
 const { useStore } = await import("../../src/store/useStore.js");
 const { PERSIST_VERSION } = await import("../../src/store/migrate.js");
+const { extractProgress } = await import("../../src/store/sync.js");
 
 // Reconcile the deck first (what the app shell does on mount), so the item picked
 // below is one seedOnce keeps — the new-day scenario calls seedOnce again.
@@ -357,7 +358,11 @@ test('"saved to your account" waits for the NEWEST change, not the upload that w
   await signOut(fake);
 });
 
-test("a real answer given while the first check is still waiting DOES count as new work on this device", async () => {
+// Last-write-wins on the whole blob: an answer given in that window makes THIS device
+// the newest copy, so it is pushed — and a newer session from another device is
+// overwritten. The alternative (pull) silently loses the answer instead. No merge
+// exists to avoid both; this pins the documented choice (PR "Known, not fixed").
+test("a real answer given while the first check is still waiting counts as new work here (and wins, by last-write-wins)", async () => {
   const fake = makeFake();
   await boot(fake);
   setRung(1, Date.parse("2026-01-01"));
@@ -372,5 +377,33 @@ test("a real answer given while the first check is still waiting DOES count as n
   await settle();
   assert.equal(rung(), answered, "the answer was not pulled over");
   assert.equal(fake.upserts.length, 1, "this device's work went up");
+  await signOut(fake);
+});
+
+test("first open of a new day on the SAME device: a pull never brings back yesterday's 'lesson done'", async () => {
+  const fake = makeFake();
+  await boot(fake);
+  const yesterday = { date: "2026-01-01", reviewsCleared: true, lessonDone: true, clearedLangs: [] };
+  setRung(2, Date.parse("2026-01-01T10:00:00Z"));
+  useStore.setState({ daily: yesterday, lastModified: Date.parse("2026-01-01T10:00:00Z") });
+  // Yesterday's upload is what the cloud holds — the full blob, daily included,
+  // stamped by the server just after the change it carries.
+  fake.cloud = {
+    data: jsonb(JSON.parse(JSON.stringify(extractProgress(useStore.getState())))),
+    version: PERSIST_VERSION,
+    updated_at: new Date(Date.parse("2026-01-01T10:00:01Z")).toISOString(),
+  };
+  let release;
+  fake.fetchHold = new Promise((r) => (release = r));
+  fake.authCb("SIGNED_IN", { user: { id: "u1", email: null } });
+  await settle();
+  useStore.getState().seedOnce(); // the app shell mounts and rolls the day over
+  release();
+  await settle();
+  const daily = useStore.getState().daily;
+  assert.notEqual(daily.date, "2026-01-01", "today's record, not yesterday's");
+  assert.equal(daily.lessonDone, false, "today's lesson is not shown as done");
+  assert.equal(daily.reviewsCleared, false, "today's reviews are not skipped");
+  assert.equal(rung(), 2, "progress itself is untouched");
   await signOut(fake);
 });
