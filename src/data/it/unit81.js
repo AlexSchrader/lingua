@@ -136,7 +136,7 @@ export const IT_UNIT81 = {
         { id: "it-u81l4-prendersela", type: "vocab", front: "prendersela", reading: "prendersela", meaning: "to take it to heart",
           example: { jp: "Non prendertela, stava solo scherzando e non diceva sul serio.", en: "Don't take it personally, he was only joking and didn't mean it." },
           drill: { jp: "Non vale la pena prendersela", en: "It's not worth getting upset" },
-          accept: ["take offence", "get upset", "take it badly", "take it personally"],
+          accept: ["take offence", "get upset", "take it badly", "take it personally", "take offense"],
           hint: "\"PREN-der-seh-lah\" — se + la glued on: me la prendo, se l'è presa = he took it badly." },
         { id: "it-u81l4-avercelacon", type: "vocab", front: "avercela con", reading: "avercelacon", meaning: "to have it in for",
           example: { jp: "Non so perché, ma da quando ho cambiato lavoro Luca ce l'ha con me.", en: "I don't know why, but since I changed jobs Luca has had it in for me." },

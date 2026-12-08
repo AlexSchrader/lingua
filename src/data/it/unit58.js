@@ -86,7 +86,7 @@ export const IT_UNIT58 = {
         { id: "it-u58l2-ladignita", type: "vocab", front: "la dignità", reading: "ladignita", meaning: "dignity",
           example: { jp: "Ha perso tutto, ma non ha mai perso la sua dignità.", en: "He lost everything, but he never lost his dignity." },
           drill: { jp: "La dignità non si compra", en: "Dignity can't be bought" },
-          accept: ["self-respect", "honour", "pride"],
+          accept: ["self-respect", "honour", "pride", "honor"],
           hint: "\"dee-nyee-TAH\" — gn is ny, stress on the final à. Invariable plural." },
       ],
     },

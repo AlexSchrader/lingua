@@ -69,7 +69,7 @@ export const IT_UNIT78 = {
         { id: "it-u78l2-ordinato", type: "vocab", front: "ordinato", reading: "ordinato", meaning: "tidy",
           example: { jp: "Mia sorella è molto ordinata, mentre io lascio sempre i vestiti sul pavimento.", en: "My sister is very tidy, whereas I always leave my clothes on the floor." },
           drill: { jp: "Il suo armadio è sempre ordinato", en: "His wardrobe is always tidy" },
-          accept: ["neat", "orderly", "organised", "well-kept"],
+          accept: ["neat", "orderly", "organised", "well-kept", "organized"],
           hint: "\"or-dee-NAH-toh\" — also the participle of ordinare (to order, u27): ho ordinato una pizza. Context tells them apart." },
         { id: "it-u78l2-disordinato", type: "vocab", front: "disordinato", reading: "disordinato", meaning: "messy",
           example: { jp: "Mio figlio è così disordinato che non riesce mai a trovare le scarpe.", en: "My son is so messy that he can never find his shoes." },

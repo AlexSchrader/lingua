@@ -80,7 +80,7 @@ export const IT_UNIT76 = {
         { id: "it-u76l2-ilcervello", type: "vocab", front: "il cervello", reading: "ilcervello", meaning: "brain",
           example: { jp: "Il cervello ha bisogno di dormire, perché è di notte che sistema i ricordi.", en: "The brain needs sleep, because it's at night that it sorts out memories." },
           drill: { jp: "Usa il cervello prima di parlare", en: "Use your brain before you speak" },
-          accept: ["the brain", "brains", "mind", "grey matter"],
+          accept: ["the brain", "brains", "mind", "grey matter", "gray matter"],
           hint: "\"cher-VEL-loh\" — ce is ch, hold the ll. Masculine. La fuga dei cervelli = the brain drain." },
         { id: "it-u76l2-laguancia", type: "vocab", front: "la guancia", reading: "laguancia", meaning: "cheek",
           example: { jp: "Quando si salutano, molti italiani si baciano sulle guance, anche se non si conoscono bene.", en: "When they say hello, many Italians kiss each other on the cheeks, even if they don't know each other well." },

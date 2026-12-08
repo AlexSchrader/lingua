@@ -58,7 +58,7 @@ export const IT_UNIT83 = {
         { id: "it-u83l2-ilreato", type: "vocab", front: "il reato", reading: "ilreato", meaning: "criminal offence",
           example: { jp: "Rubare è un reato, quindi chi ruba può finire in tribunale.", en: "Stealing is a crime, so anyone who steals can end up in court." },
           drill: { jp: "Il reato è molto grave", en: "The offence is very serious" },
-          accept: ["offence", "offense", "felony"],
+          accept: ["offence", "offense", "felony", "criminal offense"],
           hint: "\"reh-AH-toh\" — three syllables. Masculine. The legal word for any offence: commettere un reato = to commit an offence." },
         { id: "it-u83l2-ilcrimine", type: "vocab", front: "il crimine", reading: "ilcrimine", meaning: "crime",
           example: { jp: "Secondo il giudice si tratta di un crimine grave, perché molte persone potevano morire.", en: "According to the judge it's a serious crime, because many people could have died." },

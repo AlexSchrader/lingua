@@ -102,7 +102,7 @@ export const IT_UNIT61 = {
         { id: "it-u61l3-autorizzare", type: "vocab", front: "autorizzare", reading: "autorizzare", meaning: "to authorise",
           example: { jp: "Il sindaco ha autorizzato il concerto in piazza, ma la musica deve finire entro le undici.", en: "The mayor authorised the concert in the square, but the music has to end by eleven." },
           drill: { jp: "Il capo deve autorizzare il viaggio", en: "The boss has to authorise the trip" },
-          accept: ["authorize", "give permission", "license"],
+          accept: ["authorize", "give permission", "license", "to authorize"],
           hint: "\"ow-to-reed-DZAH-reh\" — zz is a voiced dz here. Office word: a door that says personale autorizzato is for authorised staff only." },
         { id: "it-u61l3-concedere", type: "vocab", front: "concedere", reading: "concedere", meaning: "to grant",
           example: { jp: "L'insegnante mi ha concesso un'altra settimana, dato che ero stato malato.", en: "The teacher granted me another week, since I had been ill." },

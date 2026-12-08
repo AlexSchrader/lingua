@@ -84,7 +84,7 @@ export const IT_UNIT79 = {
         { id: "it-u79l2-ibaffi", type: "vocab", front: "i baffi", reading: "ibaffi", meaning: "moustache",
           example: { jp: "Mio padre si è fatto crescere i baffi, ma secondo mia madre non gli stanno bene.", en: "My father has grown a moustache, but according to my mother it doesn't suit him." },
           drill: { jp: "Il nonno porta i baffi", en: "Grandpa has a moustache" },
-          accept: ["mustache", "the moustache", "whiskers", "a moustache"],
+          accept: ["mustache", "the moustache", "whiskers", "a moustache", "the mustache", "a mustache"],
           hint: "\"BAF-fee\" — plural in Italian, like trousers: i baffi. Also a cat's whiskers. Leccarsi i baffi = to lick your lips." },
       ],
     },
