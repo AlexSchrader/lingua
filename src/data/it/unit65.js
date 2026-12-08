@@ -113,7 +113,7 @@ export const IT_UNIT65 = {
         { id: "it-u65l3-ilriscaldamentoglobale", type: "vocab", front: "il riscaldamento globale", reading: "ilriscaldamentoglobale", meaning: "global warming",
           example: { jp: "Per colpa del riscaldamento globale le estati sono sempre più calde, e piove sempre meno.", en: "Because of global warming summers are getting hotter and hotter, and it rains less and less." },
           drill: { jp: "Il riscaldamento globale preoccupa tutti", en: "Global warming worries everyone" },
-          accept: ["global heating", "rising global temperatures"],
+          accept: ["global heating", "rising global temperatures", "global temperature rise"],
           hint: "\"ree-skal-da-MEN-to glo-BAH-leh\" — il riscaldamento on its own is the heating in your flat." },
         { id: "it-u65l3-larisorsa", type: "vocab", front: "la risorsa", reading: "larisorsa", meaning: "resource",
           example: { jp: "Le risorse naturali non durano per sempre, quindi bisogna usarle bene.", en: "Natural resources don't last for ever, so we need to use them well." },
