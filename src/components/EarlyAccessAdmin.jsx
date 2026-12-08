@@ -104,8 +104,8 @@ export default function EarlyAccessAdmin() {
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
       <div style={{ fontSize: 13, color: C.inkSoft, lineHeight: 1.45 }}>
-        Each code works <b>once</b>, for whoever uses it first. Add their email to lock it to them —
-        then a forwarded code won't work for anyone else.
+        Each code works <b>once</b>, for whoever uses it first — so a forwarded link lets in whoever
+        opens it first. Add their email to lock it: then only an account with that email can use it.
       </div>
 
       {/* 1 — make a code */}
