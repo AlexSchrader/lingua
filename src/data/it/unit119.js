@@ -1,18 +1,83 @@
-// IT Unit 119 — Vocabulary 9 (B2) (slot: coverage-b2-9) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
-// lang/unit/lesson are stamped in src/data/index.js.
+// IT Unit 119 — Concetti astratti III (slot: coverage) — B2
+// Coverage: the abstract nouns of trust and standing (la fiducia, la reputazione,
+// la stima), power (l'autorità, il controllo, il vincolo, l'autonomia), drive
+// (la motivazione, la volontà, la vocazione) and order (il caos, la stabilità,
+// la complessità). Builds on B1 u58/u86 (il concetto, il valore, la forza, il limite).
+// la fiducia is glossed "confidence" because fidarsi (u46) owns "trust" — trust is in accept.
 export const IT_UNIT119 = {
   id: "it-u119",
   lang: "it",
-  title: "Vocabulary 9 (B2)",
+  title: "Concetti astratti III",
   order: 119,
   stage: "b2",
   lessons: [
-    { id: "it-u119l1", title: "Lesson 1", locked: true },
-    { id: "it-u119l2", title: "Lesson 2", locked: true },
-    { id: "it-u119l3", title: "Lesson 3", locked: true },
-    { id: "it-u119l4", title: "Lesson 4", locked: true },
+    {
+      id: "it-u119l1",
+      unit: 119,
+      lesson: 1,
+      title: "Fiducia e sospetto",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Discuss how trust and reputation are won and lost — say why you have come to doubt a person or an institution, and what it would take to win you back.",
+      items: [
+        { id: "it-u119l1-lafiducia", type: "vocab", front: "la fiducia", reading: "lafiducia", meaning: "confidence", example: { jp: "Dopo quello che è successo ho perso la fiducia nel mio socio, perciò ho deciso di chiudere l'azienda.", en: "After what happened I lost confidence in my partner, so I decided to close the company." }, drill: { jp: "La fiducia si conquista con il tempo", en: "Trust is earned over time" }, accept: ["trust", "faith", "reliance", "belief"], hint: "\"fee-DOO-cha\" — cia is 'cha', the i is silent. Feminine. Avere fiducia in qualcuno = to trust someone; the verb is fidarsi (u46)." },
+        { id: "it-u119l1-ilsospetto", type: "vocab", front: "il sospetto", reading: "ilsospetto", meaning: "suspicion", example: { jp: "Avevo il sospetto che non mi dicesse tutta la verità, ma non avevo nessuna prova.", en: "I had a suspicion he wasn't telling me the whole truth, but I had no proof." }, drill: { jp: "Il sospetto è cresciuto giorno dopo giorno", en: "The suspicion grew day by day" }, accept: ["doubt", "mistrust", "hunch", "suspicions"], hint: "\"so-SPET-toh\" — the noun of sospettare (u69). Also an adjective: un uomo sospetto = a suspicious-looking man." },
+        { id: "it-u119l1-lacredibilita", type: "vocab", front: "la credibilità", reading: "lacredibilita", meaning: "credibility", example: { jp: "Il ministro ha perso ogni credibilità quando lo scandalo è finito su tutti i giornali.", en: "The minister lost all credibility when the scandal ended up in every newspaper." }, drill: { jp: "La credibilità del giornale è in crisi", en: "The newspaper's credibility is in crisis" }, accept: ["believability", "trustworthiness", "plausibility", "reliability"], hint: "\"kreh-dee-bee-lee-TAH\" — stress on the accented end. Feminine and invariable, like every -ità noun." },
+        { id: "it-u119l1-lareputazione", type: "vocab", front: "la reputazione", reading: "lareputazione", meaning: "reputation", example: { jp: "Quel ristorante ha un'ottima reputazione, quindi bisogna prenotare qualche giorno in anticipo.", en: "That restaurant has an excellent reputation, so you have to book a few days ahead." }, drill: { jp: "La reputazione conta più del denaro", en: "Reputation matters more than money" }, accept: ["repute", "good name", "renown", "standing"], hint: "\"reh-poo-ta-TSYOH-neh\" — every -zione noun is feminine. Rovinarsi la reputazione = to ruin one's reputation." },
+        { id: "it-u119l1-ilprestigio", type: "vocab", front: "il prestigio", reading: "ilprestigio", meaning: "prestige", example: { jp: "Lavorare in quell'università dà molto prestigio, anche se lo stipendio non è altissimo.", en: "Working at that university brings a lot of prestige, even if the salary isn't very high." }, drill: { jp: "Il prestigio non basta per essere felici", en: "Prestige isn't enough to be happy" }, accept: ["status", "kudos", "eminence", "cachet"], hint: "\"preh-STEE-joh\" — gio is 'joh', the i is silent. Not a conjuring trick on its own: un gioco di prestigio is one; il prestigio is social standing." },
+        { id: "it-u119l1-lastima", type: "vocab", front: "la stima", reading: "lastima", meaning: "esteem", example: { jp: "Ho molta stima di lei, perché non ha mai rinunciato ai suoi principi, neanche nei momenti difficili.", en: "I hold her in high esteem, because she has never given up her principles, not even in hard times." }, drill: { jp: "La stima dei colleghi è importante", en: "Your colleagues' respect is important" }, accept: ["regard", "high opinion", "admiration", "estimate"], hint: "\"STEE-ma\" — feminine. Two senses: esteem (ho stima di lei) and an estimate (una stima dei danni)." },
+      ],
+    },
+    {
+      id: "it-u119l2",
+      unit: 119,
+      lesson: 2,
+      title: "Potere e controllo",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Analyse who holds power in a situation — who has authority, who is in control, what constraints bind them and how much independence the others have.",
+      items: [
+        { id: "it-u119l2-lautorita", type: "vocab", front: "l'autorità", reading: "lautorita", meaning: "authority", example: { jp: "Il nuovo direttore non ha ancora molta autorità, perciò i dipendenti continuano a fare come vogliono.", en: "The new director doesn't have much authority yet, so the staff carry on doing as they please." }, drill: { jp: "L'autorità del governo è debole", en: "The government's authority is weak" }, accept: ["power", "authorities", "jurisdiction", "officialdom"], hint: "\"ow-to-ree-TAH\" — Feminine: un'autorità. Le autorità = the authorities (police, officials)." },
+        { id: "it-u119l2-ilcontrollo", type: "vocab", front: "il controllo", reading: "ilcontrollo", meaning: "control", example: { jp: "Quando ha visto la polizia ha perso il controllo della macchina, ed è finito contro un albero.", en: "When he saw the police he lost control of the car and ended up against a tree." }, drill: { jp: "Il controllo dei passaporti è lento", en: "Passport control is slow" }, accept: ["inspection", "supervision", "oversight", "command"], hint: "\"kon-TROL-loh\" — double l. Both control (perdere il controllo) and a check (il controllo dei biglietti), from controllare (u47)." },
+        { id: "it-u119l2-ildominio", type: "vocab", front: "il dominio", reading: "ildominio", meaning: "domination", example: { jp: "Per secoli la regione è rimasta sotto il dominio straniero, finché non è arrivata l'unificazione.", en: "For centuries the region stayed under foreign rule, until unification came." }, drill: { jp: "Il dominio della squadra è assoluto", en: "The team's dominance is total" }, accept: ["dominance", "rule", "supremacy", "mastery"], hint: "\"do-MEE-nyoh\" — stress on MEE. Also a web domain and a field: di dominio pubblico = public knowledge." },
+        { id: "it-u119l2-ilvincolo", type: "vocab", front: "il vincolo", reading: "ilvincolo", meaning: "constraint", example: { jp: "Il bilancio è un vincolo serio, quindi dobbiamo rinunciare a una parte del progetto.", en: "The budget is a serious constraint, so we have to give up part of the project." }, drill: { jp: "Il vincolo di tempo è stretto", en: "The time constraint is tight" }, accept: ["bond", "tie", "restriction", "limitation"], hint: "\"VEEN-ko-loh\" — stress on the FIRST syllable. Same root as vincolante (u93), binding; also a family tie: il vincolo di sangue." },
+        { id: "it-u119l2-lautonomia", type: "vocab", front: "l'autonomia", reading: "lautonomia", meaning: "autonomy", example: { jp: "I ragazzi devono imparare a gestire la loro autonomia, anche se all'inizio faranno qualche errore.", en: "Teenagers have to learn to handle their autonomy, even if they make a few mistakes at first." }, drill: { jp: "L'autonomia della batteria è buona", en: "The battery life is good" }, accept: ["self-government", "self-sufficiency", "self-reliance", "battery life"], hint: "\"ow-to-no-MEE-a\" — stress on MEE. Feminine: un'autonomia. Also a battery's range: un'autonomia di dieci ore." },
+        { id: "it-u119l2-lindipendenza", type: "vocab", front: "l'indipendenza", reading: "lindipendenza", meaning: "independence", example: { jp: "Ha cercato lavoro a vent'anni, perché voleva l'indipendenza economica dai genitori.", en: "She looked for a job at twenty, because she wanted financial independence from her parents." }, drill: { jp: "Il paese ha ottenuto l'indipendenza", en: "The country gained independence" }, accept: ["self-rule", "sovereignty", "being independent", "liberation"], hint: "\"een-dee-pen-DEN-tsa\" — z sounds ts. Feminine: un'indipendenza. From dipendere (u39): not depending." },
+      ],
+    },
+    {
+      id: "it-u119l3",
+      unit: 119,
+      lesson: 3,
+      title: "Volere",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Talk about what drives people — motivation, ambition, willpower, a calling — and argue which matters most for success.",
+      items: [
+        { id: "it-u119l3-lamotivazione", type: "vocab", front: "la motivazione", reading: "lamotivazione", meaning: "motivation", example: { jp: "Senza una motivazione forte è difficile studiare dopo il lavoro, quindi scegli un obiettivo concreto.", en: "Without strong motivation it's hard to study after work, so choose a concrete goal." }, drill: { jp: "La motivazione è la chiave del successo", en: "Motivation is the key to success" }, accept: ["drive", "incentive", "spur", "rationale"], hint: "\"mo-tee-va-TSYOH-neh\" — feminine, like every -zione. Also the written grounds for a decision: la motivazione della sentenza." },
+        { id: "it-u119l3-lambizione", type: "vocab", front: "l'ambizione", reading: "lambizione", meaning: "ambition", example: { jp: "La sua ambizione è aprire un ristorante tutto suo, anche se sa che sarà molto rischioso.", en: "Her ambition is to open a restaurant of her own, even though she knows it will be very risky." }, drill: { jp: "L'ambizione non è un difetto", en: "Ambition isn't a flaw" }, accept: ["ambitiousness", "big dreams", "desire to succeed", "high hopes"], hint: "\"am-bee-TSYOH-neh\" — Feminine: un'ambizione. The adjective is ambizioso (u117)." },
+        { id: "it-u119l3-lavolonta", type: "vocab", front: "la volontà", reading: "lavolonta", meaning: "will", example: { jp: "Ci vuole molta forza di volontà per smettere di fumare, ma lui ce l'ha fatta.", en: "It takes a lot of willpower to quit smoking, but he managed it." }, drill: { jp: "La volontà del popolo è chiara", en: "The will of the people is clear" }, accept: ["willpower", "wish", "intention", "desire"], hint: "\"vo-lon-TAH\" — stress on the end; feminine, invariable. Same root as volere. Di sua spontanea volontà = of his own free will." },
+        { id: "it-u119l3-ladeterminazione", type: "vocab", front: "la determinazione", reading: "ladeterminazione", meaning: "determination", example: { jp: "Ha superato tutti gli ostacoli grazie alla sua determinazione, mentre altri si sarebbero arresi.", en: "She overcame every obstacle thanks to her determination, whereas others would have given up." }, drill: { jp: "La determinazione fa la differenza", en: "Determination makes the difference" }, accept: ["resolve", "resoluteness", "tenacity", "grit"], hint: "\"deh-ter-mee-na-TSYOH-neh\" — feminine. From determinare (u52), which in everyday Italian means to cause or decide." },
+        { id: "it-u119l3-laspirazione", type: "vocab", front: "l'aspirazione", reading: "laspirazione", meaning: "aspiration", example: { jp: "Le aspirazioni dei giovani sono cambiate, perché oggi molti preferiscono la stabilità al successo.", en: "Young people's aspirations have changed, because today many prefer stability to success." }, drill: { jp: "L'aspirazione di tutti è vivere bene", en: "Everyone's aspiration is to live well" }, accept: ["hope", "longing", "yearning", "dream"], hint: "\"a-spee-ra-TSYOH-neh\" — Feminine: un'aspirazione. From aspirare a, to aim at — l'aspirapolvere (u30) shares the 'breathe in' root." },
+        { id: "it-u119l3-lavocazione", type: "vocab", front: "la vocazione", reading: "lavocazione", meaning: "vocation", example: { jp: "Per lui fare il medico non è un lavoro ma una vocazione, tanto che lavora anche la domenica.", en: "For him being a doctor isn't a job but a vocation, so much so that he works on Sundays too." }, drill: { jp: "La vocazione si scopre da giovani", en: "You discover your calling when you're young" }, accept: ["calling", "mission", "bent", "natural aptitude"], hint: "\"vo-ka-TSYOH-neh\" — feminine. Religious or professional: ha la vocazione per l'insegnamento = she's a born teacher." },
+      ],
+    },
+    {
+      id: "it-u119l4",
+      unit: 119,
+      lesson: 4,
+      title: "Ordine e caos",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Describe how orderly or chaotic a place, a project or a period of your life is, and explain what made it that way.",
+      items: [
+        { id: "it-u119l4-ilcaos", type: "vocab", front: "il caos", reading: "ilcaos", meaning: "chaos", example: { jp: "Durante lo sciopero dei treni la stazione era nel caos, perché nessuno sapeva niente.", en: "During the train strike the station was in chaos, because nobody knew anything." }, drill: { jp: "In cucina regnava il caos", en: "Chaos reigned in the kitchen" }, accept: ["mayhem", "turmoil", "havoc", "pandemonium"], hint: "\"KA-os\" — two syllables, stress on KA, no h. Masculine and invariable." },
+        { id: "it-u119l4-ildisordine", type: "vocab", front: "il disordine", reading: "ildisordine", meaning: "disarray", example: { jp: "Nella mia stanza c'è sempre un gran disordine, eppure trovo sempre quello che cerco.", en: "My room is always a big mess, and yet I always find what I'm looking for." }, drill: { jp: "Il disordine mi rende nervoso", en: "Mess makes me nervous" }, accept: ["mess", "untidiness", "disorder", "clutter"], hint: "\"dee-ZOR-dee-neh\" — stress on ZOR. Masculine, like l'ordine. The adjective is disordinato (u78)." },
+        { id: "it-u119l4-lastabilita", type: "vocab", front: "la stabilità", reading: "lastabilita", meaning: "stability", example: { jp: "Dopo anni di contratti precari finalmente ha trovato un po' di stabilità, quindi pensa di comprare casa.", en: "After years of insecure contracts he has finally found some stability, so he's thinking of buying a home." }, drill: { jp: "La stabilità del paese è a rischio", en: "The country's stability is at risk" }, accept: ["steadiness", "security", "firmness", "permanence"], hint: "\"sta-bee-lee-TAH\" — stress on the end; feminine, invariable. Stabile = stable, steady." },
+        { id: "it-u119l4-laconfusione", type: "vocab", front: "la confusione", reading: "laconfusione", meaning: "confusion", example: { jp: "C'era tanta confusione alla stazione che ho preso il treno sbagliato.", en: "There was so much confusion at the station that I took the wrong train." }, drill: { jp: "La confusione è durata tutto il giorno", en: "The confusion lasted all day" }, accept: ["muddle", "bewilderment", "commotion", "mix-up"], hint: "\"kon-foo-ZYOH-neh\" — feminine. Also noise and crowds: che confusione! = what a racket!" },
+        { id: "it-u119l4-laprecisione", type: "vocab", front: "la precisione", reading: "laprecisione", meaning: "precision", example: { jp: "Lavora con grande precisione, perciò i colleghi gli chiedono di controllare i documenti importanti.", en: "He works with great precision, so his colleagues ask him to check the important documents." }, drill: { jp: "La precisione è il suo punto forte", en: "Precision is his strong point" }, accept: ["accuracy", "exactness", "rigour", "meticulousness"], hint: "\"preh-chee-ZYOH-neh\" — ci is 'chee', single s is z. Feminine. Con precisione = accurately." },
+        { id: "it-u119l4-lacomplessita", type: "vocab", front: "la complessità", reading: "lacomplessita", meaning: "complexity", example: { jp: "Siccome il problema è di grande complessità, il governo ha chiesto l'opinione di diversi esperti.", en: "Since the problem is highly complex, the government has asked several experts for their opinion." }, drill: { jp: "La complessità del sistema spaventa tutti", en: "The complexity of the system scares everyone" }, accept: ["intricacy", "complication", "complicatedness", "elaborateness"], hint: "\"kom-ples-see-TAH\" — feminine, invariable. From complesso (u78), complex." },
+      ],
+    },
   ],
 };
