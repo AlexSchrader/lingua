@@ -89,7 +89,7 @@ const UNDER_THREE_CEILING = { de: 0, es: 0, fr: 0, hi: 0, id: 0, ja: 0, no: 0, p
 // measure before that. Any language absent from the table below inherits 0, so a new
 // language cannot ship one.
 const DISTINCT_UNDER_TWO_CEILING = { de: 0, es: 0, fr: 0, hi: 0, id: 0, ja: 0, no: 0, pt: 0, ru: 0 };
-const DISTINCT_UNDER_THREE_CEILING = { pt: 252, ja: 43, es: 40, id: 14, de: 0, fr: 0, hi: 0, no: 0, ru: 0 };
+const DISTINCT_UNDER_THREE_CEILING = { pt: 251, ja: 43, es: 40, id: 14, de: 0, fr: 0, hi: 0, no: 0, ru: 0 };
 
 // ⚠️ ONE KNOWN BLIND SPOT IN THIS METRIC, flagged by the de/ru seat as I was adding it, and
 // it errs in the SAFE direction. `meaningVariants` splits a gloss on `or`, so a gloss that
