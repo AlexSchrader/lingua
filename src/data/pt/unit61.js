@@ -93,7 +93,7 @@ export const PT_UNIT61 = {
           meaning: "requirement",
           example: { jp: "Os requisitos da bolsa são exigentes, porque o colega tem de apresentar o diploma e o currículo.", en: "The grant's requirements are demanding, because the colleague has to present the diploma and the CV." },
           drill: { jp: "O requisito da bolsa é difícil", en: "The grant's requirement is difficult" },
-          accept: ["the requirement", "prerequisite", "condition", "criterion"],
+          accept: ["the requirement", "prerequisite", "condition", "criterion", "requisite"],
           hint: "What you must have or be to qualify — os requisitos de uma candidatura. o critério (u58) is how you are judged once you qualify.",
         },
         {

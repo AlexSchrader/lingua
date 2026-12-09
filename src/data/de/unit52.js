@@ -10,9 +10,10 @@
 // the link (der Zusammenhang, die Folge, die Auswirkung, die Voraussetzung, der
 // Umstand, der Zweck), and the two written connectives A2 never reached
 // (folglich, daher, dadurch).
-// ⚠️ l1 teaches `wegen` + GENITIVE — the first of the band's two genitive
-// prepositions. Its pair, `trotz`, is u62 l4. Both are cased in their examples
-// rather than tabled; explicit case grammar belongs to u69–u71.
+// ⚠️ This unit does NOT teach `wegen` — `wegen` + GENITIVE is u71 l1. The band's
+// first genitive preposition is `trotz` (u62 l4), so a hint before u71 must not
+// cite wegen. Both are cased in their examples rather than tabled; explicit case
+// grammar belongs to u69–u71.
 // FREE: Probleme, Stürme, Gruppen, Missverständnisse, Straßen, Wege, Worte, Noten, Regeln
 // lang/unit/lesson are stamped in src/data/index.js.
 export const DE_UNIT52 = {

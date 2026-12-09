@@ -103,7 +103,7 @@ export const IT_UNIT63 = {
         { id: "it-u63l3-tempofa", type: "vocab", front: "tempo fa", reading: "tempofa", meaning: "a while ago",
           example: { jp: "Tempo fa abitavo vicino al mare, e ogni mattina camminavo sulla spiaggia.", en: "A while ago I lived near the sea, and every morning I walked on the beach." },
           drill: { jp: "Ci siamo conosciuti tempo fa", en: "We met a while ago" },
-          accept: ["some time ago", "a while back", "long ago"],
+          accept: ["some time ago", "a while back", "some while ago"],
           hint: "\"TEM-po FA\" — fa (u14) goes AFTER the time: due anni fa, tempo fa. Tempo fa is the vague one: some time ago." },
         { id: "it-u63l3-lavicenda", type: "vocab", front: "la vicenda", reading: "lavicenda", meaning: "sequence of events",
           example: { jp: "Tutta la vicenda è cominciata con un messaggio sbagliato, e dopo una settimana nessuno parlava più con nessuno.", en: "The whole affair started with a message sent by mistake, and a week later nobody was speaking to anybody." },

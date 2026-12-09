@@ -108,7 +108,7 @@ export const IT_UNIT80 = {
         { id: "it-u80l3-perquantoriguarda", type: "vocab", front: "per quanto riguarda", reading: "perquantoriguarda", meaning: "as far as X is concerned",
           example: { jp: "Per quanto riguarda il viaggio, decideremo dopo, quando sapremo quanto costa.", en: "As far as the trip is concerned, we'll decide later, when we know how much it costs." },
           drill: { jp: "Per quanto riguarda il prezzo va bene", en: "As far as the price goes, it's fine" },
-          accept: ["as far as is concerned", "when it comes to", "as far as goes", "where is concerned"],
+          accept: ["regarding", "concerning", "as for", "as regards", "when it comes to"],
           hint: "\"per KWAN-toh ree-GWAR-dah\" — fuses: per quanto riguarda il lavoro. With a pronoun it changes shape: per quanto mi riguarda = as far as I'm concerned." },
         { id: "it-u80l3-asuavolta", type: "vocab", front: "a sua volta", reading: "asuavolta", meaning: "in turn",
           example: { jp: "Il presidente ha informato i ministri, che a loro volta hanno avvisato i dipendenti.", en: "The president informed the ministers, who in turn notified the staff." },
