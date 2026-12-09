@@ -19,10 +19,10 @@ export const NL_UNIT86 = {
       id: "nl-u86l1",
       unit: 86,
       lesson: 1,
-      title: "Fruit and vegetables",
+      title: "Vegetables at the market",
       cefr: "B1",
       dominantMode: "recognize",
-      canDo: "Buy fruit and vegetables at the market and say which ones are in season, sweet or cheap.",
+      canDo: "Buy vegetables at the market and say which ones are fresh, ripe or cheap.",
       items: [
         { id: "nl-u86l1-komkommer", type: "vocab", front: "de komkommer", reading: "dekomkommer", meaning: "cucumber", example: { jp: "Nederland verkoopt veel komkommers aan andere landen, omdat de Nederlandse boeren er heel goed in zijn.", en: "The Netherlands sells a lot of cucumbers to other countries, because Dutch farmers are very good at it." }, accept: ["salad cucumber", "cuke", "green cucumber"], drill: { jp: "De komkommer is niet meer vers", en: "The cucumber isn't fresh any more" }, hint: "kom-KOM-mer. Plural: komkommers. Komkommertijd = the silly season, when there's no real news in summer." },
         { id: "nl-u86l1-sla", type: "vocab", front: "de sla", reading: "desla", meaning: "lettuce", example: { jp: "Bij het avondeten eten we vaak sla met tomaat, want de kinderen houden niet van andere groente.", en: "With dinner we often have lettuce with tomato, because the children don't like other vegetables." }, accept: ["salad leaves", "green salad", "head of lettuce"], drill: { jp: "De sla is helemaal bruin", en: "The lettuce has gone completely brown" }, hint: "SLAA. No plural; een krop sla = a head of lettuce. Also salad in general: een slaatje. Don't confuse with slaan (to hit, u39)." },

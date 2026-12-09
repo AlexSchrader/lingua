@@ -1,7 +1,7 @@
 # NL — words already taught
 
 **Generated file — do not hand-edit.** Regenerate with `npm run taught:words -- nl`.
-Snapshot 2026-12-09: **3163 words** across **126 authored unit(s)**, **0 slot(s) still stubs**.
+Snapshot 2026-12-09: **3165 words** across **126 authored unit(s)**, **0 slot(s) still stubs**.
 
 ## How to use this (RUNBOOK §4)
 
@@ -113,7 +113,7 @@ Snapshot 2026-12-09: **3163 words** across **126 authored unit(s)**, **0 slot(s)
 - `amper` — u91 · barely (scarcely)
 - `analyseren` — u103 · to analyse
 - `ander` — u14 · other
-- `anderhalf` — u87 · one and a half
+- `anderhalf` — u47 · one and a half
 - `anders` — u29 · otherwise (or else)
 - `anderzijds` — u53 · on the other hand (second point)
 - `annuleren` — u117 · to cancel (a booking)
@@ -1017,6 +1017,7 @@ Snapshot 2026-12-09: **3163 words** across **126 authored unit(s)**, **0 slot(s)
 - `de reis` — u19 · trip
 - `de reisverzekering` — u117 · travel insurance
 - `de reiziger` — u117 · traveller
+- `de rekenfout` — u87 · miscalculation
 - `de rekening` — u42 · bill (check)
 - `de rekenmachine` — u87 · calculator
 - `de relatie` — u68 · relationship
@@ -1388,7 +1389,7 @@ Snapshot 2026-12-09: **3163 words** across **126 authored unit(s)**, **0 slot(s)
 - `de winkel` — u7 · shop
 - `de winst` — u66 · profit
 - `de winter` — u9 · winter
-- `de wiskunde` — u87 · mathematics
+- `de wiskunde` — u24 · mathematics
 - `de wisselwerking` — u90 · interaction
 - `de woede` — u57 · anger (rage)
 - `de woestijn` — u77 · desert
@@ -1504,6 +1505,7 @@ Snapshot 2026-12-09: **3163 words** across **126 authored unit(s)**, **0 slot(s)
 - `een paar` — u47 · a few (a couple)
 - `een rol spelen` — u125 · to play a part
 - `een storm in een glas water` — u126 · a fuss about nothing
+- `een tiental` — u87 · about ten (a group of ten)
 - `eens` — u51 · once (some time)
 - `eenvoudig` — u124 · simple (uncomplicated)
 - `eenzaam` — u22 · lonely
@@ -3231,7 +3233,7 @@ Snapshot 2026-12-09: **3163 words** across **126 authored unit(s)**, **0 slot(s)
 
 **u23 · Op reis** (24) — `boeken`, `reserveren`, `de receptie`, `de sleutel`, `de camping`, `de tent`, `inpakken`, `de bagage`, `de rugzak`, `de grens`, `de douane`, `het buitenland`, `de vlucht`, `de taxi`, `de boot`, `de weg`, `de file`, `de richting`, `de toerist`, `de kaart`, `verdwalen`, `de gids`, `het uitzicht`, `de foto`
 
-**u24 · Werk en studie** (24) — `de opleiding`, `de universiteit`, `de cursus`, `het vak`, `de leerling`, `de basisschool`, `het examen`, `slagen`, `zakken`, `het diploma`, `het cijfer`, `het rapport`, `solliciteren`, `de stage`, `het beroep`, `de ervaring`, `het gesprek`, `werkloos`, `het salaris`, `de vergadering`, `het bedrijf`, `verdienen`, `de taak`, `de directeur`
+**u24 · Werk en studie** (25) — `de opleiding`, `de universiteit`, `de cursus`, `het vak`, `de wiskunde`, `de leerling`, `de basisschool`, `het examen`, `slagen`, `zakken`, `het diploma`, `het cijfer`, `het rapport`, `solliciteren`, `de stage`, `het beroep`, `de ervaring`, `het gesprek`, `werkloos`, `het salaris`, `de vergadering`, `het bedrijf`, `verdienen`, `de taak`, `de directeur`
 
 **u25 · Gezondheid** (27) — `verkouden`, `hoesten`, `niezen`, `de griep`, `de hoofdpijn`, `misselijk`, `de huisarts`, `de tandarts`, `het spreekuur`, `de patiënt`, `het medicijn`, `de pil`, `het hart`, `gewond`, `het ongeluk`, `bloeden`, `breken`, `de pleister`, `de ambulance`, `het bloed`, `de schouder`, `beter worden`, `de verpleegkundige`, `de ziekte`, `duizelig`, `de buikpijn`, `zich ziek melden`
 
@@ -3277,7 +3279,7 @@ Snapshot 2026-12-09: **3163 words** across **126 authored unit(s)**, **0 slot(s)
 
 **u46 · Klussen en gereedschap** (24) — `het plafond`, `de vloer`, `het hout`, `de verf`, `verven`, `de ladder`, `het gereedschap`, `de hamer`, `de spijker`, `de schroef`, `de schroevendraaier`, `de zaag`, `boren`, `zagen`, `vastmaken`, `het touw`, `de lijm`, `plakken`, `kapot`, `repareren`, `de klus`, `het gat`, `lekken`, `de bouwmarkt`
 
-**u47 · Hoeveelheden, verpakkingen en het verkleinwoord** (26) — `de fles`, `de doos`, `het pak`, `de zak`, `het blik`, `de pot`, `de kilo`, `het pond`, `de liter`, `de meter`, `een paar`, `de helft`, `het hapje`, `het zakje`, `het kopje`, `het plakje`, `het snoepje`, `het koekje`, `sommige`, `ongeveer`, `precies`, `de hoeveelheid`, `het aantal`, `allemaal`, `de rest`, `enkele`
+**u47 · Hoeveelheden, verpakkingen en het verkleinwoord** (27) — `de fles`, `de doos`, `het pak`, `de zak`, `het blik`, `de pot`, `de kilo`, `het pond`, `de liter`, `de meter`, `een paar`, `de helft`, `anderhalf`, `het hapje`, `het zakje`, `het kopje`, `het plakje`, `het snoepje`, `het koekje`, `sommige`, `ongeveer`, `precies`, `de hoeveelheid`, `het aantal`, `allemaal`, `de rest`, `enkele`
 
 **u48 · Afspraken maken** (25) — `de uitnodiging`, `het voorstel`, `het plan`, `kennismaken`, `langskomen`, `akkoord`, `de agenda`, `beschikbaar`, `uitkomen`, `lukken`, `vrijhouden`, `het tijdstip`, `de datum`, `afzeggen`, `verzetten`, `uitstellen`, `helaas`, `zonde`, `het excuus`, `bevestigen`, `juist`, `duidelijk`, `elkaar`, `terugbellen`, `het nummer`
 
@@ -3357,7 +3359,7 @@ Snapshot 2026-12-09: **3163 words** across **126 authored unit(s)**, **0 slot(s)
 
 **u86 · Op de markt en in de supermarkt** (24) — `de komkommer`, `de sla`, `de paprika`, `rijp`, `de prei`, `de knoflook`, `de haring`, `de stroopwafel`, `de drop`, `de pindakaas`, `de hagelslag`, `de vla`, `de kwark`, `de zuivel`, `het gehakt`, `belegen`, `het broodbeleg`, `het ingrediënt`, `de kraam`, `het winkelwagentje`, `de verpakking`, `de houdbaarheidsdatum`, `biologisch`, `vers`
 
-**u87 · Getallen en rekenen** (24) — `anderhalf`, `het dozijn`, `oneven`, `de komma`, `de wiskunde`, `de schatting`, `het maximum`, `het miljoen`, `het miljard`, `het getal`, `procent`, `dubbel`, `rekenen`, `optellen`, `aftrekken`, `vermenigvuldigen`, `de rekenmachine`, `de som`, `het gemiddelde`, `het totaal`, `de uitkomst`, `de breuk`, `de grafiek`, `de tabel`
+**u87 · Getallen en rekenen** (24) — `een tiental`, `het dozijn`, `oneven`, `de komma`, `de rekenfout`, `de schatting`, `het maximum`, `het miljoen`, `het miljard`, `het getal`, `procent`, `dubbel`, `rekenen`, `optellen`, `aftrekken`, `vermenigvuldigen`, `de rekenmachine`, `de som`, `het gemiddelde`, `het totaal`, `de uitkomst`, `de breuk`, `de grafiek`, `de tabel`
 
 **u88 · Argumenteren en overtuigen** (24) — `het argument`, `de these`, `de premisse`, `het uitgangspunt`, `de aanname`, `onderbouwen`, `betogen`, `het betoog`, `de redenering`, `overtuigend`, `de overtuiging`, `pleiten`, `weerleggen`, `het tegenargument`, `het tegenvoorbeeld`, `de drogreden`, `tegenstrijdig`, `tegenspreken`, `het debat`, `de kern`, `aannemelijk`, `steekhoudend`, `concluderen`, `de conclusie`
 

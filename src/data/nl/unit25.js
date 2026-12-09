@@ -6,7 +6,7 @@
 // de koorts, het ziekenhuis and de apotheek, and u20 carded de afspraak — all
 // used here, none re-carded.
 // `beter worden` is carded as the phrase the allocation names; worden itself
-// (to become) is taught in its hint, with its forms. `zich ziek melden`
+// (to become) is carded at u14l2. `zich ziek melden`
 // follows the zich vervelen pattern from u22: carded with zich.
 // het recept (prescription) is skipped on purpose: u41 owns het recept (recipe),
 // and one front cannot carry both — the prescription sense lives in medicijn's hint.
@@ -50,7 +50,7 @@ export const NL_UNIT25 = {
         { id: "nl-u25l2-patient", type: "vocab", front: "de patiënt", reading: "depatient", meaning: "patient (sick person)", example: { jp: "De dokter heeft vandaag twintig patiënten.", en: "The doctor has twenty patients today." }, accept: ["sick person", "patients", "patient (in care)"], drill: { jp: "De patiënt ligt in bed", en: "The patient is lying in bed" }, hint: "paa-SHENT: -tiënt says 'shent', and the ë (trema, u1) keeps i and e apart. Plural: patiënten. Never the adjective 'patient' — that is geduldig." },
         { id: "nl-u25l2-medicijn", type: "vocab", front: "het medicijn", reading: "hetmedicijn", meaning: "medicine", example: { jp: "Dit medicijn moet je na het eten nemen.", en: "You have to take this medicine after eating." }, accept: ["medication", "drug (medicine)", "pills (medicine)"], drill: { jp: "Het medicijn helpt niet", en: "The medicine isn't helping" }, hint: "may-die-SAYN, stress at the end. Plural: medicijnen. The doctor writes a recept (prescription) and you collect it at de apotheek (u11). Het geneesmiddel is the formal word." },
         { id: "nl-u25l2-pil", type: "vocab", front: "de pil", reading: "depil", meaning: "pill", example: { jp: "Ik neem een pil voor de hoofdpijn.", en: "I'm taking a pill for the headache." }, accept: ["tablet", "capsule", "pills"], drill: { jp: "De pil is heel klein", en: "The pill is very small" }, hint: "PIL, short i. Plural: pillen. De pil also means the contraceptive pill. Een tablet means the same as een pil." },
-        { id: "nl-u25l2-hart", type: "vocab", front: "het hart", reading: "hethart", meaning: "heart", example: { jp: "Mijn opa heeft een zwak hart en neemt elke dag een pil.", en: "My grandpa has a weak heart and takes a pill every day." }, accept: ["heart (organ)", "ticker", "cardiac muscle"], drill: { jp: "Het hart is in de borst", en: "The heart is in the chest" }, hint: "HART. A het-word; plural harten. Also the emotional heart: met heel mijn hart = with all my heart. Hartelijk gefeliciteerd = warm congratulations." },
+        { id: "nl-u25l2-hart", type: "vocab", front: "het hart", reading: "hethart", meaning: "heart", example: { jp: "Mijn opa heeft een zwak hart en neemt elke dag een pil.", en: "My grandpa has a weak heart and takes a pill every day." }, accept: ["heart (organ)", "ticker", "cardiac muscle"], drill: { jp: "Het hart zit in de borst", en: "The heart is in the chest" }, hint: "HART. A het-word; plural harten. Also the emotional heart: met heel mijn hart = with all my heart. Hartelijk gefeliciteerd = warm congratulations." },
       ],
     },
     {
