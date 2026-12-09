@@ -1,0 +1,85 @@
+// NL Unit 118 — Sport en wedstrijd ("Sport and competition") — B2
+// Slot u118 (coverage-b2-8). Leagues and tournaments, winning and losing, the
+// team and its positions, fans and performance. Already carded (u44–u51) and used
+// freely: de wedstrijd, de scheidsrechter, het doelpunt, scoren, de tegenstander,
+// de blessure, de kampioen, het team, de speler, winnen, verliezen, trainen,
+// de uitslag, het publiek. de spits is carded as "rush hour"; the striker sense
+// is mentioned in a hint only.
+// lang/unit/lesson are stamped in src/data/index.js.
+export const NL_UNIT118 = {
+  id: "nl-u118",
+  lang: "nl",
+  title: "Sport en wedstrijd",
+  order: 118,
+  stage: "b2",
+  lessons: [
+    {
+      id: "nl-u118l1",
+      unit: 118,
+      lesson: 1,
+      title: "Leagues, tournaments and finals",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Follow a season: the league, a tournament, the standings, the final and the cup.",
+      items: [
+        { id: "nl-u118l1-competitie", type: "vocab", front: "de competitie", reading: "decompetitie", meaning: "league (competition)", example: { jp: "Na dertig wedstrijden staat Feyenoord op één in de competitie, maar Ajax staat er vlak achter.", en: "After thirty matches Feyenoord are top of the league, but Ajax are right behind them." }, accept: ["league", "division", "league season"], drill: { jp: "De competitie begint weer na de zomer", en: "The league starts again after the summer" }, hint: "kom-peh-TEE-tsee. A de-word; plural competities. In Dutch sport it usually means a LEAGUE: de Eredivisie is de hoogste competitie. One single game is de wedstrijd." },
+        { id: "nl-u118l1-toernooi", type: "vocab", front: "het toernooi", reading: "hettoernooi", meaning: "tournament", example: { jp: "Ons team heeft het toernooi gewonnen, hoewel niemand had verwacht dat we zelfs de halve finale zouden halen.", en: "Our team won the tournament, although nobody had expected us even to reach the semi-final." }, accept: ["tourney", "cup competition", "championship tournament"], drill: { jp: "Het toernooi duurt een hele week", en: "The tournament lasts a whole week" }, hint: "toor-NOY, oe = oo. A het-word; plural toernooien. Shorter than a competitie and usually knockout: a tennis toernooi, a schooltoernooi." },
+        { id: "nl-u118l1-kampioenschap", type: "vocab", front: "het kampioenschap", reading: "hetkampioenschap", meaning: "championship", example: { jp: "Tijdens een groot kampioenschap is half Nederland oranje, en overal in de straten hangen vlaggen.", en: "During a big championship half the Netherlands is orange, and flags hang everywhere in the streets." }, accept: ["championships", "title", "title race"], drill: { jp: "Het kampioenschap is dit jaar in Duitsland", en: "The championship is in Germany this year" }, hint: "kam-pee-YOON-skhap. A het-word; plural kampioenschappen. De kampioen + -schap. Het WK = het wereldkampioenschap, het EK = het Europees kampioenschap." },
+        { id: "nl-u118l1-finale", type: "vocab", front: "de finale", reading: "definale", meaning: "final (match)", example: { jp: "Nederland heeft drie keer de finale van het WK gespeeld, maar nooit gewonnen.", en: "The Netherlands has played in the World Cup final three times, but never won." }, accept: ["final", "cup final", "deciding match"], drill: { jp: "De finale was erg spannend", en: "The final was very exciting" }, hint: "fee-NAA-luh. A de-word; plural finales. De halve finale = the semi-final, de kwartfinale = the quarter-final. The three lost World Cup finals: 1974, 1978 and 2010." },
+        { id: "nl-u118l1-stand", type: "vocab", front: "de stand", reading: "destand", meaning: "score (so far)", example: { jp: "In de rust was de stand nog 0-0, maar in de tweede helft scoorde Ajax drie keer.", en: "At half-time the score was still 0-0, but in the second half Ajax scored three times." }, accept: ["standings", "current score", "league table", "state of play"], drill: { jp: "Wat is de stand nu", en: "What's the score now" }, hint: "STANT, final d = t. A de-word; plural standen. Wat is de stand? = what's the score? Also 'state': de stand van zaken = the state of affairs. The final result is de uitslag." },
+        { id: "nl-u118l1-beker", type: "vocab", front: "de beker", reading: "debeker", meaning: "cup (trophy)", example: { jp: "De aanvoerder mocht als eerste de beker vasthouden, en daarna ging hij van hand tot hand door het hele team.", en: "The captain got to hold the cup first, and after that it went from hand to hand through the whole team." }, accept: ["trophy", "beaker", "mug"], drill: { jp: "Wie wint dit jaar de beker", en: "Who will win the cup this year" }, hint: "BAY-ker, long ee. A de-word; plural bekers. Both the trophy and the cup you drink from: een beker koffie. De KNVB-beker = the Dutch football cup competition." },
+      ],
+    },
+    {
+      id: "nl-u118l2",
+      unit: 118,
+      lesson: 2,
+      title: "Winning, losing and records",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Report a result: a victory, a defeat or a draw, a medal, a record or a penalty shoot-out.",
+      items: [
+        { id: "nl-u118l2-overwinning", type: "vocab", front: "de overwinning", reading: "deoverwinning", meaning: "victory", example: { jp: "Na de overwinning reden de spelers in een open bus door de stad, terwijl duizenden mensen langs de straat stonden.", en: "After the victory the players rode through the city in an open-top bus, while thousands of people lined the street." }, accept: ["triumph", "conquest", "winning"], drill: { jp: "De overwinning kwam in de laatste minuut", en: "The victory came in the last minute" }, hint: "OH-ver-win-ning. A de-word; plural overwinningen. Overwinnen = to overcome, to conquer. Winnen is the verb for a match; een overwinning is the win itself." },
+        { id: "nl-u118l2-nederlaag", type: "vocab", front: "de nederlaag", reading: "denederlaag", meaning: "defeat", example: { jp: "Na de zware nederlaag van zaterdag heeft de trainer lang met de spelers gepraat.", en: "After Saturday's heavy defeat the coach talked with the players for a long time." }, accept: ["beating", "rout", "drubbing"], drill: { jp: "De nederlaag deed veel pijn", en: "The defeat hurt a lot" }, hint: "NAY-der-laakh. A de-word; plural nederlagen. Neder- = down, an older form of neer. Een zware nederlaag = a heavy defeat." },
+        { id: "nl-u118l2-gelijkspel", type: "vocab", front: "het gelijkspel", reading: "hetgelijkspel", meaning: "draw (tie)", example: { jp: "Een gelijkspel was voor allebei de teams niet genoeg, want ze moesten winnen om door te gaan.", en: "A draw wasn't enough for either team, because they both had to win to go through." }, accept: ["draw", "tie", "drawn game", "tied match"], drill: { jp: "Het gelijkspel was een eerlijke uitslag", en: "The draw was a fair result" }, hint: "khuh-LAYK-spel. A het-word; plural gelijkspellen. Gelijk (equal) + het spel. Gelijkspelen = to draw: we speelden 1-1 gelijk." },
+        { id: "nl-u118l2-medaille", type: "vocab", front: "de medaille", reading: "demedaille", meaning: "medal", example: { jp: "Bij de Olympische Spelen wint Nederland veel medailles met schaatsen, en voor een klein land is dat bijzonder.", en: "At the Olympic Games the Netherlands wins a lot of medals in speed skating, and for a small country that's remarkable." }, accept: ["gold medal", "award (medal)", "decoration"], drill: { jp: "De medaille hangt in haar kamer", en: "The medal hangs in her room" }, hint: "may-DAH-yuh, -ille sounds like 'ya'. A de-word; plural medailles. Goud, zilver, brons. Speed skating (schaatsen) brings Nederland most of its winter medailles." },
+        { id: "nl-u118l2-record", type: "vocab", front: "het record", reading: "hetrecord", meaning: "record (best ever)", example: { jp: "Ze was vandaag sneller dan ooit, en daarmee verbeterde ze het Nederlandse record dat al twintig jaar stond.", en: "Today she was faster than ever, and with that she broke the Dutch record that had stood for twenty years." }, accept: ["world record", "best time", "personal best"], drill: { jp: "Het record staat al tien jaar", en: "The record has stood for ten years" }, hint: "ruh-KOR, the final d is silent, as in French. A het-word; plural records. Een record breken or verbeteren = to break a record. A vinyl record is de plaat." },
+        { id: "nl-u118l2-strafschop", type: "vocab", front: "de strafschop", reading: "destrafschop", meaning: "penalty (kick)", example: { jp: "Na twee uur spelen was het nog steeds gelijk, dus de wedstrijd werd beslist met strafschoppen.", en: "After two hours of play it was still level, so the match was decided on penalties." }, accept: ["penalty", "penalty kick", "spot kick"], drill: { jp: "Hij miste de strafschop helaas", en: "Unfortunately he missed the penalty" }, hint: "STRAF-skhop. A de-word; plural strafschoppen. De straf (punishment) + de schop (kick). Commentators often say de penalty. Strafschoppen nemen = a penalty shoot-out." },
+      ],
+    },
+    {
+      id: "nl-u118l3",
+      unit: 118,
+      lesson: 3,
+      title: "The team: coach, captain and positions",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Talk about a team's coach, captain and players by position.",
+      items: [
+        { id: "nl-u118l3-trainer", type: "vocab", front: "de trainer", reading: "detrainer", meaning: "coach (trainer)", example: { jp: "De nieuwe trainer wil dat het team meer aanvalt, maar de spelers vinden dat nog moeilijk.", en: "The new coach wants the team to attack more, but the players still find that hard." }, accept: ["coach", "head coach", "football coach"], drill: { jp: "De trainer is na drie maanden ontslagen", en: "The coach was sacked after three months" }, hint: "TRAY-ner, an English loan. A de-word; plural trainers. In football de trainer is the head coach. Trainen = to train. British 'trainers' (shoes) are sportschoenen in Dutch." },
+        { id: "nl-u118l3-aanvoerder", type: "vocab", front: "de aanvoerder", reading: "deaanvoerder", meaning: "captain (team)", example: { jp: "Als aanvoerder moet je niet alleen goed spelen, maar ook de andere spelers helpen als het slecht gaat.", en: "As captain you don't just have to play well, but also help the other players when things are going badly." }, accept: ["captain", "skipper", "team captain"], drill: { jp: "De aanvoerder praatte met de scheidsrechter", en: "The captain talked to the referee" }, hint: "AAN-voor-der, oe = oo. A de-word; plural aanvoerders. Aanvoeren = to lead (an army, a team). He or she wears de aanvoerdersband, the armband." },
+        { id: "nl-u118l3-keeper", type: "vocab", front: "de keeper", reading: "dekeeper", meaning: "goalkeeper", example: { jp: "De keeper stopte twee strafschoppen, waardoor zijn team toch nog de finale haalde.", en: "The goalkeeper saved two penalties, so his team still made it to the final." }, accept: ["goalie", "goaltender", "goal keeper"], drill: { jp: "De keeper ving de bal met één hand", en: "The goalkeeper caught the ball with one hand" }, hint: "KEE-per, an English loan. A de-word; plural keepers. The formal Dutch word is de doelman. Dutch keepers are expected to play well with their feet too." },
+        { id: "nl-u118l3-verdediger", type: "vocab", front: "de verdediger", reading: "deverdediger", meaning: "defender", example: { jp: "Omdat de verdediger te laat was, kon de tegenstander makkelijk scoren.", en: "Because the defender was too late, the opponent could score easily." }, accept: ["fullback", "center-back", "defensive player"], drill: { jp: "De verdediger kreeg een gele kaart", en: "The defender got a yellow card" }, hint: "ver-DAY-di-kher. A de-word; plural verdedigers. Verdedigen = to defend; de verdediging = the defence (US: defense)." },
+        { id: "nl-u118l3-aanvaller", type: "vocab", front: "de aanvaller", reading: "deaanvaller", meaning: "attacker (forward)", example: { jp: "Ajax heeft een jonge aanvaller uit Brazilië gekocht, en de supporters verwachten veel van hem.", en: "Ajax have bought a young forward from Brazil, and the fans expect a lot of him." }, accept: ["forward", "striker", "attacking player"], drill: { jp: "De aanvaller was veel te snel", en: "The attacker was much too fast" }, hint: "AAN-val-ler. A de-word; plural aanvallers. Aanvallen = to attack. The striker up front is also called de spits — the same word as rush hour." },
+        { id: "nl-u118l3-ploeg", type: "vocab", front: "de ploeg", reading: "deploeg", meaning: "team (crew, squad)", example: { jp: "De Nederlandse ploeg begon slecht aan het toernooi, maar won daarna alle wedstrijden.", en: "The Dutch squad started the tournament badly, but then won every match." }, accept: ["squad", "crew", "sports team"], drill: { jp: "De ploeg traint elke ochtend", en: "The squad trains every morning" }, hint: "PLOOKH, oe = oo, final g = throat ch. A de-word; plural ploegen. Like het team, but older and wider: a rowing crew, a work shift (de nachtploeg). Also a plough (US: plow)." },
+      ],
+    },
+    {
+      id: "nl-u118l4",
+      unit: 118,
+      lesson: 4,
+      title: "Fans, the stadium and performance",
+      cefr: "B2",
+      dominantMode: "produce",
+      canDo: "Describe the crowd at a match and judge how well a player or team performed.",
+      items: [
+        { id: "nl-u118l4-supporter", type: "vocab", front: "de supporter", reading: "desupporter", meaning: "supporter (fan)", example: { jp: "Duizenden supporters waren naar het stadion gekomen, ook al regende het de hele middag.", en: "Thousands of supporters had come to the stadium, even though it rained all afternoon." }, accept: ["fan", "football fan", "follower (of a club)"], drill: { jp: "De supporter droeg een rood shirt", en: "The supporter wore a red shirt" }, hint: "su-POR-ter, English loan with a Dutch u. A de-word; plural supporters. De fan is said too. Supporters sing, travel to away games and sometimes cause trouble." },
+        { id: "nl-u118l4-toeschouwer", type: "vocab", front: "de toeschouwer", reading: "detoeschouwer", meaning: "spectator", example: { jp: "De wedstrijd werd zonder toeschouwers gespeeld, omdat supporters de keer daarvoor hadden gevochten.", en: "The match was played without spectators, because fans had fought the time before." }, accept: ["onlooker", "bystander", "watcher"], drill: { jp: "De toeschouwer stond op en juichte", en: "The spectator stood up and cheered" }, hint: "TOO-skhow-wer, oe = oo, ou = ow. A de-word; plural toeschouwers. Toe + schouwen (an old word for to look). Een wedstrijd met 50.000 toeschouwers." },
+        { id: "nl-u118l4-stadion", type: "vocab", front: "het stadion", reading: "hetstadion", meaning: "stadium", example: { jp: "Het stadion was helemaal vol, dus we hebben de wedstrijd thuis op televisie gekeken.", en: "The stadium was completely full, so we watched the match at home on television." }, accept: ["arena", "sports ground", "football stadium"], drill: { jp: "Het stadion ligt buiten de stad", en: "The stadium is outside the city" }, hint: "STAA-dee-on. A het-word; plural stadions. De Kuip in Rotterdam (Feyenoord) is the most famous; Ajax plays in the Johan Cruijff ArenA." },
+        { id: "nl-u118l4-juichen", type: "vocab", front: "juichen", reading: "juichen", meaning: "to cheer", example: { jp: "Iedereen begon al te juichen, maar de scheidsrechter zei dat het doelpunt niet telde.", en: "Everyone had already started cheering, but the referee said the goal didn't count." }, accept: ["cheer", "shout for joy", "rejoice"], drill: { jp: "De supporters begonnen hard te juichen", en: "The supporters started cheering loudly" }, hint: "YUY-khuh, ui has no English equivalent. Regular: juichte, gejuicht. Te vroeg juichen = to celebrate too soon." },
+        { id: "nl-u118l4-prestatie", type: "vocab", front: "de prestatie", reading: "deprestatie", meaning: "performance (achievement)", example: { jp: "Voor iemand van zijn leeftijd is het een knappe prestatie om nog elke week een hele wedstrijd te spelen.", en: "For someone his age it's an impressive achievement to still play a full match every week." }, accept: ["achievement", "accomplishment", "feat"], drill: { jp: "De prestatie van het team was slecht", en: "The team's performance was poor" }, hint: "preh-STAA-tsee. A de-word; plural prestaties. Een topprestatie = a top achievement. Not a stage performance — that is de voorstelling." },
+        { id: "nl-u118l4-presteren", type: "vocab", front: "presteren", reading: "presteren", meaning: "to perform (achieve)", example: { jp: "Sommige spelers presteren beter onder druk, terwijl anderen juist slechter gaan spelen.", en: "Some players perform better under pressure, while others actually start playing worse." }, accept: ["achieve", "do well", "perform well"], drill: { jp: "Ze moet morgen goed presteren", en: "She has to perform well tomorrow" }, hint: "preh-STAY-ruh. Regular: presteerde, gepresteerd. Onder druk presteren = to perform under pressure. Prestatiedruk = pressure to perform, a big topic in schools." },
+      ],
+    },
+  ],
+};

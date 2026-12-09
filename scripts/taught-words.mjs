@@ -35,7 +35,9 @@ for (const unit of UNITS.filter((u) => u.lang === lang)) {
   for (const lesson of unit.lessons ?? []) {
     for (const item of lesson.items ?? []) {
       if (item.type !== "vocab") continue;
-      const n = Number((item.id.match(/-u(\d+)l/) ?? [])[1]);
+      // The unit's own number, not the id's: a card keeps its id when it moves
+      // (a new id would wipe learners' progress on it), so the id's uN can be stale.
+      const n = unit.order ?? Number((item.id.match(/-u(\d+)l/) ?? [])[1]);
       if (n > max) continue;
       rows.push([item.front, n]);
     }

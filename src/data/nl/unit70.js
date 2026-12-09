@@ -2,9 +2,10 @@
 // Slot u70, Grammar 7. The passive is worden + participle for something being done
 // (het wordt gebouwd) and zijn + participle for the finished state (het is gemeld);
 // the doer, if named, comes with door. Reported speech is dat/of + verb-final with the
-// tense shifted back (Ze zei dat ze moe was). `worden` had never been carded — it is
-// card 1. The other cards are the reporting verbs a B1 reader meets in news, notices
-// and conversation; the examples carry the passive and the dat/of clauses.
+// tense shifted back (Ze zei dat ze moe was). `worden` is carded in A1/A2 and used
+// freely; its slot here is de woordvoerder, the voice behind most passive news lines.
+// The other cards are the reporting verbs a B1 reader meets in news, notices and
+// conversation; the examples carry the passive and the dat/of clauses.
 // beweren is u51's and bevestigen, antwoorden, herhalen and uitleggen are A2's — used,
 // not re-carded. door (u45) is the agent preposition.
 // lang/unit/lesson are stamped in src/data/index.js.
@@ -24,7 +25,7 @@ export const NL_UNIT70 = {
       dominantMode: "recall",
       canDo: "Say what is being done without saying who does it — het wordt aangekondigd, men zegt dat… — and add the doer with door.",
       items: [
-        { id: "nl-u70l1-worden", type: "vocab", front: "worden", reading: "worden", meaning: "to become (passive: to be)", example: { jp: "Mijn zus wil dokter worden. Het nieuwe ziekenhuis wordt volgend jaar gebouwd.", en: "My sister wants to become a doctor. The new hospital will be built next year." }, accept: ["become", "get (become)", "be (passive)", "turn into"], drill: { jp: "De huizen worden nu gebouwd", en: "The houses are being built now" }, hint: "WOR-den. Irregular: ik word, jij wordt, hij wordt — past werd/werden — perfect is geworden. Two jobs: become (ik word moe), and + participle the passive: het wordt gebouwd = it is being built. Beter worden (u25) is this verb." },
+        { id: "nl-u70l1-woordvoerder", type: "vocab", front: "de woordvoerder", reading: "dewoordvoerder", meaning: "spokesperson", example: { jp: "Volgens een woordvoerder van de politie wordt de weg morgen weer geopend.", en: "According to a police spokesperson, the road will be reopened tomorrow." }, accept: ["spokesman", "spokeswoman", "press officer"], drill: { jp: "De woordvoerder wilde niets zeggen", en: "The spokesperson wouldn't say anything" }, hint: "WOHRT-voor-der, oe = 'oo'. Plural: woordvoerders. het woord + voeren (to lead, to carry): the one who speaks for a company, the police or a minister. News lines with a woordvoerder are full of the passive: er wordt onderzocht = it is being looked into." },
         { id: "nl-u70l1-men", type: "vocab", front: "men", reading: "men", meaning: "one (people in general)", example: { jp: "Men zegt dat het morgen gaat regenen. Dat werd vanochtend ook op het nieuws gezegd.", en: "They say it's going to rain tomorrow. That was also said on the news this morning." }, accept: ["one", "people", "they (in general)", "you (generic)"], drill: { jp: "In Nederland eet men veel kaas", en: "In the Netherlands people eat a lot of cheese" }, hint: "MEN, spelled like English 'men' but it means 'one' — always with a singular verb: men zegt. Formal; in speech je or ze: ze zeggen dat… An active way round the passive." },
         { id: "nl-u70l1-aankondigen", type: "vocab", front: "aankondigen", reading: "aankondigen", meaning: "to announce", example: { jp: "Op het perron wordt de vertraging aangekondigd: de trein komt twintig minuten later.", en: "On the platform the delay is announced: the train is coming twenty minutes later." }, accept: ["announce", "make public", "declare (publicly)"], drill: { jp: "Ze willen het morgen aankondigen", en: "They want to announce it tomorrow" }, hint: "AAN-kon-di-khen, separable: ik kondig aan, kondigde aan, heeft aangekondigd. Passive: het wordt aangekondigd = it is (being) announced." },
         { id: "nl-u70l1-informeren", type: "vocab", front: "informeren", reading: "informeren", meaning: "to inform", example: { jp: "De klanten worden met een e-mail geïnformeerd over de nieuwe prijzen.", en: "Customers are being informed of the new prices by email." }, accept: ["inform", "keep informed", "let know"], drill: { jp: "Wij zullen u snel informeren", en: "We will inform you soon" }, hint: "in-for-MAY-ren. Perfect heeft geïnformeerd — the trema of u1 splits ge|ï. Informeren naar = to ask after: ik informeer naar de prijs." },

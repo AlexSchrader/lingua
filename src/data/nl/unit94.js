@@ -1,0 +1,85 @@
+// NL Unit 94 — Wetenschap en techniek ("Science and technology") — B2
+// Slot u94: theory and hypothesis, testing, inventing, technology today.
+// de wetenschap / het onderzoek / ontdekken / meten (u34), het apparaat (u33),
+// de vooruitgang / de ontwikkeling (u59) are already carded — used freely.
+// Refills: wetenschappelijk, de natuurkunde, de proef, de meting, de analyse,
+// vaststellen, de ontdekking, de ingenieur, de innovatie, de kunstmatige intelligentie,
+// de toepassing, toepassen.
+// lang/unit/lesson are stamped in src/data/index.js.
+export const NL_UNIT94 = {
+  id: "nl-u94",
+  lang: "nl",
+  title: "Wetenschap en techniek",
+  order: 94,
+  stage: "b2",
+  lessons: [
+    {
+      id: "nl-u94l1",
+      unit: 94,
+      lesson: 1,
+      title: "Theory and hypothesis",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Talk about how science works: a theory, a hypothesis to test, and what scientists investigate.",
+      items: [
+        { id: "nl-u94l1-theorie", type: "vocab", front: "de theorie", reading: "detheorie", meaning: "theory", example: { jp: "In theorie klinkt het plan goed, maar in het echt werkt het vaak anders.", en: "In theory the plan sounds good, but in real life it often works out differently." }, accept: ["body of ideas", "explanatory model", "conjecture"], drill: { jp: "De theorie van Darwin is bekend", en: "Darwin's theory is well known" }, hint: "tay-o-REE, stress at the end; the th is a plain t. Plural: theorieën. In theorie = in theory; in de praktijk = in practice. Theoretisch = theoretical." },
+        { id: "nl-u94l1-hypothese", type: "vocab", front: "de hypothese", reading: "dehypothese", meaning: "hypothesis", example: { jp: "Onze hypothese is dat mensen beter slapen zonder telefoon in de slaapkamer, maar dat moeten we nog onderzoeken.", en: "Our hypothesis is that people sleep better without a phone in the bedroom, but we still have to investigate that." }, accept: ["testable claim", "working hypothesis", "educated guess"], drill: { jp: "De hypothese bleek niet te kloppen", en: "The hypothesis turned out to be wrong" }, hint: "hee-po-TAY-se — the y is an ee, the th a t. Plural: hypothesen or hypotheses. The claim a study sets out to TEST; de these (u88) is a claim a text sets out to argue." },
+        { id: "nl-u94l1-wetenschapper", type: "vocab", front: "de wetenschapper", reading: "dewetenschapper", meaning: "scientist", example: { jp: "Wetenschappers waarschuwen al jaren voor de gevolgen van klimaatverandering, maar er gebeurt nog te weinig.", en: "Scientists have been warning about the consequences of climate change for years, but too little is happening." }, accept: ["scholar", "academic (researcher)", "scientific researcher"], drill: { jp: "De wetenschapper deed een belangrijke ontdekking", en: "The scientist made an important discovery" }, hint: "WAY-ten-skhap-per. Plural: wetenschappers. From de wetenschap (u34). Used for women and men alike." },
+        { id: "nl-u94l1-wetenschappelijk", type: "vocab", front: "wetenschappelijk", reading: "wetenschappelijk", meaning: "scientific", example: { jp: "Er is geen wetenschappelijk bewijs dat dit medicijn helpt, ook al beweren veel mensen van wel.", en: "There's no scientific evidence that this medicine helps, even though many people claim it does." }, accept: ["scholarly", "evidence-based", "academic (scientific)"], drill: { jp: "Dat is niet wetenschappelijk bewezen", en: "That hasn't been scientifically proven" }, hint: "way-ten-SKHAP-pe-luk. -e form wetenschappelijke: de wetenschappelijke wereld, but wetenschappelijk onderzoek (a het-word without article). Also an adverb: wetenschappelijk bewezen." },
+        { id: "nl-u94l1-onderzoeken", type: "vocab", front: "onderzoeken", reading: "onderzoeken", meaning: "to investigate (research)", example: { jp: "De politie onderzoekt hoe het ongeluk kon gebeuren, en zoekt nog getuigen.", en: "The police are investigating how the accident could happen, and are still looking for witnesses." }, accept: ["examine", "inquire into", "probe"], drill: { jp: "Dat moeten we beter onderzoeken", en: "We need to look into that more closely" }, hint: "on-der-ZOO-ken. Irregular: onderzocht, heeft onderzocht. Not separable. The verb behind het onderzoek (u34). A doctor also onderzoekt you: examines you." },
+        { id: "nl-u94l1-natuurkunde", type: "vocab", front: "de natuurkunde", reading: "denatuurkunde", meaning: "physics", example: { jp: "Natuurkunde vond ik op school moeilijk, maar nu vind ik het juist leuk.", en: "I found physics hard at school, but now I actually enjoy it." }, accept: ["physical science", "physics class", "study of matter"], drill: { jp: "De natuurkunde van het heelal is ingewikkeld", en: "The physics of the universe is complicated" }, hint: "naa-TUUR-kun-de. No plural; as a school subject without article: ik heb natuurkunde. de natuur (u34) + kunde (knowledge). Scheikunde = chemistry, wiskunde = maths — the same -kunde." },
+      ],
+    },
+    {
+      id: "nl-u94l2",
+      unit: 94,
+      lesson: 2,
+      title: "Testing it",
+      cefr: "B2",
+      dominantMode: "produce",
+      canDo: "Describe an experiment: the test, the measurements, the analysis and what it established or discovered.",
+      items: [
+        { id: "nl-u94l2-experiment", type: "vocab", front: "het experiment", reading: "hetexperiment", meaning: "experiment", example: { jp: "Bij het experiment kregen honderd mensen een week lang elke dag een uur meer slaap.", en: "In the experiment a hundred people got an hour's more sleep every day for a week." }, accept: ["scientific trial", "try-out", "lab test"], drill: { jp: "Het experiment duurt een week", en: "The experiment lasts a week" }, hint: "ek-spe-ree-MENT, stress at the end. A het-word; plural experimenten. Experimenteren = to experiment." },
+        { id: "nl-u94l2-proef", type: "vocab", front: "de proef", reading: "deproef", meaning: "test (trial)", example: { jp: "Voordat een medicijn op de markt komt, worden er eerst jaren proeven mee gedaan.", en: "Before a medicine comes onto the market, it's tested for years first." }, accept: ["trial", "trial run", "taste test"], drill: { jp: "De proef duurde drie maanden", en: "The trial lasted three months" }, hint: "PROOF — oe as in 'boot'. Plural: proeven. Een proef doen = to do a test; op proef = on trial. Related to proeven, to taste." },
+        { id: "nl-u94l2-meting", type: "vocab", front: "de meting", reading: "demeting", meaning: "measurement", example: { jp: "Volgens de nieuwste meting is het water in de rivier schoner dan tien jaar geleden.", en: "According to the latest measurement the water in the river is cleaner than ten years ago." }, accept: ["reading (measurement)", "gauging", "measuring"], drill: { jp: "De meting moet opnieuw", en: "The measurement has to be redone" }, hint: "MAY-ting. Plural: metingen. From meten (u34), to measure." },
+        { id: "nl-u94l2-analyse", type: "vocab", front: "de analyse", reading: "deanalyse", meaning: "analysis", example: { jp: "Uit de analyse van de gegevens blijkt dat vooral jonge mensen minder vlees eten.", en: "The analysis of the data shows that young people in particular are eating less meat." }, accept: ["breakdown (analysis)", "evaluation", "examination (analysis)"], drill: { jp: "De analyse is bijna klaar", en: "The analysis is almost finished" }, hint: "a-na-LEE-ze — the y is an ee. Plural: analyses. Analyseren = to analyse (US: analyze). Uit de analyse blijkt… = the analysis shows…" },
+        { id: "nl-u94l2-vaststellen", type: "vocab", front: "vaststellen", reading: "vaststellen", meaning: "to establish (determine)", example: { jp: "De dokter kon niet vaststellen wat de oorzaak van de pijn was.", en: "The doctor couldn't establish what the cause of the pain was." }, accept: ["ascertain", "pin down", "set (a date)"], drill: { jp: "We moeten de datum nog vaststellen", en: "We still have to set the date" }, hint: "VAST-stel-len. Separable: we stellen vast, stelde vast, heeft vastgesteld. Two senses: to establish a fact and to fix a date or a price." },
+        { id: "nl-u94l2-ontdekking", type: "vocab", front: "de ontdekking", reading: "deontdekking", meaning: "discovery", example: { jp: "De ontdekking van penicilline in 1928 heeft miljoenen mensen het leven gered.", en: "The discovery of penicillin in 1928 has saved millions of lives." }, accept: ["new finding", "breakthrough (discovery)", "detection"], drill: { jp: "De ontdekking was een grote verrassing", en: "The discovery was a big surprise" }, hint: "ont-DEK-king. Plural: ontdekkingen. From ontdekken (u34), to discover. A discovery was already there; an invention (de uitvinding) is made." },
+      ],
+    },
+    {
+      id: "nl-u94l3",
+      unit: 94,
+      lesson: 3,
+      title: "Inventing",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Talk about inventions and the people who make them: engineers, machines, techniques and innovation.",
+      items: [
+        { id: "nl-u94l3-uitvinding", type: "vocab", front: "de uitvinding", reading: "deuitvinding", meaning: "invention", example: { jp: "De telefoon was een uitvinding die de wereld veranderde, omdat mensen opeens met elkaar konden praten, ook als ze ver weg woonden.", en: "The telephone was an invention that changed the world, because people could suddenly talk to each other, even when they lived far away." }, accept: ["new device", "contraption", "creation (invention)"], drill: { jp: "De uitvinding maakte hem rijk", en: "The invention made him rich" }, hint: "UYT-vin-ding. Plural: uitvindingen. From uitvinden. An invention is made; a discovery (de ontdekking) was already there." },
+        { id: "nl-u94l3-uitvinden", type: "vocab", front: "uitvinden", reading: "uitvinden", meaning: "to invent", example: { jp: "Je hoeft niet alles zelf uit te vinden, want voor veel problemen bestaat al een oplossing.", en: "You don't have to invent everything yourself, because a solution already exists for many problems." }, accept: ["devise", "come up with", "think up"], drill: { jp: "Hij wil een nieuwe machine uitvinden", en: "He wants to invent a new machine" }, hint: "UYT-vin-den. Separable: hij vindt uit, vond uit, heeft uitgevonden. Het wiel opnieuw uitvinden = to reinvent the wheel. Informally also 'to find out': dat moet je zelf maar uitvinden." },
+        { id: "nl-u94l3-techniek", type: "vocab", front: "de techniek", reading: "detechniek", meaning: "technique (engineering)", example: { jp: "Hij studeert techniek in Delft, omdat hij later bruggen wil bouwen.", en: "He's studying engineering in Delft, because he wants to build bridges later." }, accept: ["engineering", "know-how", "technical skill"], drill: { jp: "De techniek staat nooit stil", en: "Technology never stands still" }, hint: "tekh-NEEK, stress at the end. Plural: technieken. Both engineering in general (techniek studeren) and a method or skill (een goede techniek). Technisch = technical." },
+        { id: "nl-u94l3-ingenieur", type: "vocab", front: "de ingenieur", reading: "deingenieur", meaning: "engineer", example: { jp: "Nederlandse ingenieurs zijn over de hele wereld bekend, omdat ze zo veel ervaring hebben met water en dijken.", en: "Dutch engineers are known all over the world, because they have so much experience with water and dikes." }, accept: ["civil engineer", "graduate engineer", "technical engineer"], drill: { jp: "De ingenieur controleert de brug", en: "The engineer is inspecting the bridge" }, hint: "in-zhe-NYEUR — a soft French g. Plural: ingenieurs. A university-trained engineer writes ir. before the name." },
+        { id: "nl-u94l3-machine", type: "vocab", front: "de machine", reading: "demachine", meaning: "machine", example: { jp: "Vroeger deden mensen dit werk met de hand, maar nu doet een machine het in een paar minuten.", en: "People used to do this work by hand, but now a machine does it in a few minutes." }, accept: ["apparatus", "mechanical device", "engine (machine)"], drill: { jp: "De machine is weer kapot", en: "The machine is broken again" }, hint: "ma-SHEE-ne — ch said sh, French-style. Plural: machines. De wasmachine = washing machine; de koffiemachine = coffee machine." },
+        { id: "nl-u94l3-innovatie", type: "vocab", front: "de innovatie", reading: "deinnovatie", meaning: "innovation", example: { jp: "Zonder innovatie kan een bedrijf niet blijven bestaan, want de concurrentie staat nooit stil.", en: "Without innovation a company can't survive, because the competition never stands still." }, accept: ["novelty", "new development", "renewal"], drill: { jp: "De innovatie komt uit Eindhoven", en: "The innovation comes from Eindhoven" }, hint: "in-no-VAA-tsee — the t is said ts. Plural: innovaties. Innovatief = innovative." },
+      ],
+    },
+    {
+      id: "nl-u94l4",
+      unit: 94,
+      lesson: 4,
+      title: "Technology today",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Discuss modern technology — robots, networks, artificial intelligence — and how it is put to use.",
+      items: [
+        { id: "nl-u94l4-technologie", type: "vocab", front: "de technologie", reading: "detechnologie", meaning: "technology", example: { jp: "Nieuwe technologie maakt veel dingen makkelijker, maar ze kost ook banen.", en: "New technology makes many things easier, but it also costs jobs." }, accept: ["tech", "applied science", "hi-tech"], drill: { jp: "De technologie gaat heel snel", en: "Technology is moving very fast" }, hint: "tekh-no-lo-KHEE, stress at the end. Plural: technologieën. Technologisch = technological. In speech people often just say de techniek." },
+        { id: "nl-u94l4-robot", type: "vocab", front: "de robot", reading: "derobot", meaning: "robot", example: { jp: "In deze fabriek doen robots het meeste werk, waardoor er veel minder mensen nodig zijn.", en: "In this factory robots do most of the work, so far fewer people are needed." }, accept: ["automaton", "android", "bot"], drill: { jp: "De robot maakt de vloer schoon", en: "The robot cleans the floor" }, hint: "ROH-bot. Plural: robots. De robotstofzuiger = robot vacuum cleaner." },
+        { id: "nl-u94l4-netwerk", type: "vocab", front: "het netwerk", reading: "hetnetwerk", meaning: "network", example: { jp: "Je kansen op werk hangen ook af van je netwerk: wie je kent, is soms belangrijker dan wat je kunt.", en: "Your chances of work also depend on your network: who you know is sometimes more important than what you can do." }, accept: ["web (network)", "system of contacts", "grid (network)"], drill: { jp: "Het netwerk werkt vandaag niet", en: "The network isn't working today" }, hint: "NET-werk. A het-word; plural netwerken. Computer networks, rail networks and your contacts. Netwerken as a verb = to network." },
+        { id: "nl-u94l4-kunstmatigeintelligentie", type: "vocab", front: "de kunstmatige intelligentie", reading: "dekunstmatigeintelligentie", meaning: "artificial intelligence", example: { jp: "Kunstmatige intelligentie kan een heel artikel schrijven, maar je moet altijd nagaan of wat er staat ook klopt.", en: "Artificial intelligence can write a whole article, but you should always check whether what it says is actually right." }, accept: ["AI", "machine intelligence", "artificial brain"], drill: { jp: "We gebruiken de kunstmatige intelligentie van Google", en: "We use Google's artificial intelligence" }, hint: "KUNST-maa-ti-khe in-tel-lie-KHEN-see — -tie is said see. Mostly just AI, said aa-EE. kunstmatig = artificial (from de kunst, art or skill) + de intelligentie." },
+        { id: "nl-u94l4-toepassing", type: "vocab", front: "de toepassing", reading: "detoepassing", meaning: "application (use)", example: { jp: "Er zijn veel toepassingen voor deze technologie, van boeren tot ziekenhuizen.", en: "There are many applications for this technology, from farmers to hospitals." }, accept: ["software application", "practical use", "implementation"], drill: { jp: "De toepassing werkt ook op je telefoon", en: "The app also works on your phone" }, hint: "TOO-pas-sing. Plural: toepassingen. The practical use of something, and also a computer app — though people mostly just say de app." },
+        { id: "nl-u94l4-toepassen", type: "vocab", front: "toepassen", reading: "toepassen", meaning: "to apply (put into practice)", example: { jp: "Wat je in de les leert, moet je ook in het echte leven kunnen toepassen.", en: "What you learn in class you should also be able to apply in real life." }, accept: ["put into practice", "implement", "employ (a method)"], drill: { jp: "Je moet die regel goed toepassen", en: "You have to apply that rule properly" }, hint: "TOO-pas-sen. Separable: je past het toe, paste toe, heeft toegepast. Not the same as zich aanpassen (u59), to adapt, or passen, to fit." },
+      ],
+    },
+  ],
+};

@@ -4,7 +4,7 @@
 // the fixed frames of a letter or e-mail: Geachte… / Met vriendelijke groet on one side,
 // Hoi… / Groetjes or Liefs on the other. `beste` (Beste Sanne,) is the -e form of
 // u37's `best`, so it is taught in the hints of geachte and de aanhef, never carded.
-// tutoyeren is a hint word (in aanspreken), not a card.
+// uw is carded in A1/A2 and used freely; tutoyeren takes its card here.
 // persoonlijk (u51) and het respect (u58) went to the lower slots; the refills are
 // de dame and de beleefdheid.
 // lang/unit/lesson are stamped in src/data/index.js.
@@ -22,9 +22,9 @@ export const NL_UNIT72 = {
       title: "u or jij: choosing the form",
       cefr: "B1",
       dominantMode: "recall",
-      canDo: "Choose between u and jij, use uw for 'your', and say when a situation is formal or informal.",
+      canDo: "Choose between u and jij, offer to switch — Zullen we elkaar tutoyeren? — and say when a situation is formal or informal.",
       items: [
-        { id: "nl-u72l1-uw", type: "vocab", front: "uw", reading: "uw", meaning: "your (formal)", example: { jp: "Mag ik uw naam? En wat is uw adres, meneer?", en: "May I have your name? And what is your address, sir?" }, accept: ["your", "yours", "your own (formal)"], drill: { jp: "Hier is uw koffie mevrouw", en: "Here is your coffee, madam" }, hint: "UUW, the uu of u gliding into a w. The possessive of u: uw tas, uw huis — one form for de- and het-words. Jouw (u3) is the jij-version." },
+        { id: "nl-u72l1-tutoyeren", type: "vocab", front: "tutoyeren", reading: "tutoyeren", meaning: "to address informally (use jij)", example: { jp: "Op mijn werk tutoyeert iedereen elkaar, zelfs de directeur.", en: "At my work everyone says jij to each other, even the director." }, accept: ["say jij to", "use jij", "be on first-name terms"], drill: { jp: "Zullen we elkaar tutoyeren", en: "Shall we say jij to each other" }, hint: "tuu-twaa-YAY-ren — French, the oy said 'twaa'. Regular: tutoyeerde, heeft getutoyeerd. Mag ik je tutoyeren? = may I call you jij? The older person or the boss usually offers it first." },
         { id: "nl-u72l1-aanspreken", type: "vocab", front: "aanspreken", reading: "aanspreken", meaning: "to address (speak to)", example: { jp: "Hoe moet ik de directeur aanspreken? Met u, want ik ken haar nog niet.", en: "How should I address the director? With u, because I don't know her yet." }, accept: ["address", "speak to", "approach (speak to)"], drill: { jp: "Ik wil de klant beleefd aanspreken", en: "I want to address the customer politely" }, hint: "AAN-spray-ken, separable: ik spreek aan, sprak aan, heeft aangesproken. Iemand met u aanspreken = to call someone u; with jij is tutoyeren." },
         { id: "nl-u72l1-aanspreekvorm", type: "vocab", front: "de aanspreekvorm", reading: "deaanspreekvorm", meaning: "form of address", example: { jp: "In Nederland is jij de normale aanspreekvorm, ook op het werk.", en: "In the Netherlands jij is the normal form of address, even at work." }, accept: ["form of address", "way of addressing someone", "address form"], drill: { jp: "De aanspreekvorm in een brief is belangrijk", en: "The form of address in a letter is important" }, hint: "AAN-spraik-vorm (de vorm = form). Plural aanspreekvormen. The choice between u and jij — and between meneer/mevrouw and a first name." },
         { id: "nl-u72l1-formeel", type: "vocab", front: "formeel", reading: "formeel", meaning: "formal", example: { jp: "Op het gemeentehuis is het formeel, dus daar zeg je u.", en: "At the town hall it's formal, so you say u there." }, accept: ["official (in tone)", "stiff (formal)", "ceremonious"], drill: { jp: "De vergadering was heel formeel", en: "The meeting was very formal" }, hint: "for-MAYL, stress at the end. -e form: een formele brief. The opposite is informeel." },
