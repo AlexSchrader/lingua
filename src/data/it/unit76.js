@@ -60,7 +60,7 @@ export const IT_UNIT76 = {
         { id: "it-u76l2-lagola", type: "vocab", front: "la gola", reading: "lagola", meaning: "throat",
           example: { jp: "Ho mal di gola da tre giorni, quindi stasera resto a casa invece di uscire.", en: "I've had a sore throat for three days, so tonight I'm staying in instead of going out." },
           drill: { jp: "Mi fa male la gola", en: "My throat hurts" },
-          accept: ["the throat", "gullet", "sore throat", "gorge"],
+          accept: ["the throat", "gullet", "gorge"],
           hint: "\"GOH-la\" — feminine. Ho mal di gola = I have a sore throat, with no article. In the mountains una gola is a gorge." },
         { id: "it-u76l2-ilpolmone", type: "vocab", front: "il polmone", reading: "ilpolmone", meaning: "lung",
           example: { jp: "Fumare fa male ai polmoni, eppure mio zio non vuole smettere.", en: "Smoking is bad for the lungs, and yet my uncle won't give it up." },
