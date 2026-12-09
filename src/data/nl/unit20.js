@@ -21,7 +21,7 @@ export const NL_UNIT20 = {
       title: "At school",
       cefr: "A1",
       dominantMode: "recall",
-      canDo: "Talk about your school or course: the teacher, the lesson, the class and the books.",
+      canDo: "Talk about your school or course: the teacher, the lesson, the class, the books and the paper you write on.",
       items: [
         { id: "nl-u20l1-school", type: "vocab", front: "de school", reading: "deschool", meaning: "school", example: { jp: "Mijn zoon gaat met de fiets naar school.", en: "My son cycles to school." }, accept: ["schools", "school building", "school"], drill: { jp: "De school is niet ver", en: "The school is not far" }, hint: "SKHOHL — sch is s + the throat g. Plural: scholen. Naar school = to school, op school = at school — no article in either." },
         { id: "nl-u20l1-leraar", type: "vocab", front: "de leraar", reading: "deleraar", meaning: "teacher", example: { jp: "Onze leraar komt uit Engeland.", en: "Our teacher comes from England." }, accept: ["schoolteacher", "tutor", "instructor"], drill: { jp: "De leraar spreekt heel langzaam", en: "The teacher speaks very slowly" }, hint: "LAY-raar. Plural: leraren. From leren (u3). A woman teacher is de lerares. Young children call their teacher juf (miss) or meester (sir)." },
@@ -30,6 +30,7 @@ export const NL_UNIT20 = {
         { id: "nl-u20l1-boek", type: "vocab", front: "het boek", reading: "hetboek", meaning: "book", example: { jp: "Het boek ligt op de tafel.", en: "The book is on the table." }, accept: ["books", "textbook", "novel"], drill: { jp: "Het boek is heel leuk", en: "The book is really good" }, hint: "Rhymes with 'spook' — oe is the long 'oo' of 'food', not the short oo of English 'book'. A het-word, plural boeken. Books LIE (liggen, u16) on the table." },
         { id: "nl-u20l1-pen", type: "vocab", front: "de pen", reading: "depen", meaning: "pen", example: { jp: "Heb je een pen?", en: "Do you have a pen?" }, accept: ["pens", "ballpoint", "biro"], drill: { jp: "De pen is zwart", en: "The pen is black" }, hint: "PEN, as in English. Plural: pennen — double n to keep the e short. Pen en papier = pen and paper." },
         { id: "nl-u20l1-punt", type: "vocab", front: "het punt", reading: "hetpunt", meaning: "point (dot, full stop)", example: { jp: "Ik heb acht punten voor de toets.", en: "I got eight points for the test." }, accept: ["point", "dot", "full stop", "period"], drill: { jp: "Dat is het punt", en: "That is the point" }, hint: "Short u, like 'uh': punt. A het-word; plural punten. A dot, a full stop, a point in a game or test, or a point you make: Dat is een goed punt." },
+        { id: "nl-u20l1-papier", type: "vocab", front: "het papier", reading: "hetpapier", meaning: "paper", example: { jp: "Heb jij een pen en papier? Ik schrijf het op.", en: "Have you got a pen and paper? I'll write it down." }, accept: ["sheet of paper", "piece of paper", "papers"], drill: { jp: "Het papier is wit", en: "The paper is white" }, hint: "pa-PEER, stress at the end, ie = ee. A het-word; plural papieren — your papers, your documents. Een stuk papier = a piece of paper." },
       ],
     },
     {
@@ -76,7 +77,7 @@ export const NL_UNIT20 = {
       title: "Busy or free",
       cefr: "A1",
       dominantMode: "produce",
-      canDo: "Say whether you are free, make an appointment, take a break, and talk about homework and practice: Ik ben morgen vrij.",
+      canDo: "Say whether you are busy or free, make an appointment, take a break, and talk about homework and practice: Ik ben bezig met mijn huiswerk. Ik ben morgen vrij.",
       items: [
         { id: "nl-u20l4-huiswerk", type: "vocab", front: "het huiswerk", reading: "hethuiswerk", meaning: "homework", example: { jp: "Ik maak mijn huiswerk in de keuken.", en: "I do my homework in the kitchen." }, accept: ["schoolwork (at home)", "home assignment", "assignments"], drill: { jp: "Het huiswerk is te moeilijk", en: "The homework is too difficult" }, hint: "HUYS-werk: huis + werk, so a het-word; no plural. Huiswerk MAKEN, not doen: ik maak mijn huiswerk." },
         { id: "nl-u20l4-oefenen", type: "vocab", front: "oefenen", reading: "oefenen", meaning: "to practise", example: { jp: "Ik oefen mijn Nederlands met Sanne.", en: "I practise my Dutch with Sanne." }, accept: ["practice", "rehearse", "train", "to practice"], drill: { jp: "Wij moeten veel oefenen", en: "We have to practise a lot" }, hint: "OO-fe-nen — oe is 'oo'. Perfect: heeft geoefend. De oefening = the exercise. Oefenen, oefenen, oefenen: that is how Dutch sticks." },
@@ -85,6 +86,7 @@ export const NL_UNIT20 = {
         { id: "nl-u20l4-vrij", type: "vocab", front: "vrij", reading: "vrij", meaning: "free (off work)", example: { jp: "Op zaterdag ben ik vrij.", en: "On Saturday I am off." }, accept: ["off (not working)", "day off", "not busy"], drill: { jp: "Ben jij morgen vrij", en: "Are you free tomorrow" }, hint: "VRAY — ij is roughly 'ay'. Free of work, or free to choose: een vrije dag = a day off. Free of cost is gratis (u18)." },
         { id: "nl-u20l4-pauze", type: "vocab", front: "de pauze", reading: "depauze", meaning: "break", example: { jp: "Om twaalf uur hebben we pauze.", en: "At twelve we have a break." }, accept: ["pause", "coffee break", "lunch break"], drill: { jp: "De pauze is te kort", en: "The break is too short" }, hint: "POW-ze — au as in 'house', then z and a soft -e. Plural: pauzes. Pauze hebben = to have a break; no article needed." },
         { id: "nl-u20l4-lijst", type: "vocab", front: "de lijst", reading: "delijst", meaning: "list", example: { jp: "Ik maak een lijst met woorden.", en: "I'm making a list of words." }, accept: ["list", "checklist", "listing", "roster"], drill: { jp: "De lijst ligt op tafel", en: "The list is on the table" }, hint: "LAYST — ij = 'ay'. A de-word; plural lijsten. Also a frame: de fotolijst." },
+        { id: "nl-u20l4-bezig", type: "vocab", front: "bezig", reading: "bezig", meaning: "busy (doing something)", example: { jp: "Ik ben bezig met mijn huiswerk.", en: "I'm busy with my homework." }, accept: ["occupied", "at work on", "working on"], drill: { jp: "Ik ben nu bezig", en: "I'm busy right now" }, hint: "BAY-zukh, -ig = -ukh. Busy DOING something: bezig zijn met = to be working on. For what you are doing right now Dutch uses aan het + infinitive: ik ben aan het koken = I'm cooking; or zitten/staan/liggen te: ik zit te lezen = I'm (sitting) reading. Druk (unit 10) is busy in the sense of hectic." },
       ],
     },
   ],
