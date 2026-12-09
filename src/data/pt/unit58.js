@@ -76,7 +76,7 @@ export const PT_UNIT58 = {
           reading: "anocao",
           meaning: "notion",
           example: { jp: "O vizinho não tem noção do problema, e por isso a câmara já falou duas vezes com ele.", en: "The neighbour has no notion of the problem, and hence the council has already spoken to him twice." },
-          drill: { jp: "A noção do tempo é difícil", en: "The notion of time is difficult" },
+          drill: { jp: "Ele perdeu a noção do tempo", en: "He lost track of time" },
           accept: ["the notion", "idea", "clue", "awareness"],
           hint: "Não ter noção is the everyday phrase — ele não tem noção means 'he has no idea' about how he is behaving. Sharper than não sabe.",
         },

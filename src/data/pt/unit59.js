@@ -119,7 +119,7 @@ export const PT_UNIT59 = {
           reading: "transformar",
           meaning: "to transform",
           example: { jp: "A câmara quer transformar a escola antiga num museu, uma vez que o bairro ainda não tem nada para os turistas.", en: "The council wants to transform the old school into a museum, given that the neighbourhood still has nothing for tourists." },
-          drill: { jp: "Transformar o sótão num quarto", en: "Turning the attic into a bedroom" },
+          drill: { jp: "Queremos transformar o sótão num quarto", en: "We want to turn the attic into a bedroom" },
           accept: ["transform", "to turn into", "to change", "to convert"],
           hint: "transformar X EM Y, and the em fuses: transformar a escola NUM museu. Transformar-se em is what the thing itself does.",
         },

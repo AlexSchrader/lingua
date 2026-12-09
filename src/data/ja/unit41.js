@@ -23,7 +23,7 @@ export const UNIT41 = {
         { id: "ja-u41l1-fu", type: "kanji", front: "不", reading: "fu", meaning: "un- (prefix)", example: { jp: "ここは不便です。", en: "This place is inconvenient." }, accept: ["not","negative","non-","the negative prefix"], hint: "不 = un- / not — a negative prefix. 不便 = inconvenient, 不安 = uneasy." },
         { id: "ja-u41l1-mu", type: "kanji", front: "無", reading: "mu", meaning: "nothing", example: { jp: "それは無理です。", en: "That's impossible." }, accept: ["without","none","no","absence"], hint: "無 = nothing / without. 無理 = impossible ('no logic'), 無料 = free of charge." },
         { id: "ja-u41l1-yu", type: "kanji", front: "有", reading: "yū", meaning: "exist", example: { jp: "有名なお店です。", en: "It's a famous shop." }, accept: ["have","famous","to possess","there is"], hint: "有 = exist / have. 有名 = famous ('has a name'), the opposite of 無." },
-        { id: "ja-u41l1-yumei", type: "vocab", front: "有名", reading: "yūmei", meaning: "famous", example: { jp: "この店は町で有名です。", en: "This shop is famous in the town." }, drill: { jp: "この店は有名です。", en: "This shop is famous." }, accept: ["well-known","renowned","celebrated","noted"], hint: "有 (have) + 名 (name) — a thing that has a name. You know it as ゆうめい." },
+        { id: "ja-u41l1-yumei", type: "vocab", front: "有名", reading: "yūmei", meaning: "famous", example: { jp: "この店は町で有名です。", en: "This shop is famous in the town." }, drill: { jp: "有名な人に会いました。", en: "I met a famous person." }, accept: ["well-known","renowned","celebrated","noted"], hint: "有 (have) + 名 (name) — a thing that has a name. You know it as ゆうめい." },
       ],
     },
     {
@@ -57,7 +57,7 @@ export const UNIT41 = {
         { id: "ja-u41l3-omoi", type: "kanji", front: "重", reading: "omoi", meaning: "heavy", example: { jp: "このかばんは重いです。", en: "This bag is heavy." }, accept: ["important","weighty","a heavy weight","serious"], hint: "重 = heavy (おもい). Also 'important' — 大事 things weigh on you." },
         { id: "ja-u41l3-tanoshii", type: "kanji", front: "楽", reading: "tanoshii", meaning: "fun", example: { jp: "パーティーは楽しいです。", en: "The party is fun." }, accept: ["enjoyable","comfortable","pleasant","a good time"], hint: "楽 = fun / enjoyable (たのしい). Also 'ease' — 音楽 = music, 楽 = comfortable." },
         { id: "ja-u41l3-warui", type: "kanji", front: "悪", reading: "warui", meaning: "bad", example: { jp: "天気が悪いです。", en: "The weather is bad." }, accept: ["evil","wrong","poor","no good"], hint: "悪 = bad (わるい). 亜 over 心 (heart) — a twisted heart. 悪い = bad / at fault." },
-        { id: "ja-u41l3-ongaku", type: "vocab", front: "音楽", reading: "ongaku", meaning: "music", example: { jp: "楽しい音楽を聞きます。", en: "I listen to cheerful music." }, drill: { jp: "音楽を聞きます。", en: "I listen to music." }, accept: ["a piece of music","musical sound","a tune","song"], hint: "音 (sound) + 楽 (enjoyable) — enjoyable sound. Here 楽 is read がく, not たの." },
+        { id: "ja-u41l3-ongaku", type: "vocab", front: "音楽", reading: "ongaku", meaning: "music", example: { jp: "楽しい音楽を聞きます。", en: "I listen to cheerful music." }, drill: { jp: "音楽のじゅぎょうがすきです。", en: "I like music lessons." }, accept: ["a piece of music","musical sound","a tune","song"], hint: "音 (sound) + 楽 (enjoyable) — enjoyable sound. Here 楽 is read がく, not たの." },
       ],
     },
   ],

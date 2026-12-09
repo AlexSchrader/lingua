@@ -1,0 +1,85 @@
+// NL Unit 86 — Op de markt en in de supermarkt ("At the market and the supermarket") — B1
+// Slot u86, coverage strand: food shopping — fruit and veg, Dutch classics,
+// everyday staples, and shopping well. Closes the measured gap `de rijst`.
+// Already carded and used freely: de aardappel, de ui, de tomaat, de wortel,
+// de groente, het fruit (u41), de markt (u7), het pond, de kilo (u47);
+// het statiegeld is u65's. Refills: de sla, de paprika, de banaan, de aardbei,
+// de sinaasappel, de hagelslag, de vla, de zuivel, het gehakt, de verpakking…
+// lang/unit/lesson are stamped in src/data/index.js.
+export const NL_UNIT86 = {
+  id: "nl-u86",
+  lang: "nl",
+  title: "Op de markt en in de supermarkt",
+  order: 86,
+  stage: "b1",
+  lessons: [
+    {
+      id: "nl-u86l1",
+      unit: 86,
+      lesson: 1,
+      title: "Fruit and vegetables",
+      cefr: "B1",
+      dominantMode: "recognize",
+      canDo: "Buy fruit and vegetables at the market and say which ones are in season, sweet or cheap.",
+      items: [
+        { id: "nl-u86l1-komkommer", type: "vocab", front: "de komkommer", reading: "dekomkommer", meaning: "cucumber", example: { jp: "Nederland verkoopt veel komkommers aan andere landen, omdat de Nederlandse boeren er heel goed in zijn.", en: "The Netherlands sells a lot of cucumbers to other countries, because Dutch farmers are very good at it." }, accept: ["salad cucumber", "cuke", "green cucumber"], drill: { jp: "De komkommer is niet meer vers", en: "The cucumber isn't fresh any more" }, hint: "kom-KOM-mer. Plural: komkommers. Komkommertijd = the silly season, when there's no real news in summer." },
+        { id: "nl-u86l1-sla", type: "vocab", front: "de sla", reading: "desla", meaning: "lettuce", example: { jp: "Bij het avondeten eten we vaak sla met tomaat, want de kinderen houden niet van andere groente.", en: "With dinner we often have lettuce with tomato, because the children don't like other vegetables." }, accept: ["salad leaves", "green salad", "head of lettuce"], drill: { jp: "De sla is helemaal bruin", en: "The lettuce has gone completely brown" }, hint: "SLAA. No plural; een krop sla = a head of lettuce. Also salad in general: een slaatje. Don't confuse with slaan (to hit, u39)." },
+        { id: "nl-u86l1-paprika", type: "vocab", front: "de paprika", reading: "depaprika", meaning: "bell pepper", example: { jp: "Een rode paprika is zoeter dan een groene, maar hij is ook duurder.", en: "A red pepper is sweeter than a green one, but it's also more expensive." }, accept: ["sweet pepper", "capsicum", "red pepper (vegetable)"], drill: { jp: "De paprika ligt in de koelkast", en: "The pepper is in the fridge" }, hint: "PAA-pree-kaa, stress on the first syllable. Plural: paprika's. In Dutch it's the vegetable itself; the spice is paprikapoeder, and black pepper is de peper (u41)." },
+        { id: "nl-u86l1-banaan", type: "vocab", front: "de banaan", reading: "debanaan", meaning: "banana", example: { jp: "Mijn zoon eet elke ochtend een banaan, omdat hij dan genoeg energie heeft voor school.", en: "My son eats a banana every morning, because then he has enough energy for school." }, accept: ["bananas", "ripe banana", "yellow banana"], drill: { jp: "De banaan is nog groen", en: "The banana is still green" }, hint: "baa-NAAN, stress at the end. Plural: bananen." },
+        { id: "nl-u86l1-aardbei", type: "vocab", front: "de aardbei", reading: "deaardbei", meaning: "strawberry", example: { jp: "In de zomer zijn de aardbeien uit Nederland het lekkerst, en dan zijn ze ook niet zo duur.", en: "In summer strawberries from the Netherlands taste best, and then they're not so expensive either." }, accept: ["strawberries", "wild strawberry", "garden strawberry"], drill: { jp: "De aardbei is heel zoet", en: "The strawberry is very sweet" }, hint: "AART-bay. Plural: aardbeien. de aarde (earth, u34) + de bei (berry) — literally an earth berry." },
+        { id: "nl-u86l1-sinaasappel", type: "vocab", front: "de sinaasappel", reading: "desinaasappel", meaning: "orange (fruit)", example: { jp: "Een sinaasappel uit Spanje is in de winter het lekkerst, en dan is hij ook goedkoop.", en: "An orange from Spain tastes best in winter, and then it's cheap too." }, accept: ["orange fruit", "sweet orange", "navel orange"], drill: { jp: "De sinaasappel is erg zuur", en: "The orange is very sour" }, hint: "SEE-naas-ap-pel. Plural: sinaasappels. Literally 'China's apple'. The colour is oranje (u8); orange juice in a café is jus d'orange." },
+      ],
+    },
+    {
+      id: "nl-u86l2",
+      unit: 86,
+      lesson: 2,
+      title: "Dutch classics: herring, liquorice, hagelslag",
+      cefr: "B1",
+      dominantMode: "recall",
+      canDo: "Recognise and talk about typically Dutch foods at the market and in the supermarket — and explain them to a visitor.",
+      items: [
+        { id: "nl-u86l2-haring", type: "vocab", front: "de haring", reading: "deharing", meaning: "herring", example: { jp: "Op de markt eet Joost een haring met ui, maar zijn vrouw vindt dat vies.", en: "At the market Joost eats a herring with onion, but his wife thinks that's disgusting." }, accept: ["raw herring", "pickled herring", "Dutch herring"], drill: { jp: "De haring is vandaag vers", en: "The herring is fresh today" }, hint: "HAA-ring. Plural: haringen. Hollandse Nieuwe = the first herring of the new season, in June — eaten raw, held by the tail." },
+        { id: "nl-u86l2-stroopwafel", type: "vocab", front: "de stroopwafel", reading: "destroopwafel", meaning: "syrup waffle", example: { jp: "Op de markt in Gouda kun je verse stroopwafels kopen, die nog warm zijn.", en: "At the market in Gouda you can buy fresh syrup waffles that are still warm." }, accept: ["caramel waffle", "syrup wafer", "Dutch waffle cookie"], drill: { jp: "Leg de stroopwafel op je kopje thee", en: "Put the syrup waffle on your cup of tea" }, hint: "STROHP-waa-fel. Plural: stroopwafels. de stroop (syrup) + de wafel. Gouda is the stroopwafel town. Put it on your cup so the syrup warms up." },
+        { id: "nl-u86l2-drop", type: "vocab", front: "de drop", reading: "dedrop", meaning: "liquorice", example: { jp: "De Nederlanders eten meer drop dan bijna elk ander land, maar veel buitenlanders vinden zoute drop vies.", en: "The Dutch eat more liquorice than almost any other country, but many foreigners find salty liquorice disgusting." }, accept: ["licorice", "salty liquorice", "black liquorice"], drill: { jp: "De drop is zout en zoet", en: "The liquorice is salty and sweet" }, hint: "DROP. No plural; one piece is een dropje. Zoet or zout (salty) — and dubbelzout for the brave." },
+        { id: "nl-u86l2-pindakaas", type: "vocab", front: "de pindakaas", reading: "depindakaas", meaning: "peanut butter", example: { jp: "Hij eet elke dag een boterham met pindakaas, hoewel hij weet dat het niet heel gezond is.", en: "He eats a sandwich with peanut butter every day, although he knows it isn't very healthy." }, accept: ["peanut paste", "groundnut butter", "peanut spread"], drill: { jp: "De pindakaas is bijna op", en: "The peanut butter is nearly finished" }, hint: "PIN-daa-kaas. No plural. Literally 'peanut cheese' — 'butter' was reserved for real butter. de pinda = peanut." },
+        { id: "nl-u86l2-hagelslag", type: "vocab", front: "de hagelslag", reading: "dehagelslag", meaning: "chocolate sprinkles", example: { jp: "Nederlandse kinderen eten hagelslag op brood, en buitenlanders kunnen dat bijna niet geloven.", en: "Dutch children eat chocolate sprinkles on bread, and foreigners can hardly believe it." }, accept: ["sprinkles", "hundreds and thousands", "chocolate vermicelli"], drill: { jp: "De hagelslag ligt overal op tafel", en: "There are sprinkles all over the table" }, hint: "HAA-khel-slakh. No plural. de hagel = hail — it looks like hail on your sandwich. After a birth you get beschuit met muisjes (aniseed sprinkles) instead." },
+        { id: "nl-u86l2-vla", type: "vocab", front: "de vla", reading: "devla", meaning: "custard (Dutch vla)", example: { jp: "Als nagerecht eten we vaak vla, want de kinderen vinden dat het lekkerste wat er is.", en: "For dessert we often have vla, because the children think it's the best thing there is." }, accept: ["Dutch custard", "pouring custard", "vanilla custard"], drill: { jp: "De vla staat in de koelkast", en: "The vla is in the fridge" }, hint: "VLAA, v ≈ f. No plural. Sold in cartons like milk — een pak vla (u47). Vanilla, chocolate, or both swirled in one bowl." },
+      ],
+    },
+    {
+      id: "nl-u86l3",
+      unit: 86,
+      lesson: 3,
+      title: "Everyday staples: rice, dairy, mince",
+      cefr: "B1",
+      dominantMode: "recall",
+      canDo: "Shop for everyday basics and say how much you need: a kilo of rice, a pound of mince, a carton of yoghurt.",
+      items: [
+        { id: "nl-u86l3-rijst", type: "vocab", front: "de rijst", reading: "derijst", meaning: "rice", example: { jp: "Veel Nederlandse gezinnen eten vaak rijst, omdat Indonesisch eten hier heel populair is.", en: "Lots of Dutch families often eat rice, because Indonesian food is very popular here." }, accept: ["white rice", "brown rice", "grains of rice"], drill: { jp: "De rijst moet twintig minuten koken", en: "The rice has to cook for twenty minutes" }, hint: "RAYST, ij = 'ay'. No plural. Rijst koken = to cook rice. The Indonesian rijsttafel ('rice table') is a Dutch restaurant classic." },
+        { id: "nl-u86l3-zuivel", type: "vocab", front: "de zuivel", reading: "dezuivel", meaning: "dairy (products)", example: { jp: "In de supermarkt staat de zuivel vaak helemaal achteraan, zodat je eerst langs alle andere producten loopt.", en: "In the supermarket the dairy is often right at the back, so that you walk past all the other products first." }, accept: ["dairy", "dairy products", "milk products"], drill: { jp: "De zuivel staat bij de kaas", en: "The dairy is next to the cheese" }, hint: "ZUY-vel, with the ui of huis. No plural. Melk, kaas, yoghurt, vla — all zuivel. The Netherlands is one of the world's big dairy exporters." },
+        { id: "nl-u86l3-gehakt", type: "vocab", front: "het gehakt", reading: "hetgehakt", meaning: "minced meat", example: { jp: "Ik koop een pond gehakt bij de slager, want dat is veel lekkerder dan uit de supermarkt.", en: "I buy half a kilo of mince at the butcher's, because it's much tastier than from the supermarket." }, accept: ["mince", "ground meat", "ground beef"], drill: { jp: "Het gehakt moet in de koelkast", en: "The mince has to go in the fridge" }, hint: "khe-HAKT. A het-word, no plural. From hakken = to chop. Een gehaktbal = a meatball — the classic Dutch Wednesday dinner." },
+        { id: "nl-u86l3-worst", type: "vocab", front: "de worst", reading: "deworst", meaning: "sausage", example: { jp: "Bij de soep in de winter hoort een worst, en die koop je bij de slager of bij de HEMA.", en: "A sausage goes with soup in winter, and you buy it at the butcher's or at HEMA." }, accept: ["sausages", "smoked sausage", "salami"], drill: { jp: "De worst is te zout", en: "The sausage is too salty" }, hint: "WORST. Plural: worsten. The HEMA rookworst (smoked sausage) is a national icon. Het zal me worst zijn = I couldn't care less." },
+        { id: "nl-u86l3-yoghurt", type: "vocab", front: "de yoghurt", reading: "deyoghurt", meaning: "yoghurt", example: { jp: "'s Ochtends eet ik yoghurt met fruit, omdat ik geen brood wil.", en: "In the morning I have yoghurt with fruit, because I don't want bread." }, accept: ["yogurt", "natural yoghurt", "Greek yoghurt"], drill: { jp: "De yoghurt is over de datum", en: "The yoghurt is past its date" }, hint: "YOKH-urt — the g is the Dutch throat g. No plural. Volle (full-fat) or magere (low-fat) yoghurt; Dutch people also drink it." },
+        { id: "nl-u86l3-olie", type: "vocab", front: "de olie", reading: "deolie", meaning: "oil", example: { jp: "Doe eerst een beetje olie in de pan, en bak daarna het vlees een paar minuten.", en: "First put a little oil in the pan, and then fry the meat for a few minutes." }, accept: ["cooking oil", "olive oil", "vegetable oil"], drill: { jp: "De olie staat naast het zout", en: "The oil is next to the salt" }, hint: "OH-lee. Plural: oliën (rare). Olijfolie = olive oil. Also motor oil and crude oil. Olie op het vuur gooien = to add fuel to the fire." },
+      ],
+    },
+    {
+      id: "nl-u86l4",
+      unit: 86,
+      lesson: 4,
+      title: "Shopping well: stalls, packaging, dates",
+      cefr: "B1",
+      dominantMode: "produce",
+      canDo: "Shop well: find the right stall, grab a trolley, avoid packaging, check the best-before date and choose fresh or organic food.",
+      items: [
+        { id: "nl-u86l4-kraam", type: "vocab", front: "de kraam", reading: "dekraam", meaning: "market stall", example: { jp: "Op zaterdag staat er een kraam met kaas op de markt, en je mag altijd eerst proeven.", en: "On Saturdays there's a cheese stall at the market, and you can always have a taste first." }, accept: ["stall", "booth (market)", "stand"], drill: { jp: "De kraam van Ahmed verkoopt vis", en: "Ahmed's stall sells fish" }, hint: "KRAAM. Plural: kramen. Een kraampje = a little stall. Also: de kraamzorg = the Dutch home care for a mother and baby after the birth." },
+        { id: "nl-u86l4-winkelwagentje", type: "vocab", front: "het winkelwagentje", reading: "hetwinkelwagentje", meaning: "shopping trolley", example: { jp: "Voor een winkelwagentje heb je bij veel supermarkten een munt nodig, maar je krijgt hem terug.", en: "At many supermarkets you need a coin for a shopping trolley, but you get it back." }, accept: ["shopping cart", "trolley", "cart (shopping)"], drill: { jp: "Het winkelwagentje staat buiten", en: "The shopping trolley is outside" }, hint: "WIN-kel-waa-khen-tye. A het-word, a lexicalised diminutive; plural winkelwagentjes. de winkel + de wagen. Also called het karretje." },
+        { id: "nl-u86l4-verpakking", type: "vocab", front: "de verpakking", reading: "deverpakking", meaning: "packaging", example: { jp: "Op de markt neem ik mijn eigen tas mee, omdat de groente daar zonder verpakking wordt verkocht.", en: "I take my own bag to the market, because the vegetables there are sold without packaging." }, accept: ["wrapping", "package (wrapper)", "packing"], drill: { jp: "De verpakking is van plastic", en: "The packaging is plastic" }, hint: "fer-PAK-king, v ≈ f. Plural: verpakkingen. From verpakken = to pack, to wrap (inpakken, u23, is for suitcases and presents)." },
+        { id: "nl-u86l4-houdbaarheidsdatum", type: "vocab", front: "de houdbaarheidsdatum", reading: "dehoudbaarheidsdatum", meaning: "best-before date", example: { jp: "Kijk altijd naar de houdbaarheidsdatum, want melk is soms al na een paar dagen zuur.", en: "Always check the best-before date, because milk sometimes goes sour after just a few days." }, accept: ["expiry date", "use-by date", "sell-by date"], drill: { jp: "Waar staat de houdbaarheidsdatum", en: "Where's the best-before date" }, hint: "HOWT-baar-hayts-daa-tum. houdbaar (keeps) + -heid + de datum (u9). On the pack: 'tenminste houdbaar tot' = best before; 'te gebruiken tot' = use by, which is stricter." },
+        { id: "nl-u86l4-biologisch", type: "vocab", front: "biologisch", reading: "biologisch", meaning: "organic", example: { jp: "Biologisch vlees is duurder, maar de dieren hebben meer ruimte en lopen ook buiten.", en: "Organic meat is more expensive, but the animals have more space and go outside too." }, accept: ["organically grown", "biological", "bio"], drill: { jp: "Dit brood is biologisch", en: "This bread is organic" }, hint: "bee-yo-LOH-khees, final -isch said -ees. -e form: biologische eieren. Shortened to bio in shops; the EKO label is the Dutch organic mark." },
+        { id: "nl-u86l4-vers", type: "vocab", front: "vers", reading: "vers", meaning: "fresh", example: { jp: "De vis op de markt is altijd vers, omdat hij 's ochtends vroeg uit IJmuiden komt.", en: "The fish at the market is always fresh, because it comes from IJmuiden early in the morning." }, accept: ["freshly made", "just picked", "newly baked"], drill: { jp: "Het brood is niet vers meer", en: "The bread isn't fresh any more" }, hint: "VERS, v ≈ f. -e form: verse vis, but vers brood (a het-word). Vers van de pers = hot off the press. Not the same as fris (cool, refreshing)." },
+      ],
+    },
+  ],
+};
