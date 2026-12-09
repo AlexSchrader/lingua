@@ -895,6 +895,20 @@ A whole-app scan. Surfaced one **mission-level tension** (R17/R18/R30 — the da
 
 ## QA findings (logged by QA CC — a third CC lane: tests + reports, does not build/author)
 
+### ✓ DONE 2026-12-08 — **Teach scan of all nine shipped languages, and the fixes** (branch `content/teach-fix-all`)
+Alex: *"look over all the current languages run tests and scans make sure they teach the user."* 30-card samples per language, then a fix helper per language, then two `content-auditor` gates (pt BLOCKED once on drill scope, fixed and re-verified: 0 pt cards use more untaught words than main, excluding the u1–u11 da/do swap kept for playtest).
+- [x] **ja** — 404 wrong mora ("N beats") counts in hints → 0; 322 near-copy drills rewritten; 4 drills put untaught kanji in kana.
+- [x] **ru** — 403 B1/B2 cards that only accepted 3+-word phrases → 1; 579 hints stripped of author/tooling notes; 456 near-copy drills rewritten (one-sentence ceiling 323 → 0); 31 wrong accepts removed.
+- [x] **hi** — 365 phrase-only cards → 0; ~1,400 hints cleaned; 1,023 drills rewritten; 5 ungrammatical examples fixed.
+- [x] **id** — ~800 cards got a plain one-word accept; 652 drills rewritten; ~350 hints de-noted; 9 wrong accepts removed.
+- [x] **pt** — "de Ana" → "da Ana" (184 lines); 235 bare-infinitive drills rebuilt as sentences, inside each unit's taught words; 4 wrong accepts removed.
+- [x] **es/fr/de/no** — every sampled defect fixed; 245 cards got a US-spelling accept.
+- No id, front or reading changed anywhere: no progress lost, no audio cost.
+- [ ] **Curriculum — cards that should exist (need the paid audio run):** pt `quem`, `lá`; ru надо, дело, выбор, личный, полный, опоздать; hi words named in hints with no card (उड़ना, सीना, शीशा, न्याय, भेड़…).
+- [ ] **Curriculum — hi duplicate lexeme:** `hi-u85l3-jamaanat` (जमानत) and `hi-u102l3-zamaanat` (ज़मानत) are one word; merging costs an id → Alex's call.
+- [ ] **QA/Feature — tooling gaps the scan hit:** no pt probe scope-checks `drill.jp` (`scope-strict-pt.mjs` reads examples only); the one-sentence ratchet misses near-copy drills (one word swapped / added) — a "≤1 new token" check belongs in `teach-quality.test.mjs`; `check-lang-scope.mjs id` refuses to run (no `// FREE:` line).
+- [ ] **Feature — grader:** `claude/meaning-grader-fixes` (draft PR) stops splitting inside "(…)" and on phrase-level "or", and forgives UK/US spelling and hyphens. Merge after this branch.
+
 ### ✓ DONE 2026-10-17 — **French: the last 137 single-answer cards closed. fr is 0 on all four axes** (branch `content/fr-polish`, NOT pushed)
 
 - **The whole point: fr read 0 on accept ENTRIES and had 137 cards accepting exactly ONE string.** Every one was shaped `meaning: "apple"` + `accept: ["the apple", "apple", "an apple"]` — three entries, one answer, because `normalizeMeaning` strips a leading `a`/`an`/`the`. Those cards **marked every real synonym wrong**.
