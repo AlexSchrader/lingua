@@ -162,7 +162,7 @@ export const PT_UNIT55 = {
           meaning: "demonstration",
           example: { jp: "A manifestação na rua foi enorme, uma vez que a maioria dos empregados apoia a greve.", en: "The demonstration in the street was enormous, given that most employees support the strike." },
           drill: { jp: "A manifestação começou na praça", en: "The demonstration started in the square" },
-          accept: ["the demonstration", "protest", "march", "rally"],
+          accept: ["the demonstration", "protest", "march", "rally", "manifestation"],
           hint: "The march itself. In Portugal they are common and orderly, and the news says uma manifestação where English might say 'a protest'.",
         },
         {
@@ -184,7 +184,7 @@ export const PT_UNIT55 = {
           meaning: "controversy",
           example: { jp: "A polémica do caso chegou à imprensa, e por isso o chefe da empresa não quer falar com ninguém.", en: "The case's controversy reached the press, and so the company's boss doesn't want to talk to anyone." },
           drill: { jp: "A polémica do exame chegou à escola", en: "The exam controversy reached the school" },
-          accept: ["the controversy", "row", "furore", "storm"],
+          accept: ["the controversy", "row", "furore", "storm", "polemic"],
           hint: "Spelled polémica in Portugal and polêmica in Brazil — the accent marks the vowel, not the meaning. Also an adjective: uma decisão polémica.",
         },
       ],
