@@ -1,7 +1,7 @@
 # NL — words already taught
 
 **Generated file — do not hand-edit.** Regenerate with `npm run taught:words -- nl`.
-Snapshot 2026-12-09: **3165 words** across **126 authored unit(s)**, **0 slot(s) still stubs**.
+Snapshot 2026-12-09: **3168 words** across **126 authored unit(s)**, **0 slot(s) still stubs**.
 
 ## How to use this (RUNBOOK §4)
 
@@ -859,6 +859,7 @@ Snapshot 2026-12-09: **3165 words** across **126 authored unit(s)**, **0 slot(s)
 - `de nieuwkomer` — u99 · newcomer
 - `de nieuwsgierigheid` — u71 · curiosity
 - `de noodtoestand` — u115 · state of emergency
+- `de nooduitgang` — u85 · emergency exit
 - `de norm` — u97 · norm
 - `de nostalgie` — u105 · nostalgia
 - `de notulen` — u56 · minutes (of a meeting)
@@ -1783,6 +1784,7 @@ Snapshot 2026-12-09: **3165 words** across **126 authored unit(s)**, **0 slot(s)
 - `het filmpje` — u64 · video clip (short video)
 - `het formaat` — u123 · format (standard size)
 - `het formulier` — u79 · form (document)
+- `het fotoalbum` — u63 · photo album
 - `het Fries` — u109 · Frisian (the language)
 - `het fruit` — u41 · fruit
 - `het functioneringsgesprek` — u100 · performance review
@@ -2083,6 +2085,7 @@ Snapshot 2026-12-09: **3165 words** across **126 authored unit(s)**, **0 slot(s)
 - `het verdriet` — u57 · grief (sorrow)
 - `het verhaal` — u35 · story
 - `het verkeer` — u81 · traffic
+- `het verkeerslicht` — u81 · traffic light
 - `het verleden` — u28 · past (time gone by)
 - `het verlies` — u66 · loss
 - `het verlof` — u82 · leave (time off work)
@@ -3311,7 +3314,7 @@ Snapshot 2026-12-09: **3165 words** across **126 authored unit(s)**, **0 slot(s)
 
 **u62 · Plannen en voornemens** (24) — `van plan zijn`, `de bedoeling`, `het voornemen`, `zich voornemen`, `de wens`, `de ambitie`, `voorbereiden`, `de voorbereiding`, `organiseren`, `de planning`, `uitzoeken`, `het overzicht`, `overwegen`, `nadenken`, `de beslissing`, `de optie`, `eventueel`, `haalbaar`, `streven`, `bereiken`, `de belofte`, `afwachten`, `concreet`, `dromen`
 
-**u63 · Ervaring en herinnering** (24) — `zich herinneren`, `de herinnering`, `onthouden`, `het geheugen`, `herkennen`, `terugdenken`, `meemaken`, `beleven`, `het hoogtepunt`, `het avontuur`, `indrukwekkend`, `ervaren`, `de jeugd`, `de leeftijd`, `de generatie`, `de gedachte`, `nostalgisch`, `de tiener`, `destijds`, `voorheen`, `sindsdien`, `jarenlang`, `het dagboek`, `bewaren`
+**u63 · Ervaring en herinnering** (25) — `zich herinneren`, `de herinnering`, `onthouden`, `het geheugen`, `herkennen`, `terugdenken`, `meemaken`, `beleven`, `het hoogtepunt`, `het avontuur`, `indrukwekkend`, `ervaren`, `de jeugd`, `de leeftijd`, `de generatie`, `de gedachte`, `nostalgisch`, `de tiener`, `het fotoalbum`, `destijds`, `voorheen`, `sindsdien`, `jarenlang`, `het dagboek`, `bewaren`
 
 **u64 · Vermaak en media** (24) — `de serie`, `de aflevering`, `het programma`, `de zender`, `de afstandsbediening`, `de documentaire`, `de omroep`, `uitzenden`, `de kijker`, `de luisteraar`, `de presentator`, `de radio`, `streamen`, `de podcast`, `het abonnement`, `het filmpje`, `de ondertiteling`, `gamen`, `de recensie`, `het tijdschrift`, `de reclame`, `aanraden`, `de acteur`, `de hoofdrol`
 
@@ -3347,7 +3350,7 @@ Snapshot 2026-12-09: **3165 words** across **126 authored unit(s)**, **0 slot(s)
 
 **u80 · Rekeningen en schulden** (24) — `de factuur`, `het rekeningnummer`, `overmaken`, `de incasso`, `het saldo`, `de vaste lasten`, `de verzekering`, `de zorgverzekering`, `de premie`, `het eigen risico`, `afsluiten`, `declareren`, `de lening`, `de rente`, `de schuld`, `terugbetalen`, `aflossen`, `het budget`, `de achterstand`, `de aanmaning`, `de deurwaarder`, `de toeslag`, `de betalingsregeling`, `krap`
 
-**u81 · Verkeer en de auto** (24) — `het rijbewijs`, `de rijles`, `de bestuurder`, `remmen`, `de gordel`, `de maximumsnelheid`, `de snelweg`, `de afslag`, `het kruispunt`, `de rotonde`, `de voorrang`, `inhalen`, `het verkeer`, `de stoep`, `de flitser`, `de voetganger`, `oversteken`, `de spits`, `tanken`, `de benzine`, `het tankstation`, `parkeren`, `de parkeerplaats`, `de pech`
+**u81 · Verkeer en de auto** (25) — `het rijbewijs`, `de rijles`, `de bestuurder`, `remmen`, `de gordel`, `de maximumsnelheid`, `de snelweg`, `de afslag`, `het kruispunt`, `de rotonde`, `de voorrang`, `inhalen`, `het verkeer`, `de stoep`, `de flitser`, `de voetganger`, `oversteken`, `de spits`, `het verkeerslicht`, `tanken`, `de benzine`, `het tankstation`, `parkeren`, `de parkeerplaats`, `de pech`
 
 **u82 · Rechten op het werk** (24) — `de vacature`, `het sollicitatiegesprek`, `de werkgever`, `de werknemer`, `het arbeidscontract`, `de proeftijd`, `het minimumloon`, `de opslag`, `het loonstrookje`, `het vakantiegeld`, `de overuren`, `de werktijden`, `het verlof`, `het zwangerschapsverlof`, `de arbeidsomstandigheden`, `de bedrijfsarts`, `de ondernemingsraad`, `gepensioneerd`, `de vakbond`, `de staking`, `staken`, `het ontslag`, `ontslaan`, `de uitkering`
 
@@ -3355,7 +3358,7 @@ Snapshot 2026-12-09: **3165 words** across **126 authored unit(s)**, **0 slot(s)
 
 **u84 · Feestdagen en tradities** (24) — `de pakjesavond`, `de pepernoot`, `de chocoladeletter`, `de surprise`, `de schoorsteen`, `het gedicht`, `de kerstboom`, `versieren`, `het kerstpakket`, `de jaarwisseling`, `aftellen`, `afsteken`, `herdenken`, `de herdenking`, `de stilte`, `de vlag`, `het monument`, `de bevrijding`, `de traditie`, `de feestdag`, `het carnaval`, `de optocht`, `zich verkleden`, `vasten`
 
-**u85 · Nood en veiligheid** (24) — `de brand`, `de brandweer`, `de rook`, `de rookmelder`, `blussen`, `het vuur`, `het noodnummer`, `redden`, `bewusteloos`, `ademen`, `reanimeren`, `het slachtoffer`, `de dief`, `inbreken`, `de diefstal`, `de aangifte`, `de getuige`, `de verdachte`, `het alarm`, `de sirene`, `het gevaar`, `gevaarlijk`, `de veiligheid`, `de bewaker`
+**u85 · Nood en veiligheid** (25) — `de brand`, `de brandweer`, `de rook`, `de rookmelder`, `blussen`, `het vuur`, `de nooduitgang`, `het noodnummer`, `redden`, `bewusteloos`, `ademen`, `reanimeren`, `het slachtoffer`, `de dief`, `inbreken`, `de diefstal`, `de aangifte`, `de getuige`, `de verdachte`, `het alarm`, `de sirene`, `het gevaar`, `gevaarlijk`, `de veiligheid`, `de bewaker`
 
 **u86 · Op de markt en in de supermarkt** (24) — `de komkommer`, `de sla`, `de paprika`, `rijp`, `de prei`, `de knoflook`, `de haring`, `de stroopwafel`, `de drop`, `de pindakaas`, `de hagelslag`, `de vla`, `de kwark`, `de zuivel`, `het gehakt`, `belegen`, `het broodbeleg`, `het ingrediënt`, `de kraam`, `het winkelwagentje`, `de verpakking`, `de houdbaarheidsdatum`, `biologisch`, `vers`
 
