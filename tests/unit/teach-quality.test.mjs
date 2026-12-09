@@ -48,7 +48,7 @@ import assert from "node:assert/strict";
 import { UNITS } from "../../src/data/index.js";
 import { meaningVariants } from "../../src/store/answer.js";
 
-const ONE_SENTENCE_CEILING = { ru: 323, fr: 215, es: 211, de: 123, no: 106, ja: 20, hi: 0, id: 0, pt: 0 };
+const ONE_SENTENCE_CEILING = { ru: 323, fr: 213, es: 205, de: 120, no: 106, ja: 20, hi: 0, id: 0, pt: 0 };
 const THIN_ACCEPT_CEILING = { de: 0, es: 0, fr: 0, hi: 0, id: 0, ja: 0, no: 0, pt: 0, ru: 0 };
 // THE DOCUMENTED STANDARD IS THREE, NOT TWO, and the table above was measuring the wrong
 // bar. CONTENT.md says `accept[]` carries **at least 3**; this suite only ever checked
