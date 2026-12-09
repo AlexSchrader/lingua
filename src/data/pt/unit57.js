@@ -102,7 +102,7 @@ export const PT_UNIT57 = {
           reading: "terpena",
           meaning: "to feel sorry",
           example: { jp: "É fácil ter pena do colega, porque ninguém na empresa quis apoiar a candidatura dele.", en: "It's easy to feel sorry for the colleague, because nobody at the company wanted to support his application." },
-          drill: { jp: "Toda a gente vai ter pena do cão", en: "Everyone is going to feel sorry for the dog" },
+          drill: { jp: "Todos vão ter pena do cão", en: "Everyone is going to feel sorry for the dog" },
           accept: ["to feel sorry", "to pity", "to be sorry", "feel sorry for"],
           hint: "ter pena DE alguém. On its own, que pena! is the everyday 'what a shame'. A pena is also a feather and a prison sentence — three meanings, one word.",
         },

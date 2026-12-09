@@ -239,7 +239,7 @@ export const PT_UNIT62 = {
           reading: "assegurar",
           meaning: "to ensure",
           example: { jp: "A câmara quer assegurar o apoio às famílias, uma vez que o inverno vai ser difícil este ano.", en: "The council wants to ensure support for families, given that the winter is going to be difficult this year." },
-          drill: { jp: "O porteiro deve assegurar a segurança do prédio", en: "The doorman must ensure the building's safety" },
+          drill: { jp: "A câmara deve assegurar a segurança do prédio", en: "The council must ensure the building's safety" },
           accept: ["ensure", "to guarantee", "to secure", "to assure"],
           hint: "Close to garantir (u51): garantir gives your word, assegurar makes sure it happens. Related to o seguro, insurance.",
         },
