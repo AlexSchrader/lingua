@@ -1,4 +1,4 @@
-// NL Unit 106 — Grammatica 9: het irreële en de voorwaarde ("The unreal and the condition") — B2
+// NL Unit 106 — Het irreële en de voorwaarde ("The unreal and the condition") — B2
 // Slot u106, Grammar 9. Dutch builds the unreal with zou + infinitive (Ik zou het
 // kopen) and, about the past, with zou … hebben/zijn + participle or plain had/was
 // (Als ik het had geweten, zou ik zijn gekomen / was ik gekomen). "In case" is
@@ -12,7 +12,7 @@
 export const NL_UNIT106 = {
   id: "nl-u106",
   lang: "nl",
-  title: "Grammatica 9: het irreële en de voorwaarde",
+  title: "Het irreële en de voorwaarde",
   order: 106,
   stage: "b2",
   lessons: [

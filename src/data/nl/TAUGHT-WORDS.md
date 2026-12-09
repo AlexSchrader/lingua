@@ -1,7 +1,7 @@
 # NL — words already taught
 
 **Generated file — do not hand-edit.** Regenerate with `npm run taught:words -- nl`.
-Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s) still stubs**.
+Snapshot 2026-12-09: **3163 words** across **126 authored unit(s)**, **0 slot(s) still stubs**.
 
 ## How to use this (RUNBOOK §4)
 
@@ -25,6 +25,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `aan de orde komen` — u125 · to come up (for discussion)
 - `aan het licht komen` — u125 · to come to light
 - `aandacht besteden aan` — u125 · to devote attention to
+- `aandoen` — u16 · to turn on (a light; everyday)
 - `aangaande` — u107 · concerning (formal)
 - `aangezien` — u52 · since (seeing that)
 - `aankleden` — u17 · to get dressed
@@ -48,6 +49,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `aanzetten` — u30 · to switch on
 - `aanzienlijk` — u91 · considerable (significant)
 - `aardig` — u10 · kind (friendly)
+- `aarzelen` — u111 · to hesitate
 - `abstract` — u90 · abstract (not concrete)
 - `accepteren` — u111 · to accept
 - `acht` — u5 · eight
@@ -81,6 +83,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `afwezig` — u124 · absent
 - `afwijzen` — u79 · to reject (turn down)
 - `afzeggen` — u48 · to cancel (call off)
+- `afzonderlijk` — u74 · individually (one at a time)
 - `akkoord` — u48 · agreed (OK)
 - `al` — u12 · already
 - `al met al` — u108 · all in all
@@ -89,6 +92,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `allebei` — u50 · both (of them)
 - `alleen` — u50 · alone (only)
 - `allemaal` — u47 · all (of them)
+- `allerlei` — u74 · all kinds of
 - `alles` — u36 · everything
 - `allez` — u109 · (Flemish) come on! (all-purpose filler)
 - `als` — u12 · if
@@ -101,6 +105,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `alstublieft` — u2 · please (formal); here you are
 - `altijd` — u12 · always
 - `alvast` — u71 · in advance (go ahead and)
+- `alweer` — u74 · yet again (already again)
 - `amai` — u109 · (Flemish) wow
 - `ambetant` — u109 · (Flemish) annoying
 - `ambitieus` — u100 · ambitious (driven)
@@ -108,6 +113,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `amper` — u91 · barely (scarcely)
 - `analyseren` — u103 · to analyse
 - `ander` — u14 · other
+- `anderhalf` — u87 · one and a half
 - `anders` — u29 · otherwise (or else)
 - `anderzijds` — u53 · on the other hand (second point)
 - `annuleren` — u117 · to cancel (a booking)
@@ -139,6 +145,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `belangrijk` — u14 · important
 - `beledigd` — u57 · offended
 - `beleefd` — u31 · polite
+- `belegen` — u86 · aged (of cheese)
 - `beleven` — u63 · to experience (enjoy firsthand)
 - `Belgisch` — u109 · Belgian
 - `bellen` — u13 · to call (phone, ring)
@@ -158,8 +165,8 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `beschrijven` — u111 · to describe
 - `beschuldigen` — u111 · to accuse
 - `beseffen` — u111 · to realize (be fully aware)
-- `beslissen` — u111 · to decide (make the call)
-- `besluiten` — u36 · to decide
+- `beslissen` — u36 · to decide (settle a question)
+- `besluiten` — u36 · to decide (resolve to do something)
 - `besparen` — u65 · to save (use less)
 - `bespreken` — u51 · to discuss (talk over)
 - `best` — u37 · best (the very best)
@@ -183,6 +190,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `bewijzen` — u89 · to prove
 - `bewusteloos` — u85 · unconscious
 - `bezet` — u42 · taken (occupied)
+- `bezig` — u20 · busy (doing something)
 - `bezitten` — u120 · to own (possess)
 - `bezoeken` — u21 · to visit
 - `bezorgd` — u22 · worried
@@ -215,13 +223,13 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `boodschappen doen` — u21 · to do the shopping (groceries)
 - `boos` — u22 · angry
 - `boren` — u46 · to drill
-- `boter op je hoofd` — u126 · to be guilty of the same thing yourself
+- `boter op je hoofd` — u126 · guilty yourself (of what you blame others for)
 - `botsen` — u75 · to collide (crash into)
 - `bouwen` — u38 · to build
 - `boven` — u45 · above (upstairs)
 - `bovendien` — u29 · moreover
 - `branden` — u38 · to burn
-- `breed` — u123 · wide
+- `breed` — u10 · wide
 - `breken` — u25 · to break
 - `brengen` — u39 · to bring
 - `broeden` — u114 · to brood (sit on eggs)
@@ -279,7 +287,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de aanvraag` — u79 · application (request)
 - `de aanwijzing` — u89 · clue (indication)
 - `de aardappel` — u41 · potato
-- `de aardbei` — u86 · strawberry
+- `de aardbei` — u41 · strawberry
 - `de aardbeving` — u115 · earthquake
 - `de aarde` — u34 · earth (planet)
 - `de aardverschuiving` — u115 · landslide
@@ -332,7 +340,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de bakker` — u27 · baker (bakery)
 - `de bal` — u44 · ball
 - `de ballon` — u40 · balloon
-- `de banaan` — u86 · banana
+- `de banaan` — u6 · banana
 - `de band` — u68 · bond (close tie)
 - `de bank` — u16 · sofa
 - `de basisschool` — u24 · primary school
@@ -382,16 +390,19 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de bijwerking` — u102 · side effect
 - `de biodiversiteit` — u101 · biodiversity
 - `de bioscoop` — u35 · cinema
+- `de blaas` — u113 · bladder
 - `de blessure` — u44 · injury (sports)
-- `de bliksem` — u115 · lightning
+- `de bliksem` — u34 · lightning
 - `de bloeddruk` — u113 · blood pressure
 - `de bloem` — u26 · flower
 - `de boer` — u49 · farmer
 - `de boete` — u32 · fine (penalty)
+- `de bol` — u123 · sphere (ball shape)
 - `de boom` — u26 · tree
 - `de boot` — u23 · boat
 - `de borg` — u78 · deposit (security)
-- `de borst` — u113 · chest (breast)
+- `de borst` — u11 · chest (breast)
+- `de bosbrand` — u115 · forest fire (wildfire)
 - `de boter` — u41 · butter
 - `de boterham` — u6 · slice of bread (sandwich)
 - `de bouwmarkt` — u46 · DIY store (hardware store)
@@ -422,8 +433,9 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de camping` — u23 · campsite
 - `de categorie` — u90 · category
 - `de censuur` — u104 · censorship
+- `de chocola` — u6 · chocolate
 - `de chocoladeletter` — u84 · chocolate letter
-- `de cirkel` — u123 · circle
+- `de cirkel` — u45 · circle
 - `de club` — u21 · club
 - `de coalitie` — u92 · coalition
 - `de collega` — u20 · colleague
@@ -448,7 +460,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de dame` — u72 · lady
 - `de dankbaarheid` — u105 · gratitude
 - `de darm` — u113 · intestine (bowel)
-- `de datum` — u9 · date (calendar)
+- `de datum` — u48 · date (calendar)
 - `de deadline` — u56 · deadline
 - `de deelnemer` — u103 · participant
 - `de dementie` — u102 · dementia
@@ -473,9 +485,10 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de dochter` — u4 · daughter
 - `de documentaire` — u64 · documentary
 - `de dokter` — u11 · doctor
-- `de donder` — u115 · thunder
+- `de donder` — u34 · thunder
 - `de dood` — u76 · death
 - `de doorslag geven` — u125 · to be decisive (tip the balance)
+- `de doorsnede` — u123 · diameter (cross-section)
 - `de doos` — u47 · box (cardboard)
 - `de dorst` — u6 · thirst
 - `de douane` — u23 · customs
@@ -537,6 +550,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de gast` — u40 · guest
 - `de gebeurtenis` — u52 · event
 - `de geboorte` — u76 · birth
+- `de gedachte` — u63 · thought
 - `de gegevens` — u89 · data (facts collected)
 - `de gelijkheid` — u58 · equality
 - `de gemeenschap` — u99 · community
@@ -555,6 +569,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de golf` — u49 · wave (sea)
 - `de gordel` — u81 · seat belt
 - `de gracht` — u7 · canal (in a city)
+- `de grafiek` — u87 · graph (chart)
 - `de grammatica` — u121 · grammar
 - `de grens` — u23 · border
 - `de griep` — u25 · flu
@@ -566,12 +581,13 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de grondwet` — u92 · constitution
 - `de grootte` — u123 · size (how big)
 - `de gsm` — u109 · (Flemish) mobile phone
-- `de hagel` — u115 · hail
+- `de hagel` — u8 · hail
 - `de hagelslag` — u86 · chocolate sprinkles
 - `de halte` — u19 · stop (for a bus)
 - `de hamer` — u46 · hammer
 - `de hand` — u11 · hand
 - `de handbagage` — u117 · hand luggage
+- `de handdoek` — u17 · towel
 - `de handel` — u66 · trade (commerce)
 - `de handhaving` — u110 · enforcement
 - `de handleiding` — u116 · manual (instructions)
@@ -604,7 +620,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de hoofdrol` — u64 · lead role (main part)
 - `de hoofdstad` — u77 · capital (city)
 - `de hoogleraar` — u103 · professor
-- `de hoogte` — u123 · height (of things)
+- `de hoogte` — u43 · height (of things)
 - `de hoop` — u58 · hope
 - `de houdbaarheidsdatum` — u86 · best-before date
 - `de houding` — u119 · attitude (posture)
@@ -649,6 +665,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de jetlag` — u117 · jet lag
 - `de jeugd` — u63 · youth (childhood)
 - `de jeugdherberg` — u117 · youth hostel
+- `de jongen` — u4 · boy
 - `de journalist` — u55 · journalist
 - `de juf` — u83 · teacher (female, primary school)
 - `de jurk` — u15 · dress
@@ -689,13 +706,14 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de klant` — u18 · customer
 - `de klantenservice` — u60 · customer service
 - `de klas` — u20 · class (group)
-- `de kleding` — u15 · clothing
-- `de kleren` — u15 · clothes
+- `de kleding` — u15 · clothing (as a whole, more formal)
+- `de kleren` — u15 · clothes (everyday word)
 - `de kleur` — u8 · colour
 - `de kleuter` — u83 · young child (age 4 to 6)
 - `de klimaatverandering` — u65 · climate change
 - `de klus` — u46 · odd job (task)
-- `de knie` — u113 · knee
+- `de knie` — u11 · knee
+- `de knoflook` — u86 · garlic
 - `de koe` — u26 · cow
 - `de koe bij de hoorns vatten` — u126 · to take the bull by the horns
 - `de koelkast` — u30 · fridge
@@ -706,6 +724,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de kolonie` — u95 · colony
 - `de kom` — u41 · bowl
 - `de komkommer` — u86 · cucumber
+- `de komma` — u87 · comma (decimal point)
 - `de koning` — u32 · king
 - `de koningin` — u95 · queen
 - `de kool en de geit sparen` — u126 · to try to please both sides
@@ -719,11 +738,13 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de krant` — u32 · newspaper
 - `de kringloopwinkel` — u120 · thrift shop (second-hand store)
 - `de kritiek` — u51 · criticism
+- `de kubus` — u123 · cube
 - `de kunst` — u35 · art
 - `de kunstenaar` — u35 · artist
 - `de kunstmatige intelligentie` — u94 · artificial intelligence
 - `de kust` — u49 · coast
 - `de kwaliteit` — u58 · quality
+- `de kwark` — u86 · quark (fresh cheese)
 - `de laars` — u15 · boot
 - `de ladder` — u46 · ladder
 - `de lamp` — u16 · lamp
@@ -750,7 +771,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de liefde` — u68 · love
 - `de lift` — u78 · lift (elevator)
 - `de lijm` — u46 · glue
-- `de lijn` — u123 · line (drawn)
+- `de lijn` — u35 · line (drawn)
 - `de lijst` — u20 · list
 - `de liter` — u47 · litre
 - `de literatuur` — u103 · literature (texts)
@@ -832,13 +853,12 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de natuurkunde` — u94 · physics
 - `de natuurramp` — u115 · natural disaster
 - `de nederlaag` — u118 · defeat
-- `de nek` — u113 · neck (back of)
+- `de nek` — u11 · neck
 - `de neus` — u11 · nose
 - `de nier` — u113 · kidney
 - `de nieuwkomer` — u99 · newcomer
 - `de nieuwsgierigheid` — u71 · curiosity
 - `de noodtoestand` — u115 · state of emergency
-- `de nooduitgang` — u85 · emergency exit
 - `de norm` — u97 · norm
 - `de nostalgie` — u105 · nostalgia
 - `de notulen` — u56 · minutes (of a meeting)
@@ -847,7 +867,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de oceaan` — u77 · ocean
 - `de ochtend` — u17 · morning
 - `de offerte` — u93 · price quote
-- `de olie` — u86 · oil
+- `de olie` — u41 · oil
 - `de oliebol` — u40 · New Year's doughnut
 - `de oma` — u4 · grandma
 - `de omgeving` — u77 · surroundings
@@ -867,6 +887,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de ontheffing` — u110 · exemption (special permission)
 - `de ontknoping` — u104 · denouement (resolution of the plot)
 - `de ontmoeting` — u71 · meeting (encounter)
+- `de ontsteking` — u113 · inflammation
 - `de ontwikkeling` — u59 · development
 - `de ontwikkelingshulp` — u101 · development aid
 - `de onzekerheid` — u98 · uncertainty (insecurity)
@@ -914,6 +935,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de patiënt` — u25 · patient (sick person)
 - `de pauze` — u20 · break
 - `de pech` — u81 · bad luck (breakdown)
+- `de pees` — u113 · tendon
 - `de pen` — u20 · pen
 - `de peper` — u41 · pepper
 - `de pepernoot` — u84 · spiced Sinterklaas biscuit
@@ -948,6 +970,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de postzegel` — u33 · stamp (postage)
 - `de pot` — u47 · jar (pot)
 - `de praktijk` — u103 · practice (vs. theory; a doctor's practice)
+- `de prei` — u86 · leek
 - `de premie` — u80 · premium (insurance)
 - `de premier` — u92 · prime minister
 - `de premisse` — u88 · premise
@@ -1000,12 +1023,12 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de religie` — u99 · religion
 - `de rente` — u80 · interest (on money)
 - `de reorganisatie` — u100 · restructuring
-- `de rest` — u6 · rest (remainder)
+- `de rest` — u47 · rest (remainder)
 - `de richting` — u23 · direction
 - `de riem` — u15 · belt
 - `de rij` — u27 · queue (line)
 - `de rijles` — u81 · driving lesson
-- `de rijst` — u86 · rice
+- `de rijst` — u6 · rice
 - `de rivier` — u49 · river
 - `de robot` — u94 · robot
 - `de rok` — u15 · skirt
@@ -1029,6 +1052,8 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de schade` — u60 · damage
 - `de schakel` — u90 · link (in a chain)
 - `de schakelaar` — u116 · switch (light)
+- `de schatting` — u87 · estimate (rough guess)
+- `de schedel` — u113 · skull
 - `de scheiding` — u76 · divorce
 - `de scheidsrechter` — u44 · referee
 - `de schijn` — u104 · semblance (false appearance)
@@ -1037,16 +1062,17 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de school` — u20 · school
 - `de schoonfamilie` — u68 · in-laws
 - `de schoorsteen` — u84 · chimney
-- `de schouder` — u113 · shoulder
+- `de schouder` — u25 · shoulder
 - `de schrijver` — u96 · writer (author)
 - `de schroef` — u46 · screw
 - `de schroevendraaier` — u46 · screwdriver
 - `de schuld` — u80 · debt (also: blame)
 - `de schurk` — u104 · villain
 - `de scriptie` — u103 · thesis (bachelor's or master's)
+- `de seconde` — u17 · second (unit of time)
 - `de serie` — u64 · series (TV)
 - `de serveerster` — u42 · waitress
-- `de sinaasappel` — u86 · orange (fruit)
+- `de sinaasappel` — u41 · orange (fruit)
 - `de sirene` — u85 · siren
 - `de situatie` — u50 · situation
 - `de sjaal` — u15 · scarf
@@ -1054,6 +1080,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de slaaf` — u95 · slave
 - `de slaap` — u67 · sleep
 - `de slaapkamer` — u16 · bedroom
+- `de slagader` — u113 · artery
 - `de slager` — u27 · butcher
 - `de slavernij` — u95 · slavery
 - `de sleutel` — u23 · key
@@ -1085,6 +1112,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de spijker` — u46 · nail (for wood)
 - `de spijker op de kop slaan` — u126 · to hit the nail on the head
 - `de spijkerbroek` — u15 · jeans
+- `de spijsvertering` — u113 · digestion
 - `de spijt` — u57 · regret
 - `de spits` — u81 · rush hour
 - `de spoedeisende hulp` — u102 · A&E (emergency department)
@@ -1111,9 +1139,11 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de stijl` — u96 · style
 - `de stilte` — u84 · silence
 - `de stoel` — u16 · chair
+- `de stoep` — u81 · pavement (sidewalk)
 - `de storing` — u60 · malfunction (outage)
-- `de storm` — u115 · storm
+- `de storm` — u8 · storm
 - `de stormvloed` — u115 · storm surge
+- `de straal` — u123 · radius (also: ray, beam)
 - `de straat` — u7 · street
 - `de straf` — u61 · punishment (penalty)
 - `de strafschop` — u118 · penalty (kick)
@@ -1136,6 +1166,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de taal` — u3 · language
 - `de taalgrens` — u109 · language border
 - `de taart` — u40 · cake
+- `de tabel` — u87 · table (of figures)
 - `de tafel` — u16 · table
 - `de tak` — u114 · branch (of a tree)
 - `de tand` — u11 · tooth
@@ -1178,7 +1209,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de tolerantie` — u58 · tolerance
 - `de tolk` — u121 · interpreter
 - `de tomaat` — u41 · tomato
-- `de tong` — u113 · tongue
+- `de tong` — u11 · tongue
 - `de tongval` — u109 · lilt (regional way of speaking)
 - `de toon` — u72 · tone
 - `de traditie` — u84 · tradition
@@ -1237,6 +1268,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de vergrijzing` — u102 · greying (of the population)
 - `de vergunning` — u79 · permit (licence)
 - `de verhaallijn` — u104 · storyline (strand)
+- `de verhouding` — u123 · ratio (proportion)
 - `de verhuurder` — u30 · landlord
 - `de verjaardag` — u9 · birthday
 - `de verkiezing` — u32 · election
@@ -1261,7 +1293,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de verwijzing` — u67 · referral (to a specialist)
 - `de verzameling` — u120 · collection
 - `de verzekering` — u80 · insurance
-- `de vinger` — u113 · finger
+- `de vinger` — u11 · finger
 - `de vis` — u26 · fish
 - `de visserij` — u101 · fishing industry
 - `de vitamine` — u67 · vitamin
@@ -1295,7 +1327,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de voorwaarde` — u61 · condition (requirement)
 - `de voorzorg` — u98 · precaution
 - `de vork` — u42 · fork
-- `de vorm` — u123 · shape (form)
+- `de vorm` — u35 · shape (form)
 - `de vos` — u114 · fox
 - `de vraag` — u20 · question
 - `de vraagstelling` — u103 · research question
@@ -1319,8 +1351,10 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de wanhoop` — u105 · despair
 - `de was` — u30 · laundry
 - `de wasmachine` — u30 · washing machine
+- `de wateroverlast` — u115 · flooding (from heavy rain)
 - `de waterstand` — u115 · water level
 - `de waterval` — u77 · waterfall
+- `de wc` — u16 · toilet
 - `de website` — u33 · website
 - `de webwinkel` — u27 · online shop
 - `de wedstrijd` — u44 · match (game)
@@ -1339,6 +1373,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de werknemer` — u82 · employee
 - `de werktijden` — u82 · working hours
 - `de werkwijze` — u56 · way of working (method)
+- `de wervelkolom` — u113 · spine (spinal column)
 - `de wet` — u32 · law
 - `de wetenschap` — u34 · science
 - `de wetenschapper` — u94 · scientist
@@ -1346,11 +1381,14 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de wethouder` — u110 · alderman (municipal executive)
 - `de wijn` — u6 · wine
 - `de wind` — u8 · wind
+- `de windhoos` — u115 · tornado (whirlwind)
+- `de windkracht` — u115 · wind force (Beaufort)
 - `de windmolen` — u65 · wind turbine (windmill)
 - `de windrichting` — u77 · compass point (direction)
 - `de winkel` — u7 · shop
 - `de winst` — u66 · profit
 - `de winter` — u9 · winter
+- `de wiskunde` — u87 · mathematics
 - `de wisselwerking` — u90 · interaction
 - `de woede` — u57 · anger (rage)
 - `de woestijn` — u77 · desert
@@ -1361,15 +1399,17 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de woonkamer` — u16 · living room
 - `de woordenschat` — u121 · vocabulary
 - `de woordkeus` — u121 · choice of words
-- `de worst` — u86 · sausage
+- `de woordvoerder` — u70 · spokesperson
+- `de worst` — u6 · sausage
 - `de wortel` — u41 · carrot
 - `de wrok` — u105 · grudge (resentment)
-- `de yoghurt` — u86 · yoghurt
+- `de yoghurt` — u6 · yoghurt
 - `de zaag` — u46 · saw
 - `de zaak` — u18 · business (shop, matter)
 - `de zak` — u47 · sack (bag)
 - `de zanger` — u35 · singer
 - `de zee` — u49 · sea
+- `de zeep` — u17 · soap
 - `de zeespiegel` — u65 · sea level
 - `de zekerheid` — u71 · certainty (security)
 - `de zekering` — u116 · fuse
@@ -1387,7 +1427,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `de zuivel` — u86 · dairy (products)
 - `de zus` — u4 · sister
 - `de zzp'er` — u100 · self-employed person
-- `december` — u17 · December (month)
+- `december` — u9 · December (month)
 - `declareren` — u80 · to claim back (expenses)
 - `deel uitmaken van` — u125 · to be part of
 - `deels` — u91 · partly
@@ -1396,11 +1436,11 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `denkbaar` — u106 · conceivable
 - `denkbeeldig` — u106 · imaginary (not real)
 - `denken` — u14 · to think
-- `derde` — u87 · third
+- `derde` — u5 · third
 - `derhalve` — u107 · therefore (formal)
 - `dermate` — u91 · to such a degree
-- `dertien` — u87 · thirteen
-- `dertig` — u87 · thirty
+- `dertien` — u5 · thirteen
+- `dertig` — u7 · thirty
 - `des te` — u91 · all the (more, better)
 - `desgewenst` — u73 · if desired
 - `desnoods` — u106 · if need be
@@ -1409,10 +1449,10 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `deze` — u14 · this (de-words)
 - `dicht` — u27 · closed (shut)
 - `dichtbij` — u7 · nearby (close by)
+- `dichtdoen` — u27 · to shut (everyday)
 - `die` — u14 · that (de-words)
 - `dienen` — u107 · to be required to (formal)
-- `dientengevolge` — u107 · as a consequence (formal)
-- `diep` — u123 · deep
+- `diep` — u49 · deep
 - `dik` — u43 · fat (thick)
 - `dinsdag` — u9 · Tuesday
 - `discrimineren` — u99 · to discriminate
@@ -1446,7 +1486,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `duidelijk` — u48 · clear (understood)
 - `duiken` — u75 · to dive
 - `duizelig` — u25 · dizzy
-- `duizend` — u87 · a thousand
+- `duizend` — u18 · a thousand
 - `dun` — u43 · thin
 - `duren` — u28 · to last (take time)
 - `durven` — u36 · to dare
@@ -1479,6 +1519,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `eigenlijk` — u29 · actually
 - `eigenwijs` — u119 · headstrong (know-it-all)
 - `eindelijk` — u74 · finally (at last)
+- `eindigen` — u13 · to end (come to an end)
 - `eisen` — u61 · to demand
 - `elektrisch` — u65 · electric
 - `elf` — u5 · eleven
@@ -1487,6 +1528,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `en` — u1 · and
 - `enerzijds` — u53 · on the one hand
 - `enigszins` — u53 · somewhat (slightly)
+- `enkele` — u47 · a few (written, formal)
 - `enorm` — u91 · enormous (huge)
 - `enthousiast` — u57 · enthusiastic
 - `er` — u12 · there (unstressed)
@@ -1494,7 +1536,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `erachter` — u69 · behind it (finding out)
 - `erbij` — u69 · along with it (there, present)
 - `erbij horen` — u99 · to belong (fit in)
-- `erg` — u74 · very (awfully); bad
+- `erg` — u12 · very (awfully); bad
 - `ergens` — u54 · somewhere (in a way)
 - `erin` — u69 · in it (into it)
 - `erkennen` — u70 · to acknowledge (officially)
@@ -1513,6 +1555,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `eu` — u1
 - `evacueren` — u115 · to evacuate
 - `even` — u37 · equally (just as)
+- `evenredig` — u123 · proportional
 - `eventueel` — u62 · possibly (if needed)
 - `evenveel` — u53 · as much (as many)
 - `expres` — u52 · on purpose
@@ -1521,6 +1564,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `feliciteren` — u40 · to congratulate
 - `fietsen` — u19 · to cycle
 - `figuurlijk` — u121 · figuratively
+- `fijn` — u22 · nice (pleasant)
 - `flink` — u91 · hefty (a good deal)
 - `fluisteren` — u70 · to whisper
 - `formeel` — u72 · formal
@@ -1546,6 +1590,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `gefrustreerd` — u57 · frustrated
 - `gegeneerd` — u105 · embarrassed (self-conscious)
 - `geïrriteerd` — u57 · irritated
+- `gek` — u31 · crazy (mad)
 - `gelden` — u61 · to apply (be valid)
 - `geldig` — u79 · valid
 - `geleden` — u14 · ago
@@ -1561,7 +1606,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `genieten` — u39 · to enjoy
 - `genoeg` — u18 · enough
 - `gepensioneerd` — u82 · retired
-- `geregeld` — u122 · regularly (quite often)
+- `geregeld` — u122 · quite often (not at fixed intervals)
 - `geschikt` — u124 · suitable
 - `gespannen` — u57 · tense
 - `gesteld dat` — u106 · assuming that (formal)
@@ -1600,7 +1645,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `grotendeels` — u91 · largely (for the most part)
 - `haalbaar` — u62 · feasible
 - `haar` — u4 · her
-- `halen` — u74 · to fetch (go and get)
+- `halen` — u13 · to fetch (go and get)
 - `half` — u5 · half (to the next hour)
 - `hallo` — u2 · hello
 - `halveren` — u112 · to halve
@@ -1611,11 +1656,13 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `hè` — u71 · right? (tag question)
 - `hebben` — u4 · to have
 - `heel` — u10 · very
+- `heerlijk` — u6 · delicious (lovely)
+- `heet` — u8 · hot
 - `helaas` — u48 · unfortunately
 - `helemaal` — u12 · completely
 - `helpen` — u13 · to help
-- `hem` — u74 · him
-- `hen` — u74 · them (object)
+- `hem` — u4 · him
+- `hen` — u4 · them (object)
 - `herdenken` — u84 · to commemorate
 - `hergebruiken` — u65 · to reuse
 - `herhaaldelijk` — u122 · repeatedly
@@ -1643,6 +1690,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `het aspect` — u90 · aspect
 - `het avondeten` — u6 · dinner (evening meal)
 - `het avontuur` — u63 · adventure
+- `het bad` — u30 · bath (tub)
 - `het bed` — u16 · bed
 - `het bedrag` — u27 · amount (of money)
 - `het bedrijf` — u24 · company
@@ -1664,7 +1712,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `het bier` — u6 · beer
 - `het blad` — u26 · leaf
 - `het blik` — u47 · tin (can)
-- `het bloed` — u113 · blood
+- `het bloed` — u25 · blood
 - `het bod` — u93 · bid (price offered)
 - `het boek` — u20 · book
 - `het bonnetje` — u18 · receipt
@@ -1673,6 +1721,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `het bot` — u113 · bone
 - `het briefje` — u27 · banknote
 - `het brood` — u6 · bread
+- `het broodbeleg` — u86 · sandwich topping
 - `het broodje` — u6 · bread roll (sandwich)
 - `het budget` — u80 · budget
 - `het buitenland` — u23 · abroad (foreign countries)
@@ -1707,6 +1756,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `het doelpunt` — u44 · goal (scored)
 - `het doorzettingsvermogen` — u119 · perseverance
 - `het dorp` — u49 · village
+- `het dozijn` — u87 · dozen
 - `het drankje` — u42 · drink (a drink)
 - `het duin` — u49 · dune
 - `het ecosysteem` — u101 · ecosystem
@@ -1731,11 +1781,10 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `het filmpje` — u64 · video clip (short video)
 - `het formaat` — u123 · format (standard size)
 - `het formulier` — u79 · form (document)
-- `het fotoalbum` — u63 · photo album
 - `het Fries` — u109 · Frisian (the language)
 - `het fruit` — u41 · fruit
 - `het functioneringsgesprek` — u100 · performance review
-- `het gas` — u17 · gas
+- `het gas` — u30 · gas
 - `het gat` — u46 · hole
 - `het gebaar` — u121 · gesture
 - `het gebergte` — u77 · mountain range
@@ -1775,7 +1824,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `het gras` — u26 · grass
 - `het haar` — u11 · hair
 - `het hapje` — u47 · snack (bite to eat)
-- `het hart` — u113 · heart
+- `het hart` — u25 · heart
 - `het heelal` — u34 · universe
 - `het heimwee` — u57 · homesickness
 - `het hert` — u114 · deer
@@ -1797,6 +1846,8 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `het identiteitsbewijs` — u79 · proof of identity
 - `het ijs` — u34 · ice (also: ice cream)
 - `het imago` — u104 · public image (reputation)
+- `het immuunsysteem` — u113 · immune system
+- `het ingrediënt` — u86 · ingredient
 - `het inkomen` — u66 · income
 - `het insect` — u114 · insect
 - `het instrument` — u35 · instrument
@@ -1827,6 +1878,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `het kruispunt` — u81 · crossroads (junction)
 - `het kunstwerk` — u96 · work of art
 - `het kwaad` — u97 · evil
+- `het kwartier` — u17 · quarter of an hour (15 minutes)
 - `het land` — u3 · country
 - `het landschap` — u77 · landscape
 - `het leedvermaak` — u105 · schadenfreude (gloating)
@@ -1842,6 +1894,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `het loon` — u66 · wage
 - `het loonstrookje` — u82 · payslip
 - `het lot` — u98 · fate
+- `het maximum` — u87 · maximum
 - `het mechanisme` — u90 · mechanism
 - `het medelijden` — u105 · pity (compassion)
 - `het medicijn` — u25 · medicine
@@ -1873,6 +1926,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `het niveau` — u53 · level (standard)
 - `het noodgeval` — u98 · emergency
 - `het noodnummer` — u85 · emergency number
+- `het noodweer` — u115 · severe weather
 - `het noorden` — u77 · north (the north)
 - `het nummer` — u48 · number (phone or house)
 - `het onderdeel` — u90 · part (component)
@@ -1889,7 +1943,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `het ontbijt` — u6 · breakfast
 - `het ontslag` — u82 · dismissal
 - `het ontwikkelingsland` — u101 · developing country
-- `het onweer` — u115 · thunderstorm
+- `het onweer` — u8 · thunderstorm
 - `het oog` — u11 · eye
 - `het oor` — u11 · ear
 - `het oosten` — u77 · east (the east)
@@ -1904,6 +1958,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `het paard` — u26 · horse
 - `het pak` — u47 · carton (pack)
 - `het pakketje` — u27 · parcel
+- `het papier` — u20 · paper
 - `het park` — u26 · park
 - `het parlement` — u55 · parliament
 - `het paspoort` — u19 · passport
@@ -1956,6 +2011,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `het rooster` — u83 · timetable
 - `het salaris` — u24 · salary
 - `het saldo` — u80 · balance (bank account)
+- `het sap` — u6 · juice
 - `het scenario` — u98 · scenario
 - `het schaap` — u26 · sheep
 - `het scherm` — u33 · screen
@@ -1964,7 +2020,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `het schoolplein` — u83 · school playground
 - `het schoolreisje` — u83 · school trip
 - `het schuldgevoel` — u105 · sense of guilt
-- `het seizoen` — u9 · season
+- `het seizoen` — u26 · season
 - `het servet` — u42 · napkin
 - `het shirt` — u15 · shirt (casual)
 - `het skelet` — u113 · skeleton
@@ -1975,6 +2031,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `het sollicitatiegesprek` — u82 · job interview
 - `het spaargeld` — u66 · savings (money put aside)
 - `het speelgoed` — u83 · toys
+- `het spel` — u21 · game (to play)
 - `het spreekuur` — u25 · surgery hours (consulting time)
 - `het spreekwoord` — u121 · proverb
 - `het stadion` — u118 · stadium
@@ -2024,7 +2081,6 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `het verdriet` — u57 · grief (sorrow)
 - `het verhaal` — u35 · story
 - `het verkeer` — u81 · traffic
-- `het verkeerslicht` — u81 · traffic light
 - `het verleden` — u28 · past (time gone by)
 - `het verlies` — u66 · loss
 - `het verlof` — u82 · leave (time off work)
@@ -2050,6 +2106,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `het voornemen` — u62 · resolution (intention)
 - `het vooroordeel` — u99 · prejudice
 - `het voorstel` — u48 · suggestion (proposal)
+- `het vuur` — u85 · fire (flames)
 - `het vuurwerk` — u40 · fireworks
 - `het wachtwoord` — u33 · password
 - `het water` — u6 · water
@@ -2078,6 +2135,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `heten` — u3 · to be called
 - `hetgeen` — u107 · which (formal: refers to a whole clause)
 - `hetzelfde` — u37 · the same (thing)
+- `hetzij` — u108 · be it (formal: hetzij … hetzij)
 - `heus` — u71 · really (honestly, I promise)
 - `hier` — u7 · here
 - `hierbij` — u107 · hereby
@@ -2086,20 +2144,21 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `historisch` — u95 · historic (historical)
 - `hoe` — u2 · how
 - `hoe dan ook` — u108 · one way or another (no matter what)
+- `hoelang` — u12 · how long (time)
 - `hoesten` — u25 · to cough
 - `hoeveel` — u12 · how much
-- `hoeven` — u61 · not have to (need not)
+- `hoeven` — u13 · not have to (need not)
 - `hoewel` — u36 · although
 - `hoi` — u2 · hi
 - `hol` — u123 · hollow
-- `honderd` — u5 · a hundred
+- `honderd` — u18 · a hundred
 - `hoog` — u10 · high
 - `hoogachtend` — u72 · yours faithfully
 - `hoogstens` — u53 · at most
 - `hoor` — u71 · you know (reassuring tag)
 - `hopelijk` — u73 · hopefully
 - `hopen` — u37 · to hope
-- `horen` — u74 · to hear
+- `horen` — u11 · to hear
 - `houden` — u18 · to keep (hold)
 - `houden van` — u22 · to love (someone, something)
 - `huilen` — u22 · to cry (weep)
@@ -2118,7 +2177,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `ijverig` — u119 · diligent (hard-working)
 - `ik` — u1 · I
 - `illegaal` — u61 · illegal
-- `immers` — u71 · after all (as we know)
+- `immers` — u71 · after all, as we know
 - `impulsief` — u119 · impulsive
 - `in` — u3 · in (inside)
 - `in aanmerking komen` — u125 · to be eligible
@@ -2147,7 +2206,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `inderdaad` — u50 · indeed (that's right)
 - `indien` — u73 · if (formal)
 - `indrukwekkend` — u63 · impressive
-- `ineens` — u14 · suddenly (all of a sudden)
+- `ineens` — u14 · all at once (suddenly; in one go)
 - `informeel` — u72 · informal (casual)
 - `informeren` — u70 · to inform
 - `ingaan` — u110 · to take effect
@@ -2168,7 +2227,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `integreren` — u99 · to integrate
 - `interessant` — u10 · interesting
 - `intrekken` — u110 · to revoke (withdraw)
-- `intussen` — u122 · in the meantime (meanwhile)
+- `intussen` — u122 · in the meantime (more written)
 - `investeren` — u66 · to invest
 - `invullen` — u79 · to fill in (a form)
 - `inzake` — u107 · re (in the matter of)
@@ -2185,7 +2244,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `jij` — u2 · you (informal)
 - `joh` — u71 · mate (come on, informal)
 - `jong` — u10 · young
-- `jou` — u74 · you (object, informal)
+- `jou` — u4 · you (object, informal)
 - `jouw` — u3 · your (informal)
 - `juichen` — u118 · to cheer
 - `juist` — u48 · correct (just right)
@@ -2225,7 +2284,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `krullend` — u43 · curly
 - `kunnen` — u13 · can (be able to)
 - `kussen` — u38 · to kiss
-- `kwart` — u5 · quarter (of an hour)
+- `kwart` — u5 · quarter (in clock times)
 - `kwetsbaar` — u105 · vulnerable
 - `kwetsen` — u57 · to hurt (feelings)
 - `kwijt` — u18 · lost (gone)
@@ -2258,6 +2317,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `lezen` — u20 · to read
 - `lichamelijk` — u67 · physical (bodily)
 - `licht` — u43 · light (pale)
+- `lief` — u10 · sweet (kind, lovable)
 - `liefs` — u72 · love (sign-off)
 - `liegen` — u39 · to lie (tell a lie)
 - `liever` — u37 · rather (preferably)
@@ -2288,6 +2348,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `meemaken` — u63 · to go through (live through)
 - `meenemen` — u13 · to take along
 - `meer` — u37 · more
+- `meerdere` — u74 · several (more than one)
 - `meertalig` — u121 · multilingual
 - `meest` — u37 · most
 - `meestal` — u17 · usually
@@ -2310,7 +2371,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `meten` — u34 · to measure
 - `mevrouw` — u2 · Mrs (madam)
 - `middels` — u107 · by means of (formal)
-- `mij` — u74 · me (object)
+- `mij` — u4 · me (object)
 - `mijn` — u3 · my
 - `milieuvriendelijk` — u65 · environmentally friendly
 - `min of meer` — u54 · roughly (give or take)
@@ -2331,7 +2392,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `mompelen` — u70 · to mumble (mutter)
 - `mooi` — u10 · beautiful
 - `moreel` — u97 · moral (right or wrong)
-- `morgen` — u9 · tomorrow
+- `morgen` — u2 · tomorrow
 - `mosterd na de maaltijd` — u126 · help that comes too late
 - `na` — u21 · after
 - `naar` — u7 · to (towards)
@@ -2352,6 +2413,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `navragen` — u70 · to inquire (look into)
 - `nee` — u1 · no
 - `negen` — u5 · nine
+- `negentig` — u11 · ninety
 - `negeren` — u111 · to ignore
 - `nemen` — u14 · to take
 - `nergens` — u74 · nowhere (not anywhere)
@@ -2359,11 +2421,13 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `netjes` — u72 · neat (proper, tidy)
 - `niemand` — u12 · nobody
 - `niet` — u12 · not
+- `niet eens` — u74 · not even
 - `niets` — u12 · nothing
 - `niettemin` — u108 · nevertheless
 - `nieuw` — u10 · new
 - `nieuwsgierig` — u31 · curious
 - `niezen` — u25 · to sneeze
+- `noch` — u108 · neither … nor (noch … noch)
 - `nodig` — u18 · needed
 - `noemen` — u38 · to name (call)
 - `nog` — u12 · still (yet)
@@ -2373,7 +2437,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `normaal` — u50 · normal (ordinary)
 - `nostalgisch` — u63 · nostalgic
 - `nou` — u71 · well (so, now then)
-- `november` — u17 · November (month)
+- `november` — u9 · November (month)
 - `nu` — u5 · now
 - `nu eenmaal` — u71 · just (that's how it is)
 - `nuchter` — u119 · level-headed (down-to-earth)
@@ -2385,8 +2449,9 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `of` — u6 · or
 - `officieel` — u61 · official
 - `oftewel` — u108 · or rather (i.e.)
+- `ofwel` — u108 · either … or (ofwel … ofwel)
 - `ogenschijnlijk` — u108 · seemingly
-- `oktober` — u12 · October (month)
+- `oktober` — u9 · October (month)
 - `om` — u17 · at (a clock time)
 - `omdat` — u12 · because
 - `omgaan met` — u60 · to deal with (cope with)
@@ -2402,11 +2467,13 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `onderdrukken` — u95 · to oppress
 - `onderhandelen` — u93 · to negotiate
 - `onderhavig` — u107 · present (the one under discussion)
+- `onderling` — u74 · among themselves
 - `ondertekenen` — u79 · to sign (a document)
 - `ondertussen` — u28 · meanwhile
 - `onderweg` — u19 · on the way
 - `onderzoeken` — u94 · to investigate (research)
 - `oneerlijk` — u97 · unfair (dishonest)
+- `oneven` — u87 · odd (number)
 - `ongebruikelijk` — u124 · unusual
 - `ongeschikt` — u124 · unsuitable
 - `ongetwijfeld` — u54 · undoubtedly
@@ -2414,11 +2481,12 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `ongezond` — u67 · unhealthy
 - `onjuist` — u89 · incorrect
 - `onlangs` — u28 · recently
-- `onmiddellijk` — u122 · immediately (without delay)
+- `onmiddellijk` — u122 · immediately (formal, urgent)
 - `onmisbaar` — u124 · indispensable
 - `onrechtvaardig` — u97 · unjust
 - `ons` — u4 · our (het-words); us
 - `ontbijten` — u17 · to have breakfast
+- `ontbreken` — u74 · to be missing (lacking)
 - `ontdekken` — u34 · to discover
 - `ontevreden` — u60 · dissatisfied
 - `onthouden` — u63 · to remember (keep in mind)
@@ -2455,20 +2523,22 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `op voorwaarde dat` — u106 · on condition that
 - `op zich` — u54 · in itself (as such)
 - `opbellen` — u13 · to phone
-- `opeens` — u74 · suddenly (all at once)
-- `open` — u74 · open (not closed)
-- `openen` — u111 · to open
+- `opeens` — u74 · suddenly (unexpectedly)
+- `open` — u16 · open (not closed)
+- `opendoen` — u27 · to open (everyday)
+- `openen` — u33 · to open (formal; a file, an app)
 - `opereren` — u102 · to operate (surgically)
 - `opgelaten` — u105 · awkward (ill at ease)
 - `opgelucht` — u57 · relieved
 - `opgeven` — u111 · to give up
 - `opgroeien` — u76 · to grow up
 - `ophalen` — u13 · to pick up (collect)
+- `ophouden` — u13 · to stop (doing something)
 - `opladen` — u33 · to charge (a battery)
 - `opleveren` — u52 · to yield (bring in)
 - `oplossen` — u60 · to solve
 - `opmerken` — u70 · to remark (notice)
-- `opnieuw` — u74 · again (anew, from scratch)
+- `opnieuw` — u12 · anew (again, from scratch)
 - `opruimen` — u30 · to tidy up
 - `opscheppen` — u119 · to boast (brag)
 - `opschieten` — u68 · to get along (with someone)
@@ -2567,6 +2637,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `reserveren` — u23 · to reserve (a table or room)
 - `rijden` — u19 · to drive (ride)
 - `rijk` — u37 · rich
+- `rijp` — u86 · ripe
 - `riskant` — u98 · risky
 - `roekeloos` — u98 · reckless
 - `roepen` — u39 · to call (out)
@@ -2610,7 +2681,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `schuldig` — u92 · guilty
 - `scoren` — u44 · to score
 - `seffens` — u109 · (Flemish) in a moment
-- `september` — u12 · September (month)
+- `september` — u9 · September (month)
 - `serieus` — u31 · serious
 - `sinds` — u36 · since (time)
 - `sindsdien` — u63 · since then
@@ -2626,8 +2697,9 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `slordig` — u119 · sloppy (careless)
 - `sluiten` — u27 · to close
 - `smaken` — u42 · to taste (have a flavour)
-- `smal` — u123 · narrow
+- `smal` — u10 · narrow
 - `smelten` — u34 · to melt
+- `snappen` — u13 · to get (understand, informal)
 - `snel` — u10 · fast
 - `snijden` — u41 · to cut
 - `solliciteren` — u24 · to apply (for a job)
@@ -2650,6 +2722,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `staken` — u82 · to go on strike
 - `steeds` — u28 · constantly (all the time)
 - `steekhoudend` — u88 · sound (of an argument)
+- `steil` — u123 · steep (of a slope)
 - `stel dat` — u106 · suppose (that)
 - `stelen` — u39 · to steal
 - `stemmen` — u32 · to vote
@@ -2658,7 +2731,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `sterven` — u39 · to die
 - `steunen` — u68 · to support
 - `stijgen` — u59 · to rise
-- `stil` — u74 · silent (still)
+- `stil` — u10 · silent (still)
 - `stofzuigen` — u30 · to vacuum
 - `stoppen` — u45 · to put (into); to stop
 - `stout` — u83 · naughty
@@ -2672,7 +2745,8 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `struikelen` — u75 · to trip (stumble)
 - `studeren` — u3 · to study (at university)
 - `sturen` — u33 · to send
-- `tachtig` — u87 · eighty
+- `symmetrisch` — u123 · symmetrical
+- `tachtig` — u40 · eighty
 - `tactvol` — u119 · tactful
 - `tamelijk` — u73 · fairly (moderately)
 - `tandenpoetsen` — u17 · to brush your teeth
@@ -2698,8 +2772,8 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `ten koste gaan van` — u125 · to be at the expense of
 - `ten opzichte van` — u53 · relative to (compared with)
 - `ten slotte` — u108 · lastly (final point)
-- `ten tweede` — u108 · secondly
 - `teneinde` — u107 · in order to (formal)
+- `tenminste` — u74 · at least (correcting yourself)
 - `tennissen` — u44 · to play tennis
 - `tenslotte` — u29 · after all
 - `tenzij` — u36 · unless
@@ -2750,9 +2824,10 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `trouwens` — u29 · by the way
 - `tussen` — u45 · between
 - `tussen wal en schip vallen` — u126 · to fall through the cracks
+- `tutoyeren` — u72 · to address informally (use jij)
 - `twaalf` — u5 · twelve
 - `twee` — u5 · two
-- `tweede` — u87 · second (2nd)
+- `tweede` — u5 · second (2nd)
 - `tweedehands` — u120 · second-hand
 - `tweetalig` — u109 · bilingual
 - `twijfelachtig` — u89 · doubtful (questionable)
@@ -2764,6 +2839,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `uit` — u3 · from (origin); out
 - `uit de hand lopen` — u125 · to get out of hand
 - `uitbreiden` — u112 · to expand (extend)
+- `uitdoen` — u16 · to turn off (a light; everyday)
 - `uitdrukken` — u111 · to express (put into words)
 - `uiteindelijk` — u52 · in the end (eventually)
 - `uiteraard` — u73 · needless to say (of course)
@@ -2791,7 +2867,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `uitzetten` — u30 · to switch off
 - `uitzoeken` — u62 · to find out (sort out)
 - `uniek` — u53 · unique
-- `uw` — u72 · your (formal)
+- `uw` — u3 · your (formal)
 - `vaak` — u12 · often
 - `vallen` — u14 · to fall
 - `van` — u21 · of (belonging to)
@@ -2802,6 +2878,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `vanaf` — u5 · from (onwards)
 - `vanavond` — u28 · this evening
 - `vandaag` — u9 · today
+- `vandaar` — u74 · hence (that's why)
 - `vangen` — u39 · to catch
 - `vannacht` — u28 · last night (in the night)
 - `vanochtend` — u28 · this morning
@@ -2816,8 +2893,8 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `vastzitten` — u60 · to be stuck
 - `vechten` — u111 · to fight
 - `veel` — u18 · a lot (much)
-- `veertien` — u87 · fourteen
-- `veertig` — u87 · forty
+- `veertien` — u5 · fourteen
+- `veertig` — u18 · forty
 - `vegetarisch` — u42 · vegetarian
 - `veilig` — u19 · safe
 - `ver` — u7 · far
@@ -2827,6 +2904,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `verbaasd` — u22 · surprised
 - `verbergen` — u111 · to conceal
 - `verbeteren` — u38 · to improve (correct)
+- `verbieden` — u61 · to forbid (prohibit)
 - `verbitterd` — u105 · embittered
 - `verboden` — u32 · forbidden
 - `verdedigen` — u111 · to defend
@@ -2901,12 +2979,13 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `verzamelen` — u111 · to collect (gather)
 - `verzetten` — u48 · to reschedule (move)
 - `verzoeken` — u73 · to request (formally)
+- `via` — u19 · via (by way of)
 - `vier` — u5 · four
 - `vieren` — u40 · to celebrate
-- `vierkant` — u123 · square (shape)
+- `vierkant` — u45 · square (shape)
 - `vies` — u34 · dirty
 - `vijf` — u5 · five
-- `vijftig` — u87 · fifty
+- `vijftig` — u19 · fifty
 - `vinden` — u14 · to find
 - `vlak` — u49 · flat (level)
 - `vliegen` — u19 · to fly
@@ -2978,7 +3057,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `wakker` — u17 · awake
 - `wandelen` — u21 · to walk (for pleasure)
 - `wanhopig` — u57 · desperate
-- `wanneer` — u9 · when
+- `wanneer` — u3 · when
 - `want` — u12 · for (because)
 - `ware het niet dat` — u106 · were it not that
 - `warm` — u8 · warm (temperature)
@@ -2989,7 +3068,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `weemoedig` — u105 · wistful
 - `weer` — u12 · again
 - `weerleggen` — u88 · to refute
-- `weg` — u74 · away (gone)
+- `weg` — u7 · away (gone)
 - `wegen` — u39 · to weigh
 - `weggooien` — u120 · to throw away
 - `weigeren` — u36 · to refuse
@@ -3010,6 +3089,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `wetenschappelijk` — u94 · scientific
 - `wettelijk` — u61 · legal (by law)
 - `wie` — u3 · who
+- `wiens` — u107 · whose (formal)
 - `wij` — u3 · we
 - `wijzen` — u39 · to point
 - `willen` — u13 · to want
@@ -3018,8 +3098,8 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `wit` — u8 · white
 - `woensdag` — u9 · Wednesday
 - `wonen` — u3 · to live (reside)
-- `worden` — u70 · to become (passive: to be)
-- `zacht` — u74 · soft (quiet, gentle)
+- `worden` — u14 · to become (passive: to be)
+- `zacht` — u16 · soft (quiet, gentle)
 - `zagen` — u46 · to saw
 - `zakelijk` — u72 · businesslike (professional)
 - `zakken` — u24 · to fail (an exam)
@@ -3038,9 +3118,12 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `zelfverzekerd` — u119 · self-assured
 - `zenuwachtig` — u22 · nervous
 - `zes` — u5 · six
+- `zestig` — u18 · sixty
 - `zetten` — u45 · to put (upright)
 - `zeven` — u5 · seven
+- `zeventig` — u18 · seventy
 - `zich aanpassen` — u59 · to adapt (oneself)
+- `zich bedenken` — u111 · to change one's mind
 - `zich ergeren` — u57 · to be annoyed (by)
 - `zich excuseren` — u73 · to apologise
 - `zich herinneren` — u63 · to remember (recall the past)
@@ -3067,22 +3150,25 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 - `zo niet` — u106 · if not
 - `zo nodig` — u73 · if necessary
 - `zo te zien` — u73 · by the looks of it
+- `zo'n` — u37 · such a (one like that)
 - `zoals` — u37 · like (such as)
-- `zoals gezegd` — u108 · as mentioned
 - `zodat` — u36 · so that
 - `zodoende` — u107 · thereby (in this way)
 - `zodra` — u36 · as soon as
 - `zoeken` — u18 · to look for
 - `zoet` — u41 · sweet
 - `zogenaamd` — u70 · so-called (supposedly)
+- `zoiets` — u74 · something like that
 - `zojuist` — u122 · just now (a moment ago)
 - `zolang` — u36 · as long as
+- `zomaar` — u74 · just like that (for no reason)
 - `zondag` — u9 · Sunday
 - `zonde` — u48 · a waste (what a shame)
 - `zonder` — u29 · without
 - `zorgen voor` — u52 · to take care of (bring about)
 - `zorgvuldig` — u119 · careful (painstaking)
 - `zorgzaam` — u119 · caring
+- `zowat` — u74 · just about (roughly)
 - `zowel` — u53 · both (… and)
 - `zuinig` — u120 · thrifty (economical)
 - `zullen` — u13 · shall (will)
@@ -3101,101 +3187,101 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 
 **u1 · Klanken en letters** (27) — `ij`, `ei`, `ui`, `eu`, `zijn`, `het huis`, `oe`, `ie`, `ou`, `au`, `doen`, `zien`, `oud`, `g`, `ch`, `sch`, `ë`, `ï`, `goed`, `lachen`, `ja`, `nee`, `ik`, `en`, `de`, `het`, `een`
 
-**u2 · Begroeten** (24) — `hallo`, `hoi`, `dag`, `doei`, `tot ziens`, `tot straks`, `goedemorgen`, `goedemiddag`, `goedenavond`, `welterusten`, `hoe`, `prima`, `jij`, `u`, `meneer`, `mevrouw`, `pardon`, `welkom`, `dank je wel`, `bedankt`, `alsjeblieft`, `alstublieft`, `graag gedaan`, `sorry`
+**u2 · Begroeten** (25) — `hallo`, `hoi`, `dag`, `doei`, `tot ziens`, `tot straks`, `morgen`, `goedemorgen`, `goedemiddag`, `goedenavond`, `welterusten`, `hoe`, `prima`, `jij`, `u`, `meneer`, `mevrouw`, `pardon`, `welkom`, `dank je wel`, `bedankt`, `alsjeblieft`, `alstublieft`, `graag gedaan`, `sorry`
 
-**u3 · Jezelf voorstellen** (24) — `heten`, `de naam`, `mijn`, `jouw`, `wie`, `wat`, `hij`, `zij`, `wij`, `jullie`, `wonen`, `in`, `komen`, `uit`, `het land`, `spreken`, `het Nederlands`, `het Engels`, `leren`, `werken`, `studeren`, `de student`, `de taal`, `een beetje`
+**u3 · Jezelf voorstellen** (26) — `heten`, `de naam`, `mijn`, `jouw`, `wie`, `wat`, `uw`, `wanneer`, `hij`, `zij`, `wij`, `jullie`, `wonen`, `in`, `komen`, `uit`, `het land`, `spreken`, `het Nederlands`, `het Engels`, `leren`, `werken`, `studeren`, `de student`, `de taal`, `een beetje`
 
-**u4 · De familie** (24) — `de moeder`, `de vader`, `de ouders`, `het kind`, `de zoon`, `de dochter`, `hebben`, `de broer`, `de zus`, `de opa`, `de oma`, `het meisje`, `de man`, `de vrouw`, `getrouwd`, `de vriend`, `de vriendin`, `met`, `haar`, `hun`, `ons`, `de oom`, `het gezin`, `de familie`
+**u4 · De familie** (29) — `de moeder`, `de vader`, `de ouders`, `het kind`, `de zoon`, `de dochter`, `hebben`, `de broer`, `de zus`, `de opa`, `de oma`, `het meisje`, `de jongen`, `de man`, `de vrouw`, `getrouwd`, `de vriend`, `de vriendin`, `met`, `mij`, `jou`, `haar`, `hun`, `ons`, `de oom`, `het gezin`, `de familie`, `hem`, `hen`
 
-**u5 · Getallen en tijd** (27) — `nul`, `één`, `twee`, `drie`, `vier`, `vijf`, `zes`, `zeven`, `acht`, `negen`, `tien`, `elf`, `twaalf`, `twintig`, `honderd`, `het uur`, `de minuut`, `nu`, `eerste`, `half`, `kwart`, `over`, `voor`, `laat`, `vroeg`, `laatste`, `vanaf`
+**u5 · Getallen en tijd** (30) — `nul`, `één`, `twee`, `drie`, `vier`, `vijf`, `zes`, `zeven`, `acht`, `negen`, `tien`, `elf`, `dertien`, `veertien`, `twaalf`, `twintig`, `het uur`, `de minuut`, `nu`, `eerste`, `tweede`, `derde`, `half`, `kwart`, `over`, `voor`, `laat`, `vroeg`, `laatste`, `vanaf`
 
-**u6 · Eten en drinken** (25) — `eten`, `drinken`, `het ontbijt`, `het brood`, `de kaas`, `het ei`, `de koffie`, `de thee`, `het water`, `de melk`, `graag`, `of`, `de lunch`, `het broodje`, `de boterham`, `de soep`, `het avondeten`, `het vlees`, `de honger`, `de dorst`, `lekker`, `de appel`, `het bier`, `de wijn`, `de rest`
+**u6 · Eten en drinken** (31) — `eten`, `drinken`, `het ontbijt`, `het brood`, `de kaas`, `het ei`, `de yoghurt`, `de koffie`, `de thee`, `het water`, `de melk`, `graag`, `of`, `het sap`, `heerlijk`, `de lunch`, `het broodje`, `de boterham`, `de soep`, `het avondeten`, `het vlees`, `de rijst`, `de worst`, `de honger`, `de dorst`, `lekker`, `de appel`, `het bier`, `de wijn`, `de banaan`, `de chocola`
 
-**u7 · In de stad** (28) — `de stad`, `het centrum`, `de straat`, `het plein`, `de kerk`, `het museum`, `het gebouw`, `de winkel`, `de supermarkt`, `de markt`, `het station`, `de fiets`, `gaan`, `terug`, `waar`, `hier`, `daar`, `ver`, `dichtbij`, `naar`, `de kilometer`, `links`, `rechts`, `rechtdoor`, `de brug`, `de gracht`, `lopen`, `verder`
+**u7 · In de stad** (30) — `de stad`, `het centrum`, `de straat`, `het plein`, `de kerk`, `het museum`, `het gebouw`, `de winkel`, `de supermarkt`, `de markt`, `het station`, `de fiets`, `gaan`, `terug`, `weg`, `waar`, `hier`, `daar`, `ver`, `dichtbij`, `naar`, `de kilometer`, `dertig`, `links`, `rechts`, `rechtdoor`, `de brug`, `de gracht`, `lopen`, `verder`
 
-**u8 · Kleuren en het weer** (24) — `rood`, `blauw`, `groen`, `geel`, `zwart`, `wit`, `oranje`, `bruin`, `grijs`, `roze`, `paars`, `de kleur`, `het weer`, `de zon`, `de regen`, `regenen`, `de wind`, `de wolk`, `koud`, `warm`, `de sneeuw`, `de lucht`, `nat`, `droog`
+**u8 · Kleuren en het weer** (28) — `rood`, `blauw`, `groen`, `geel`, `zwart`, `wit`, `oranje`, `bruin`, `grijs`, `roze`, `paars`, `de kleur`, `het weer`, `de zon`, `de regen`, `regenen`, `de wind`, `de wolk`, `de storm`, `het onweer`, `koud`, `warm`, `de sneeuw`, `de lucht`, `nat`, `droog`, `heet`, `de hagel`
 
-**u9 · Dagen, maanden en seizoenen** (32) — `maandag`, `dinsdag`, `woensdag`, `donderdag`, `vrijdag`, `zaterdag`, `januari`, `februari`, `zondag`, `het weekend`, `de week`, `de dag`, `vandaag`, `morgen`, `maart`, `april`, `gisteren`, `wanneer`, `de maand`, `het jaar`, `de verjaardag`, `de datum`, `mei`, `juni`, `de lente`, `de zomer`, `de herfst`, `de winter`, `het seizoen`, `de vakantie`, `juli`, `augustus`
+**u9 · Dagen, maanden en seizoenen** (32) — `maandag`, `dinsdag`, `woensdag`, `donderdag`, `vrijdag`, `zaterdag`, `januari`, `februari`, `zondag`, `het weekend`, `de week`, `de dag`, `vandaag`, `maart`, `april`, `mei`, `gisteren`, `de maand`, `het jaar`, `de verjaardag`, `juni`, `juli`, `augustus`, `september`, `de lente`, `de zomer`, `de herfst`, `de winter`, `de vakantie`, `oktober`, `november`, `december`
 
-**u10 · Beschrijven** (28) — `groot`, `klein`, `lang`, `kort`, `hoog`, `laag`, `mooi`, `lelijk`, `nieuw`, `jong`, `leuk`, `aardig`, `geweldig`, `duur`, `goedkoop`, `snel`, `langzaam`, `druk`, `rustig`, `populair`, `makkelijk`, `moeilijk`, `heel`, `te`, `vol`, `leeg`, `interessant`, `raar`
+**u10 · Beschrijven** (32) — `groot`, `klein`, `lang`, `kort`, `hoog`, `laag`, `breed`, `smal`, `mooi`, `lelijk`, `nieuw`, `jong`, `leuk`, `aardig`, `geweldig`, `lief`, `duur`, `goedkoop`, `snel`, `langzaam`, `druk`, `rustig`, `populair`, `stil`, `makkelijk`, `moeilijk`, `heel`, `te`, `vol`, `leeg`, `interessant`, `raar`
 
-**u11 · Lichaam en gezondheid** (25) — `het hoofd`, `het gezicht`, `het oog`, `het oor`, `de neus`, `de mond`, `het lichaam`, `de arm`, `de hand`, `het been`, `de voet`, `de rug`, `het haar`, `de buik`, `de tand`, `de keel`, `de pijn`, `de koorts`, `ziek`, `moe`, `gezond`, `de dokter`, `het ziekenhuis`, `de apotheek`, `zwak`
+**u11 · Lichaam en gezondheid** (32) — `het hoofd`, `het gezicht`, `het oog`, `het oor`, `de neus`, `de mond`, `horen`, `de tong`, `het lichaam`, `de arm`, `de hand`, `het been`, `de voet`, `de rug`, `de vinger`, `de knie`, `het haar`, `de buik`, `de tand`, `de keel`, `de pijn`, `de koorts`, `de nek`, `de borst`, `ziek`, `moe`, `gezond`, `de dokter`, `het ziekenhuis`, `de apotheek`, `zwak`, `negentig`
 
-**u12 · De zin: volgorde, vragen en ontkenning** (27) — `ook`, `altijd`, `nooit`, `vaak`, `misschien`, `weer`, `september`, `oktober`, `waarom`, `hoeveel`, `er`, `nog`, `al`, `toch`, `voorbij`, `niet`, `geen`, `wel`, `niets`, `niemand`, `helemaal`, `maar`, `want`, `omdat`, `dat`, `als`, `dus`
+**u12 · De zin: volgorde, vragen en ontkenning** (28) — `ook`, `altijd`, `nooit`, `vaak`, `misschien`, `weer`, `opnieuw`, `waarom`, `hoeveel`, `er`, `nog`, `al`, `toch`, `voorbij`, `hoelang`, `niet`, `geen`, `wel`, `niets`, `niemand`, `helemaal`, `erg`, `maar`, `want`, `omdat`, `dat`, `als`, `dus`
 
-**u13 · Werkwoorden: kunnen, willen, opstaan** (27) — `kunnen`, `willen`, `moeten`, `mogen`, `zullen`, `helpen`, `de hulp`, `opstaan`, `opbellen`, `meenemen`, `meekomen`, `terugkomen`, `uitgaan`, `bellen`, `beginnen`, `kopen`, `maken`, `afspreken`, `ophalen`, `proberen`, `weten`, `kennen`, `zeggen`, `begrijpen`, `betekenen`, `uitleggen`, `het geheim`
+**u13 · Werkwoorden: kunnen, willen, opstaan** (32) — `kunnen`, `willen`, `moeten`, `mogen`, `zullen`, `helpen`, `de hulp`, `hoeven`, `opstaan`, `opbellen`, `meenemen`, `meekomen`, `terugkomen`, `uitgaan`, `bellen`, `ophouden`, `beginnen`, `kopen`, `maken`, `afspreken`, `ophalen`, `proberen`, `halen`, `eindigen`, `weten`, `kennen`, `zeggen`, `begrijpen`, `betekenen`, `uitleggen`, `het geheim`, `snappen`
 
-**u14 · Het perfectum en de -e** (26) — `geleden`, `krijgen`, `geven`, `vinden`, `nemen`, `denken`, `lijken`, `ooit`, `pas`, `blijven`, `gebeuren`, `vallen`, `verhuizen`, `ineens`, `die`, `dit`, `deze`, `welk`, `elk`, `ander`, `vorig`, `eigen`, `belangrijk`, `vreemd`, `echt`, `bekend`
+**u14 · Het perfectum en de -e** (27) — `geleden`, `krijgen`, `geven`, `vinden`, `nemen`, `denken`, `lijken`, `ooit`, `pas`, `blijven`, `gebeuren`, `vallen`, `verhuizen`, `ineens`, `worden`, `die`, `dit`, `deze`, `welk`, `elk`, `ander`, `vorig`, `eigen`, `belangrijk`, `vreemd`, `echt`, `bekend`
 
 **u15 · Kleding** (25) — `de kleding`, `de broek`, `het shirt`, `de trui`, `de jas`, `de sok`, `de kleren`, `de schoen`, `de jurk`, `de rok`, `de laars`, `de muts`, `de sjaal`, `dragen`, `aantrekken`, `uittrekken`, `passen`, `de maat`, `de pyjama`, `het overhemd`, `de spijkerbroek`, `de pet`, `de bril`, `de riem`, `de handschoen`
 
-**u16 · Thuis** (27) — `de kamer`, `de keuken`, `de woonkamer`, `de slaapkamer`, `de badkamer`, `thuis`, `het dak`, `de tafel`, `de stoel`, `het bed`, `de bank`, `de kast`, `de lamp`, `op`, `onder`, `naast`, `achter`, `de deur`, `het raam`, `de grond`, `zitten`, `liggen`, `staan`, `slapen`, `wassen`, `schoon`, `het geluid`
+**u16 · Thuis** (32) — `de kamer`, `de keuken`, `de woonkamer`, `de slaapkamer`, `de badkamer`, `thuis`, `het dak`, `de wc`, `de tafel`, `de stoel`, `het bed`, `de bank`, `de kast`, `de lamp`, `aandoen`, `uitdoen`, `op`, `onder`, `naast`, `achter`, `de deur`, `het raam`, `de grond`, `open`, `zitten`, `liggen`, `staan`, `slapen`, `wassen`, `schoon`, `het geluid`, `zacht`
 
-**u17 · Mijn dag** (27) — `de ochtend`, `de middag`, `de avond`, `de nacht`, `om`, `de tijd`, `november`, `december`, `wakker`, `douchen`, `ontbijten`, `tandenpoetsen`, `aankleden`, `klaar`, `eerst`, `dan`, `daarna`, `meestal`, `soms`, `gewoon`, `thuiskomen`, `koken`, `afwassen`, `kijken`, `de televisie`, `het nieuws`, `het gas`
+**u17 · Mijn dag** (28) — `de ochtend`, `de middag`, `de avond`, `de nacht`, `om`, `de tijd`, `het kwartier`, `de seconde`, `wakker`, `douchen`, `ontbijten`, `tandenpoetsen`, `aankleden`, `klaar`, `de handdoek`, `de zeep`, `eerst`, `dan`, `daarna`, `meestal`, `soms`, `gewoon`, `thuiskomen`, `koken`, `afwassen`, `kijken`, `de televisie`, `het nieuws`
 
-**u18 · Winkelen en geld** (27) — `het geld`, `de euro`, `kosten`, `de munt`, `betalen`, `veel`, `de prijs`, `de kassa`, `de tas`, `de aanbieding`, `gratis`, `de verkoper`, `de zaak`, `pinnen`, `contant`, `de pinpas`, `het bonnetje`, `het wisselgeld`, `samen`, `houden`, `zoeken`, `nodig`, `verkopen`, `genoeg`, `het stuk`, `de klant`, `kwijt`
+**u18 · Winkelen en geld** (32) — `het geld`, `de euro`, `kosten`, `de munt`, `betalen`, `veel`, `honderd`, `duizend`, `de prijs`, `de kassa`, `de tas`, `de aanbieding`, `gratis`, `de verkoper`, `de zaak`, `veertig`, `pinnen`, `contant`, `de pinpas`, `het bonnetje`, `het wisselgeld`, `samen`, `houden`, `zestig`, `zoeken`, `nodig`, `verkopen`, `genoeg`, `het stuk`, `de klant`, `kwijt`, `zeventig`
 
-**u19 · Onderweg** (27) — `de trein`, `de bus`, `de tram`, `de auto`, `het vliegtuig`, `de metro`, `het perron`, `het kaartje`, `de halte`, `de vertraging`, `overstappen`, `instappen`, `de informatie`, `rijden`, `fietsen`, `vliegen`, `vertrekken`, `aankomen`, `reizen`, `veilig`, `de reis`, `het hotel`, `de koffer`, `het vliegveld`, `het paspoort`, `onderweg`, `voorzichtig`
+**u19 · Onderweg** (29) — `de trein`, `de bus`, `de tram`, `de auto`, `het vliegtuig`, `de metro`, `via`, `het perron`, `het kaartje`, `de halte`, `de vertraging`, `overstappen`, `instappen`, `de informatie`, `rijden`, `fietsen`, `vliegen`, `vertrekken`, `aankomen`, `reizen`, `veilig`, `de reis`, `het hotel`, `de koffer`, `het vliegveld`, `het paspoort`, `onderweg`, `voorzichtig`, `vijftig`
 
-**u20 · School en werk** (29) — `de school`, `de leraar`, `de les`, `de klas`, `het boek`, `de pen`, `het punt`, `schrijven`, `lezen`, `vragen`, `de vraag`, `het antwoord`, `de toets`, `de tekst`, `opzoeken`, `het werk`, `het kantoor`, `de baan`, `de collega`, `de baas`, `de computer`, `het succes`, `het huiswerk`, `oefenen`, `het woord`, `de afspraak`, `vrij`, `de pauze`, `de lijst`
+**u20 · School en werk** (31) — `de school`, `de leraar`, `de les`, `de klas`, `het boek`, `de pen`, `het punt`, `het papier`, `schrijven`, `lezen`, `vragen`, `de vraag`, `het antwoord`, `de toets`, `de tekst`, `opzoeken`, `het werk`, `het kantoor`, `de baan`, `de collega`, `de baas`, `de computer`, `het succes`, `het huiswerk`, `oefenen`, `het woord`, `de afspraak`, `vrij`, `de pauze`, `de lijst`, `bezig`
 
-**u21 · Activiteiten en routine** (27) — `zwemmen`, `wandelen`, `sporten`, `het zwembad`, `de hobby`, `tekenen`, `de sport`, `de club`, `schoonmaken`, `boodschappen doen`, `bezoeken`, `uitrusten`, `ontspannen`, `de bibliotheek`, `het plezier`, `de gewoonte`, `ieder`, `de keer`, `dagelijks`, `wekelijks`, `regelmatig`, `van`, `bij`, `aan`, `na`, `tot`, `tijdens`
+**u21 · Activiteiten en routine** (28) — `zwemmen`, `wandelen`, `sporten`, `het zwembad`, `de hobby`, `tekenen`, `de sport`, `de club`, `schoonmaken`, `boodschappen doen`, `bezoeken`, `uitrusten`, `ontspannen`, `de bibliotheek`, `het plezier`, `het spel`, `de gewoonte`, `ieder`, `de keer`, `dagelijks`, `wekelijks`, `regelmatig`, `van`, `bij`, `aan`, `na`, `tot`, `tijdens`
 
-**u22 · Gevoelens** (24) — `blij`, `verdrietig`, `gelukkig`, `huilen`, `glimlachen`, `slecht`, `boos`, `bang`, `zenuwachtig`, `jaloers`, `schrikken`, `de angst`, `het gevoel`, `voelen`, `verliefd`, `houden van`, `missen`, `trots`, `zich vervelen`, `teleurgesteld`, `verbaasd`, `eenzaam`, `tevreden`, `bezorgd`
+**u22 · Gevoelens** (25) — `blij`, `verdrietig`, `gelukkig`, `huilen`, `glimlachen`, `slecht`, `fijn`, `boos`, `bang`, `zenuwachtig`, `jaloers`, `schrikken`, `de angst`, `het gevoel`, `voelen`, `verliefd`, `houden van`, `missen`, `trots`, `zich vervelen`, `teleurgesteld`, `verbaasd`, `eenzaam`, `tevreden`, `bezorgd`
 
 **u23 · Op reis** (24) — `boeken`, `reserveren`, `de receptie`, `de sleutel`, `de camping`, `de tent`, `inpakken`, `de bagage`, `de rugzak`, `de grens`, `de douane`, `het buitenland`, `de vlucht`, `de taxi`, `de boot`, `de weg`, `de file`, `de richting`, `de toerist`, `de kaart`, `verdwalen`, `de gids`, `het uitzicht`, `de foto`
 
 **u24 · Werk en studie** (24) — `de opleiding`, `de universiteit`, `de cursus`, `het vak`, `de leerling`, `de basisschool`, `het examen`, `slagen`, `zakken`, `het diploma`, `het cijfer`, `het rapport`, `solliciteren`, `de stage`, `het beroep`, `de ervaring`, `het gesprek`, `werkloos`, `het salaris`, `de vergadering`, `het bedrijf`, `verdienen`, `de taak`, `de directeur`
 
-**u25 · Gezondheid** (24) — `verkouden`, `hoesten`, `niezen`, `de griep`, `de hoofdpijn`, `misselijk`, `de huisarts`, `de tandarts`, `het spreekuur`, `de patiënt`, `het medicijn`, `de pil`, `gewond`, `het ongeluk`, `bloeden`, `breken`, `de pleister`, `de ambulance`, `beter worden`, `de verpleegkundige`, `de ziekte`, `duizelig`, `de buikpijn`, `zich ziek melden`
+**u25 · Gezondheid** (27) — `verkouden`, `hoesten`, `niezen`, `de griep`, `de hoofdpijn`, `misselijk`, `de huisarts`, `de tandarts`, `het spreekuur`, `de patiënt`, `het medicijn`, `de pil`, `het hart`, `gewond`, `het ongeluk`, `bloeden`, `breken`, `de pleister`, `de ambulance`, `het bloed`, `de schouder`, `beter worden`, `de verpleegkundige`, `de ziekte`, `duizelig`, `de buikpijn`, `zich ziek melden`
 
-**u26 · Natuur en dieren** (24) — `de hond`, `de kat`, `het konijn`, `het huisdier`, `aaien`, `uitlaten`, `het paard`, `de koe`, `het varken`, `het schaap`, `de kip`, `voeren`, `het dier`, `de vogel`, `de vis`, `de eend`, `de muis`, `de vlinder`, `de boom`, `de bloem`, `het bos`, `het gras`, `het blad`, `het park`
+**u26 · Natuur en dieren** (25) — `de hond`, `de kat`, `het konijn`, `het huisdier`, `aaien`, `uitlaten`, `het paard`, `de koe`, `het varken`, `het schaap`, `de kip`, `voeren`, `het dier`, `de vogel`, `de vis`, `de eend`, `de muis`, `de vlinder`, `de boom`, `de bloem`, `het bos`, `het gras`, `het blad`, `het park`, `het seizoen`
 
-**u27 · Winkelen en bestellen** (24) — `de bakker`, `de slager`, `de drogist`, `het winkelcentrum`, `dicht`, `sluiten`, `de rij`, `de beurt`, `de mand`, `het merk`, `de korting`, `uitverkocht`, `de webwinkel`, `bestellen`, `bezorgen`, `het pakketje`, `het adres`, `ruilen`, `sparen`, `uitgeven`, `lenen`, `de portemonnee`, `het bedrag`, `het briefje`
+**u27 · Winkelen en bestellen** (26) — `de bakker`, `de slager`, `de drogist`, `het winkelcentrum`, `dicht`, `sluiten`, `opendoen`, `dichtdoen`, `de rij`, `de beurt`, `de mand`, `het merk`, `de korting`, `uitverkocht`, `de webwinkel`, `bestellen`, `bezorgen`, `het pakketje`, `het adres`, `ruilen`, `sparen`, `uitgeven`, `lenen`, `de portemonnee`, `het bedrag`, `het briefje`
 
 **u28 · Tijd en hoe vaak** (24) — `meteen`, `straks`, `later`, `binnenkort`, `op tijd`, `volgend`, `vroeger`, `onlangs`, `het verleden`, `de toekomst`, `de eeuw`, `ondertussen`, `zelden`, `af en toe`, `steeds`, `telkens`, `tegelijk`, `het moment`, `vanochtend`, `vanavond`, `vannacht`, `overmorgen`, `eergisteren`, `duren`
 
 **u29 · Verbindingswoorden** (24) — `daarom`, `daardoor`, `doordat`, `namelijk`, `dankzij`, `anders`, `bovendien`, `daarnaast`, `ten eerste`, `bijvoorbeeld`, `zelfs`, `kortom`, `eigenlijk`, `trouwens`, `ook al`, `ondanks`, `echter`, `tenslotte`, `behalve`, `zonder`, `in plaats van`, `vanwege`, `volgens`, `in elk geval`
 
-**u30 · Het huishouden** (24) — `de afwas`, `stofzuigen`, `strijken`, `opruimen`, `de was`, `het huishouden`, `de wasmachine`, `de koelkast`, `de vuilnisbak`, `het afval`, `de zolder`, `de trap`, `de huur`, `de huurder`, `de verhuurder`, `het slot`, `de buren`, `de tuin`, `de verwarming`, `aanzetten`, `uitzetten`, `het licht`, `de douche`, `de muur`
+**u30 · Het huishouden** (26) — `de afwas`, `stofzuigen`, `strijken`, `opruimen`, `de was`, `het huishouden`, `de wasmachine`, `de koelkast`, `de vuilnisbak`, `het afval`, `de zolder`, `de trap`, `de huur`, `de huurder`, `de verhuurder`, `het slot`, `de buren`, `de tuin`, `de verwarming`, `aanzetten`, `uitzetten`, `het licht`, `de douche`, `de muur`, `het bad`, `het gas`
 
-**u31 · Karakter** (24) — `vriendelijk`, `gezellig`, `eerlijk`, `geduldig`, `behulpzaam`, `beleefd`, `slim`, `dom`, `grappig`, `nieuwsgierig`, `vrolijk`, `serieus`, `lui`, `streng`, `koppig`, `brutaal`, `gierig`, `egoïstisch`, `verlegen`, `spontaan`, `zelfstandig`, `sportief`, `het karakter`, `de humor`
+**u31 · Karakter** (25) — `vriendelijk`, `gezellig`, `eerlijk`, `geduldig`, `behulpzaam`, `beleefd`, `slim`, `dom`, `grappig`, `nieuwsgierig`, `vrolijk`, `serieus`, `gek`, `lui`, `streng`, `koppig`, `brutaal`, `gierig`, `egoïstisch`, `verlegen`, `spontaan`, `zelfstandig`, `sportief`, `het karakter`, `de humor`
 
 **u32 · Samenleving en dagelijks leven** (24) — `de gemeente`, `de burgemeester`, `het gemeentehuis`, `de inwoner`, `de buurt`, `de regel`, `de politie`, `de agent`, `de wet`, `de boete`, `verboden`, `het probleem`, `de regering`, `de minister`, `de koning`, `stemmen`, `de verkiezing`, `de partij`, `de krant`, `de belasting`, `de mens`, `iedereen`, `de samenleving`, `de vrijwilliger`
 
-**u33 · Technologie en contact** (24) — `de telefoon`, `het mobieltje`, `het bericht`, `appen`, `sturen`, `het contact`, `de laptop`, `het internet`, `de website`, `het scherm`, `de app`, `downloaden`, `het wachtwoord`, `inloggen`, `opslaan`, `opladen`, `de batterij`, `het apparaat`, `de e-mail`, `de brief`, `de post`, `de postzegel`, `de envelop`, `printen`
+**u33 · Technologie en contact** (25) — `de telefoon`, `het mobieltje`, `het bericht`, `appen`, `sturen`, `het contact`, `de laptop`, `het internet`, `de website`, `het scherm`, `de app`, `downloaden`, `openen`, `het wachtwoord`, `inloggen`, `opslaan`, `opladen`, `de batterij`, `het apparaat`, `de e-mail`, `de brief`, `de post`, `de postzegel`, `de envelop`, `printen`
 
-**u34 · Natuur en wetenschap** (24) — `de aarde`, `de maan`, `de ster`, `de planeet`, `de ruimte`, `het heelal`, `het klimaat`, `de temperatuur`, `de hitte`, `het ijs`, `smelten`, `de energie`, `de wetenschap`, `het onderzoek`, `meten`, `ontdekken`, `de oplossing`, `de wereld`, `de natuur`, `het milieu`, `verspillen`, `vies`, `beschermen`, `groeien`
+**u34 · Natuur en wetenschap** (26) — `de aarde`, `de maan`, `de ster`, `de planeet`, `de ruimte`, `het heelal`, `het klimaat`, `de temperatuur`, `de hitte`, `het ijs`, `smelten`, `de energie`, `de bliksem`, `de donder`, `de wetenschap`, `het onderzoek`, `meten`, `ontdekken`, `de oplossing`, `de wereld`, `de natuur`, `het milieu`, `verspillen`, `vies`, `beschermen`, `groeien`
 
-**u35 · Cultuur en vrije tijd** (24) — `de bioscoop`, `de film`, `het theater`, `de voorstelling`, `het publiek`, `spannend`, `de muziek`, `het concert`, `het festival`, `zingen`, `het lied`, `de zanger`, `dansen`, `het instrument`, `de gitaar`, `optreden`, `beroemd`, `saai`, `de kunst`, `het schilderij`, `de tentoonstelling`, `schilderen`, `de kunstenaar`, `het verhaal`
+**u35 · Cultuur en vrije tijd** (26) — `de bioscoop`, `de film`, `het theater`, `de voorstelling`, `het publiek`, `spannend`, `de muziek`, `het concert`, `het festival`, `zingen`, `het lied`, `de zanger`, `dansen`, `het instrument`, `de gitaar`, `optreden`, `beroemd`, `saai`, `de kunst`, `het schilderij`, `de tentoonstelling`, `schilderen`, `de kunstenaar`, `het verhaal`, `de vorm`, `de lijn`
 
-**u36 · Zinnen verbinden** (24) — `toen`, `terwijl`, `nadat`, `voordat`, `totdat`, `zodra`, `sinds`, `zolang`, `tenzij`, `hoewel`, `zodat`, `alsof`, `iemand`, `iets`, `alles`, `waarmee`, `waarover`, `de reden`, `besluiten`, `beloven`, `durven`, `weigeren`, `de zin`, `de kans`
+**u36 · Zinnen verbinden** (25) — `toen`, `terwijl`, `nadat`, `voordat`, `totdat`, `zodra`, `sinds`, `zolang`, `tenzij`, `hoewel`, `zodat`, `alsof`, `iemand`, `iets`, `alles`, `waarmee`, `waarover`, `de reden`, `besluiten`, `beloven`, `durven`, `weigeren`, `de zin`, `de kans`, `beslissen`
 
-**u37 · Vergelijken en wensen** (24) — `meer`, `minder`, `weinig`, `zwaar`, `beter`, `vergelijken`, `zo`, `net`, `hetzelfde`, `het verschil`, `verschillend`, `zoals`, `meest`, `best`, `liever`, `de voorkeur`, `even`, `de keuze`, `hopen`, `wensen`, `de droom`, `het geluk`, `jammer`, `rijk`
+**u37 · Vergelijken en wensen** (25) — `meer`, `minder`, `weinig`, `zwaar`, `beter`, `vergelijken`, `zo`, `net`, `hetzelfde`, `het verschil`, `verschillend`, `zoals`, `zo'n`, `meest`, `best`, `liever`, `de voorkeur`, `even`, `de keuze`, `hopen`, `wensen`, `de droom`, `het geluk`, `jammer`, `rijk`
 
 **u38 · Verleden tijd: zwakke werkwoorden** (24) — `wachten`, `gebruiken`, `kussen`, `rusten`, `praten`, `kloppen`, `spelen`, `bouwen`, `huren`, `luisteren`, `tellen`, `delen`, `leven`, `geloven`, `landen`, `antwoorden`, `branden`, `noemen`, `vertellen`, `verwachten`, `ontmoeten`, `herhalen`, `vertalen`, `verbeteren`
 
 **u39 · Sterke werkwoorden** (24) — `vergeten`, `brengen`, `wegen`, `vriezen`, `laten`, `roepen`, `ruiken`, `klinken`, `schijnen`, `zwijgen`, `liegen`, `wijzen`, `springen`, `slaan`, `stelen`, `vangen`, `varen`, `verdwijnen`, `kiezen`, `sterven`, `genieten`, `bieden`, `ontvangen`, `bewegen`
 
-**u40 · Feesten** (24) — `jarig`, `feliciteren`, `het cadeau`, `uitpakken`, `de taart`, `de kaars`, `het feest`, `vieren`, `uitnodigen`, `de gast`, `de slingers`, `de ballon`, `de kerst`, `oud en nieuw`, `gelukkig nieuwjaar`, `het vuurwerk`, `de oliebol`, `Pasen`, `trakteren`, `proosten`, `de verrassing`, `de bruiloft`, `het bezoek`, `Koningsdag`
+**u40 · Feesten** (25) — `jarig`, `feliciteren`, `het cadeau`, `uitpakken`, `de taart`, `de kaars`, `tachtig`, `het feest`, `vieren`, `uitnodigen`, `de gast`, `de slingers`, `de ballon`, `de kerst`, `oud en nieuw`, `gelukkig nieuwjaar`, `het vuurwerk`, `de oliebol`, `Pasen`, `trakteren`, `proosten`, `de verrassing`, `de bruiloft`, `het bezoek`, `Koningsdag`
 
-**u41 · Koken** (24) — `het recept`, `de pan`, `de oven`, `de magnetron`, `de kom`, `het gerecht`, `bakken`, `snijden`, `roeren`, `mengen`, `schillen`, `proeven`, `de groente`, `het fruit`, `de aardappel`, `de ui`, `de tomaat`, `de wortel`, `het zout`, `de peper`, `de suiker`, `de boter`, `zoet`, `zuur`
+**u41 · Koken** (27) — `het recept`, `de pan`, `de oven`, `de magnetron`, `de kom`, `het gerecht`, `bakken`, `snijden`, `roeren`, `mengen`, `schillen`, `proeven`, `de groente`, `het fruit`, `de aardappel`, `de ui`, `de tomaat`, `de wortel`, `de sinaasappel`, `de aardbei`, `het zout`, `de peper`, `de suiker`, `de boter`, `zoet`, `zuur`, `de olie`
 
 **u42 · In het restaurant** (24) — `het restaurant`, `het terras`, `bezet`, `de ober`, `de serveerster`, `het menu`, `het voorgerecht`, `het hoofdgerecht`, `het nagerecht`, `vegetarisch`, `het drankje`, `de friet`, `het glas`, `het bord`, `de vork`, `het mes`, `de lepel`, `het servet`, `eet smakelijk`, `smaken`, `de kok`, `de rekening`, `de fooi`, `apart`
 
-**u43 · Het uiterlijk** (24) — `de baard`, `de snor`, `blond`, `krullend`, `kaal`, `de huid`, `dik`, `dun`, `slank`, `sterk`, `de lengte`, `het gewicht`, `knap`, `eruitzien`, `lijken op`, `donker`, `licht`, `het uiterlijk`, `de kapper`, `knippen`, `scheren`, `het kapsel`, `de vlecht`, `de spiegel`
+**u43 · Het uiterlijk** (25) — `de baard`, `de snor`, `blond`, `krullend`, `kaal`, `de huid`, `dik`, `dun`, `slank`, `sterk`, `de lengte`, `het gewicht`, `de hoogte`, `knap`, `eruitzien`, `lijken op`, `donker`, `licht`, `het uiterlijk`, `de kapper`, `knippen`, `scheren`, `het kapsel`, `de vlecht`, `de spiegel`
 
 **u44 · Sport** (24) — `voetballen`, `de bal`, `het team`, `de speler`, `het doelpunt`, `scoren`, `de wedstrijd`, `winnen`, `verliezen`, `de scheidsrechter`, `gelijk`, `de uitslag`, `de schaats`, `schaatsen`, `de ijsbaan`, `hardlopen`, `tennissen`, `de kampioen`, `trainen`, `de sportschool`, `de conditie`, `de spier`, `de blessure`, `zweten`
 
-**u45 · Waar is het? Zetten, leggen en voorzetsels** (24) — `zetten`, `leggen`, `hangen`, `stoppen`, `pakken`, `de plek`, `boven`, `tussen`, `tegenover`, `tegen`, `de hoek`, `het midden`, `binnen`, `buiten`, `door`, `langs`, `rond`, `overal`, `vooraan`, `achteraan`, `beneden`, `onderaan`, `de verdieping`, `de kant`
+**u45 · Waar is het? Zetten, leggen en voorzetsels** (26) — `zetten`, `leggen`, `hangen`, `stoppen`, `pakken`, `de plek`, `boven`, `tussen`, `tegenover`, `tegen`, `de hoek`, `het midden`, `vierkant`, `de cirkel`, `binnen`, `buiten`, `door`, `langs`, `rond`, `overal`, `vooraan`, `achteraan`, `beneden`, `onderaan`, `de verdieping`, `de kant`
 
 **u46 · Klussen en gereedschap** (24) — `het plafond`, `de vloer`, `het hout`, `de verf`, `verven`, `de ladder`, `het gereedschap`, `de hamer`, `de spijker`, `de schroef`, `de schroevendraaier`, `de zaag`, `boren`, `zagen`, `vastmaken`, `het touw`, `de lijm`, `plakken`, `kapot`, `repareren`, `de klus`, `het gat`, `lekken`, `de bouwmarkt`
 
-**u47 · Hoeveelheden, verpakkingen en het verkleinwoord** (24) — `de fles`, `de doos`, `het pak`, `de zak`, `het blik`, `de pot`, `de kilo`, `het pond`, `de liter`, `de meter`, `een paar`, `de helft`, `het hapje`, `het zakje`, `het kopje`, `het plakje`, `het snoepje`, `het koekje`, `sommige`, `ongeveer`, `precies`, `de hoeveelheid`, `het aantal`, `allemaal`
+**u47 · Hoeveelheden, verpakkingen en het verkleinwoord** (26) — `de fles`, `de doos`, `het pak`, `de zak`, `het blik`, `de pot`, `de kilo`, `het pond`, `de liter`, `de meter`, `een paar`, `de helft`, `het hapje`, `het zakje`, `het kopje`, `het plakje`, `het snoepje`, `het koekje`, `sommige`, `ongeveer`, `precies`, `de hoeveelheid`, `het aantal`, `allemaal`, `de rest`, `enkele`
 
-**u48 · Afspraken maken** (24) — `de uitnodiging`, `het voorstel`, `het plan`, `kennismaken`, `langskomen`, `akkoord`, `de agenda`, `beschikbaar`, `uitkomen`, `lukken`, `vrijhouden`, `het tijdstip`, `afzeggen`, `verzetten`, `uitstellen`, `helaas`, `zonde`, `het excuus`, `bevestigen`, `juist`, `duidelijk`, `elkaar`, `terugbellen`, `het nummer`
+**u48 · Afspraken maken** (25) — `de uitnodiging`, `het voorstel`, `het plan`, `kennismaken`, `langskomen`, `akkoord`, `de agenda`, `beschikbaar`, `uitkomen`, `lukken`, `vrijhouden`, `het tijdstip`, `de datum`, `afzeggen`, `verzetten`, `uitstellen`, `helaas`, `zonde`, `het excuus`, `bevestigen`, `juist`, `duidelijk`, `elkaar`, `terugbellen`, `het nummer`
 
-**u49 · Nederland: water en land** (24) — `de zee`, `het strand`, `de kust`, `de golf`, `het zand`, `het duin`, `de dijk`, `de polder`, `de sluis`, `het kanaal`, `de sloot`, `de overstroming`, `de rivier`, `het meer`, `het eiland`, `de haven`, `het schip`, `zeilen`, `het platteland`, `de boer`, `de molen`, `de berg`, `het dorp`, `vlak`
+**u49 · Nederland: water en land** (25) — `de zee`, `het strand`, `de kust`, `de golf`, `het zand`, `het duin`, `diep`, `de dijk`, `de polder`, `de sluis`, `het kanaal`, `de sloot`, `de overstroming`, `de rivier`, `het meer`, `het eiland`, `de haven`, `het schip`, `zeilen`, `het platteland`, `de boer`, `de molen`, `de berg`, `het dorp`, `vlak`
 
 **u50 · Woorden die je vaak nodig hebt** (24) — `het ding`, `de manier`, `het idee`, `het onderwerp`, `de situatie`, `het voorbeeld`, `allebei`, `de groep`, `de persoon`, `zelf`, `alleen`, `het deel`, `bedoelen`, `zeker`, `normaal`, `mogelijk`, `inderdaad`, `natuurlijk`, `veranderen`, `bijna`, `het resultaat`, `de fout`, `het begin`, `het einde`
 
@@ -3219,11 +3305,11 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 
 **u60 · Problemen oplossen** (24) — `de moeilijkheid`, `het gedoe`, `ingewikkeld`, `de uitdaging`, `het misverstand`, `de storing`, `fout gaan`, `mislukken`, `de vergissing`, `zich vergissen`, `de schade`, `vastzitten`, `de klacht`, `klagen`, `de klantenservice`, `ontevreden`, `de garantie`, `vergoeden`, `oplossen`, `aanpakken`, `voorkomen`, `het advies`, `het alternatief`, `omgaan met`
 
-**u61 · Wat mag en wat moet** (24) — `toestaan`, `de toestemming`, `het verbod`, `de uitzondering`, `hoeven`, `officieel`, `verplicht`, `de plicht`, `eisen`, `de eis`, `naleven`, `gelden`, `overtreden`, `de overtreding`, `de straf`, `straffen`, `illegaal`, `strafbaar`, `de voorwaarde`, `de toegang`, `de controle`, `wettelijk`, `de maatregel`, `het reglement`
+**u61 · Wat mag en wat moet** (24) — `toestaan`, `de toestemming`, `het verbod`, `de uitzondering`, `verbieden`, `officieel`, `verplicht`, `de plicht`, `eisen`, `de eis`, `naleven`, `gelden`, `overtreden`, `de overtreding`, `de straf`, `straffen`, `illegaal`, `strafbaar`, `de voorwaarde`, `de toegang`, `de controle`, `wettelijk`, `de maatregel`, `het reglement`
 
 **u62 · Plannen en voornemens** (24) — `van plan zijn`, `de bedoeling`, `het voornemen`, `zich voornemen`, `de wens`, `de ambitie`, `voorbereiden`, `de voorbereiding`, `organiseren`, `de planning`, `uitzoeken`, `het overzicht`, `overwegen`, `nadenken`, `de beslissing`, `de optie`, `eventueel`, `haalbaar`, `streven`, `bereiken`, `de belofte`, `afwachten`, `concreet`, `dromen`
 
-**u63 · Ervaring en herinnering** (24) — `zich herinneren`, `de herinnering`, `onthouden`, `het geheugen`, `herkennen`, `terugdenken`, `meemaken`, `beleven`, `het hoogtepunt`, `het avontuur`, `indrukwekkend`, `ervaren`, `de jeugd`, `de leeftijd`, `de generatie`, `het fotoalbum`, `nostalgisch`, `de tiener`, `destijds`, `voorheen`, `sindsdien`, `jarenlang`, `het dagboek`, `bewaren`
+**u63 · Ervaring en herinnering** (24) — `zich herinneren`, `de herinnering`, `onthouden`, `het geheugen`, `herkennen`, `terugdenken`, `meemaken`, `beleven`, `het hoogtepunt`, `het avontuur`, `indrukwekkend`, `ervaren`, `de jeugd`, `de leeftijd`, `de generatie`, `de gedachte`, `nostalgisch`, `de tiener`, `destijds`, `voorheen`, `sindsdien`, `jarenlang`, `het dagboek`, `bewaren`
 
 **u64 · Vermaak en media** (24) — `de serie`, `de aflevering`, `het programma`, `de zender`, `de afstandsbediening`, `de documentaire`, `de omroep`, `uitzenden`, `de kijker`, `de luisteraar`, `de presentator`, `de radio`, `streamen`, `de podcast`, `het abonnement`, `het filmpje`, `de ondertiteling`, `gamen`, `de recensie`, `het tijdschrift`, `de reclame`, `aanraden`, `de acteur`, `de hoofdrol`
 
@@ -3237,15 +3323,15 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 
 **u69 · Erover, daarmee, waarop** (24) — `erover`, `ervan`, `erop`, `ermee`, `erin`, `eraan`, `ervoor`, `erbij`, `ernaar`, `ertegen`, `erachter`, `eronder`, `daarmee`, `daarover`, `daarvan`, `daarop`, `daaraan`, `daarvoor`, `waarop`, `waarvan`, `waaraan`, `waarvoor`, `waarin`, `waarnaar`
 
-**u70 · Passief en indirecte rede** (24) — `worden`, `men`, `aankondigen`, `informeren`, `waarschuwen`, `melden`, `verklaren`, `vermelden`, `meedelen`, `doorgeven`, `navragen`, `erkennen`, `blijken`, `toegeven`, `ontkennen`, `benadrukken`, `opmerken`, `toevoegen`, `fluisteren`, `schreeuwen`, `mompelen`, `zweren`, `zogenaamd`, `aldus`
+**u70 · Passief en indirecte rede** (24) — `de woordvoerder`, `men`, `aankondigen`, `informeren`, `waarschuwen`, `melden`, `verklaren`, `vermelden`, `meedelen`, `doorgeven`, `navragen`, `erkennen`, `blijken`, `toegeven`, `ontkennen`, `benadrukken`, `opmerken`, `toevoegen`, `fluisteren`, `schreeuwen`, `mompelen`, `zweren`, `zogenaamd`, `aldus`
 
 **u71 · Partikels en zelfstandige naamwoorden** (24) — `nou`, `hoor`, `zeg`, `hè`, `joh`, `heus`, `immers`, `nu eenmaal`, `alvast`, `überhaupt`, `sowieso`, `maar goed`, `de mogelijkheid`, `de duidelijkheid`, `de gezondheid`, `de nieuwsgierigheid`, `de snelheid`, `de zekerheid`, `de verwachting`, `de verklaring`, `de waarschuwing`, `de vertaling`, `de betaling`, `de ontmoeting`
 
-**u72 · U of jij: aanspreken en schrijven** (24) — `uw`, `aanspreken`, `de aanspreekvorm`, `formeel`, `informeel`, `onbeleefd`, `de heer`, `de dame`, `de voornaam`, `de achternaam`, `de beleefdheid`, `zakelijk`, `geachte`, `de aanhef`, `hartelijk`, `de bijlage`, `de toon`, `naar aanleiding van`, `met vriendelijke groet`, `hoogachtend`, `groetjes`, `liefs`, `netjes`, `de afzender`
+**u72 · U of jij: aanspreken en schrijven** (24) — `tutoyeren`, `aanspreken`, `de aanspreekvorm`, `formeel`, `informeel`, `onbeleefd`, `de heer`, `de dame`, `de voornaam`, `de achternaam`, `de beleefdheid`, `zakelijk`, `geachte`, `de aanhef`, `hartelijk`, `de bijlage`, `de toon`, `naar aanleiding van`, `met vriendelijke groet`, `hoogachtend`, `groetjes`, `liefs`, `netjes`, `de afzender`
 
 **u73 · Beleefd vragen en verzachten** (24) — `verzoeken`, `het verzoek`, `op prijs stellen`, `laten weten`, `hopelijk`, `dringend`, `zich excuseren`, `spijten`, `het ongemak`, `vervelend`, `betreuren`, `rechtzetten`, `indien`, `mits`, `desgewenst`, `zo nodig`, `bij voorbaat`, `uiteraard`, `eerlijk gezegd`, `tamelijk`, `in principe`, `in zekere zin`, `over het algemeen`, `zo te zien`
 
-**u74 · Kleine woorden die nog ontbraken** (24) — `mij`, `jou`, `hem`, `hen`, `zichzelf`, `horen`, `open`, `weg`, `halen`, `tonen`, `merken`, `bestaan`, `erg`, `per`, `beide`, `hard`, `zacht`, `stil`, `eindelijk`, `opnieuw`, `opeens`, `nergens`, `vanzelf`, `allang`
+**u74 · Kleine woorden, groot verschil** (24) — `meerdere`, `allerlei`, `zoiets`, `afzonderlijk`, `zichzelf`, `onderling`, `ontbreken`, `vandaar`, `zomaar`, `tonen`, `merken`, `bestaan`, `zowat`, `per`, `beide`, `hard`, `niet eens`, `tenminste`, `eindelijk`, `alweer`, `opeens`, `nergens`, `vanzelf`, `allang`
 
 **u75 · Bewegen en handelen** (24) — `tillen`, `duwen`, `trekken`, `slepen`, `vasthouden`, `loslaten`, `gooien`, `raken`, `schoppen`, `zwaaien`, `draaien`, `schudden`, `rennen`, `klimmen`, `kruipen`, `uitglijden`, `struikelen`, `botsen`, `verstoppen`, `volgen`, `achtervolgen`, `ontsnappen`, `duiken`, `bukken`
 
@@ -3259,7 +3345,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 
 **u80 · Rekeningen en schulden** (24) — `de factuur`, `het rekeningnummer`, `overmaken`, `de incasso`, `het saldo`, `de vaste lasten`, `de verzekering`, `de zorgverzekering`, `de premie`, `het eigen risico`, `afsluiten`, `declareren`, `de lening`, `de rente`, `de schuld`, `terugbetalen`, `aflossen`, `het budget`, `de achterstand`, `de aanmaning`, `de deurwaarder`, `de toeslag`, `de betalingsregeling`, `krap`
 
-**u81 · Verkeer en de auto** (24) — `het rijbewijs`, `de rijles`, `de bestuurder`, `remmen`, `de gordel`, `de maximumsnelheid`, `de snelweg`, `de afslag`, `het kruispunt`, `de rotonde`, `de voorrang`, `inhalen`, `het verkeer`, `het verkeerslicht`, `de flitser`, `de voetganger`, `oversteken`, `de spits`, `tanken`, `de benzine`, `het tankstation`, `parkeren`, `de parkeerplaats`, `de pech`
+**u81 · Verkeer en de auto** (24) — `het rijbewijs`, `de rijles`, `de bestuurder`, `remmen`, `de gordel`, `de maximumsnelheid`, `de snelweg`, `de afslag`, `het kruispunt`, `de rotonde`, `de voorrang`, `inhalen`, `het verkeer`, `de stoep`, `de flitser`, `de voetganger`, `oversteken`, `de spits`, `tanken`, `de benzine`, `het tankstation`, `parkeren`, `de parkeerplaats`, `de pech`
 
 **u82 · Rechten op het werk** (24) — `de vacature`, `het sollicitatiegesprek`, `de werkgever`, `de werknemer`, `het arbeidscontract`, `de proeftijd`, `het minimumloon`, `de opslag`, `het loonstrookje`, `het vakantiegeld`, `de overuren`, `de werktijden`, `het verlof`, `het zwangerschapsverlof`, `de arbeidsomstandigheden`, `de bedrijfsarts`, `de ondernemingsraad`, `gepensioneerd`, `de vakbond`, `de staking`, `staken`, `het ontslag`, `ontslaan`, `de uitkering`
 
@@ -3267,11 +3353,11 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 
 **u84 · Feestdagen en tradities** (24) — `de pakjesavond`, `de pepernoot`, `de chocoladeletter`, `de surprise`, `de schoorsteen`, `het gedicht`, `de kerstboom`, `versieren`, `het kerstpakket`, `de jaarwisseling`, `aftellen`, `afsteken`, `herdenken`, `de herdenking`, `de stilte`, `de vlag`, `het monument`, `de bevrijding`, `de traditie`, `de feestdag`, `het carnaval`, `de optocht`, `zich verkleden`, `vasten`
 
-**u85 · Nood en veiligheid** (24) — `de brand`, `de brandweer`, `de rook`, `de rookmelder`, `blussen`, `de nooduitgang`, `het noodnummer`, `redden`, `bewusteloos`, `ademen`, `reanimeren`, `het slachtoffer`, `de dief`, `inbreken`, `de diefstal`, `de aangifte`, `de getuige`, `de verdachte`, `het alarm`, `de sirene`, `het gevaar`, `gevaarlijk`, `de veiligheid`, `de bewaker`
+**u85 · Nood en veiligheid** (24) — `de brand`, `de brandweer`, `de rook`, `de rookmelder`, `blussen`, `het vuur`, `het noodnummer`, `redden`, `bewusteloos`, `ademen`, `reanimeren`, `het slachtoffer`, `de dief`, `inbreken`, `de diefstal`, `de aangifte`, `de getuige`, `de verdachte`, `het alarm`, `de sirene`, `het gevaar`, `gevaarlijk`, `de veiligheid`, `de bewaker`
 
-**u86 · Op de markt en in de supermarkt** (24) — `de komkommer`, `de sla`, `de paprika`, `de banaan`, `de aardbei`, `de sinaasappel`, `de haring`, `de stroopwafel`, `de drop`, `de pindakaas`, `de hagelslag`, `de vla`, `de rijst`, `de zuivel`, `het gehakt`, `de worst`, `de yoghurt`, `de olie`, `de kraam`, `het winkelwagentje`, `de verpakking`, `de houdbaarheidsdatum`, `biologisch`, `vers`
+**u86 · Op de markt en in de supermarkt** (24) — `de komkommer`, `de sla`, `de paprika`, `rijp`, `de prei`, `de knoflook`, `de haring`, `de stroopwafel`, `de drop`, `de pindakaas`, `de hagelslag`, `de vla`, `de kwark`, `de zuivel`, `het gehakt`, `belegen`, `het broodbeleg`, `het ingrediënt`, `de kraam`, `het winkelwagentje`, `de verpakking`, `de houdbaarheidsdatum`, `biologisch`, `vers`
 
-**u87 · Getallen en rekenen** (24) — `dertien`, `veertien`, `dertig`, `veertig`, `vijftig`, `tachtig`, `duizend`, `het miljoen`, `het miljard`, `het getal`, `procent`, `dubbel`, `rekenen`, `optellen`, `aftrekken`, `vermenigvuldigen`, `de rekenmachine`, `de som`, `het gemiddelde`, `het totaal`, `de uitkomst`, `de breuk`, `tweede`, `derde`
+**u87 · Getallen en rekenen** (24) — `anderhalf`, `het dozijn`, `oneven`, `de komma`, `de wiskunde`, `de schatting`, `het maximum`, `het miljoen`, `het miljard`, `het getal`, `procent`, `dubbel`, `rekenen`, `optellen`, `aftrekken`, `vermenigvuldigen`, `de rekenmachine`, `de som`, `het gemiddelde`, `het totaal`, `de uitkomst`, `de breuk`, `de grafiek`, `de tabel`
 
 **u88 · Argumenteren en overtuigen** (24) — `het argument`, `de these`, `de premisse`, `het uitgangspunt`, `de aanname`, `onderbouwen`, `betogen`, `het betoog`, `de redenering`, `overtuigend`, `de overtuiging`, `pleiten`, `weerleggen`, `het tegenargument`, `het tegenvoorbeeld`, `de drogreden`, `tegenstrijdig`, `tegenspreken`, `het debat`, `de kern`, `aannemelijk`, `steekhoudend`, `concluderen`, `de conclusie`
 
@@ -3309,25 +3395,25 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 
 **u105 · Gevoelens, subtiel en gemengd** (24) — `de jaloezie`, `de afgunst`, `het leedvermaak`, `het medelijden`, `de wrok`, `verbitterd`, `de opluchting`, `de dankbaarheid`, `het berouw`, `het schuldgevoel`, `de wanhoop`, `de berusting`, `ambivalent`, `achterdochtig`, `onverschillig`, `kwetsbaar`, `verontwaardigd`, `de bewondering`, `de nostalgie`, `weemoedig`, `gegeneerd`, `opgelaten`, `de melancholie`, `de minachting`
 
-**u106 · Grammatica 9: het irreële en de voorwaarde** (24) — `stel dat`, `gesteld dat`, `veronderstellen`, `de veronderstelling`, `hypothetisch`, `denkbeeldig`, `het geval`, `voor het geval dat`, `in geval van`, `in dat geval`, `zo ja`, `zo niet`, `in het ergste geval`, `in het beste geval`, `desnoods`, `op voorwaarde dat`, `zelfs als`, `denkbaar`, `achteraf`, `ware het niet dat`, `wat als`, `zich voorstellen`, `onvoorstelbaar`, `terugkijken`
+**u106 · Het irreële en de voorwaarde** (24) — `stel dat`, `gesteld dat`, `veronderstellen`, `de veronderstelling`, `hypothetisch`, `denkbeeldig`, `het geval`, `voor het geval dat`, `in geval van`, `in dat geval`, `zo ja`, `zo niet`, `in het ergste geval`, `in het beste geval`, `desnoods`, `op voorwaarde dat`, `zelfs als`, `denkbaar`, `achteraf`, `ware het niet dat`, `wat als`, `zich voorstellen`, `onvoorstelbaar`, `terugkijken`
 
-**u107 · Grammatica 10: formele schrijftaal** (24) — `derhalve`, `dientengevolge`, `ten gevolge van`, `op grond van`, `hetgeen`, `zodoende`, `teneinde`, `middels`, `ten behoeve van`, `trachten`, `verstrekken`, `dienen`, `aangaande`, `ten aanzien van`, `inzake`, `omtrent`, `betreffende`, `met betrekking tot`, `jegens`, `alsmede`, `onderhavig`, `tevens`, `ter attentie van`, `hierbij`
+**u107 · Formele schrijftaal** (24) — `derhalve`, `wiens`, `ten gevolge van`, `op grond van`, `hetgeen`, `zodoende`, `teneinde`, `middels`, `ten behoeve van`, `trachten`, `verstrekken`, `dienen`, `aangaande`, `ten aanzien van`, `inzake`, `omtrent`, `betreffende`, `met betrekking tot`, `jegens`, `alsmede`, `onderhavig`, `tevens`, `ter attentie van`, `hierbij`
 
-**u108 · Grammatica 11: samenhang en voorzichtig beweren** (24) — `weliswaar`, `niettemin`, `desondanks`, `integendeel`, `hoe dan ook`, `afgezien van`, `met andere woorden`, `oftewel`, `dat wil zeggen`, `met name`, `overigens`, `sterker nog`, `het lijkt erop dat`, `naar verluidt`, `als het ware`, `mogelijkerwijs`, `tot op zekere hoogte`, `ogenschijnlijk`, `in de eerste plaats`, `ten tweede`, `vervolgens`, `ten slotte`, `zoals gezegd`, `al met al`
+**u108 · Samenhang en voorzichtig beweren** (25) — `weliswaar`, `niettemin`, `desondanks`, `integendeel`, `hoe dan ook`, `afgezien van`, `noch`, `met andere woorden`, `oftewel`, `dat wil zeggen`, `met name`, `overigens`, `sterker nog`, `het lijkt erop dat`, `naar verluidt`, `als het ware`, `mogelijkerwijs`, `tot op zekere hoogte`, `ogenschijnlijk`, `in de eerste plaats`, `ofwel`, `vervolgens`, `ten slotte`, `hetzij`, `al met al`
 
 **u109 · Vlaams en Nederlands** (24) — `het Vlaams`, `de Vlaming`, `Belgisch`, `de standaardtaal`, `de streektaal`, `het Fries`, `het accent`, `de tongval`, `de uitspraak`, `verstaan`, `tweetalig`, `de taalgrens`, `gij`, `de gsm`, `de frigo`, `goesting`, `plezant`, `ambetant`, `amai`, `allez`, `seffens`, `zeker en vast`, `de valies`, `het kot`
 
 **u110 · De officiële stem** (24) — `de regelgeving`, `de verordening`, `van kracht`, `ingaan`, `met ingang van`, `per direct`, `de burger`, `de instantie`, `de gemeenteraad`, `de wethouder`, `het burgerservicenummer`, `de leges`, `de bekendmaking`, `de beschikking`, `de toelichting`, `ter inzage`, `verlenen`, `de ontheffing`, `bezwaar maken`, `de belanghebbende`, `in behandeling`, `intrekken`, `de handhaving`, `de inspraak`
 
-**u111 · Werkwoorden die nog ontbraken** (24) — `openen`, `beslissen`, `bepalen`, `accepteren`, `opgeven`, `volhouden`, `beschrijven`, `samenvatten`, `uitdrukken`, `voorstellen`, `behandelen`, `verwerken`, `vechten`, `dreigen`, `verdedigen`, `aanvallen`, `beschuldigen`, `overleven`, `negeren`, `beseffen`, `verdelen`, `verzamelen`, `verwijderen`, `verbergen`
+**u111 · Werkwoorden die nog ontbraken** (24) — `aarzelen`, `zich bedenken`, `bepalen`, `accepteren`, `opgeven`, `volhouden`, `beschrijven`, `samenvatten`, `uitdrukken`, `voorstellen`, `behandelen`, `verwerken`, `vechten`, `dreigen`, `verdedigen`, `aanvallen`, `beschuldigen`, `overleven`, `negeren`, `beseffen`, `verdelen`, `verzamelen`, `verwijderen`, `verbergen`
 
 **u112 · Meer en minder: verandering in maat** (24) — `vergroten`, `verkleinen`, `verminderen`, `verdubbelen`, `halveren`, `uitbreiden`, `verhogen`, `verlagen`, `de stijging`, `de daling`, `de toename`, `de afname`, `beperken`, `de beperking`, `maximaal`, `minimaal`, `aanscherpen`, `versoepelen`, `afwegen`, `de poging`, `het percentage`, `het overschot`, `drastisch`, `de schaal`
 
-**u113 · Het lichaam, verdieping** (24) — `het hart`, `de long`, `de maag`, `de nier`, `de lever`, `het orgaan`, `het bloed`, `de ader`, `de zenuw`, `de hersenen`, `de hartslag`, `de bloeddruk`, `het bot`, `het skelet`, `het gewricht`, `de knie`, `de schouder`, `de nek`, `de vinger`, `de borst`, `de tong`, `de darm`, `de ademhaling`, `slikken`
+**u113 · Het lichaam, verdieping** (24) — `de blaas`, `de long`, `de maag`, `de nier`, `de lever`, `het orgaan`, `de slagader`, `de ader`, `de zenuw`, `de hersenen`, `de hartslag`, `de bloeddruk`, `het bot`, `het skelet`, `het gewricht`, `de wervelkolom`, `de pees`, `de schedel`, `de spijsvertering`, `het immuunsysteem`, `de ontsteking`, `de darm`, `de ademhaling`, `slikken`
 
 **u114 · Dieren en planten** (24) — `het zoogdier`, `het insect`, `het reptiel`, `het roofdier`, `de prooi`, `jagen`, `de vleugel`, `de staart`, `de poot`, `de veer`, `de snavel`, `de vacht`, `de plant`, `de struik`, `de tak`, `de stam`, `het zaad`, `bloeien`, `het nest`, `broeden`, `de vos`, `het hert`, `de kikker`, `het onkruid`
 
-**u115 · Aarde en natuurgeweld** (24) — `de storm`, `het onweer`, `de bliksem`, `de donder`, `de hagel`, `de orkaan`, `het getij`, `de eb`, `de vloed`, `de stormvloed`, `de vloedgolf`, `de waterstand`, `de aardbeving`, `de uitbarsting`, `de lawine`, `de aardverschuiving`, `instorten`, `het puin`, `de ramp`, `de natuurramp`, `evacueren`, `de noodtoestand`, `verwoesten`, `de hulpverlener`
+**u115 · Aarde en natuurgeweld** (24) — `het noodweer`, `de windhoos`, `de windkracht`, `de wateroverlast`, `de bosbrand`, `de orkaan`, `het getij`, `de eb`, `de vloed`, `de stormvloed`, `de vloedgolf`, `de waterstand`, `de aardbeving`, `de uitbarsting`, `de lawine`, `de aardverschuiving`, `instorten`, `het puin`, `de ramp`, `de natuurramp`, `evacueren`, `de noodtoestand`, `verwoesten`, `de hulpverlener`
 
 **u116 · Techniek in huis** (24) — `de stekker`, `het stopcontact`, `de schakelaar`, `het snoer`, `de zekering`, `de meterkast`, `de kraan`, `de leiding`, `het lek`, `de afvoer`, `de verstopping`, `de loodgieter`, `de ketel`, `de thermostaat`, `de radiator`, `isoleren`, `de tocht`, `de energierekening`, `de monteur`, `aansluiten`, `installeren`, `uitvallen`, `de kortsluiting`, `de handleiding`
 
@@ -3343,7 +3429,7 @@ Snapshot 2026-12-09: **3077 words** across **126 authored unit(s)**, **0 slot(s)
 
 **u122 · Tijd en volgorde, verdieping** (24) — `aanvankelijk`, `achtereenvolgens`, `tegelijkertijd`, `intussen`, `de volgorde`, `chronologisch`, `voortaan`, `voorlopig`, `zojuist`, `onmiddellijk`, `tijdig`, `alsnog`, `geregeld`, `doorgaans`, `voortdurend`, `herhaaldelijk`, `jaarlijks`, `het tempo`, `blijvend`, `langdurig`, `kortstondig`, `gedurende`, `het decennium`, `verstrijken`
 
-**u123 · Maat en vorm** (24) — `de breedte`, `de hoogte`, `de diepte`, `breed`, `smal`, `diep`, `de afmeting`, `de afstand`, `het formaat`, `de omtrek`, `de omvang`, `de grootte`, `de vorm`, `vierkant`, `de cirkel`, `de driehoek`, `de rechthoek`, `de lijn`, `het oppervlak`, `de inhoud`, `hol`, `scherp`, `de rand`, `krom`
+**u123 · Maat en vorm** (24) — `de breedte`, `de verhouding`, `de diepte`, `evenredig`, `de doorsnede`, `steil`, `de afmeting`, `de afstand`, `het formaat`, `de omtrek`, `de omvang`, `de grootte`, `de bol`, `de kubus`, `de straal`, `de driehoek`, `de rechthoek`, `symmetrisch`, `het oppervlak`, `de inhoud`, `hol`, `scherp`, `de rand`, `krom`
 
 **u124 · Bijvoeglijke naamwoorden voor B2** (24) — `aanwezig`, `afwezig`, `opvallend`, `zichtbaar`, `onzichtbaar`, `merkbaar`, `onvoldoende`, `noodzakelijk`, `overbodig`, `onmisbaar`, `gebrekkig`, `overvloedig`, `geschikt`, `ongeschikt`, `nuttig`, `waardevol`, `bruikbaar`, `zinvol`, `eenvoudig`, `gedetailleerd`, `beknopt`, `grondig`, `gebruikelijk`, `ongebruikelijk`
 
