@@ -248,7 +248,7 @@ export const PT_UNIT51 = {
           meaning: "to acknowledge",
           example: { jp: "É preciso reconhecer o direito dos vizinhos, quando a lei demora a mudar.", en: "It's necessary to acknowledge the neighbours' right, when the law is slow to change." },
           drill: { jp: "O juiz vai reconhecer a certidão", en: "The judge will acknowledge the certificate" },
-          accept: ["acknowledge", "to recognise", "to recognize", "recognise", "to admit"],
+          accept: ["acknowledge", "to recognise", "to recognize", "recognise"],
           hint: "Also the everyday 'to recognise a face' — re + conhecer, to know something again. Admitir concedes a point against you; reconhecer grants one that was already true.",
         },
         {
