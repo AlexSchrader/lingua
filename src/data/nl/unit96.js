@@ -1,18 +1,86 @@
-// NL Unit 96 — Arts and criticism (slot: arts-criticism) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
+// NL Unit 96 — Kunst en kritiek ("Art and criticism") — B2
+// Slot u96: writers and their books, image/stage/music, creating, judging art.
+// OWNED, all carded: het beeld, de roman, de dichter, de schrijver, de regisseur,
+// de beeldhouwer, het meesterwerk, de stijl, origineel, de smaak, beoordelen,
+// de verbeelding. Refills: de poëzie, het genre, het toneelstuk, het orkest,
+// de componist, de inspiratie, inspireren, creatief, het talent, het kunstwerk,
+// de recensent, lovend. de kunst, het schilderij, de kunstenaar (u35), de recensie
+// (u64) and het gedicht (u84) are taught and used freely.
 // lang/unit/lesson are stamped in src/data/index.js.
 export const NL_UNIT96 = {
   id: "nl-u96",
   lang: "nl",
-  title: "Arts and criticism",
+  title: "Kunst en kritiek",
   order: 96,
   stage: "b2",
   lessons: [
-    { id: "nl-u96l1", title: "Lesson 1", locked: true },
-    { id: "nl-u96l2", title: "Lesson 2", locked: true },
-    { id: "nl-u96l3", title: "Lesson 3", locked: true },
-    { id: "nl-u96l4", title: "Lesson 4", locked: true },
+    {
+      id: "nl-u96l1",
+      unit: 96,
+      lesson: 1,
+      title: "Writers, poets and their books",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Talk about a book you read: who wrote it, what kind of book it is, and what makes the writing its own.",
+      items: [
+        { id: "nl-u96l1-roman", type: "vocab", front: "de roman", reading: "deroman", meaning: "novel", example: { jp: "Haar nieuwe roman gaat over een meisje in Amsterdam tijdens de oorlog, en veel van wat er gebeurt, heeft haar oma echt meegemaakt.", en: "Her new novel is about a girl in Amsterdam during the war, and much of what happens her grandmother really went through." }, accept: ["work of fiction", "fiction book", "long story (novel)"], drill: { jp: "Ik heb de roman in één week gelezen", en: "I read the novel in one week" }, hint: "roh-MAN — the stress is on the second syllable. Plural: romans. A false friend: de roman is a novel, never a Roman (that is een Romein)." },
+        { id: "nl-u96l1-schrijver", type: "vocab", front: "de schrijver", reading: "deschrijver", meaning: "writer (author)", example: { jp: "De schrijver werkte tien jaar aan het boek, maar toen het eindelijk verscheen, werd hij meteen beroemd.", en: "The writer worked on the book for ten years, but when it finally came out he was famous at once." }, accept: ["author", "novelist", "writer of books"], drill: { jp: "De schrijver woont al jaren in Utrecht", en: "The writer has lived in Utrecht for years" }, hint: "SKHRAY-ver — sch + r, then ij as in u1. Plural: schrijvers; a woman is de schrijfster. schrijven (u20) + -er. De auteur means the same, a little more formal." },
+        { id: "nl-u96l1-dichter", type: "vocab", front: "de dichter", reading: "dedichter", meaning: "poet", example: { jp: "De dichter schreef over gewone dingen, zoals de regen en de fiets, maar in zijn gedichten werden ze bijzonder.", en: "The poet wrote about ordinary things, like the rain and the bike, but in his poems they became special." }, accept: ["versifier", "verse writer", "bard"], drill: { jp: "De dichter kreeg een grote prijs", en: "The poet received a big prize" }, hint: "DIKH-ter — ch is the throat sound. Plural: dichters; a woman is de dichteres. From dichten (to write verse); het gedicht (u84) is what a dichter writes." },
+        { id: "nl-u96l1-poezie", type: "vocab", front: "de poëzie", reading: "depoezie", meaning: "poetry", example: { jp: "Veel mensen vinden poëzie moeilijk, maar een goed gedicht zegt soms in vijf regels meer dan een hele roman.", en: "Many people find poetry difficult, but a good poem sometimes says more in five lines than a whole novel." }, accept: ["verse", "poems", "poetic writing"], drill: { jp: "De poëzie van deze dichter is mooi", en: "This poet's poetry is beautiful" }, hint: "poh-ay-ZEE — the trema on ë (u1) starts a new syllable: po-ë-zie. No plural. Het gedicht is one poem; de poëzie is the art. Everything that is not poetry is proza." },
+        { id: "nl-u96l1-genre", type: "vocab", front: "het genre", reading: "hetgenre", meaning: "genre", example: { jp: "Dit genre verkoopt in Nederland heel goed, terwijl poëzie het veel moeilijker heeft.", en: "This genre sells very well in the Netherlands, while poetry has a much harder time." }, accept: ["kind (of book or film)", "kind of work", "type of art"], drill: { jp: "Ik ken het genre niet goed", en: "I don't know the genre well" }, hint: "ZHAN-re — the g is a soft zh, as in French. A het-word; plural genres. For books, films and music alike: een genre als jazz of horror." },
+        { id: "nl-u96l1-stijl", type: "vocab", front: "de stijl", reading: "destijl", meaning: "style", example: { jp: "Je herkent haar stijl meteen: korte zinnen, weinig woorden, en toch zegt ze heel veel.", en: "You recognise her style at once: short sentences, few words, and yet she says a great deal." }, accept: ["manner (style)", "way of writing", "fashion (style)"], drill: { jp: "Ik hou van de stijl van Mulisch", en: "I love Mulisch's style" }, hint: "STAYL — ij as in u1. Plural: stijlen. In writing, art and clothes: een eigen stijl hebben = to have your own style. Stijlvol = stylish." },
+      ],
+    },
+    {
+      id: "nl-u96l2",
+      unit: 96,
+      lesson: 2,
+      title: "Image, stage and music",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Name the people behind a statue, a play, a film or a concert, and say what each of them did.",
+      items: [
+        { id: "nl-u96l2-beeld", type: "vocab", front: "het beeld", reading: "hetbeeld", meaning: "image (also statue)", example: { jp: "Op het plein staat een beeld van Rembrandt, en ook in zijn schilderijen draait alles om licht en donker.", en: "There's a statue of Rembrandt on the square, and in his paintings too everything revolves around light and dark." }, accept: ["statue", "picture (image)", "sculpture"], drill: { jp: "Het beeld staat midden op het plein", en: "The statue stands in the middle of the square" }, hint: "BAYLT — the final d is said t. A het-word; plural beelden. Two senses: a statue (een beeld van Rembrandt) and an image (het beeld op het scherm). Een beeld hebben van iets = to have a picture of something." },
+        { id: "nl-u96l2-beeldhouwer", type: "vocab", front: "de beeldhouwer", reading: "debeeldhouwer", meaning: "sculptor", example: { jp: "De beeldhouwer werkte drie jaar aan het beeld, dat nu voor het gemeentehuis staat.", en: "The sculptor worked for three years on the statue, which now stands in front of the town hall." }, accept: ["carver", "statue maker", "sculptress"], drill: { jp: "De beeldhouwer maakt een beeld van hout", en: "The sculptor is making a statue out of wood" }, hint: "BAYLT-how-er. Plural: beeldhouwers. Literally 'image-hewer': beeld + houwen (to hew, to chop). His work is het beeldhouwwerk." },
+        { id: "nl-u96l2-regisseur", type: "vocab", front: "de regisseur", reading: "deregisseur", meaning: "director (film or stage)", example: { jp: "De regisseur wilde de film eerst in zwart-wit maken, maar de acteurs vonden dat geen goed idee.", en: "The director first wanted to make the film in black and white, but the actors didn't think that was a good idea." }, accept: ["film director", "stage director", "filmmaker"], drill: { jp: "De regisseur zoekt nog een acteur", en: "The director is still looking for an actor" }, hint: "ray-zhee-SEUR — French spelling: the g is a soft zh and the stress is at the end. Plural: regisseurs. Regisseren = to direct. The director of a company is de directeur (u24) — a different word." },
+        { id: "nl-u96l2-toneelstuk", type: "vocab", front: "het toneelstuk", reading: "hettoneelstuk", meaning: "play (stage)", example: { jp: "Het toneelstuk duurde drie uur, maar het was zo spannend dat niemand in de pauze naar huis ging.", en: "The play lasted three hours, but it was so gripping that nobody went home at the interval." }, accept: ["stage play", "drama (play)", "theater piece", "theatre piece"], drill: { jp: "Het toneelstuk was erg grappig", en: "The play was very funny" }, hint: "toh-NEEL-stuk. A het-word because stuk is; plural toneelstukken. Het toneel = the stage. Toneel spelen = to act — and also to put on an act." },
+        { id: "nl-u96l2-orkest", type: "vocab", front: "het orkest", reading: "hetorkest", meaning: "orchestra", example: { jp: "Het orkest oefent al maanden voor het concert, en vanavond spelen ze eindelijk voor publiek.", en: "The orchestra has been practising for the concert for months, and tonight they're finally playing for an audience." }, accept: ["symphony orchestra", "band (orchestra)", "ensemble"], drill: { jp: "Het orkest speelt muziek van Bach", en: "The orchestra is playing music by Bach" }, hint: "or-KEST. A het-word; plural orkesten. Het Concertgebouworkest in Amsterdam is one of the best-known orchestras in the world." },
+        { id: "nl-u96l2-componist", type: "vocab", front: "de componist", reading: "decomponist", meaning: "composer", example: { jp: "De componist schreef de muziek voor de film, en daardoor werd hij ook buiten Nederland bekend.", en: "The composer wrote the music for the film, and that made him known outside the Netherlands too." }, accept: ["songwriter (classical)", "music writer", "writer of music"], drill: { jp: "De componist schreef ook mooie liedjes", en: "The composer also wrote lovely songs" }, hint: "kom-poh-NIST. Plural: componisten. Componeren = to compose. Een componist writes the music; een dirigent conducts the orchestra." },
+      ],
+    },
+    {
+      id: "nl-u96l3",
+      unit: 96,
+      lesson: 3,
+      title: "Making something new",
+      cefr: "B2",
+      dominantMode: "produce",
+      canDo: "Describe where creative work comes from: imagination, inspiration, talent — and whether the result is really original.",
+      items: [
+        { id: "nl-u96l3-verbeelding", type: "vocab", front: "de verbeelding", reading: "deverbeelding", meaning: "imagination", example: { jp: "Kinderen hebben veel verbeelding: met een doos en twee stoelen bouwen ze een heel schip.", en: "Children have a lot of imagination: with a box and two chairs they build a whole ship." }, accept: ["mind's eye", "creative mind", "power of imagination"], drill: { jp: "Muziek helpt de verbeelding van kinderen", en: "Music helps children's imagination" }, hint: "ver-BAYL-ding. No plural. From beeld: making images in your head. Zich iets verbeelden = to imagine something (often wrongly): dat verbeeld je je maar." },
+        { id: "nl-u96l3-inspiratie", type: "vocab", front: "de inspiratie", reading: "deinspiratie", meaning: "inspiration", example: { jp: "Veel schrijvers zoeken inspiratie in hun eigen jeugd, omdat ze die periode het best kennen.", en: "Many writers look for inspiration in their own childhood, because that's the period they know best." }, accept: ["creative spark", "muse (inspiration)", "source of ideas"], drill: { jp: "De inspiratie kwam tijdens het wandelen", en: "The inspiration came while walking" }, hint: "in-spie-RAA-tsie — -tie is said tsee. Plural: inspiraties. Inspiratie opdoen = to get inspiration; een bron van inspiratie = a source of inspiration." },
+        { id: "nl-u96l3-inspireren", type: "vocab", front: "inspireren", reading: "inspireren", meaning: "to inspire", example: { jp: "Haar ouders hebben haar geïnspireerd om kunstenaar te worden, want thuis hingen overal schilderijen.", en: "Her parents inspired her to become an artist, because at home there were paintings hanging everywhere." }, accept: ["motivate (creatively)", "stimulate", "give ideas to"], drill: { jp: "Die film kan jonge mensen inspireren", en: "That film can inspire young people" }, hint: "in-spie-REE-ren. inspireerde, heeft geïnspireerd — the participle takes a trema: ge-ïnspireerd. Iemand inspireren tot iets = to inspire someone to something." },
+        { id: "nl-u96l3-creatief", type: "vocab", front: "creatief", reading: "creatief", meaning: "creative", example: { jp: "Ze is heel creatief: van oude kleding maakt ze tassen die ze daarna op de markt verkoopt.", en: "She's very creative: she makes bags out of old clothes that she then sells at the market." }, accept: ["inventive", "imaginative", "artistic (creative)"], drill: { jp: "Mijn zus is erg creatief", en: "My sister is very creative" }, hint: "kree-aa-TEEF. -e form: creatieve (een creatieve oplossing) — the f becomes v. Noun: de creativiteit." },
+        { id: "nl-u96l3-talent", type: "vocab", front: "het talent", reading: "hettalent", meaning: "talent", example: { jp: "Iedereen zag dat hij talent had, maar zonder jaren van hard werken was hij nooit zo goed geworden.", en: "Everyone could see he had talent, but without years of hard work he'd never have become so good." }, accept: ["gift (talent)", "flair", "natural ability"], drill: { jp: "Ze heeft het talent van haar vader", en: "She has her father's talent" }, hint: "taa-LENT. A het-word; plural talenten. Talent hebben voor iets = to have a gift for something. Also a talented person: een jong talent." },
+        { id: "nl-u96l3-origineel", type: "vocab", front: "origineel", reading: "origineel", meaning: "original (inventive)", example: { jp: "Het idee is niet origineel, maar ze vertelt het verhaal op een manier die je nog nooit hebt gezien.", en: "The idea isn't original, but she tells the story in a way you've never seen before." }, accept: ["inventive", "innovative", "not a copy"], drill: { jp: "Dat idee is echt origineel", en: "That idea is truly original" }, hint: "oh-ree-zhee-NEEL — the g is a soft zh. -e form: originele. Two senses: inventive (een origineel idee) and not a copy (het originele schilderij)." },
+      ],
+    },
+    {
+      id: "nl-u96l4",
+      unit: 96,
+      lesson: 4,
+      title: "Judging a work of art",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Give and report a judgement on art: whether something is a masterpiece, what the critics said, and whether it suits your taste.",
+      items: [
+        { id: "nl-u96l4-beoordelen", type: "vocab", front: "beoordelen", reading: "beoordelen", meaning: "to judge (assess)", example: { jp: "Je kunt een schilderij pas goed beoordelen als je weet in welke tijd het gemaakt is.", en: "You can only judge a painting properly if you know what period it was made in." }, accept: ["assess", "evaluate", "rate"], drill: { jp: "Het is moeilijk om kunst te beoordelen", en: "It's hard to judge art" }, hint: "be-OHR-day-len. beoordeelde, heeft beoordeeld — not separable. Het oordeel = the judgement; de beoordeling = the assessment, also your appraisal at work." },
+        { id: "nl-u96l4-smaak", type: "vocab", front: "de smaak", reading: "desmaak", meaning: "taste", example: { jp: "Hij heeft een goede smaak: alles in zijn huis past bij elkaar, ook al is niets nieuw.", en: "He has good taste: everything in his house goes together, even though nothing is new." }, accept: ["flavour", "flavor", "sense of style"], drill: { jp: "De smaak van de soep is goed", en: "The soup tastes good" }, hint: "SMAAK. Plural: smaken. Both flavour (de smaak van de soep) and taste in art and clothes (een goede smaak hebben). Over smaak valt niet te twisten = there's no accounting for taste. The verb is smaken (u42)." },
+        { id: "nl-u96l4-meesterwerk", type: "vocab", front: "het meesterwerk", reading: "hetmeesterwerk", meaning: "masterpiece", example: { jp: "Het Melkmeisje van Vermeer is een meesterwerk, en toch is het schilderij veel kleiner dan de meeste mensen verwachten.", en: "Vermeer's The Milkmaid is a masterpiece, and yet the painting is much smaller than most people expect." }, accept: ["masterwork", "chef d'oeuvre", "greatest work"], drill: { jp: "Het meesterwerk hangt in het Rijksmuseum", en: "The masterpiece hangs in the Rijksmuseum" }, hint: "MAY-ster-werk. A het-word because werk is; plural meesterwerken. de meester (u83) + het werk: the best a maker ever did." },
+        { id: "nl-u96l4-kunstwerk", type: "vocab", front: "het kunstwerk", reading: "hetkunstwerk", meaning: "work of art", example: { jp: "Is een banaan die aan de muur geplakt is een kunstwerk, of is het gewoon een banaan?", en: "Is a banana stuck to the wall a work of art, or is it just a banana?" }, accept: ["artwork", "piece of art", "art piece"], drill: { jp: "Het kunstwerk staat in de tuin", en: "The artwork is in the garden" }, hint: "KUNST-werk. A het-word; plural kunstwerken. de kunst (u35) + het werk. Engineers also call bridges and tunnels kunstwerken." },
+        { id: "nl-u96l4-recensent", type: "vocab", front: "de recensent", reading: "derecensent", meaning: "reviewer (critic)", example: { jp: "De recensent vond de film saai, maar het publiek was juist heel enthousiast.", en: "The reviewer found the film boring, but the audience, on the contrary, was very enthusiastic." }, accept: ["critic", "book reviewer", "film critic"], drill: { jp: "De recensent gaf het boek vier sterren", en: "The reviewer gave the book four stars" }, hint: "ray-sen-SENT. Plural: recensenten. Writes de recensie (u64). De criticus is broader: anyone who judges art for a living." },
+        { id: "nl-u96l4-lovend", type: "vocab", front: "lovend", reading: "lovend", meaning: "glowing (full of praise)", example: { jp: "De recensies waren lovend, en daardoor wilde opeens iedereen kaartjes voor de voorstelling.", en: "The reviews were glowing, and because of that suddenly everyone wanted tickets for the show." }, accept: ["full of praise", "praising", "rave (review)"], drill: { jp: "De kritiek was erg lovend", en: "The criticism was very favourable" }, hint: "LOH-vent — the final d is said t. From loven (to praise). -e form: lovende (een lovende recensie). The opposite is vernietigend (devastating)." },
+      ],
+    },
   ],
 };

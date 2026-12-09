@@ -1,18 +1,87 @@
-// NL Unit 100 — Career and organisations (slot: work-career) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
+// NL Unit 100 — Loopbaan en organisatie ("Career and organisations") — B2
+// Slot u100: applying, building a career, how an organisation is run, new ways of working.
+// OWNED, carded: de loopbaan, de promotie, de organisatie, de functie, het personeel,
+// de manager, het functioneringsgesprek. OWNED but already taught (used, not carded):
+// de vacature, aannemen, de werkdruk (u54–u82), de leidinggevende (u56), de ondernemer (u66).
+// Refills: de arbeidsmarkt, de sollicitant, de sollicitatie, het cv, de motivatiebrief,
+// de vaardigheid, ambitieus, de bijscholing, de directie, de medewerker, de hiërarchie,
+// de zzp'er, het ondernemerschap, de werkgelegenheid, de reorganisatie, thuiswerken,
+// overwerken. Workers' rights (contract, ontslag, vakbond) are u82's and used freely.
 // lang/unit/lesson are stamped in src/data/index.js.
 export const NL_UNIT100 = {
   id: "nl-u100",
   lang: "nl",
-  title: "Career and organisations",
+  title: "Loopbaan en organisatie",
   order: 100,
   stage: "b2",
   lessons: [
-    { id: "nl-u100l1", title: "Lesson 1", locked: true },
-    { id: "nl-u100l2", title: "Lesson 2", locked: true },
-    { id: "nl-u100l3", title: "Lesson 3", locked: true },
-    { id: "nl-u100l4", title: "Lesson 4", locked: true },
+    {
+      id: "nl-u100l1",
+      unit: 100,
+      lesson: 1,
+      title: "Applying for a job",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Talk about a job hunt: the state of the labour market, your CV and cover letter, and which skills you can offer.",
+      items: [
+        { id: "nl-u100l1-arbeidsmarkt", type: "vocab", front: "de arbeidsmarkt", reading: "dearbeidsmarkt", meaning: "labour market", example: { jp: "Op de arbeidsmarkt is er grote vraag naar leraren en verpleegkundigen, terwijl er voor andere beroepen juist weinig vacatures zijn.", en: "On the labour market there's great demand for teachers and nurses, while for other professions there are actually few vacancies." }, accept: ["labor market", "job market", "jobs market"], drill: { jp: "De arbeidsmarkt is op dit moment krap", en: "The labour market is tight at the moment" }, hint: "AR-bayts-markt. de arbeid (labour) + de markt (u7). Een krappe arbeidsmarkt = a tight labour market: more jobs than people to fill them." },
+        { id: "nl-u100l1-sollicitant", type: "vocab", front: "de sollicitant", reading: "desollicitant", meaning: "job applicant", example: { jp: "Er waren meer dan honderd sollicitanten, maar alleen de vijf beste werden uitgenodigd voor een gesprek.", en: "There were more than a hundred applicants, but only the five best were invited for an interview." }, accept: ["applicant", "candidate (for a job)", "job seeker"], drill: { jp: "De sollicitant was erg zenuwachtig", en: "The applicant was very nervous" }, hint: "so-lee-see-TANT. Plural: sollicitanten. From solliciteren (u24). Only for jobs; for a permit or a benefit you are de aanvrager." },
+        { id: "nl-u100l1-sollicitatie", type: "vocab", front: "de sollicitatie", reading: "desollicitatie", meaning: "job application", example: { jp: "Ik heb deze maand al tien sollicitaties gestuurd, maar nog niemand heeft gereageerd.", en: "I've sent ten applications this month already, but nobody has replied yet." }, accept: ["applying for a job", "application letter", "job bid"], drill: { jp: "De sollicitatie moet vrijdag binnen zijn", en: "The application has to be in by Friday" }, hint: "so-lee-see-TAA-tsee. Plural: sollicitaties. Een open sollicitatie = an unsolicited application, sent when there is no vacature (u82). Het sollicitatiegesprek (u82) is the interview." },
+        { id: "nl-u100l1-cv", type: "vocab", front: "het cv", reading: "hetcv", meaning: "CV (résumé)", example: { jp: "Zet op je cv niet alleen wat je hebt gedaan, maar ook wat je ervan hebt geleerd.", en: "Don't just put on your CV what you've done, but also what you learned from it." }, accept: ["résumé", "resume", "curriculum vitae"], drill: { jp: "Het cv is veel te lang", en: "The CV is far too long" }, hint: "say-VAY — said with Dutch letter names. A het-word; plural cv's. Short for curriculum vitae; Americans say résumé." },
+        { id: "nl-u100l1-motivatiebrief", type: "vocab", front: "de motivatiebrief", reading: "demotivatiebrief", meaning: "cover letter", example: { jp: "In je motivatiebrief leg je uit waarom je juist bij dit bedrijf wilt werken, en wat jij te bieden hebt.", en: "In your cover letter you explain why you want to work at this company in particular, and what you have to offer." }, accept: ["covering letter", "letter of motivation", "application letter (motivation)"], drill: { jp: "De motivatiebrief mag niet te lang zijn", en: "The cover letter mustn't be too long" }, hint: "moh-tee-VAA-tsee-breef. Plural: motivatiebrieven. de motivatie (motivation) + de brief (u33). It goes with your cv." },
+        { id: "nl-u100l1-vaardigheid", type: "vocab", front: "de vaardigheid", reading: "devaardigheid", meaning: "skill", example: { jp: "Werkgevers vinden het belangrijk dat je kunt samenwerken, en die vaardigheid leer je niet uit een boek.", en: "Employers think it's important that you can work with others, and you don't learn that skill from a book." }, accept: ["ability", "competence", "proficiency"], drill: { jp: "De vaardigheid komt met de jaren", en: "The skill comes with the years" }, hint: "VAAR-dukh-hayt. Plural: vaardigheden. From vaardig (skilful). Taalvaardigheid = language proficiency; digitale vaardigheden = digital skills." },
+      ],
+    },
+    {
+      id: "nl-u100l2",
+      unit: 100,
+      lesson: 2,
+      title: "Building a career",
+      cefr: "B2",
+      dominantMode: "produce",
+      canDo: "Describe the course of a career: the positions someone held, a promotion, the review that led to it, and how ambitious they are.",
+      items: [
+        { id: "nl-u100l2-loopbaan", type: "vocab", front: "de loopbaan", reading: "deloopbaan", meaning: "career", example: { jp: "In het begin van haar loopbaan werkte ze als lerares, maar later stapte ze over naar de politiek.", en: "At the start of her career she worked as a teacher, but later she switched to politics." }, accept: ["working life", "professional path", "career path"], drill: { jp: "De loopbaan van mijn vader was lang", en: "My father's career was long" }, hint: "LOHP-baan. Plural: loopbanen. lopen + de baan (u20): the track you run along. De carrière means the same." },
+        { id: "nl-u100l2-functie", type: "vocab", front: "de functie", reading: "defunctie", meaning: "position (job)", example: { jp: "Ze heeft een nieuwe functie binnen het bedrijf, waardoor ze nu verantwoordelijk is voor tien mensen.", en: "She has a new position within the company, which means she's now responsible for ten people." }, accept: ["job role", "role (job)", "job title"], drill: { jp: "De functie past goed bij haar", en: "The position suits her well" }, hint: "FUNK-see. Plural: functies. Your role or post: wat is uw functie? Also a function: de functie van een knop." },
+        { id: "nl-u100l2-promotie", type: "vocab", front: "de promotie", reading: "depromotie", meaning: "promotion", example: { jp: "Na vijf jaar kreeg hij eindelijk promotie, maar met de hogere functie kwam ook veel meer werkdruk.", en: "After five years he finally got a promotion, but with the higher position came a lot more pressure of work." }, accept: ["step up", "advancement", "move up"], drill: { jp: "De promotie kwam als een verrassing", en: "The promotion came as a surprise" }, hint: "proh-MOH-tsee. Plural: promoties. Promotie maken = to be promoted. Two more senses: a PhD ceremony (promoveren, coming in unit 103) and a sports team going up a league." },
+        { id: "nl-u100l2-ambitieus", type: "vocab", front: "ambitieus", reading: "ambitieus", meaning: "ambitious (driven)", example: { jp: "Hij is erg ambitieus: hij wil binnen vijf jaar directeur zijn, en daar doet hij alles voor.", en: "He's very ambitious: he wants to be director within five years, and he'll do anything for it." }, accept: ["ambitious", "driven", "go-getting"], drill: { jp: "Dat plan is erg ambitieus", en: "That plan is very ambitious" }, hint: "am-bee-TSYEUS — the t is said ts. -e form: ambitieuze (the s becomes z). From de ambitie (u62)." },
+        { id: "nl-u100l2-bijscholing", type: "vocab", front: "de bijscholing", reading: "debijscholing", meaning: "further training", example: { jp: "Wie als verpleegkundige werkt, moet elk jaar een paar dagen bijscholing volgen om alle nieuwe regels te kennen.", en: "Anyone who works as a nurse has to do a few days of further training every year to know all the new rules." }, accept: ["in-service training", "refresher course", "professional development"], drill: { jp: "De bijscholing is in Utrecht", en: "The training is in Utrecht" }, hint: "BAY-skhoh-ling. Plural: bijscholingen. bij + scholen (to school, to train). A cursus (u24) you take for your job." },
+        { id: "nl-u100l2-functioneringsgesprek", type: "vocab", front: "het functioneringsgesprek", reading: "hetfunctioneringsgesprek", meaning: "performance review", example: { jp: "In het functioneringsgesprek vertelde haar leidinggevende dat hij heel tevreden was, maar ze kreeg toch geen opslag.", en: "In the performance review her manager said he was very satisfied, but she still didn't get a raise." }, accept: ["appraisal", "annual review", "staff review"], drill: { jp: "Het functioneringsgesprek is volgende week", en: "The performance review is next week" }, hint: "funk-see-oh-NEE-rings-ghe-sprek. A het-word because het gesprek (u24) is; plural functioneringsgesprekken. A yearly talk about how your work is going; het beoordelingsgesprek is the one that decides your pay." },
+      ],
+    },
+    {
+      id: "nl-u100l3",
+      unit: 100,
+      lesson: 3,
+      title: "How an organisation is run",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Explain who's who in an organisation — the board, the managers, the staff — and how flat or hierarchical it is.",
+      items: [
+        { id: "nl-u100l3-organisatie", type: "vocab", front: "de organisatie", reading: "deorganisatie", meaning: "organisation", example: { jp: "In een grote organisatie duurt het vaak maanden voordat een goed idee echt wordt uitgevoerd.", en: "In a large organisation it often takes months before a good idea is actually carried out." }, accept: ["organization", "institution", "the organising"], drill: { jp: "De organisatie groeit heel snel", en: "The organisation is growing very fast" }, hint: "or-ghaa-nee-ZAA-tsee. Plural: organisaties. Both an organisation (a company, a charity) and the organising: de organisatie van het feest. From organiseren (u62)." },
+        { id: "nl-u100l3-personeel", type: "vocab", front: "het personeel", reading: "hetpersoneel", meaning: "staff (personnel)", example: { jp: "Het ziekenhuis heeft te weinig personeel, waardoor patiënten langer moeten wachten.", en: "The hospital has too few staff, which means patients have to wait longer." }, accept: ["staff", "personnel", "workforce"], drill: { jp: "Het personeel was heel vriendelijk", en: "The staff were very friendly" }, hint: "per-soh-NEEL. A het-word, no plural — it is the whole staff, with a singular verb: het personeel is… One member is de medewerker or het personeelslid." },
+        { id: "nl-u100l3-manager", type: "vocab", front: "de manager", reading: "demanager", meaning: "manager", example: { jp: "De nieuwe manager wilde alles anders doen, maar het team begreep niet waarom.", en: "The new manager wanted to do everything differently, but the team didn't understand why." }, accept: ["executive", "head of department", "line manager"], drill: { jp: "De manager heeft vandaag geen tijd", en: "The manager has no time today" }, hint: "MEN-ne-djer — said as in English. Plural: managers. Common in business Dutch; de leidinggevende (u56) is the neutral official word." },
+        { id: "nl-u100l3-directie", type: "vocab", front: "de directie", reading: "dedirectie", meaning: "management board", example: { jp: "De directie heeft besloten het kantoor in Utrecht te sluiten, maar het personeel hoorde het pas uit de krant.", en: "The board decided to close the office in Utrecht, but the staff only heard about it from the newspaper." }, accept: ["board of directors", "senior management", "the directors"], drill: { jp: "De directie neemt morgen een besluit", en: "The board will make a decision tomorrow" }, hint: "dee-REK-see. Plural: directies. The group at the top; one member is de directeur (u24)." },
+        { id: "nl-u100l3-medewerker", type: "vocab", front: "de medewerker", reading: "demedewerker", meaning: "staff member", example: { jp: "Elke medewerker kreeg een kerstpakket, ook wie maar een tijdelijk contract had.", en: "Every staff member got a Christmas hamper, even those who only had a temporary contract." }, accept: ["staffer", "co-worker", "member of staff"], drill: { jp: "De medewerker helpt u graag", en: "The staff member will be glad to help you" }, hint: "MAY-de-wer-ker. Plural: medewerkers. mede (co-) + werken + -er. Friendlier than de werknemer (u82), and also any helper: een medewerker van de bibliotheek." },
+        { id: "nl-u100l3-hierarchie", type: "vocab", front: "de hiërarchie", reading: "dehierarchie", meaning: "hierarchy", example: { jp: "Nederlandse bedrijven hebben weinig hiërarchie: ook een nieuwe medewerker mag het gewoon oneens zijn met de directeur.", en: "Dutch companies have little hierarchy: even a new staff member can simply disagree with the director." }, accept: ["chain of command", "pecking order", "ranking"], drill: { jp: "De hiërarchie is hier heel duidelijk", en: "The hierarchy here is very clear" }, hint: "hee-er-ar-KHEE — the trema on ë starts a new syllable. Plural: hiërarchieën. Een platte organisatie = a flat organisation, with little hierarchy." },
+      ],
+    },
+    {
+      id: "nl-u100l4",
+      unit: 100,
+      lesson: 4,
+      title: "New ways of working",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Discuss how work is changing: working for yourself, working from home, overtime, and what a restructuring means for jobs in a region.",
+      items: [
+        { id: "nl-u100l4-zzper", type: "vocab", front: "de zzp'er", reading: "dezzper", meaning: "self-employed person", example: { jp: "Steeds meer mensen werken als zzp'er, omdat ze vrijheid willen, maar ze hebben geen recht op een uitkering als ze ziek worden.", en: "More and more people work as freelancers because they want freedom, but they have no right to benefits if they fall ill." }, accept: ["freelancer", "sole trader", "independent contractor"], drill: { jp: "De zzp'er werkt voor drie klanten", en: "The freelancer works for three clients" }, hint: "zet-zet-PAY-er. Plural: zzp'ers. From zelfstandige zonder personeel: self-employed without staff — a one-person business." },
+        { id: "nl-u100l4-ondernemerschap", type: "vocab", front: "het ondernemerschap", reading: "hetondernemerschap", meaning: "entrepreneurship", example: { jp: "Het ondernemerschap zit in de familie: haar opa was bakker en haar moeder had een eigen winkel.", en: "Entrepreneurship runs in the family: her grandad was a baker and her mother had her own shop." }, accept: ["enterprise (spirit)", "business spirit", "running your own business"], drill: { jp: "Het ondernemerschap is niet voor iedereen", en: "Entrepreneurship isn't for everyone" }, hint: "on-der-NAY-mer-skhap. A het-word, no plural. de ondernemer (u66) + -schap. Ondernemen = to undertake; de onderneming = the enterprise." },
+        { id: "nl-u100l4-werkgelegenheid", type: "vocab", front: "de werkgelegenheid", reading: "dewerkgelegenheid", meaning: "employment (jobs available)", example: { jp: "De nieuwe fabriek zorgt voor veel werkgelegenheid in de omgeving, en daarom is de gemeente er blij mee.", en: "The new factory creates a lot of employment in the area, and that's why the municipality is pleased about it." }, accept: ["employment", "jobs", "job opportunities"], drill: { jp: "De werkgelegenheid in het noorden daalt", en: "Employment in the north is falling" }, hint: "WERK-ghe-lay-ghen-hayt. No plural. het werk + de gelegenheid (opportunity). The jobs an area or a sector offers; de werkloosheid (u66) is its opposite." },
+        { id: "nl-u100l4-reorganisatie", type: "vocab", front: "de reorganisatie", reading: "dereorganisatie", meaning: "restructuring", example: { jp: "Bij de reorganisatie verdwijnen tweehonderd banen, maar het bedrijf probeert ontslagen te voorkomen.", en: "Two hundred jobs will go in the restructuring, but the company is trying to avoid redundancies." }, accept: ["reorganisation", "reorganization", "shake-up"], drill: { jp: "De reorganisatie duurt nog een jaar", en: "The restructuring will take another year" }, hint: "ray-or-ghaa-nee-ZAA-tsee. Plural: reorganisaties. re- + de organisatie. In the news it usually means job cuts; reorganiseren = to restructure." },
+        { id: "nl-u100l4-thuiswerken", type: "vocab", front: "thuiswerken", reading: "thuiswerken", meaning: "to work from home", example: { jp: "Sinds een paar jaar mogen veel mensen twee dagen per week thuiswerken, en de meesten willen niet meer elke dag naar kantoor.", en: "For a few years now many people have been allowed to work from home two days a week, and most no longer want to go to the office every day." }, accept: ["work from home", "work remotely", "telework"], drill: { jp: "Ik wil morgen graag thuiswerken", en: "I'd like to work from home tomorrow" }, hint: "TUYS-wer-ken. Splits in a main clause: ik werk vandaag thuis; perfect: heeft thuisgewerkt. thuis (u16) + werken (u3)." },
+        { id: "nl-u100l4-overwerken", type: "vocab", front: "overwerken", reading: "overwerken", meaning: "to work overtime", example: { jp: "Als je vaak overwerkt zonder dat je ervoor betaald krijgt, moet je dat met je leidinggevende bespreken.", en: "If you often work overtime without being paid for it, you should discuss that with your manager." }, accept: ["work overtime", "work late", "do overtime"], drill: { jp: "Ik moet vanavond weer overwerken", en: "I have to work late again tonight" }, hint: "OH-ver-wer-ken. Separable: ik werk over, werkte over, heeft overgewerkt. The hours are de overuren (u82). As an adjective overwerkt means overworked: hij is overwerkt." },
+      ],
+    },
   ],
 };

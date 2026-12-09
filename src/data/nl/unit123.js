@@ -1,18 +1,85 @@
-// NL Unit 123 — Vocabulary 13 (B2) (slot: coverage-b2-13) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
+// NL Unit 123 — Maat en vorm ("Size and shape") — B2
+// Slot u123: dimensions, measuring, shapes, surfaces and edges.
+// Already carded and used freely: de lengte (u43), rond (u45), de maat (u15),
+// meten, het gewicht, de hoek (u45), het midden (u45), vlak (u49), dik, dun, hoog,
+// laag, recht.
+// Refills: diep, de afmeting, de afstand, het formaat, de grootte, de cirkel,
+// de driehoek, de rechthoek, de lijn, hol, scherp, de rand, de omtrek, krom.
 // lang/unit/lesson are stamped in src/data/index.js.
 export const NL_UNIT123 = {
   id: "nl-u123",
   lang: "nl",
-  title: "Vocabulary 13 (B2)",
+  title: "Maat en vorm",
   order: 123,
   stage: "b2",
   lessons: [
-    { id: "nl-u123l1", title: "Lesson 1", locked: true },
-    { id: "nl-u123l2", title: "Lesson 2", locked: true },
-    { id: "nl-u123l3", title: "Lesson 3", locked: true },
-    { id: "nl-u123l4", title: "Lesson 4", locked: true },
+    {
+      id: "nl-u123l1",
+      unit: 123,
+      lesson: 1,
+      title: "Width, height and depth",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Describe how wide, high and deep something is, and compare a wide street with a narrow one.",
+      items: [
+        { id: "nl-u123l1-breedte", type: "vocab", front: "de breedte", reading: "debreedte", meaning: "width", example: { jp: "Meet eerst de breedte van de kamer, anders past de nieuwe kast er straks niet in.", en: "Measure the width of the room first, otherwise the new cupboard won't fit in later." }, accept: ["breadth", "wideness", "how wide"], drill: { jp: "Wat is de breedte van de deur", en: "What is the width of the door" }, hint: "BRAYT-te. Plural: breedtes. From breed (wide) — like English wide → width. De breedtegraad = latitude." },
+        { id: "nl-u123l1-hoogte", type: "vocab", front: "de hoogte", reading: "dehoogte", meaning: "height (of things)", example: { jp: "Het vliegtuig vloog op een hoogte van tienduizend meter, dus beneden zagen we alleen wolken.", en: "The plane was flying at a height of ten thousand meters, so below us we saw only clouds." }, accept: ["altitude", "elevation", "how high"], drill: { jp: "De hoogte van de muur is twee meter", en: "The height of the wall is two meters" }, hint: "HOHKH-te — the g is the throat sound. Plural: hoogtes. From hoog. A person's height is usually de lengte (u43). Op de hoogte zijn = to be informed — a fixed phrase of its own." },
+        { id: "nl-u123l1-diepte", type: "vocab", front: "de diepte", reading: "dediepte", meaning: "depth", example: { jp: "Door de diepte van het water durfden de kinderen niet van de boot te springen.", en: "Because of the depth of the water, the children didn't dare to jump off the boat." }, accept: ["deepness", "how deep", "depths"], drill: { jp: "De diepte is hier drie meter", en: "The depth here is three meters" }, hint: "DEEP-te. Plural: dieptes. From diep. In de diepte = down below. Figurative too: de diepte van een gesprek." },
+        { id: "nl-u123l1-breed", type: "vocab", front: "breed", reading: "breed", meaning: "wide", example: { jp: "De rivier is hier zo breed dat er nooit een brug over gebouwd is.", en: "The river is so wide here that a bridge has never been built across it." }, accept: ["broad", "wide-ranging", "expansive"], drill: { jp: "Deze straat is erg breed", en: "This street is very wide" }, hint: "BRAYT — final d = t. -e form: een brede straat. Opposite: smal. Abstract too: een brede interesse = a broad interest." },
+        { id: "nl-u123l1-smal", type: "vocab", front: "smal", reading: "smal", meaning: "narrow", example: { jp: "De weg langs het water is te smal voor twee auto's, dus je moet soms even wachten.", en: "The road along the water is too narrow for two cars, so sometimes you have to wait a moment." }, accept: ["slender", "not wide", "constricted"], drill: { jp: "Die brug is heel smal", en: "That bridge is very narrow" }, hint: "SMAL, short a. -e form: een smalle weg (double l). Opposite of breed. A false friend: it does NOT mean 'small' — that is klein." },
+        { id: "nl-u123l1-diep", type: "vocab", front: "diep", reading: "diep", meaning: "deep", example: { jp: "Het meer is dieper dan het lijkt, dus zwem niet te ver van de kant.", en: "The lake is deeper than it looks, so don't swim too far from the side." }, accept: ["profound", "deeply", "far down"], drill: { jp: "Het water is hier diep", en: "The water is deep here" }, hint: "DEEP — ie = ee. -e form: een diepe zucht. Comparative dieper. Figurative too: diep nadenken = to think hard." },
+      ],
+    },
+    {
+      id: "nl-u123l2",
+      unit: 123,
+      lesson: 2,
+      title: "Measuring and size",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Give the dimensions of something, say how far apart two places are, and talk about size, perimeter and extent.",
+      items: [
+        { id: "nl-u123l2-afmeting", type: "vocab", front: "de afmeting", reading: "deafmeting", meaning: "dimension (measurement)", example: { jp: "Geef me even de afmetingen van het bed, dan kijk ik of het in de slaapkamer past.", en: "Just give me the dimensions of the bed, then I'll see whether it fits in the bedroom." }, accept: ["dimensions", "measurements", "length and width"], drill: { jp: "De afmeting van het raam klopt niet", en: "The measurement of the window is wrong" }, hint: "AF-may-ting. Plural afmetingen — mostly used in the plural: length, width and height together. From afmeten (to measure off)." },
+        { id: "nl-u123l2-afstand", type: "vocab", front: "de afstand", reading: "deafstand", meaning: "distance", example: { jp: "De afstand tussen mijn huis en het station is maar duizend meter, dus ik loop meestal.", en: "The distance between my house and the station is only a thousand meters, so I usually walk." }, accept: ["gap", "range", "separation"], drill: { jp: "De afstand is te groot", en: "The distance is too great" }, hint: "AF-stant — final d = t. Plural: afstanden. Afstand houden = to keep your distance. Op afstand = at a distance, remote." },
+        { id: "nl-u123l2-formaat", type: "vocab", front: "het formaat", reading: "hetformaat", meaning: "format (standard size)", example: { jp: "Een koffer van dit formaat mag je gratis mee in het vliegtuig nemen, maar een grotere niet.", en: "You can take a suitcase of this size into the plane for free, but not a bigger one." }, accept: ["standard size", "proportions", "dimensions (format)"], drill: { jp: "Het formaat is te groot", en: "The size is too big" }, hint: "for-MAAT — stress on the end. A het-word; plural formaten. Size by a standard: A4-formaat, een foto op klein formaat. Van formaat = substantial." },
+        { id: "nl-u123l2-omtrek", type: "vocab", front: "de omtrek", reading: "deomtrek", meaning: "circumference (perimeter)", example: { jp: "De omtrek van de tuin is veertig meter, dus we hebben genoeg hout nodig voor alle kanten.", en: "The perimeter of the garden is forty meters, so we need enough wood for all the sides." }, accept: ["perimeter", "circumference", "surrounding area"], drill: { jp: "Wat is de omtrek van de cirkel", en: "What is the circumference of the circle" }, hint: "OM-trek. Plural: omtrekken. Also the area around a place: in de omtrek van Utrecht = around Utrecht." },
+        { id: "nl-u123l2-omvang", type: "vocab", front: "de omvang", reading: "deomvang", meaning: "extent (scale)", example: { jp: "Pas na een paar dagen werd duidelijk hoe groot de omvang van de schade was.", en: "Only after a few days did it become clear how great the extent of the damage was." }, accept: ["extent", "magnitude", "scope"], drill: { jp: "De omvang van het probleem is groot", en: "The scale of the problem is big" }, hint: "OM-vang. No plural in use. For size in the abstract: de omvang van een probleem, van een ramp. Omvangrijk = extensive." },
+        { id: "nl-u123l2-grootte", type: "vocab", front: "de grootte", reading: "degrootte", meaning: "size (how big)", example: { jp: "De grootte van een huis zegt niet alles: licht en rust zijn minstens zo belangrijk.", en: "The size of a house doesn't tell you everything: light and quiet are at least as important." }, accept: ["size", "bigness", "largeness"], drill: { jp: "De grootte van de kamer is prima", en: "The size of the room is fine" }, hint: "GROHT-te. No plural. From groot. For clothes and shoes say de maat (u15). Ter grootte van = the size of." },
+      ],
+    },
+    {
+      id: "nl-u123l3",
+      unit: 123,
+      lesson: 3,
+      title: "Shapes and lines",
+      cefr: "B2",
+      dominantMode: "produce",
+      canDo: "Name the basic shapes and describe what form something has: square, a circle, a triangle, a straight line.",
+      items: [
+        { id: "nl-u123l3-vorm", type: "vocab", front: "de vorm", reading: "devorm", meaning: "shape (form)", example: { jp: "De vorm van de nieuwe stoel is mooi, maar hij zit helemaal niet lekker.", en: "The shape of the new chair is beautiful, but it isn't comfortable at all." }, accept: ["shape", "outline", "contour"], drill: { jp: "De vorm van het eiland is bijzonder", en: "The shape of the island is unusual" }, hint: "VORM. Plural: vormen. Also form in the abstract: een vorm van kritiek. In vorm zijn = to be in good form." },
+        { id: "nl-u123l3-vierkant", type: "vocab", front: "vierkant", reading: "vierkant", meaning: "square (shape)", example: { jp: "We zochten een ronde tafel, maar in de winkel hadden ze alleen vierkante.", en: "We were looking for a round table, but the shop only had square ones." }, accept: ["square", "square-shaped", "four-sided"], drill: { jp: "De tafel is vierkant", en: "The table is square" }, hint: "VEER-kant. vier (four) + de kant (side). -e form: een vierkante tafel. Also a noun: het vierkant. Een vierkante meter = a square meter." },
+        { id: "nl-u123l3-cirkel", type: "vocab", front: "de cirkel", reading: "decirkel", meaning: "circle", example: { jp: "De kinderen zaten in een cirkel rond de juf en luisterden naar het verhaal.", en: "The children sat in a circle around the teacher and listened to the story." }, accept: ["ring (circle)", "round shape", "loop"], drill: { jp: "De cirkel is niet helemaal rond", en: "The circle isn't completely round" }, hint: "SIR-kel — c before i is an s. Plural: cirkels. In een cirkel = in a circle. Een vicieuze cirkel = a vicious circle." },
+        { id: "nl-u123l3-driehoek", type: "vocab", front: "de driehoek", reading: "dedriehoek", meaning: "triangle", example: { jp: "Het bord voor gevaar langs de weg heeft de vorm van een driehoek met een rode rand.", en: "The road sign for danger has the shape of a triangle with a red edge." }, accept: ["three-sided shape", "trigon", "triangle shape"], drill: { jp: "De driehoek heeft drie hoeken", en: "The triangle has three corners" }, hint: "DREE-hook — oe = oo. drie + de hoek (corner, u45). Plural: driehoeken. Also the warning triangle you keep in the car." },
+        { id: "nl-u123l3-rechthoek", type: "vocab", front: "de rechthoek", reading: "derechthoek", meaning: "rectangle", example: { jp: "Een normaal raam is een rechthoek, maar in deze oude kerk zijn de ramen rond.", en: "An ordinary window is a rectangle, but in this old church the windows are round." }, accept: ["oblong", "rectangular shape", "right-angled shape"], drill: { jp: "De rechthoek is twee keer zo lang", en: "The rectangle is twice as long" }, hint: "REKHT-hook. recht (straight, right) + de hoek: four right angles. Plural: rechthoeken. Rechthoekig = rectangular." },
+        { id: "nl-u123l3-lijn", type: "vocab", front: "de lijn", reading: "delijn", meaning: "line (drawn)", example: { jp: "Teken een rechte lijn tussen de twee hoeken en meet dan de afstand.", en: "Draw a straight line between the two corners and then measure the distance." }, accept: ["line", "streak", "stripe"], drill: { jp: "De lijn is niet recht", en: "The line isn't straight" }, hint: "LAYN — ij as in u1. Plural: lijnen. Also a bus or tram route: lijn 5. Aan de lijn = on the phone; on a leash." },
+      ],
+    },
+    {
+      id: "nl-u123l4",
+      unit: 123,
+      lesson: 4,
+      title: "Surfaces, edges and contents",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Describe a surface, an edge and what something holds: sharp, hollow, crooked, the contents of a bottle.",
+      items: [
+        { id: "nl-u123l4-oppervlak", type: "vocab", front: "het oppervlak", reading: "hetoppervlak", meaning: "surface", example: { jp: "Het oppervlak van het meer was helemaal stil, omdat er geen wind stond.", en: "The surface of the lake was completely still, because there was no wind." }, accept: ["outer layer", "exterior", "top layer"], drill: { jp: "Het oppervlak van de maan is grijs", en: "The surface of the moon is gray" }, hint: "OP-per-vlak. A het-word; plural oppervlakken. The surface itself; de oppervlakte = the area in square meters. Oppervlakkig = superficial." },
+        { id: "nl-u123l4-inhoud", type: "vocab", front: "de inhoud", reading: "deinhoud", meaning: "contents (capacity)", example: { jp: "De inhoud van de fles is twee liter, genoeg voor de hele dag.", en: "The bottle holds two liters, enough for the whole day." }, accept: ["content", "capacity", "volume (capacity)"], drill: { jp: "De inhoud van de tas is nat", en: "The contents of the bag are wet" }, hint: "IN-hout — ou = ow, final d = t. No plural in use. Both what is inside (de inhoud van een brief) and how much fits in. De inhoudsopgave = table of contents." },
+        { id: "nl-u123l4-hol", type: "vocab", front: "hol", reading: "hol", meaning: "hollow", example: { jp: "Deze oude boom is van binnen hol, dus er wonen veel kleine dieren in.", en: "This old tree is hollow inside, so lots of small animals live in it." }, accept: ["empty inside", "concave", "sunken"], drill: { jp: "Die muur klinkt hol", en: "That wall sounds hollow" }, hint: "HOL, short o. -e form: een holle boom (double l). Also a noun: het hol = den, burrow. Holle woorden = hollow, empty words." },
+        { id: "nl-u123l4-scherp", type: "vocab", front: "scherp", reading: "scherp", meaning: "sharp", example: { jp: "Dit mes is zo scherp dat je er heel makkelijk tomaten mee snijdt.", en: "This knife is so sharp that you can cut tomatoes with it really easily." }, accept: ["keen", "pointed", "cutting"], drill: { jp: "Het mes is erg scherp", en: "The knife is very sharp" }, hint: "SKHERP — sch = s + the throat sound (u1). -e form: de scherpe kant. Figurative too: een scherpe opmerking, scherpe prijzen (keen prices)." },
+        { id: "nl-u123l4-rand", type: "vocab", front: "de rand", reading: "derand", meaning: "edge (rim)", example: { jp: "Zet het glas niet zo dicht bij de rand van de tafel, anders valt het.", en: "Don't put the glass so close to the edge of the table, or it'll fall." }, accept: ["edge", "rim", "brink"], drill: { jp: "Ze zit op de rand van het bed", en: "She is sitting on the edge of the bed" }, hint: "RANT — final d = t. Plural: randen. The edge of a table, the rim of a cup. Aan de rand van de stad = on the edge of town." },
+        { id: "nl-u123l4-krom", type: "vocab", front: "krom", reading: "krom", meaning: "crooked (bent)", example: { jp: "De oude man liep een beetje krom, maar hij wandelde nog elke dag naar het dorp.", en: "The old man walked a little bent over, but he still walked to the village every day." }, accept: ["crooked", "bent", "curved"], drill: { jp: "Die spijker is helemaal krom", en: "That nail is completely bent" }, hint: "KROM, short o. -e form: een kromme lijn (double m). Also of language: krom Nederlands = clumsy, ungrammatical Dutch." },
+      ],
+    },
   ],
 };

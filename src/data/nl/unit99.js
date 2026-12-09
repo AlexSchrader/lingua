@@ -1,18 +1,87 @@
-// NL Unit 99 — Identity and society (slot: identity-society) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
+// NL Unit 99 — Identiteit en samenleving ("Identity and society") — B2
+// Slot u99: identity and belonging, migration and integration, faith, majority and minority.
+// OWNED, carded: de identiteit, de afkomst, de migratie, de diversiteit, de religie,
+// de moskee, de minderheid, de meerderheid, integreren, de integratie, het vooroordeel.
+// OWNED but already taught: de achtergrond (u52) — used.
+// Refills: de gemeenschap, erbij horen, de verbondenheid, de buitenlander, de migrant,
+// de asielzoeker, de nieuwkomer, gelovig, bidden, de synagoge, de hoofddoek,
+// discrimineren, het racisme. de discriminatie, de tolerantie, het geloof (u58),
+// de inburgering, de nationaliteit (u79) and de vluchteling (u55) are used freely.
 // lang/unit/lesson are stamped in src/data/index.js.
 export const NL_UNIT99 = {
   id: "nl-u99",
   lang: "nl",
-  title: "Identity and society",
+  title: "Identiteit en samenleving",
   order: 99,
   stage: "b2",
   lessons: [
-    { id: "nl-u99l1", title: "Lesson 1", locked: true },
-    { id: "nl-u99l2", title: "Lesson 2", locked: true },
-    { id: "nl-u99l3", title: "Lesson 3", locked: true },
-    { id: "nl-u99l4", title: "Lesson 4", locked: true },
+    {
+      id: "nl-u99l1",
+      unit: 99,
+      lesson: 1,
+      title: "Identity and belonging",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Talk about who you are and where you belong: your origins, your community, and what it feels like to fit in — or to be seen as a foreigner.",
+      items: [
+        { id: "nl-u99l1-identiteit", type: "vocab", front: "de identiteit", reading: "deidentiteit", meaning: "identity", example: { jp: "Veel jongeren met twee culturen zoeken naar hun identiteit: in Nederland zijn ze de Marokkaan, en in Marokko de Nederlander.", en: "Many young people with two cultures search for their identity: in the Netherlands they're the Moroccan, and in Morocco the Dutchman." }, accept: ["sense of self", "who you are", "selfhood"], drill: { jp: "De identiteit van de stad verandert", en: "The identity of the city is changing" }, hint: "ee-den-tee-TAYT. Plural: identiteiten. Het identiteitsbewijs (u79) proves who you are on paper; de identiteit is who you are." },
+        { id: "nl-u99l1-afkomst", type: "vocab", front: "de afkomst", reading: "deafkomst", meaning: "descent (origin)", example: { jp: "Hij praat liever niet over zijn afkomst, omdat mensen dan meteen denken dat ze hem kennen.", en: "He'd rather not talk about his background, because people then immediately think they know him." }, accept: ["ancestry", "roots", "lineage", "extraction (origin)"], drill: { jp: "De afkomst van de familie is Turks", en: "The family is of Turkish descent" }, hint: "AF-komst. No plural. Van Turkse afkomst = of Turkish descent. Close to de achtergrond (u52), but afkomst is strictly where your family comes from." },
+        { id: "nl-u99l1-gemeenschap", type: "vocab", front: "de gemeenschap", reading: "degemeenschap", meaning: "community", example: { jp: "In de Turkse gemeenschap in Rotterdam helpen mensen elkaar veel, bijvoorbeeld als iemand ziek wordt of zijn baan verliest.", en: "In the Turkish community in Rotterdam people help each other a lot, for example when someone falls ill or loses their job." }, accept: ["fellowship (community)", "the people (of a group)", "communal group"], drill: { jp: "De gemeenschap kwam samen in de kerk", en: "The community came together in the church" }, hint: "ghe-MAYN-skhap. Plural: gemeenschappen. Not de gemeente (u32, the municipality) — same root, different word." },
+        { id: "nl-u99l1-erbijhoren", type: "vocab", front: "erbij horen", reading: "erbijhoren", meaning: "to belong (fit in)", example: { jp: "Op haar nieuwe school wilde ze zo graag erbij horen dat ze zelfs haar manier van praten veranderde.", en: "At her new school she wanted so badly to fit in that she even changed the way she talked." }, accept: ["belong", "fit in", "be part of it"], drill: { jp: "Iedereen wil graag erbij horen", en: "Everyone wants to belong" }, hint: "er-BAY HOH-ren: horen (u74) + erbij (u69). In a main clause it splits: ik hoor er niet bij = I don't belong. Het gevoel erbij te horen = the feeling of belonging." },
+        { id: "nl-u99l1-verbondenheid", type: "vocab", front: "de verbondenheid", reading: "deverbondenheid", meaning: "sense of connection (solidarity)", example: { jp: "Na de overstroming voelden de mensen in het dorp een sterke verbondenheid, ook met buren die ze eerst nauwelijks kenden.", en: "After the flood the people in the village felt a strong bond, even with neighbours they had hardly known before." }, accept: ["connectedness", "togetherness", "unity (of a group)"], drill: { jp: "De verbondenheid in de buurt is groot", en: "The sense of togetherness in the neighbourhood is strong" }, hint: "ver-BON-den-hayt. No plural. From verbonden (connected), from verbinden (to connect). A feeling a group shares; de band (u68) is the tie between two people." },
+        { id: "nl-u99l1-buitenlander", type: "vocab", front: "de buitenlander", reading: "debuitenlander", meaning: "foreigner", example: { jp: "Hoewel hij hier geboren is, wordt hij nog vaak als buitenlander gezien, alleen omdat zijn ouders uit Turkije komen.", en: "Although he was born here, he's still often seen as a foreigner, just because his parents come from Turkey." }, accept: ["alien (foreigner)", "person from abroad", "non-native"], drill: { jp: "De buitenlander vroeg ons de weg", en: "The foreigner asked us the way" }, hint: "BUY-ten-lan-der. Plural: buitenlanders. From het buitenland (u23). Neutral on paper, but many Dutch-born people with migrant parents find it excluding." },
+      ],
+    },
+    {
+      id: "nl-u99l2",
+      unit: 99,
+      lesson: 2,
+      title: "Migration and integration",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Follow and join a discussion about migration: who comes, why, and what integration asks of newcomers and of everyone else.",
+      items: [
+        { id: "nl-u99l2-migratie", type: "vocab", front: "de migratie", reading: "demigratie", meaning: "migration", example: { jp: "Migratie is van alle tijden, maar sinds een paar jaar is de discussie erover veel harder geworden.", en: "Migration has always existed, but for a few years now the discussion about it has become much harsher." }, accept: ["immigration", "movement of people", "emigration"], drill: { jp: "De migratie naar Europa neemt toe", en: "Migration to Europe is increasing" }, hint: "mee-GHRAA-tsee — -tie is said tsee. Plural: migraties. Migreren = to migrate. Immigratie (coming in) and emigratie (leaving) are the two halves. Van alle tijden = of all ages." },
+        { id: "nl-u99l2-migrant", type: "vocab", front: "de migrant", reading: "demigrant", meaning: "migrant", example: { jp: "Veel migranten uit Polen doen zwaar werk, waarvoor weinig Nederlanders zich nog melden.", en: "Many migrants from Poland do heavy work that few Dutch people still apply for." }, accept: ["immigrant", "incomer", "migrant worker"], drill: { jp: "De migrant zoekt werk in Nederland", en: "The migrant is looking for work in the Netherlands" }, hint: "mee-GHRANT. Plural: migranten. The neutral word for anyone who moves country. Een arbeidsmigrant comes for work." },
+        { id: "nl-u99l2-asielzoeker", type: "vocab", front: "de asielzoeker", reading: "deasielzoeker", meaning: "asylum seeker", example: { jp: "Een asielzoeker moet soms maanden wachten voordat duidelijk is of hij in Nederland mag blijven.", en: "An asylum seeker sometimes has to wait months before it's clear whether he may stay in the Netherlands." }, accept: ["refugee applicant", "applicant for asylum", "person seeking asylum"], drill: { jp: "De asielzoeker kreeg een verblijfsvergunning", en: "The asylum seeker got a residence permit" }, hint: "aa-ZEEL-zoe-ker. Plural: asielzoekers. het asiel (asylum) + zoeken + -er. Once asylum is granted, the official term is statushouder. de vluchteling (u55) is the wider word." },
+        { id: "nl-u99l2-nieuwkomer", type: "vocab", front: "de nieuwkomer", reading: "denieuwkomer", meaning: "newcomer", example: { jp: "Voor nieuwkomers is het vaak even wennen dat Nederlanders meteen zeggen wat ze denken.", en: "For newcomers it often takes some getting used to that Dutch people say straight out what they think." }, accept: ["new arrival", "recent arrival", "incomer (new)"], drill: { jp: "De nieuwkomer leert snel Nederlands", en: "The newcomer is learning Dutch quickly" }, hint: "NEEW-koh-mer. Plural: nieuwkomers. nieuw + komen + -er. The term Dutch integration policy uses for recently arrived migrants." },
+        { id: "nl-u99l2-integreren", type: "vocab", front: "integreren", reading: "integreren", meaning: "to integrate", example: { jp: "Ze wil graag integreren, maar zonder werk en zonder Nederlandse vrienden is dat heel moeilijk.", en: "She'd like to integrate, but without work and without Dutch friends that's very hard." }, accept: ["integrate", "settle in", "become part of society"], drill: { jp: "Het kost tijd om te integreren", en: "It takes time to integrate" }, hint: "in-te-GHREE-ren. integreerde, heeft geïntegreerd — with a trema in the participle. Also technical: twee systemen integreren." },
+        { id: "nl-u99l2-integratie", type: "vocab", front: "de integratie", reading: "deintegratie", meaning: "integration", example: { jp: "Volgens het rapport gaat de integratie van de tweede generatie beter dan die van hun ouders.", en: "According to the report, the integration of the second generation is going better than that of their parents." }, accept: ["assimilation", "inclusion", "settling in"], drill: { jp: "De integratie gaat niet altijd makkelijk", en: "Integration doesn't always go easily" }, hint: "in-te-GHRAA-tsee. No plural. The usual word in Dutch politics; de inburgering (u79) is the official course and exam that form part of it." },
+      ],
+    },
+    {
+      id: "nl-u99l3",
+      unit: 99,
+      lesson: 3,
+      title: "Faith and places of worship",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Talk about religion respectfully: whether someone is a believer, where people pray, and what religious signs mean to them.",
+      items: [
+        { id: "nl-u99l3-religie", type: "vocab", front: "de religie", reading: "dereligie", meaning: "religion", example: { jp: "In Nederland is religie steeds minder belangrijk: ongeveer de helft van de mensen zegt geen religie te hebben.", en: "In the Netherlands religion is less and less important: about half of the people say they have no religion." }, accept: ["creed", "denomination", "belief system"], drill: { jp: "De religie van haar ouders is anders", en: "Her parents' religion is different" }, hint: "ray-LEE-ghee. Plural: religies. Adjective: religieus. Het geloof (u58) is personal faith; de religie is the system." },
+        { id: "nl-u99l3-gelovig", type: "vocab", front: "gelovig", reading: "gelovig", meaning: "religious (believing)", example: { jp: "Mijn opa is erg gelovig en gaat elke zondag naar de kerk, maar mijn ouders geloven nergens meer in.", en: "My grandad is very religious and goes to church every Sunday, but my parents don't believe in anything any more." }, accept: ["religious", "devout", "believing"], drill: { jp: "Ben jij eigenlijk gelovig", en: "Are you actually religious" }, hint: "ghe-LOH-vukh. -e form: gelovige; de gelovige = the believer. From geloven (u38). Only about faith — never 'religious' in the sense of 'regular'." },
+        { id: "nl-u99l3-bidden", type: "vocab", front: "bidden", reading: "bidden", meaning: "to pray", example: { jp: "Ze bidt elke avond voordat ze gaat slapen, ook al gaat ze bijna nooit naar de kerk.", en: "She prays every evening before she goes to sleep, even though she almost never goes to church." }, accept: ["pray", "say a prayer", "say prayers"], drill: { jp: "Ze gaan samen bidden", en: "They're going to pray together" }, hint: "BID-den. Strong verb: bad, heeft gebeden. Het gebed = the prayer. Not bieden (u39, to offer)." },
+        { id: "nl-u99l3-moskee", type: "vocab", front: "de moskee", reading: "demoskee", meaning: "mosque", example: { jp: "Elke vrijdag komen honderden mensen naar de moskee, en daarna drinken veel van hen samen thee.", en: "Every Friday hundreds of people come to the mosque, and afterwards many of them drink tea together." }, accept: ["masjid", "Muslim place of worship", "Islamic temple"], drill: { jp: "De moskee staat naast de school", en: "The mosque is next to the school" }, hint: "mos-KAY — the stress is at the end. Plural: moskeeën, with a trema (u1). The Christian building is de kerk (u7); the Jewish one is de synagoge." },
+        { id: "nl-u99l3-synagoge", type: "vocab", front: "de synagoge", reading: "desynagoge", meaning: "synagogue", example: { jp: "De Portugese synagoge in Amsterdam is meer dan driehonderd jaar oud, en er komen nog steeds mensen om te bidden.", en: "The Portuguese synagogue in Amsterdam is more than three hundred years old, and people still come there to pray." }, accept: ["temple (Jewish)", "shul", "Jewish place of worship"], drill: { jp: "De synagoge is vandaag open", en: "The synagogue is open today" }, hint: "see-naa-GHOH-ghe. Plural: synagoges. Dutch Jews often say de sjoel, from Yiddish." },
+        { id: "nl-u99l3-hoofddoek", type: "vocab", front: "de hoofddoek", reading: "dehoofddoek", meaning: "headscarf", example: { jp: "Op sommige scholen mochten meisjes vroeger geen hoofddoek dragen, maar die regel is inmiddels afgeschaft.", en: "At some schools girls used to be forbidden to wear a headscarf, but that rule has since been abolished." }, accept: ["hijab", "head covering", "headcloth"], drill: { jp: "De hoofddoek is voor haar belangrijk", en: "The headscarf is important to her" }, hint: "HOHFT-doek — two d's: hoofd + doek. Plural: hoofddoeken. het hoofd (u11) + de doek (cloth). Een hoofddoek dragen = to wear a headscarf." },
+      ],
+    },
+    {
+      id: "nl-u99l4",
+      unit: 99,
+      lesson: 4,
+      title: "Majority, minority and prejudice",
+      cefr: "B2",
+      dominantMode: "produce",
+      canDo: "Discuss how groups live together: majorities and minorities, diversity, and how prejudice and discrimination show up.",
+      items: [
+        { id: "nl-u99l4-minderheid", type: "vocab", front: "de minderheid", reading: "deminderheid", meaning: "minority", example: { jp: "Wie bij een minderheid hoort, merkt vaak dingen die de meerderheid nooit ziet.", en: "Whoever belongs to a minority often notices things the majority never sees." }, accept: ["minority group", "smaller part", "smaller group"], drill: { jp: "De minderheid moet ook gehoord worden", en: "The minority must be heard too" }, hint: "MIN-der-hayt. Plural: minderheden. From minder (u37). Een etnische minderheid = an ethnic minority. In de minderheid zijn = to be outnumbered." },
+        { id: "nl-u99l4-meerderheid", type: "vocab", front: "de meerderheid", reading: "demeerderheid", meaning: "majority", example: { jp: "Een meerderheid in de Tweede Kamer stemde voor het voorstel, maar veel mensen in het land waren het er niet mee eens.", en: "A majority in the House of Representatives voted for the proposal, but many people in the country didn't agree with it." }, accept: ["most people", "the bulk", "greater part"], drill: { jp: "De meerderheid heeft niet altijd gelijk", en: "The majority isn't always right" }, hint: "MAYR-der-hayt. Plural: meerderheden. From meer (u37). De absolute meerderheid = more than half: in de Tweede Kamer that is 76 of the 150 seats." },
+        { id: "nl-u99l4-diversiteit", type: "vocab", front: "de diversiteit", reading: "dediversiteit", meaning: "diversity", example: { jp: "Het bedrijf zegt dat het diversiteit belangrijk vindt, maar alle leidinggevenden zijn nog steeds witte mannen.", en: "The company says it considers diversity important, but all the managers are still white men." }, accept: ["variety (of people)", "heterogeneity", "plurality"], drill: { jp: "De diversiteit in de klas is groot", en: "The diversity in the class is great" }, hint: "dee-ver-see-TAYT. No plural. Divers = diverse. The usual word in debates about people at work, in schools and in the media." },
+        { id: "nl-u99l4-vooroordeel", type: "vocab", front: "het vooroordeel", reading: "hetvooroordeel", meaning: "prejudice", example: { jp: "Het vooroordeel dat migranten niet willen werken, klopt niet: de meeste mensen zoeken juist heel graag een baan.", en: "The prejudice that migrants don't want to work is wrong: most people are actually very keen to find a job." }, accept: ["bias", "preconception", "stereotype"], drill: { jp: "Het vooroordeel is moeilijk te veranderen", en: "The prejudice is hard to change" }, hint: "VOHR-ohr-deel. A het-word; plural vooroordelen. voor + het oordeel (judgement): judging before you know. Bevooroordeeld = prejudiced." },
+        { id: "nl-u99l4-discrimineren", type: "vocab", front: "discrimineren", reading: "discrimineren", meaning: "to discriminate", example: { jp: "Uit onderzoek blijkt dat werkgevers discrimineren: wie een Marokkaanse naam heeft, wordt minder vaak uitgenodigd voor een gesprek.", en: "Research shows that employers discriminate: anyone with a Moroccan name is invited to an interview less often." }, accept: ["treat unfairly", "treat unequally", "be biased against"], drill: { jp: "Het is verboden om te discrimineren", en: "It is forbidden to discriminate" }, hint: "dis-kree-mee-NEE-ren. discrimineerde, heeft gediscrimineerd. The noun is de discriminatie (u58). Article 1 of the Dutch constitution forbids it." },
+        { id: "nl-u99l4-racisme", type: "vocab", front: "het racisme", reading: "hetracisme", meaning: "racism", example: { jp: "Racisme zit niet alleen in wat mensen zeggen, maar ook in regels die sommige groepen harder raken dan andere.", en: "Racism isn't only in what people say, but also in rules that hit some groups harder than others." }, accept: ["racial prejudice", "racial discrimination", "racialism"], drill: { jp: "Het racisme in de sport is een probleem", en: "Racism in sport is a problem" }, hint: "raa-SIS-me — the c is said s. A het-word, no plural. Racistisch = racist (adjective); de racist = the person." },
+      ],
+    },
   ],
 };

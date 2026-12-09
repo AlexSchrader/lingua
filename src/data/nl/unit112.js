@@ -1,18 +1,87 @@
-// NL Unit 112 — Vocabulary 2 (B2) (slot: coverage-b2-2) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
+// NL Unit 112 — Meer en minder: verandering in maat ("more and less: change in size") — B2
+// Slot u112, coverage: the vocabulary of change in amount and scale that news and
+// policy texts run on — making things bigger or smaller, raising and lowering,
+// rises and falls, limits and how rules are tightened or eased, weighing up options.
+// u59 (stijgen, dalen, toenemen, afnemen, de groei) is the base; this unit adds the
+// transitive verbs and the nouns. de groei (u59) was already carded: used, not re-taught.
+// Refills: verkleinen, verhogen, verlagen, de toename, de afname, maximaal, minimaal,
+// aanscherpen, versoepelen, het percentage, het overschot, drastisch, de schaal.
+// het tekort went to u102 (lower slot); refilled with het percentage.
 // lang/unit/lesson are stamped in src/data/index.js.
 export const NL_UNIT112 = {
   id: "nl-u112",
   lang: "nl",
-  title: "Vocabulary 2 (B2)",
+  title: "Meer en minder: verandering in maat",
   order: 112,
   stage: "b2",
   lessons: [
-    { id: "nl-u112l1", title: "Lesson 1", locked: true },
-    { id: "nl-u112l2", title: "Lesson 2", locked: true },
-    { id: "nl-u112l3", title: "Lesson 3", locked: true },
-    { id: "nl-u112l4", title: "Lesson 4", locked: true },
+    {
+      id: "nl-u112l1",
+      unit: 112,
+      lesson: 1,
+      title: "Making it bigger or smaller",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Say that something is being enlarged, reduced, doubled, halved or expanded — and by whom.",
+      items: [
+        { id: "nl-u112l1-vergroten", type: "vocab", front: "vergroten", reading: "vergroten", meaning: "to enlarge (make bigger)", example: { jp: "Met het nieuwe beleid wil de gemeente de kans op een betaalbare woning vergroten, vooral voor jonge mensen.", en: "With the new policy the municipality wants to improve the chances of an affordable home, especially for young people." }, accept: ["enlarge", "make bigger", "magnify", "boost"], drill: { jp: "Kun je deze foto vergroten", en: "Can you enlarge this photo" }, hint: "ver-KHROH-ten (groot): vergrootte, heeft vergroot. To make bigger — a photo, a risk, a chance. het vergrootglas = magnifying glass." },
+        { id: "nl-u112l1-verkleinen", type: "vocab", front: "verkleinen", reading: "verkleinen", meaning: "to make smaller", example: { jp: "We willen de groepen in de klas verkleinen, zodat de leraar meer tijd heeft voor elke leerling.", en: "We want to make the groups in class smaller, so that the teacher has more time for each pupil." }, accept: ["scale down", "downsize", "minimize", "make smaller"], drill: { jp: "Hoe kunnen we het risico verkleinen", en: "How can we make the risk smaller" }, hint: "ver-KLAY-nen (klein): verkleinde, heeft verkleind. To make smaller: een kans, een kamer, de afstand verkleinen. het verkleinwoord = the diminutive (huisje, kopje)." },
+        { id: "nl-u112l1-verminderen", type: "vocab", front: "verminderen", reading: "verminderen", meaning: "to reduce (lessen)", example: { jp: "Als we minder vlees eten, verminderen we de uitstoot, en dat is ook nog gezonder.", en: "If we eat less meat, we reduce emissions, and it's healthier too." }, accept: ["reduce", "lessen", "diminish", "cut down on"], drill: { jp: "Ik probeer mijn suiker te verminderen", en: "I'm trying to reduce my sugar" }, hint: "ver-MIN-de-ren (minder): verminderde, heeft verminderd. Mostly transitive — you reduce something. For something getting less by itself Dutch prefers afnemen (u59)." },
+        { id: "nl-u112l1-verdubbelen", type: "vocab", front: "verdubbelen", reading: "verdubbelen", meaning: "to double", example: { jp: "Het aantal fietsers in de stad is in tien jaar verdubbeld, en dat zie je vooral bij het station.", en: "The number of cyclists in the city has doubled in ten years, and you see that especially at the station." }, accept: ["double up", "increase twofold", "multiply by two"], drill: { jp: "De prijs zal bijna verdubbelen", en: "The price will almost double" }, hint: "ver-DUB-be-len (dubbel, u87): verdubbelde. With zijn when something doubles by itself (het aantal is verdubbeld), with hebben when someone doubles it (we hebben de prijs verdubbeld)." },
+        { id: "nl-u112l1-halveren", type: "vocab", front: "halveren", reading: "halveren", meaning: "to halve", example: { jp: "Door de nieuwe machine is het werk in de fabriek gehalveerd, maar er zijn ook veel minder werknemers nodig.", en: "Thanks to the new machine the work in the factory has been halved, but far fewer employees are needed too." }, accept: ["halve", "cut in half", "reduce by half", "split in two"], drill: { jp: "We moeten de kosten halveren", en: "We have to halve the costs" }, hint: "hal-VAY-ren, an -eren verb: halveerde, heeft gehalveerd. From half: to cut in half — prices, a portion, the waiting time." },
+        { id: "nl-u112l1-uitbreiden", type: "vocab", front: "uitbreiden", reading: "uitbreiden", meaning: "to expand (extend)", example: { jp: "Het bedrijf wil uitbreiden naar Duitsland, maar eerst moet het genoeg personeel vinden.", en: "The company wants to expand into Germany, but first it has to find enough staff." }, accept: ["expand", "extend", "broaden", "add to"], drill: { jp: "De gemeente wil het park uitbreiden", en: "The municipality wants to extend the park" }, hint: "OUT-bray-den, separable: breidde uit, heeft uitgebreid. To expand or extend — a business, a house, your vocabulary. The participle uitgebreid also means extensive, detailed: een uitgebreid ontbijt." },
+      ],
+    },
+    {
+      id: "nl-u112l2",
+      unit: 112,
+      lesson: 2,
+      title: "Rises and falls",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Follow a news report on rising and falling figures — prices raised or lowered, a rise, a fall, an increase, a decrease.",
+      items: [
+        { id: "nl-u112l2-verhogen", type: "vocab", front: "verhogen", reading: "verhogen", meaning: "to raise (a level)", example: { jp: "De regering wil het minimumloon verhogen, maar werkgevers zijn bang dat er daardoor banen verdwijnen.", en: "The government wants to raise the minimum wage, but employers are afraid that jobs will disappear as a result." }, accept: ["raise", "put up", "heighten", "hike"], drill: { jp: "De school wil het niveau verhogen", en: "The school wants to raise the standard" }, hint: "ver-HOH-khen (hoog): verhoogde, heeft verhoogd. To raise a level someone controls: de prijs, de huur, de snelheid. de verhoging = the increase." },
+        { id: "nl-u112l2-verlagen", type: "vocab", front: "verlagen", reading: "verlagen", meaning: "to lower (a level)", example: { jp: "De supermarkt heeft de prijzen van groente verlaagd, zodat gezond eten voor iedereen betaalbaar blijft.", en: "The supermarket has lowered the prices of vegetables, so that healthy food stays affordable for everyone." }, accept: ["lower", "bring down", "mark down", "turn down (a level)"], drill: { jp: "Kunt u de temperatuur verlagen", en: "Could you lower the temperature" }, hint: "ver-LAA-khen (laag): verlaagde, heeft verlaagd. The opposite of verhogen: de prijs, de belasting, de maximumsnelheid verlagen." },
+        { id: "nl-u112l2-stijging", type: "vocab", front: "de stijging", reading: "destijging", meaning: "rise (in a figure)", example: { jp: "De stijging van de huren is zo groot dat veel studenten geen kamer meer kunnen betalen.", en: "The rise in rents is so big that many students can no longer afford a room." }, accept: ["rise", "uptick", "upturn", "upswing"], drill: { jp: "De stijging van de prijzen gaat door", en: "The rise in prices is continuing" }, hint: "STAY-khing (stijgen, u59). Plural stijgingen. A rise in a figure: prices, temperature, sea level. Een stijging van tien procent." },
+        { id: "nl-u112l2-daling", type: "vocab", front: "de daling", reading: "dedaling", meaning: "fall (decline)", example: { jp: "Na een lange daling van het aantal geboortes zien we dit jaar weer een kleine stijging.", en: "After a long fall in the number of births, this year we're seeing a small rise again." }, accept: ["decline", "drop", "downturn", "dip"], drill: { jp: "De daling van de rente is goed nieuws", en: "The fall in interest rates is good news" }, hint: "DAA-ling (dalen, u59). Plural dalingen. A fall in a figure, the counterpart of de stijging. Also a plane's descent: de daling is ingezet." },
+        { id: "nl-u112l2-toename", type: "vocab", front: "de toename", reading: "detoename", meaning: "increase (noun)", example: { jp: "De toename van het aantal toeristen is goed voor de winkels, maar de bewoners klagen over overlast.", en: "The increase in tourists is good for the shops, but residents complain about the nuisance." }, accept: ["gain", "upsurge", "increment", "rise in numbers"], drill: { jp: "De toename van verkeer is een probleem", en: "The increase in traffic is a problem" }, hint: "TOO-naa-me (toenemen, u59). Plural toenames. A rise in number or amount, slightly more formal than de stijging, and used for things that grow by themselves." },
+        { id: "nl-u112l2-afname", type: "vocab", front: "de afname", reading: "deafname", meaning: "decrease (noun)", example: { jp: "De afname van het aantal leerlingen betekent dat de school volgend jaar misschien moet sluiten.", en: "The decrease in the number of pupils means the school may have to close next year." }, accept: ["reduction", "dwindling", "falling-off", "drop-off"], drill: { jp: "De afname is kleiner dan verwacht", en: "The decrease is smaller than expected" }, hint: "AF-naa-me (afnemen, u59). Plural afnames. A decrease, the opposite of de toename. Also the purchase of goods (bij afname van tien stuks) and the taking of a test (de afname van het examen)." },
+      ],
+    },
+    {
+      id: "nl-u112l3",
+      unit: 112,
+      lesson: 3,
+      title: "Limits: tightening and easing",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Talk about limits — at most, at least, a restriction — and about rules being tightened or relaxed.",
+      items: [
+        { id: "nl-u112l3-beperken", type: "vocab", front: "beperken", reading: "beperken", meaning: "to limit (restrict)", example: { jp: "Om de uitstoot te beperken, mogen oude auto's niet meer in het centrum komen.", en: "To limit emissions, old cars are no longer allowed into the centre." }, accept: ["limit", "restrict", "curb", "confine"], drill: { jp: "Ik wil mijn uitgaven beperken", en: "I want to limit my spending" }, hint: "be-PER-ken: beperkte, heeft beperkt. To limit or restrict: de kosten, de schade, de toegang beperken. beperkt = limited: een beperkt aantal plaatsen." },
+        { id: "nl-u112l3-beperking", type: "vocab", front: "de beperking", reading: "debeperking", meaning: "limitation (also: disability)", example: { jp: "Mensen met een beperking vinden vaak moeilijk werk, ook al willen ze heel graag.", en: "People with a disability often find it hard to get work, even though they'd very much like to." }, accept: ["limitation", "restriction", "constraint", "disability"], drill: { jp: "De beperking geldt alleen in het weekend", en: "The restriction only applies at weekends" }, hint: "be-PER-king. Plural beperkingen. A limitation or restriction (de beperkingen van een onderzoek), and today's neutral word for a disability: mensen met een lichamelijke beperking." },
+        { id: "nl-u112l3-maximaal", type: "vocab", front: "maximaal", reading: "maximaal", meaning: "maximum (no more than)", example: { jp: "U mag maximaal twee tassen meenemen in het vliegtuig; voor een derde tas betaalt u meer.", en: "You may take at most two bags on the plane; for a third bag you pay more." }, accept: ["max", "up to", "no more than", "at the very most"], drill: { jp: "De film duurt maximaal twee uur", en: "The film lasts two hours at most" }, hint: "mak-see-MAAL, stress at the end. As an adverb: at most, no more than (maximaal vijftig per uur). As an adjective, -e form: de maximale snelheid. het maximum = the maximum." },
+        { id: "nl-u112l3-minimaal", type: "vocab", front: "minimaal", reading: "minimaal", meaning: "minimum (no less than)", example: { jp: "Voor deze baan heb je minimaal drie jaar ervaring nodig, en je moet goed Engels spreken.", en: "For this job you need at least three years' experience, and you must speak good English." }, accept: ["min", "no less than", "at the very least", "minimal"], drill: { jp: "Slaap minimaal zeven uur per nacht", en: "Sleep at least seven hours a night" }, hint: "mee-nee-MAAL. As an adverb: at least, no less than — a more formal minstens (u53). As an adjective: minimal, -e form een minimale kans. het minimum = the minimum." },
+        { id: "nl-u112l3-aanscherpen", type: "vocab", front: "aanscherpen", reading: "aanscherpen", meaning: "to tighten (rules)", example: { jp: "Na het ongeluk besloot de regering de regels voor vuurwerk aan te scherpen, want er waren elk jaar meer gewonden.", en: "After the accident the government decided to tighten the rules on fireworks, because there were more injured people every year." }, accept: ["tighten", "toughen", "make stricter", "sharpen"], drill: { jp: "De politie wil de controle aanscherpen", en: "The police want to tighten checks" }, hint: "AAN-skher-pen (scherp = sharp), separable: scherpte aan, heeft aangescherpt. To tighten or toughen rules, checks, a law. Opposite: versoepelen." },
+        { id: "nl-u112l3-versoepelen", type: "vocab", front: "versoepelen", reading: "versoepelen", meaning: "to ease (rules)", example: { jp: "Omdat de situatie beter is, gaat de regering de maatregelen versoepelen, maar niet alles mag meteen weer.", en: "Because the situation has improved, the government is going to ease the measures, but not everything is allowed again straight away." }, accept: ["ease", "loosen", "make less strict", "slacken"], drill: { jp: "De bank gaat de regels versoepelen", en: "The bank is going to relax the rules" }, hint: "ver-SOO-pe-len (soepel = supple, flexible): versoepelde, heeft versoepeld. To relax or ease rules — a word every Dutch speaker heard daily during the pandemic. Opposite: aanscherpen." },
+      ],
+    },
+    {
+      id: "nl-u112l4",
+      unit: 112,
+      lesson: 4,
+      title: "Weighing up: attempts, percentages and scale",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Weigh up options, talk about an attempt, a percentage or a surplus, and say how drastic or large-scale a change is.",
+      items: [
+        { id: "nl-u112l4-afwegen", type: "vocab", front: "afwegen", reading: "afwegen", meaning: "to weigh up", example: { jp: "Je moet de voordelen en de nadelen goed afwegen voordat je een huis koopt.", en: "You have to weigh up the advantages and disadvantages carefully before you buy a house." }, accept: ["weigh up", "weigh against each other", "consider carefully", "weigh the pros and cons"], drill: { jp: "Ik moet alles nog even afwegen", en: "I still need to weigh everything up" }, hint: "AF-way-khen, separable and irregular like wegen: woog af, heeft afgewogen. To weigh options against each other; literally also to weigh out (200 gram meel afwegen). de afweging = the trade-off." },
+        { id: "nl-u112l4-poging", type: "vocab", front: "de poging", reading: "depoging", meaning: "attempt", example: { jp: "Na drie mislukte pogingen haalde ze eindelijk haar rijbewijs, en nu rijdt ze elke dag naar haar werk.", en: "After three failed attempts she finally got her driving licence, and now she drives to work every day." }, accept: ["attempt", "effort", "shot at it", "endeavor"], drill: { jp: "De poging was helaas niet genoeg", en: "Unfortunately the attempt wasn't enough" }, hint: "POH-khing (from pogen, a formal word for proberen). Plural pogingen. een poging doen = to make an attempt; een laatste poging = a last attempt." },
+        { id: "nl-u112l4-percentage", type: "vocab", front: "het percentage", reading: "hetpercentage", meaning: "percentage", example: { jp: "Het percentage leerlingen dat slaagt, is dit jaar iets lager dan vorig jaar, maar het is nog steeds hoog.", en: "The percentage of pupils who pass is slightly lower this year than last year, but it is still high." }, accept: ["rate", "share in percent", "proportion (in percent)"], drill: { jp: "Het percentage is niet erg hoog", en: "The percentage is not very high" }, hint: "per-sen-TAA-zhe — the g is the soft French zh, as in garage. Plural percentages. A share in hundredths: een hoog percentage. het procent is the unit itself (tien procent); het percentage is the figure as a whole." },
+        { id: "nl-u112l4-overschot", type: "vocab", front: "het overschot", reading: "hetoverschot", meaning: "surplus", example: { jp: "Op dagen met veel zon is er soms een overschot aan stroom, en dan is die bijna gratis.", en: "On very sunny days there is sometimes a surplus of electricity, and then it is almost free." }, accept: ["excess", "leftover", "remainder", "glut"], drill: { jp: "Het overschot geven we aan de buren", en: "We give the surplus to the neighbours" }, hint: "OH-ver-skhot. Plural overschotten. A surplus of money, food or energy: een overschot op de begroting. The opposite of het tekort (u102)." },
+        { id: "nl-u112l4-drastisch", type: "vocab", front: "drastisch", reading: "drastisch", meaning: "drastic", example: { jp: "De regering wil de uitstoot drastisch verminderen, maar volgens veel bedrijven gaat dat te snel.", en: "The government wants to cut emissions drastically, but according to many companies that is going too fast." }, accept: ["radical", "severe", "sweeping", "far-reaching"], drill: { jp: "De prijzen zijn drastisch gestegen", en: "Prices have risen drastically" }, hint: "DRAS-tees: -isch is \"ees\". -e form: een drastische maatregel. Far-reaching, radical — of measures and changes, rarely of people." },
+        { id: "nl-u112l4-schaal", type: "vocab", front: "de schaal", reading: "deschaal", meaning: "scale", example: { jp: "Op grote schaal worden er nu zonnepanelen gebruikt, terwijl dat tien jaar geleden nog heel duur was.", en: "Solar panels are now used on a large scale, whereas ten years ago that was still very expensive." }, accept: ["magnitude", "proportion", "order of magnitude", "dimensions"], drill: { jp: "De schaal van het project is groot", en: "The scale of the project is large" }, hint: "SKHAAL. Plural schalen. Scale: op grote schaal = on a large scale; de schaal van een kaart. Also a dish or bowl (een schaal met fruit) and the shell of an egg or nut." },
+      ],
+    },
   ],
 };

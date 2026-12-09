@@ -9,7 +9,9 @@
 // STANDARD DUTCH AS WRITTEN AND SPOKEN IN THE NETHERLANDS. Belgian (Flemish)
 // usage is real and official, but one corpus needs one norm. Where Flanders
 // commonly says something different (gsm vs mobiel, goesting, ge/gij), say so in
-// the `hint` — never as a second card.
+// the `hint` — never as a second card. ONE exception: the B2 register unit u109
+// ("Vlaams en Nederlands") cards Flemish words on purpose, glossed "(Flemish) …",
+// so a B2 learner can understand Belgian speakers. Nowhere else.
 //
 // ─────────────────────────────────────────────────────────────────────────────
 // AUTHORING CONVENTIONS FOR DUTCH — binding on ALL nl units, every block, every band.

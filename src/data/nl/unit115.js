@@ -1,18 +1,84 @@
-// NL Unit 115 — Vocabulary 5 (B2) (slot: coverage-b2-5) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
+// NL Unit 115 — Aarde en natuurgeweld ("Earth and the violence of nature") — B2
+// Slot u115 (coverage-b2-5). Storms and thunder, the tides and high water, the
+// earth moving, and disaster response. Already carded and used freely here:
+// de vulkaan, de droogte, de golf, de dijk, de overstroming, de hittegolf,
+// de schade, het slachtoffer, de waarschuwing. Allocation words eb and vloed are
+// carded with their article (de eb, de vloed) per unit1.js rule 1.
 // lang/unit/lesson are stamped in src/data/index.js.
 export const NL_UNIT115 = {
   id: "nl-u115",
   lang: "nl",
-  title: "Vocabulary 5 (B2)",
+  title: "Aarde en natuurgeweld",
   order: 115,
   stage: "b2",
   lessons: [
-    { id: "nl-u115l1", title: "Lesson 1", locked: true },
-    { id: "nl-u115l2", title: "Lesson 2", locked: true },
-    { id: "nl-u115l3", title: "Lesson 3", locked: true },
-    { id: "nl-u115l4", title: "Lesson 4", locked: true },
+    {
+      id: "nl-u115l1",
+      unit: 115,
+      lesson: 1,
+      title: "Storms, thunder and lightning",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Describe severe weather — a storm, a thunderstorm, hail or a hurricane — and what it did.",
+      items: [
+        { id: "nl-u115l1-storm", type: "vocab", front: "de storm", reading: "destorm", meaning: "storm", example: { jp: "Tijdens de storm zijn er in het hele land bomen op de weg gevallen, waardoor veel treinen niet reden.", en: "During the storm trees fell onto the roads all over the country, so many trains didn't run." }, accept: ["gale", "windstorm", "tempest"], drill: { jp: "De storm duurde de hele nacht", en: "The storm lasted all night" }, hint: "STORM, short o, r in the throat. A de-word; plural stormen. Stormachtig = stormy. In weather reports a storm is wind force 9 or more, and the warnings come as code geel, oranje or rood." },
+        { id: "nl-u115l1-onweer", type: "vocab", front: "het onweer", reading: "hetonweer", meaning: "thunderstorm", example: { jp: "Toen het onweer begon, lagen we nog op het strand, dus we zijn zo snel mogelijk naar de auto gerend.", en: "When the thunderstorm started we were still lying on the beach, so we ran to the car as fast as we could." }, accept: ["thunder storm", "electrical storm", "thunder and lightning"], drill: { jp: "Het onweer was heel dichtbij", en: "The thunderstorm was very close" }, hint: "ON-wayr, stress on ON. A het-word, rarely plural; een onweersbui = a thundery shower. On- is the negative prefix (as in onaardig): literally 'un-weather'. Het onweert = there's a thunderstorm." },
+        { id: "nl-u115l1-bliksem", type: "vocab", front: "de bliksem", reading: "debliksem", meaning: "lightning", example: { jp: "Bij onweer moet je nooit onder een boom gaan staan, want de bliksem slaat vaak juist in hoge bomen in.", en: "In a thunderstorm you should never stand under a tree, because lightning often strikes tall trees in particular." }, accept: ["lightning bolt", "flash of lightning", "bolt"], drill: { jp: "We zagen de bliksem boven zee", en: "We saw the lightning over the sea" }, hint: "BLIK-sum. A de-word, no everyday plural. Inslaan = to strike: de bliksem sloeg in. Bliksemsnel = lightning-fast. Count the seconds between de bliksem and de donder, divide by three: that's the distance in kilometres." },
+        { id: "nl-u115l1-donder", type: "vocab", front: "de donder", reading: "dedonder", meaning: "thunder", example: { jp: "Het kind werd wakker van de donder, en daarna durfde ze niet meer alleen te slapen.", en: "The child was woken by the thunder, and after that she didn't dare to sleep alone any more." }, accept: ["thunderclap", "peal of thunder", "rumble"], drill: { jp: "De donder klonk heel hard", en: "The thunder sounded very loud" }, hint: "DON-der, short o. A de-word, no plural. Donderen = to thunder: het dondert. Donderdag is named after Donar, the Germanic god of thunder (Thor) — just like English Thursday." },
+        { id: "nl-u115l1-hagel", type: "vocab", front: "de hagel", reading: "dehagel", meaning: "hail", example: { jp: "In de zomer kan er na een warme dag plotseling hagel vallen, en dan is de schade aan auto's soms groot.", en: "In summer hail can suddenly fall after a warm day, and then the damage to cars is sometimes considerable." }, accept: ["hailstones", "hailstorm", "hail shower"], drill: { jp: "De hagel viel op de auto", en: "The hail fell on the car" }, hint: "HAA-khul, throat g. A de-word, no plural; een hagelsteen = a hailstone. Het hagelt = it's hailing. The chocolate sprinkles on Dutch bread, hagelslag, are named after it." },
+        { id: "nl-u115l1-orkaan", type: "vocab", front: "de orkaan", reading: "deorkaan", meaning: "hurricane", example: { jp: "De orkaan heeft op de eilanden veel huizen verwoest, maar gelukkig waren de meeste mensen op tijd vertrokken.", en: "The hurricane destroyed many houses on the islands, but fortunately most people had left in time." }, accept: ["cyclone", "tropical storm", "typhoon"], drill: { jp: "De orkaan trekt naar het noorden", en: "The hurricane is moving north" }, hint: "or-KAAN, long aa, stress at the end. A de-word; plural orkanen. Windkracht 12, the top of the scale. Orkaankracht = hurricane force. Sint Maarten, in the Caribbean part of the Kingdom, was hit hard by one in 2017." },
+      ],
+    },
+    {
+      id: "nl-u115l2",
+      unit: 115,
+      lesson: 2,
+      title: "Tides, storm surges and high water",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Understand talk about the tides and high water, and explain why the Dutch coast needs its defences.",
+      items: [
+        { id: "nl-u115l2-getij", type: "vocab", front: "het getij", reading: "hetgetij", meaning: "tide", example: { jp: "Wie met een boot de zee op gaat, moet het getij goed kennen, want bij laag water kom je de haven niet uit.", en: "Anyone who takes a boat out to sea has to know the tide well, because at low water you can't get out of the harbor." }, accept: ["tides", "ebb and flow", "tidal movement"], drill: { jp: "Het getij verandert twee keer per dag", en: "The tide changes twice a day" }, hint: "khuh-TAY, ij = 'ay'. A het-word; plural getijden. Het tij means the same and lives on in sayings: het tij keren = to turn the tide. Twice a day: de eb en de vloed." },
+        { id: "nl-u115l2-eb", type: "vocab", front: "de eb", reading: "deeb", meaning: "low tide (ebb)", example: { jp: "Bij eb kun je in Zeeland ver over het zand lopen, maar je moet terug zijn voordat het water weer stijgt.", en: "At low tide in Zeeland you can walk a long way over the sand, but you have to be back before the water rises again." }, accept: ["ebb", "ebb tide", "low water"], drill: { jp: "De eb begint om drie uur", en: "Low tide starts at three o'clock" }, hint: "EP, short e, final b = p. A de-word, but mostly said without the article: bij eb, het is eb. Eb en vloed = the tides. English ebb is the same old word." },
+        { id: "nl-u115l2-vloed", type: "vocab", front: "de vloed", reading: "devloed", meaning: "high tide (flood tide)", example: { jp: "Bij vloed komt het water tot aan de duinen, dus ga niet te dicht bij de zee liggen.", en: "At high tide the water comes right up to the dunes, so don't lie down too close to the sea." }, accept: ["flood tide", "rising tide", "high water"], drill: { jp: "De vloed komt vandaag pas laat", en: "High tide only comes late today" }, hint: "VLOOT, oe = oo, final d = t. A de-word, mostly without article: bij vloed. Also an old word for a flood (de stormvloed), but the everyday word for a flood is de overstroming." },
+        { id: "nl-u115l2-stormvloed", type: "vocab", front: "de stormvloed", reading: "destormvloed", meaning: "storm surge", example: { jp: "Na de stormvloed van 1953 heeft Nederland de dijken veel hoger gemaakt, zodat het niet nog eens kan gebeuren.", en: "After the storm surge of 1953 the Netherlands made the dikes much higher, so that it can't happen again." }, accept: ["surge", "storm tide", "tidal surge"], drill: { jp: "De stormvloed kwam midden in de nacht", en: "The storm surge came in the middle of the night" }, hint: "STORM-vloot. A de-word; plural stormvloeden. De storm + de vloed: the wind pushes the sea up against the coast. The 1953 disaster in Zeeland (de Watersnoodramp) led to the Deltawerken." },
+        { id: "nl-u115l2-vloedgolf", type: "vocab", front: "de vloedgolf", reading: "devloedgolf", meaning: "tidal wave (tsunami)", example: { jp: "Na de aardbeving in zee kwam er een vloedgolf van meters hoog, die hele dorpen aan de kust heeft verwoest.", en: "After the earthquake at sea came a tidal wave several meters high, which destroyed whole villages on the coast." }, accept: ["tsunami", "giant wave", "huge wave"], drill: { jp: "De vloedgolf kwam zonder waarschuwing", en: "The tidal wave came without warning" }, hint: "VLOOT-kholf. A de-word like de golf (wave); plural vloedgolven. De tsunami is said too. Also figurative: een vloedgolf aan e-mails = a flood of emails." },
+        { id: "nl-u115l2-waterstand", type: "vocab", front: "de waterstand", reading: "dewaterstand", meaning: "water level", example: { jp: "Omdat het in Duitsland veel heeft geregend, stijgt de waterstand van de Rijn nu snel.", en: "Because it has rained a lot in Germany, the water level of the Rhine is now rising fast." }, accept: ["river level", "height of the water", "level of the water"], drill: { jp: "De waterstand is weer gedaald", en: "The water level has dropped again" }, hint: "WAA-ter-stant, final d = t. A de-word; plural waterstanden. Het water + de stand (position). Hoge waterstand = high water; the big rivers are measured at fixed points all day long." },
+      ],
+    },
+    {
+      id: "nl-u115l3",
+      unit: 115,
+      lesson: 3,
+      title: "When the earth moves",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Report an earthquake, an eruption or a landslide and the damage it left behind.",
+      items: [
+        { id: "nl-u115l3-aardbeving", type: "vocab", front: "de aardbeving", reading: "deaardbeving", meaning: "earthquake", example: { jp: "In Groningen hebben veel huizen schade door aardbevingen, en de bewoners zijn boos dat het herstel zo lang duurt.", en: "In Groningen many houses are damaged by earthquakes, and the residents are angry that the repairs take so long." }, accept: ["quake", "tremor", "seismic shock"], drill: { jp: "Ik voelde de aardbeving in bed", en: "I felt the earthquake in bed" }, hint: "AART-bay-ving. A de-word; plural aardbevingen. De aarde + beven (to tremble). In Groningen they are caused by decades of gas extraction — a long political row." },
+        { id: "nl-u115l3-uitbarsting", type: "vocab", front: "de uitbarsting", reading: "deuitbarsting", meaning: "eruption", example: { jp: "Door de uitbarsting van een vulkaan op IJsland konden in 2010 bijna een week lang geen vliegtuigen boven grote delen van Europa vliegen.", en: "Because of the eruption of a volcano in Iceland, in 2010 planes couldn't fly over large parts of Europe for almost a week." }, accept: ["volcanic eruption", "outburst", "blast"], drill: { jp: "De uitbarsting was van ver te zien", en: "The eruption could be seen from far away" }, hint: "UIT-bar-sting, ui has no English equivalent. A de-word; plural uitbarstingen. From uitbarsten = to burst out. Also of feelings: een uitbarsting van woede = an outburst of anger." },
+        { id: "nl-u115l3-lawine", type: "vocab", front: "de lawine", reading: "delawine", meaning: "avalanche", example: { jp: "Na veel verse sneeuw is de kans op een lawine groot, dus je moet dan goed naar de waarschuwingen luisteren.", en: "After a lot of fresh snow the risk of an avalanche is high, so you have to listen carefully to the warnings." }, accept: ["snowslide", "snow slide", "slide of snow"], drill: { jp: "De lawine nam drie huizen mee", en: "The avalanche swept away three houses" }, hint: "lah-WEE-nuh. A de-word; plural lawines. Also figurative: een lawine van klachten = an avalanche of complaints." },
+        { id: "nl-u115l3-aardverschuiving", type: "vocab", front: "de aardverschuiving", reading: "deaardverschuiving", meaning: "landslide", example: { jp: "Door de zware regen kwam er een aardverschuiving, waardoor de weg naar het dorp weken dicht was.", en: "The heavy rain caused a landslide, which closed the road to the village for weeks." }, accept: ["landslip", "mudslide", "earth slide"], drill: { jp: "De aardverschuiving begon na de regen", en: "The landslide started after the rain" }, hint: "AART-fer-skhui-ving. A de-word; plural aardverschuivingen. De aarde + verschuiven (to shift). Also in politics: de verkiezing was een aardverschuiving = a landslide." },
+        { id: "nl-u115l3-instorten", type: "vocab", front: "instorten", reading: "instorten", meaning: "to collapse", example: { jp: "Bij de aardbeving zijn honderden huizen ingestort, omdat ze niet sterk genoeg waren gebouwd.", en: "In the earthquake hundreds of houses collapsed, because they hadn't been built strongly enough." }, accept: ["collapse", "cave in", "fall down", "crumble"], drill: { jp: "Het oude huis kan elk moment instorten", en: "The old house could collapse at any moment" }, hint: "IN-stor-tuh. Separable, and takes zijn: het dak stortte in, de brug is ingestort. Also of people: hij is helemaal ingestort = he broke down completely." },
+        { id: "nl-u115l3-puin", type: "vocab", front: "het puin", reading: "hetpuin", meaning: "rubble", example: { jp: "De hulpverleners zochten de hele nacht in het puin naar mensen die nog leefden.", en: "The rescue workers searched the rubble all night for people who were still alive." }, accept: ["debris", "ruins", "wreckage"], drill: { jp: "Het puin lag overal op straat", en: "The rubble lay all over the street" }, hint: "PUIN, ui as in huis. A het-word, no plural. In puin = in ruins, also of plans: mijn plannen liggen in puin. Puinruimen = clearing up the mess." },
+      ],
+    },
+    {
+      id: "nl-u115l4",
+      unit: 115,
+      lesson: 4,
+      title: "Disaster, evacuation and help",
+      cefr: "B2",
+      dominantMode: "produce",
+      canDo: "Explain how a country responds to a disaster: evacuating people, emergency measures and aid workers.",
+      items: [
+        { id: "nl-u115l4-ramp", type: "vocab", front: "de ramp", reading: "deramp", meaning: "disaster", example: { jp: "Na de ramp kwam er geld uit de hele wereld binnen, maar het duurde jaren voordat alles weer normaal was.", en: "After the disaster money poured in from all over the world, but it took years before everything was normal again." }, accept: ["catastrophe", "calamity", "tragedy"], drill: { jp: "De ramp was groot nieuws", en: "The disaster was big news" }, hint: "RAMP, short a. A de-word; plural rampen. Rampzalig = disastrous. A false friend: an English ramp is de oprit or de helling." },
+        { id: "nl-u115l4-natuurramp", type: "vocab", front: "de natuurramp", reading: "denatuurramp", meaning: "natural disaster", example: { jp: "Door de klimaatverandering komen natuurrampen zoals overstromingen en hittegolven steeds vaker voor.", en: "Because of climate change, natural disasters such as floods and heatwaves are happening more and more often." }, accept: ["natural catastrophe", "natural calamity", "act of nature"], drill: { jp: "De natuurramp was op het nieuws", en: "The natural disaster was on the news" }, hint: "naa-TUUR-ramp, Dutch u. A de-word like de ramp; plural natuurrampen. De natuur + de ramp: caused by nature, not by people (that would be een ongeluk)." },
+        { id: "nl-u115l4-evacueren", type: "vocab", front: "evacueren", reading: "evacueren", meaning: "to evacuate", example: { jp: "Toen het water bleef stijgen, besloot de burgemeester het hele dorp te evacueren.", en: "When the water kept rising, the mayor decided to evacuate the whole village." }, accept: ["evacuate", "clear out", "move people to safety"], drill: { jp: "De politie moest de school evacueren", en: "The police had to evacuate the school" }, hint: "ay-vah-ku-AY-ruh, Dutch u. Regular: evacueerde, geëvacueerd — note the trema. De evacuatie = the evacuation." },
+        { id: "nl-u115l4-noodtoestand", type: "vocab", front: "de noodtoestand", reading: "denoodtoestand", meaning: "state of emergency", example: { jp: "Tijdens de noodtoestand mocht niemand de stad in of uit, behalve de hulpverleners.", en: "During the state of emergency nobody was allowed into or out of the city, except the aid workers." }, accept: ["national emergency", "state of crisis", "emergency rule"], drill: { jp: "De noodtoestand duurt nog een week", en: "The state of emergency lasts another week" }, hint: "NOAT-too-stant, final d = t. A de-word. De nood (need, distress) + de toestand (state). De regering roept de noodtoestand uit = declares a state of emergency." },
+        { id: "nl-u115l4-verwoesten", type: "vocab", front: "verwoesten", reading: "verwoesten", meaning: "to devastate", example: { jp: "De brand heeft in een paar uur het hele bos verwoest, en het zal jaren duren voordat er weer bomen staan.", en: "The fire devastated the whole forest in a few hours, and it will take years before there are trees again." }, accept: ["destroy", "wreck", "lay waste"], drill: { jp: "De storm kan het dorp verwoesten", en: "The storm could devastate the village" }, hint: "fer-WOES-tuh, oe = oo. Regular: verwoestte, verwoest. Related to woest (wild) and de woestijn (desert). De verwoesting = the devastation." },
+        { id: "nl-u115l4-hulpverlener", type: "vocab", front: "de hulpverlener", reading: "dehulpverlener", meaning: "aid worker", example: { jp: "De hulpverleners werkten dag en nacht door, ook al waren ze zelf heel erg moe.", en: "The aid workers kept going day and night, even though they were very tired themselves." }, accept: ["rescuer", "relief worker", "rescue worker", "first responder"], drill: { jp: "De hulpverlener bracht water en eten", en: "The aid worker brought water and food" }, hint: "HULP-fer-lay-ner. A de-word; plural hulpverleners. De hulp + verlenen (to give, grant). Covers ambulance and fire crews and aid workers — and in daily speech also social workers." },
+      ],
+    },
   ],
 };

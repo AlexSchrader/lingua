@@ -1,18 +1,88 @@
-// NL Unit 107 — Grammar 10 — formal written structures (slot: grammar-10) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
+// NL Unit 107 — Grammatica 10: formele schrijftaal ("Formal written Dutch") — B2
+// Slot u107, Grammar 10. The register of letters from the gemeente, the insurer,
+// the landlord and the employer: formal connectives for cause and consequence
+// (derhalve, dientengevolge), purpose and means (teneinde, middels), "concerning"
+// (aangaande, inzake, omtrent, betreffende…), and the stock phrases of an official
+// letter. Grammar has no item type, so the cards are those words; the examples
+// carry the patterns — inversion after a fronted connective, verb-final after
+// hetgeen, te + infinitive after teneinde, trachten and dienen.
+// aldus (u70), geachte, hoogachtend, naar aanleiding van (u72), bij voorbaat and
+// desgewenst (u73) are taught — used, not re-carded.
 // lang/unit/lesson are stamped in src/data/index.js.
 export const NL_UNIT107 = {
   id: "nl-u107",
   lang: "nl",
-  title: "Grammar 10 — formal written structures",
+  title: "Grammatica 10: formele schrijftaal",
   order: 107,
   stage: "b2",
   lessons: [
-    { id: "nl-u107l1", title: "Lesson 1", locked: true },
-    { id: "nl-u107l2", title: "Lesson 2", locked: true },
-    { id: "nl-u107l3", title: "Lesson 3", locked: true },
-    { id: "nl-u107l4", title: "Lesson 4", locked: true },
+    {
+      id: "nl-u107l1",
+      unit: 107,
+      lesson: 1,
+      title: "Therefore and as a result",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Read official reasons and consequences — derhalve, dientengevolge, ten gevolge van, op grond van, hetgeen — and know what a letter is telling you.",
+      items: [
+        { id: "nl-u107l1-derhalve", type: "vocab", front: "derhalve", reading: "derhalve", meaning: "therefore (formal)", example: { jp: "Uw aanvraag is na de deadline ontvangen; wij kunnen deze derhalve niet in behandeling nemen.", en: "Your application was received after the deadline; we are therefore unable to process it." }, accept: ["therefore", "hence", "accordingly", "for that reason"], drill: { jp: "Wij kunnen derhalve niets doen", en: "We are therefore unable to do anything" }, hint: "der-HAL-ve — written Dutch for daarom or dus. It usually sits after the verb (wij kunnen derhalve …); at the start it causes inversion: Derhalve KUNNEN wij …" },
+        { id: "nl-u107l1-dientengevolge", type: "vocab", front: "dientengevolge", reading: "dientengevolge", meaning: "as a consequence (formal)", example: { jp: "De storing duurde drie uur; dientengevolge reden er de hele middag geen treinen.", en: "The fault lasted three hours; as a consequence no trains ran all afternoon." }, accept: ["consequently", "as a consequence", "in consequence", "as a result of this"], drill: { jp: "Dientengevolge is de vergadering verzet", en: "Consequently the meeting has been moved" }, hint: "DEEN-ten-khe-vol-khe — 'as a consequence of that' (het gevolg, u52). Very formal; inversion follows. In speech: daardoor (u29) or dus." },
+        { id: "nl-u107l1-tengevolgevan", type: "vocab", front: "ten gevolge van", reading: "tengevolgevan", meaning: "as a result of", example: { jp: "Ten gevolge van de staking rijden er vandaag geen bussen, en ook de metro rijdt minder vaak.", en: "As a result of the strike there are no buses today, and the metro runs less often too." }, accept: ["as a result of", "owing to", "in consequence of", "due to"], drill: { jp: "Hij overleed ten gevolge van een ongeluk", en: "He died as a result of an accident" }, hint: "ten khe-VOL-khe van — followed by a noun. Formal: news, reports, police statements. In speech: door or vanwege (u29)." },
+        { id: "nl-u107l1-opgrondvan", type: "vocab", front: "op grond van", reading: "opgrondvan", meaning: "on the grounds of", example: { jp: "Op grond van de nieuwe gegevens heeft de minister besloten de maatregel te verlengen.", en: "On the basis of the new data the minister has decided to extend the measure." }, accept: ["on the grounds of", "on the basis of", "based on", "by virtue of"], drill: { jp: "Ze is gekozen op grond van ervaring", en: "She was chosen on the basis of experience" }, hint: "op KHRONT van — de grond (ground). Followed by a noun: op grond van de wet. Written and legal Dutch; in speech: vanwege or op basis van." },
+        { id: "nl-u107l1-hetgeen", type: "vocab", front: "hetgeen", reading: "hetgeen", meaning: "which (formal: refers to a whole clause)", example: { jp: "De premie stijgt volgend jaar met tien procent, hetgeen voor veel gezinnen een probleem zal zijn.", en: "The premium will rise by ten percent next year, which will be a problem for many families." }, accept: ["which", "that which", "something which", "the thing that"], drill: { jp: "Dat is precies hetgeen ik bedoel", en: "That is exactly what I mean" }, hint: "het-KHAYN — formal for wat when it points back to a whole clause (…, hetgeen betekent dat …) or means 'that which'. Verb to the end. In speech just wat: …, wat betekent dat …" },
+        { id: "nl-u107l1-zodoende", type: "vocab", front: "zodoende", reading: "zodoende", meaning: "thereby (in this way)", example: { jp: "We zijn met de trein gegaan en hebben zodoende veel geld bespaard.", en: "We went by train and thus saved a lot of money." }, accept: ["in this way", "that way", "by doing so", "in so doing"], drill: { jp: "Zodoende kwam ik te laat", en: "That is how I came to be late" }, hint: "zoh-DOON-de — 'so doing'. Explains HOW something came about: by doing that. Inversion when it comes first: Zodoende KWAM ik … Slightly formal, still heard in speech." },
+      ],
+    },
+    {
+      id: "nl-u107l2",
+      unit: 107,
+      lesson: 2,
+      title: "Purpose, means and obligation",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Understand what an official text asks of you — teneinde, middels, ten behoeve van, u dient …, wij trachten … — and what it will provide.",
+      items: [
+        { id: "nl-u107l2-teneinde", type: "vocab", front: "teneinde", reading: "teneinde", meaning: "in order to (formal)", example: { jp: "Wij verzoeken u het formulier zo snel mogelijk in te vullen, teneinde vertraging te voorkomen.", en: "We ask you to fill in the form as soon as possible, in order to avoid delay." }, accept: ["in order to", "so as to", "with a view to"], drill: { jp: "Teneinde fouten te voorkomen controleren wij alles", en: "To avoid mistakes we check everything" }, hint: "ten-AYN-de — 'to the end (that)'. Formal for om … te: teneinde vertraging te voorkomen. Written as one word (also ten einde)." },
+        { id: "nl-u107l2-middels", type: "vocab", front: "middels", reading: "middels", meaning: "by means of (formal)", example: { jp: "U kunt uw nieuwe adres doorgeven middels het formulier op onze website, of door ons te bellen.", en: "You can pass on your new address by means of the form on our website, or by calling us." }, accept: ["by means of", "via", "using", "by way of"], drill: { jp: "Wij informeren u middels een brief", en: "We will inform you by means of a letter" }, hint: "MID-dels — from het midden (middle). Office Dutch; many style guides say: just write met, via or door." },
+        { id: "nl-u107l2-tenbehoevevan", type: "vocab", front: "ten behoeve van", reading: "tenbehoevevan", meaning: "for the benefit of", example: { jp: "Het geld wordt gebruikt ten behoeve van onderzoek naar dementie.", en: "The money is used for the benefit of research into dementia." }, accept: ["for the benefit of", "for the purpose of", "on behalf of", "for the sake of"], drill: { jp: "Dit geld is ten behoeve van de school", en: "This money is for the benefit of the school" }, hint: "ten be-HOO-ve van — het behoef is an old word for need. Formal; abbreviated t.b.v. in memos and on invoices. In speech: voor." },
+        { id: "nl-u107l2-trachten", type: "vocab", front: "trachten", reading: "trachten", meaning: "to endeavour (attempt)", example: { jp: "Wij trachten u binnen een week een antwoord te sturen, maar het kan soms iets langer duren.", en: "We endeavour to send you an answer within a week, but it can sometimes take a little longer." }, accept: ["endeavour", "endeavor", "seek to", "make an effort to"], drill: { jp: "Wij trachten dit snel op te lossen", en: "We will try to solve this quickly" }, hint: "TRAKH-ten — ch is the throat rasp. Formal for proberen (u13), always with te + infinitive. Regular: trachtte, heeft getracht." },
+        { id: "nl-u107l2-verstrekken", type: "vocab", front: "verstrekken", reading: "verstrekken", meaning: "to provide (formally)", example: { jp: "De gemeente mag uw gegevens niet aan andere organisaties verstrekken zonder uw toestemming.", en: "The council may not provide your data to other organisations without your permission." }, accept: ["provide", "furnish", "issue", "hand out"], drill: { jp: "De bank wil geen lening verstrekken", en: "The bank won't provide a loan" }, hint: "ver-STREK-ken, not separable: verstrekte, heeft verstrekt. Formal for geven: een lening verstrekken, informatie verstrekken." },
+        { id: "nl-u107l2-dienen", type: "vocab", front: "dienen", reading: "dienen", meaning: "to be required to (formal)", example: { jp: "Alle gasten dienen zich eerst bij de receptie te melden, en zonder afspraak komt u niet binnen.", en: "All guests are required to report to reception first, and without an appointment you won't get in." }, accept: ["be required to", "have to (formal)", "ought to", "serve"], drill: { jp: "De kinderen dienen thuis te blijven", en: "The children are required to stay at home" }, hint: "DEE-nen. Regular: diende, heeft gediend. Dienen + te = moeten in official Dutch: u dient te betalen. Its first meaning is 'to serve': het land dienen." },
+      ],
+    },
+    {
+      id: "nl-u107l3",
+      unit: 107,
+      lesson: 3,
+      title: "Concerning, regarding, with respect to",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Recognise the six formal ways to say 'about' — aangaande, ten aanzien van, inzake, omtrent, betreffende, met betrekking tot — and use one in an e-mail.",
+      items: [
+        { id: "nl-u107l3-aangaande", type: "vocab", front: "aangaande", reading: "aangaande", meaning: "concerning (formal)", example: { jp: "Aangaande uw vraag over de huurverhoging kunnen wij u het volgende meedelen.", en: "Concerning your question about the rent increase, we can inform you of the following." }, accept: ["concerning", "as regards", "as to", "touching on"], drill: { jp: "Ik heb nieuws aangaande uw aanvraag", en: "I have news concerning your application" }, hint: "AAN-khaan-de — from aangaan (to concern). Very formal, old-fashioned in speech, where you'd simply say over." },
+        { id: "nl-u107l3-tenaanzienvan", type: "vocab", front: "ten aanzien van", reading: "tenaanzienvan", meaning: "with regard to", example: { jp: "Het beleid ten aanzien van migratie is de laatste jaren veel strenger geworden.", en: "Policy with regard to migration has become much stricter in recent years." }, accept: ["with regard to", "in regard to", "in respect of", "as regards"], drill: { jp: "Hij is streng ten aanzien van regels", en: "He is strict with regard to rules" }, hint: "ten AAN-zeen van — het aanzien (regard). Formal; abbreviated t.a.v. — but on an envelope t.a.v. means ter attentie van. In speech: over, or wat … betreft." },
+        { id: "nl-u107l3-inzake", type: "vocab", front: "inzake", reading: "inzake", meaning: "re (in the matter of)", example: { jp: "De minister schreef een brief aan het parlement inzake de nieuwe regels voor huurwoningen.", en: "The minister wrote a letter to parliament in the matter of the new rules for rented homes." }, accept: ["re", "in the matter of", "in re", "on the matter of"], drill: { jp: "Ik schrijf u inzake uw factuur", en: "I am writing to you regarding your invoice" }, hint: "in-ZAA-ke — 'in (the) matter' (de zaak). Legal and official, often the subject line of a letter: Inzake: uw factuur. Never in speech." },
+        { id: "nl-u107l3-omtrent", type: "vocab", front: "omtrent", reading: "omtrent", meaning: "about (formal: regarding)", example: { jp: "Er is nog weinig bekend omtrent de oorzaak van de brand, maar de politie doet onderzoek.", en: "Little is known yet about the cause of the fire, but the police are investigating." }, accept: ["about", "as to", "as concerns"], drill: { jp: "Er is nieuws omtrent de verkiezing", en: "There is news regarding the election" }, hint: "om-TRENT — stress on TRENT. Formal for over: onzekerheid omtrent de toekomst. Newspapers and official texts." },
+        { id: "nl-u107l3-betreffende", type: "vocab", front: "betreffende", reading: "betreffende", meaning: "regarding (in a subject line)", example: { jp: "Betreffende uw verzoek van vorige week: wij gaan akkoord met een betalingsregeling.", en: "Regarding your request of last week: we agree to a payment arrangement." }, accept: ["regarding", "relating to", "on the subject of"], drill: { jp: "Ik bel betreffende de vacature", en: "I'm calling regarding the vacancy" }, hint: "be-TREF-fen-de — the present participle of betreffen (to concern). Formal; often a subject line. Also an adjective: de betreffende persoon = the person concerned." },
+        { id: "nl-u107l3-metbetrekkingtot", type: "vocab", front: "met betrekking tot", reading: "metbetrekkingtot", meaning: "with respect to", example: { jp: "Met betrekking tot de werkdruk heeft de ondernemingsraad drie voorstellen gedaan.", en: "With respect to the workload, the works council has made three proposals." }, accept: ["with respect to", "pertaining to", "in relation to", "relating to"], drill: { jp: "Ik heb vragen met betrekking tot het contract", en: "I have questions with respect to the contract" }, hint: "met be-TREK-king tot — de betrekking (relation). Abbreviated m.b.t. Common in reports and work e-mails; in speech: over, or wat … betreft." },
+      ],
+    },
+    {
+      id: "nl-u107l4",
+      unit: 107,
+      lesson: 4,
+      title: "The words of an official letter",
+      cefr: "B2",
+      dominantMode: "produce",
+      canDo: "Write a short formal letter — hierbij …, tevens …, alsmede …, ter attentie van … — and read the legal phrasing of a decision.",
+      items: [
+        { id: "nl-u107l4-jegens", type: "vocab", front: "jegens", reading: "jegens", meaning: "towards (in one's conduct)", example: { jp: "Hij voelt een grote verantwoordelijkheid jegens zijn patiënten, ook buiten zijn werktijden.", en: "He feels a great responsibility towards his patients, even outside his working hours." }, accept: ["towards", "toward", "vis-a-vis", "in dealings with"], drill: { jp: "Hij was altijd eerlijk jegens ons", en: "He was always honest towards us" }, hint: "YAY-khens — the g is the throat rasp. Formal, and only about attitude or duty towards people: verplichtingen jegens de klant. In ordinary Dutch: tegenover (u45) or tegen." },
+        { id: "nl-u107l4-alsmede", type: "vocab", front: "alsmede", reading: "alsmede", meaning: "as well as (formal)", example: { jp: "Neem uw paspoort mee, alsmede uw laatste loonstrookje.", en: "Bring your passport, as well as your latest payslip." }, accept: ["as well as", "and also", "along with", "together with"], drill: { jp: "De huur alsmede de kosten zijn gestegen", en: "The rent as well as the costs have risen" }, hint: "ALS-may-de. Formal written Dutch for en or en ook in a list. You'll read it in contracts and letters and never hear it in speech." },
+        { id: "nl-u107l4-onderhavig", type: "vocab", front: "onderhavig", reading: "onderhavig", meaning: "present (the one under discussion)", example: { jp: "In het onderhavige geval heeft de huurder geen recht op een nieuwe keuken, omdat hij de schade zelf heeft veroorzaakt.", en: "In the present case the tenant has no right to a new kitchen, because he caused the damage himself." }, accept: ["in question", "at hand", "under consideration", "under discussion"], drill: { jp: "Dat geldt niet in onderhavig geval", en: "That does not apply in the present case" }, hint: "ON-der-haa-vikh. Legal and official: 'the one at hand'. Almost always before a noun: het onderhavige geval, de onderhavige zaak; legal texts often drop the article: in onderhavig geval. In normal Dutch: dit." },
+        { id: "nl-u107l4-tevens", type: "vocab", front: "tevens", reading: "tevens", meaning: "also (formal)", example: { jp: "De directeur is tevens eigenaar van het bedrijf, wat de situatie ingewikkeld maakt.", en: "The director is also the owner of the company, which makes the situation complicated." }, accept: ["also", "likewise", "as well", "furthermore"], drill: { jp: "Dit is tevens het laatste bericht", en: "This is also the last message" }, hint: "TAY-vens. Formal for ook — in a letter: Tevens wil ik u laten weten … Also 'at the same time, in one person': de directeur is tevens eigenaar." },
+        { id: "nl-u107l4-terattentievan", type: "vocab", front: "ter attentie van", reading: "terattentievan", meaning: "for the attention of", example: { jp: "Stuur de factuur ter attentie van mevrouw Jansen, anders blijft hij op de afdeling liggen.", en: "Send the invoice for the attention of Ms Jansen, otherwise it will just lie around the department." }, accept: ["for the attention of", "attention", "attn", "FAO"], drill: { jp: "De brief is ter attentie van Sanne", en: "The letter is for the attention of Sanne" }, hint: "ter a-TEN-see van — abbreviated t.a.v., the line above the name on an envelope or invoice. ter is an old form of te + der (to the)." },
+        { id: "nl-u107l4-hierbij", type: "vocab", front: "hierbij", reading: "hierbij", meaning: "hereby", example: { jp: "Hierbij zeg ik mijn abonnement op; graag ontvang ik een bericht per e-mail.", en: "I hereby cancel my subscription; I would like to receive a message by email." }, accept: ["hereby", "herewith", "enclosed", "with this"], drill: { jp: "Hierbij stuur ik u de factuur", en: "Herewith I send you the invoice" }, hint: "HEER-bay — 'here-by'. Opens formal letters: Hierbij bevestig ik … = I hereby confirm … Also 'enclosed': hierbij vindt u de factuur." },
+      ],
+    },
   ],
 };

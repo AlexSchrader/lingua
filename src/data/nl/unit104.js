@@ -1,18 +1,84 @@
-// NL Unit 104 — Media and narrative (slot: media-narrative) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
+// NL Unit 104 — Verhalen en media ("Stories and media") — B2
+// Slot u104, B2 thematic. Talking about stories (narrator, characters, plot,
+// suspense, twist, ending) and about the news (fake news, disinformation,
+// propaganda, censorship, algorithms, how an image is formed).
+// de kop (u55) is already "headline", so de krantenkop is not carded;
+// de mediawijsheid takes that slot.
 // lang/unit/lesson are stamped in src/data/index.js.
 export const NL_UNIT104 = {
   id: "nl-u104",
   lang: "nl",
-  title: "Media and narrative",
+  title: "Verhalen en media",
   order: 104,
   stage: "b2",
   lessons: [
-    { id: "nl-u104l1", title: "Lesson 1", locked: true },
-    { id: "nl-u104l2", title: "Lesson 2", locked: true },
-    { id: "nl-u104l3", title: "Lesson 3", locked: true },
-    { id: "nl-u104l4", title: "Lesson 4", locked: true },
+    {
+      id: "nl-u104l1",
+      unit: 104,
+      lesson: 1,
+      title: "Who tells the story, and who is in it",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Talk about a novel or series — who narrates it, who the main character, hero and villain are, and from whose perspective it is told.",
+      items: [
+        { id: "nl-u104l1-verteller", type: "vocab", front: "de verteller", reading: "deverteller", meaning: "narrator", example: { jp: "In deze roman is de verteller een kind, waardoor de lezer pas aan het einde begrijpt wat er echt gebeurd is.", en: "In this novel the narrator is a child, so the reader only understands at the end what really happened." }, accept: ["narrator", "storyteller", "teller", "narrative voice"], drill: { jp: "De verteller liegt tegen de lezer", en: "The narrator lies to the reader" }, hint: "ver-TEL-ler — vertellen (u38) + -er. A de-word; plural vertellers. Een onbetrouwbare verteller = an unreliable narrator." },
+        { id: "nl-u104l1-hoofdpersoon", type: "vocab", front: "de hoofdpersoon", reading: "dehoofdpersoon", meaning: "main character (protagonist)", example: { jp: "De hoofdpersoon is geen aardige man, maar toch wil je weten hoe het verder met hem gaat.", en: "The main character isn't a nice man, but you still want to know how things go on for him." }, accept: ["protagonist", "main character", "lead character", "central character"], drill: { jp: "De hoofdpersoon verliest alles", en: "The main character loses everything" }, hint: "HOHFT-per-sohn — het hoofd (head) + de persoon. A de-word; plural hoofdpersonen. Like de hoofdrol (u64) in a film." },
+        { id: "nl-u104l1-personage", type: "vocab", front: "het personage", reading: "hetpersonage", meaning: "character (in a story)", example: { jp: "Elk personage in de serie heeft zijn eigen verhaal, maar pas in de laatste aflevering zie je wat ze met elkaar te maken hebben.", en: "Every character in the series has their own story, but only in the last episode do you see what they have to do with each other." }, accept: ["character", "fictional character", "figure (in a story)", "role"], drill: { jp: "Het personage lijkt op mijn vader", en: "The character resembles my father" }, hint: "per-soh-NAA-zhe — the g is a French zh. A het-word; plural personages. Not het karakter (u31), which is a personality: het personage is a person in a story." },
+        { id: "nl-u104l1-held", type: "vocab", front: "de held", reading: "deheld", meaning: "hero", example: { jp: "Iedereen noemde hem een held, maar zelf zei hij dat hij alleen had gedaan wat iedereen in die situatie zou doen.", en: "Everyone called him a hero, but he himself said he had only done what anyone in that situation would do." }, accept: ["hero", "heroine", "heroic figure"], drill: { jp: "De held redt het dorp", en: "The hero saves the village" }, hint: "HELT — the final d is said t. A de-word; plural helden; a woman is de heldin. Een held op sokken (a hero in socks) is a coward." },
+        { id: "nl-u104l1-schurk", type: "vocab", front: "de schurk", reading: "deschurk", meaning: "villain", example: { jp: "In het begin lijkt de oom de schurk van het verhaal, maar later blijkt dat juist hij de waarheid vertelt.", en: "At first the uncle seems to be the villain of the story, but later it turns out that he is the one telling the truth." }, accept: ["villain", "bad guy", "crook", "scoundrel"], drill: { jp: "De schurk ontsnapt aan het einde", en: "The villain escapes at the end" }, hint: "SKHURK — sch = s + the throat rasp, and a short u. A de-word; plural schurken. The villain in a film or book, a crook in real life." },
+        { id: "nl-u104l1-perspectief", type: "vocab", front: "het perspectief", reading: "hetperspectief", meaning: "perspective (point of view)", example: { jp: "Het verhaal wordt verteld uit het perspectief van de hond, en dat maakt het grappig en verdrietig tegelijk.", en: "The story is told from the dog's perspective, and that makes it funny and sad at the same time." }, accept: ["perspective", "viewpoint", "point of view", "angle"], drill: { jp: "Kijk eens naar het perspectief van de klant", en: "Just look at the customer's perspective" }, hint: "per-spek-TEEF — stress on the last syllable. A het-word; plural perspectieven. Uit het perspectief van = from the perspective of." },
+      ],
+    },
+    {
+      id: "nl-u104l2",
+      unit: 104,
+      lesson: 2,
+      title: "How a story is built",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Say what you thought of a book or series — the plot, the storylines, the suspense, the twist and the ending.",
+      items: [
+        { id: "nl-u104l2-plot", type: "vocab", front: "het plot", reading: "hetplot", meaning: "plot (of a story)", example: { jp: "Het plot is niet bijzonder origineel, maar de schrijver vertelt het zo goed dat je toch blijft lezen.", en: "The plot isn't particularly original, but the writer tells it so well that you keep reading anyway." }, accept: ["plot", "plotline", "story plot", "what happens (in the story)"], drill: { jp: "Het plot zit slim in elkaar", en: "The plot is cleverly put together" }, hint: "PLOT, as in English. Both het plot and de plot are heard; het plot is the usual choice in book talk. Plural plots. The whole chain of events; de verhaallijn is one strand of it." },
+        { id: "nl-u104l2-verhaallijn", type: "vocab", front: "de verhaallijn", reading: "deverhaallijn", meaning: "storyline (strand)", example: { jp: "De serie heeft drie verhaallijnen die door elkaar lopen, dus in het begin is het soms moeilijk om alles te volgen.", en: "The series has three storylines running through each other, so at first it's sometimes hard to follow everything." }, accept: ["storyline", "story line", "narrative thread", "subplot"], drill: { jp: "Ik vond de verhaallijn van de moeder saai", en: "I found the mother's storyline boring" }, hint: "ver-HAAL-layn — het verhaal (u35) + de lijn (line). A de-word; plural verhaallijnen." },
+        { id: "nl-u104l2-hoofdstuk", type: "vocab", front: "het hoofdstuk", reading: "hethoofdstuk", meaning: "chapter", example: { jp: "Het eerste hoofdstuk is wat langzaam, maar in het derde hoofdstuk wordt het opeens spannend.", en: "The first chapter is a bit slow, but in the third chapter it suddenly gets exciting." }, accept: ["chapter", "book chapter", "section (of a book)"], drill: { jp: "Ik lees vanavond het hoofdstuk over Utrecht", en: "Tonight I'm reading the chapter about Utrecht" }, hint: "HOHFT-stuk — 'head piece'. A het-word; plural hoofdstukken. Also a period in a life: een nieuw hoofdstuk beginnen." },
+        { id: "nl-u104l2-spanning", type: "vocab", front: "de spanning", reading: "despanning", meaning: "suspense (tension)", example: { jp: "De spanning wordt steeds groter, en ik kon pas slapen toen ik het boek uit had.", en: "The suspense keeps building, and I could only sleep once I had finished the book." }, accept: ["suspense", "tension", "strain", "voltage"], drill: { jp: "De spanning tussen hen groeit", en: "The tension between them is growing" }, hint: "SPAN-ning — from spannen (to stretch tight); spannend (u35) is the adjective. A de-word; plural spanningen. Suspense in a story, tension between people, and electrical voltage." },
+        { id: "nl-u104l2-wending", type: "vocab", front: "de wending", reading: "dewending", meaning: "twist (turn of events)", example: { jp: "Net als je denkt dat je alles begrijpt, krijgt het verhaal een wending die niemand had verwacht.", en: "Just when you think you understand everything, the story takes a twist nobody had expected." }, accept: ["twist", "plot twist", "turnaround", "turn of events"], drill: { jp: "De wending kwam als een verrassing", en: "The twist came as a surprise" }, hint: "WEN-ding — from wenden (to turn). A de-word; plural wendingen. Een wending nemen = to take a turn: het gesprek nam een vreemde wending." },
+        { id: "nl-u104l2-ontknoping", type: "vocab", front: "de ontknoping", reading: "deontknoping", meaning: "denouement (resolution of the plot)", example: { jp: "De ontknoping was een teleurstelling: na zo veel spanning bleek alles maar een droom te zijn.", en: "The ending was a disappointment: after so much suspense it all turned out to be just a dream." }, accept: ["denouement", "unravelling", "unraveling", "resolution of the plot"], drill: { jp: "De ontknoping komt pas aan het einde", en: "The resolution only comes at the end" }, hint: "ont-KNOH-ping — say the k before the n. Literally 'the un-knotting' (de knoop = knot). A de-word; plural ontknopingen." },
+      ],
+    },
+    {
+      id: "nl-u104l3",
+      unit: 104,
+      lesson: 3,
+      title: "Fake news, propaganda and censorship",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Discuss false and controlled information — fake news, disinformation, propaganda, censorship — and why press freedom matters.",
+      items: [
+        { id: "nl-u104l3-nepnieuws", type: "vocab", front: "het nepnieuws", reading: "hetnepnieuws", meaning: "fake news", example: { jp: "Nepnieuws wordt vaker gedeeld dan echt nieuws, omdat het mensen bang of boos maakt.", en: "Fake news is shared more often than real news, because it makes people scared or angry." }, accept: ["fake news", "false news", "bogus news", "hoax news"], drill: { jp: "Het nepnieuws ging over de minister", en: "The fake news was about the minister" }, hint: "NEP-nyoos — nep = fake (een nep-tas = a fake bag) + het nieuws. A het-word, no plural. Usually without article: dat is nepnieuws." },
+        { id: "nl-u104l3-desinformatie", type: "vocab", front: "de desinformatie", reading: "dedesinformatie", meaning: "disinformation", example: { jp: "Desinformatie is geen vergissing: iemand vertelt expres iets wat niet klopt, om de mening van mensen te beïnvloeden.", en: "Disinformation isn't a mistake: someone deliberately says something untrue to influence people's opinions." }, accept: ["disinformation", "deliberate misinformation", "misleading information", "false information (on purpose)"], drill: { jp: "De desinformatie kwam uit het buitenland", en: "The disinformation came from abroad" }, hint: "des-in-for-MAA-tsee. A de-word, no plural. Deliberate falsehood; spreading untruths by mistake is misinformatie." },
+        { id: "nl-u104l3-propaganda", type: "vocab", front: "de propaganda", reading: "depropaganda", meaning: "propaganda", example: { jp: "Tijdens de oorlog gebruikte de regering de radio voor propaganda, zodat de mensen bleven geloven dat het land zou winnen.", en: "During the war the government used the radio for propaganda, so that people kept believing the country would win." }, accept: ["propaganda", "political propaganda", "state propaganda", "spin"], drill: { jp: "De propaganda werkt nog steeds", en: "The propaganda still works" }, hint: "proh-pa-KHAN-da — the g is the throat rasp. A de-word, no plural. Also everyday: propaganda maken voor iets = to promote something hard." },
+        { id: "nl-u104l3-manipuleren", type: "vocab", front: "manipuleren", reading: "manipuleren", meaning: "to manipulate", example: { jp: "Het algoritme manipuleert wat je ziet, waardoor je steeds meer van hetzelfde te zien krijgt.", en: "The algorithm manipulates what you see, so you get shown more and more of the same." }, accept: ["manipulate", "distort", "rig", "steer (unfairly)"], drill: { jp: "Ze probeert ons te manipuleren", en: "She is trying to manipulate us" }, hint: "ma-nie-puu-LAY-ren. Regular: manipuleerde, heeft gemanipuleerd. The noun is de manipulatie. Of people, figures and photos: een gemanipuleerde foto." },
+        { id: "nl-u104l3-censuur", type: "vocab", front: "de censuur", reading: "decensuur", meaning: "censorship", example: { jp: "In sommige landen bestaat er censuur, waardoor journalisten niet mogen schrijven wat ze willen.", en: "In some countries there is censorship, so journalists aren't allowed to write what they want." }, accept: ["censorship", "censoring", "suppression (of information)"], drill: { jp: "De censuur werd steeds strenger", en: "The censorship became stricter and stricter" }, hint: "sen-SUUR — the c is an s, and uu is a long ü. A de-word, no plural. The verb is censureren." },
+        { id: "nl-u104l3-persvrijheid", type: "vocab", front: "de persvrijheid", reading: "depersvrijheid", meaning: "freedom of the press", example: { jp: "Zonder persvrijheid kan een democratie niet bestaan, want dan weet niemand wat de regering doet.", en: "Without press freedom a democracy can't exist, because then nobody knows what the government is doing." }, accept: ["press freedom", "freedom of the press", "media freedom"], drill: { jp: "De persvrijheid staat onder druk", en: "Press freedom is under pressure" }, hint: "PERS-vray-hayt — de pers (the press) + de vrijheid. A de-word, no plural. Onder druk staan = to be under pressure, the usual phrase with it." },
+      ],
+    },
+    {
+      id: "nl-u104l4",
+      unit: 104,
+      lesson: 4,
+      title: "Image, appearance and the feed",
+      cefr: "B2",
+      dominantMode: "produce",
+      canDo: "Talk about how media shape what we think — perception, appearances, a company's image, algorithms and social media — and what media literacy means.",
+      items: [
+        { id: "nl-u104l4-beeldvorming", type: "vocab", front: "de beeldvorming", reading: "debeeldvorming", meaning: "perception (as shaped by the media)", example: { jp: "Door de beeldvorming in de media denken veel mensen dat er steeds meer misdaad is, terwijl het in feite minder wordt.", en: "Because of how the media portray it, many people think there's more and more crime, while in fact it's going down." }, accept: ["perception", "public perception", "image-forming", "portrayal"], drill: { jp: "De beeldvorming klopt niet met de feiten", en: "The perception doesn't match the facts" }, hint: "BAYLT-vor-ming — het beeld (image) + vormen (to form): 'the forming of an image'. A de-word, no plural. How a group or issue comes to be seen, mostly through the media." },
+        { id: "nl-u104l4-schijn", type: "vocab", front: "de schijn", reading: "deschijn", meaning: "semblance (false appearance)", example: { jp: "Ze doen alsof alles goed gaat, maar dat is alleen de schijn: thuis hebben ze al maanden ruzie.", en: "They act as if everything's fine, but that's only for show: at home they've been fighting for months." }, accept: ["semblance", "illusion", "pretence", "pretense"], drill: { jp: "Het is maar de schijn", en: "It's only an appearance" }, hint: "SKHAYN — sch + ij. A de-word, no plural. From schijnen (u39, to seem). Sayings: de schijn bedriegt = appearances deceive; de schijn ophouden = to keep up appearances." },
+        { id: "nl-u104l4-imago", type: "vocab", front: "het imago", reading: "hetimago", meaning: "public image (reputation)", example: { jp: "Na de diefstal van de gegevens van klanten moest het bedrijf hard werken aan zijn imago.", en: "After the theft of customers' data the company had to work hard on its image." }, accept: ["reputation", "standing", "brand image", "public profile"], drill: { jp: "Het imago van de politie is slecht", en: "The image of the police is bad" }, hint: "ie-MAA-khoh — the g is the throat rasp. A het-word; plural imago's. A company's or person's reputation; het beeld is a picture or a statue." },
+        { id: "nl-u104l4-algoritme", type: "vocab", front: "het algoritme", reading: "hetalgoritme", meaning: "algorithm", example: { jp: "Het algoritme van de app laat je vooral filmpjes zien waar je boos van wordt, want dan blijf je langer kijken.", en: "The app's algorithm mainly shows you videos that make you angry, because then you keep watching longer." }, accept: ["algorithm", "recommendation system", "feed algorithm"], drill: { jp: "Het algoritme weet wat ik wil zien", en: "The algorithm knows what I want to see" }, hint: "al-khoh-RIT-me — the g is the throat rasp. A het-word despite the -e; plural algoritmes or algoritmen." },
+        { id: "nl-u104l4-socialemedia", type: "vocab", front: "de sociale media", reading: "desocialemedia", meaning: "social media", example: { jp: "Veel jongeren halen hun nieuws alleen nog van sociale media, en daar is het verschil tussen feit en mening niet altijd duidelijk.", en: "Many young people only get their news from social media, and there the difference between fact and opinion isn't always clear." }, accept: ["social media", "social networks", "social platforms"], drill: { jp: "De sociale media hebben veel macht", en: "Social media have a lot of power" }, hint: "soh-SYAA-le MAY-dee-aa. Plural, de. Often without article: op sociale media. The -e on sociaal is the plural adjective ending." },
+        { id: "nl-u104l4-mediawijsheid", type: "vocab", front: "de mediawijsheid", reading: "demediawijsheid", meaning: "media literacy", example: { jp: "Op school krijgen kinderen les in mediawijsheid, zodat ze leren dat niet alles op internet waar is.", en: "At school children get lessons in media literacy, so they learn that not everything on the internet is true." }, accept: ["media literacy", "media savvy", "media awareness"], drill: { jp: "De mediawijsheid van ouderen is laag", en: "Older people's media literacy is low" }, hint: "MAY-dee-aa-wayss-hayt — de media + wijs (wise) + -heid. A de-word, no plural. Knowing how media work and how to check what you read." },
+      ],
+    },
   ],
 };

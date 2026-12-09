@@ -1,18 +1,84 @@
-// NL Unit 119 — Vocabulary 9 (B2) (slot: coverage-b2-9) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
+// NL Unit 119 — Karakter en houding ("Character and attitude") — B2
+// Slot u119 (coverage-b2-9). Self-image (modest vs arrogant), how someone works,
+// how they treat others, and temperament. Already carded and used freely:
+// koppig, gierig, gevoelig, lui, brutaal, verlegen, geduldig, eerlijk, trots,
+// egoïstisch, behulpzaam, spontaan, het karakter; betrouwbaar and nauwkeurig are
+// u89's. Fill words zorgvuldig etc. were free when this unit was written.
 // lang/unit/lesson are stamped in src/data/index.js.
 export const NL_UNIT119 = {
   id: "nl-u119",
   lang: "nl",
-  title: "Vocabulary 9 (B2)",
+  title: "Karakter en houding",
   order: 119,
   stage: "b2",
   lessons: [
-    { id: "nl-u119l1", title: "Lesson 1", locked: true },
-    { id: "nl-u119l2", title: "Lesson 2", locked: true },
-    { id: "nl-u119l3", title: "Lesson 3", locked: true },
-    { id: "nl-u119l4", title: "Lesson 4", locked: true },
+    {
+      id: "nl-u119l1",
+      unit: 119,
+      lesson: 1,
+      title: "Modest, arrogant or self-assured",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Describe how someone sees themselves: modest, arrogant, vain, confident, or always boasting.",
+      items: [
+        { id: "nl-u119l1-bescheiden", type: "vocab", front: "bescheiden", reading: "bescheiden", meaning: "modest", example: { jp: "Hoewel ze heel beroemd is, is ze altijd bescheiden gebleven, en ze praat liever over haar team dan over zichzelf.", en: "Although she's very famous, she has always stayed modest, and she'd rather talk about her team than about herself." }, accept: ["humble", "unassuming", "unpretentious"], drill: { jp: "Hij is veel te bescheiden", en: "He is far too modest" }, hint: "buh-SKHAY-duh. Same in the -e form: een bescheiden man. Also modest in size: een bescheiden huis. A Dutch virtue — doe maar normaal (just act normal)." },
+        { id: "nl-u119l1-arrogant", type: "vocab", front: "arrogant", reading: "arrogant", meaning: "arrogant (haughty)", example: { jp: "Veel mensen vinden hem arrogant, maar als je hem beter kent, is hij eigenlijk heel onzeker.", en: "Lots of people find him arrogant, but when you know him better, he's actually very insecure." }, accept: ["haughty", "self-important", "full of himself"], drill: { jp: "Ik vind die man erg arrogant", en: "I find that man very arrogant" }, hint: "ah-roh-KHANT, throat g. -e form: arrogante. De arrogantie = arrogance. The opposite of bescheiden." },
+        { id: "nl-u119l1-verwaand", type: "vocab", front: "verwaand", reading: "verwaand", meaning: "conceited (vain)", example: { jp: "Sinds ze op televisie is geweest, is ze een beetje verwaand geworden, en ze praat niet meer met de buren.", en: "Since she was on television she's become a bit conceited, and she doesn't talk to the neighbors any more." }, accept: ["conceited", "vain", "stuck-up", "big-headed"], drill: { jp: "Wees toch niet zo verwaand", en: "Don't be so conceited" }, hint: "fer-WAANT, final d = t. -e form: verwaande. From de waan (delusion): thinking far too much of yourself. Close to arrogant, but more about vanity and status." },
+        { id: "nl-u119l1-zelfverzekerd", type: "vocab", front: "zelfverzekerd", reading: "zelfverzekerd", meaning: "self-assured", example: { jp: "Tijdens het sollicitatiegesprek was ze heel zelfverzekerd, hoewel ze de avond ervoor erg zenuwachtig was.", en: "During the job interview she was very self-assured, although she'd been very nervous the evening before." }, accept: ["confident", "self-confident", "sure of yourself"], drill: { jp: "Ze klinkt altijd heel zelfverzekerd", en: "She always sounds very confident" }, hint: "ZELF-fer-zay-kert, final d = t. -e form: zelfverzekerde. Zelf + verzekerd (assured). Een zelfverzekerde indruk maken = to come across as confident." },
+        { id: "nl-u119l1-zelfvertrouwen", type: "vocab", front: "het zelfvertrouwen", reading: "hetzelfvertrouwen", meaning: "self-confidence", example: { jp: "Doordat zijn trainer in hem bleef geloven, kreeg hij meer zelfvertrouwen, en dat zag je meteen aan hoe hij speelde.", en: "Because his coach kept believing in him, he gained more self-confidence, and you could see it straight away in how he played." }, accept: ["confidence", "self-esteem", "self-belief"], drill: { jp: "Het zelfvertrouwen van het team groeit", en: "The team's self-confidence is growing" }, hint: "ZELF-fer-trou-wuh, ou = ow. A het-word, no plural. Zelf + het vertrouwen (trust). Often without the article: weinig zelfvertrouwen hebben = to lack confidence." },
+        { id: "nl-u119l1-opscheppen", type: "vocab", front: "opscheppen", reading: "opscheppen", meaning: "to boast (brag)", example: { jp: "Hij zit altijd op te scheppen over zijn dure auto, terwijl iedereen weet dat hij hem huurt.", en: "He's always bragging about his expensive car, while everyone knows he rents it." }, accept: ["boast", "brag", "show off"], drill: { jp: "Hij wil altijd opscheppen over geld", en: "He always wants to brag about money" }, hint: "OP-skhep-puh. Separable: hij schept op, heeft opgeschept. Literally 'to scoop up' (scheppen = to scoop). De opschepper = the show-off." },
+      ],
+    },
+    {
+      id: "nl-u119l2",
+      unit: 119,
+      lesson: 2,
+      title: "How someone works",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Describe a colleague or student's way of working: hard-working, careful, sloppy, headstrong or punctual.",
+      items: [
+        { id: "nl-u119l2-ijverig", type: "vocab", front: "ijverig", reading: "ijverig", meaning: "diligent (hard-working)", example: { jp: "Ze is niet de slimste van de klas, maar ze is zo ijverig dat ze toch altijd hoge cijfers haalt.", en: "She's not the cleverest in the class, but she's so diligent that she always gets high marks anyway." }, accept: ["diligent", "hard-working", "industrious", "assiduous"], drill: { jp: "Mijn nieuwe collega is erg ijverig", en: "My new colleague is very hard-working" }, hint: "AY-ver-ikh, ij = 'ay'. -e form: ijverige. De ijver = zeal, diligence. Een ijverige student does every bit of homework." },
+        { id: "nl-u119l2-zorgvuldig", type: "vocab", front: "zorgvuldig", reading: "zorgvuldig", meaning: "careful (painstaking)", example: { jp: "Lees het contract zorgvuldig voordat je tekent, want later kun je er niets meer aan veranderen.", en: "Read the contract carefully before you sign, because later you can't change anything about it." }, accept: ["painstaking", "conscientious", "with great care"], drill: { jp: "Ze werkt altijd heel zorgvuldig", en: "She always works very carefully" }, hint: "zorkh-VUL-dikh. -e form: zorgvuldige. Built on de zorg (care). Works as an adverb unchanged: zorgvuldig lezen = to read carefully." },
+        { id: "nl-u119l2-slordig", type: "vocab", front: "slordig", reading: "slordig", meaning: "sloppy (careless)", example: { jp: "Zijn verslag zat vol slordige fouten, dus hij moet het helemaal opnieuw schrijven.", en: "His report was full of careless mistakes, so he has to write it all over again." }, accept: ["sloppy", "messy", "careless", "untidy"], drill: { jp: "Mijn broer is heel slordig", en: "My brother is very messy" }, hint: "SLOR-dikh. -e form: slordige. Of work and of people: een slordig handschrift = messy handwriting. Opposites: netjes and zorgvuldig." },
+        { id: "nl-u119l2-eigenwijs", type: "vocab", front: "eigenwijs", reading: "eigenwijs", meaning: "headstrong (know-it-all)", example: { jp: "Mijn zoon is zo eigenwijs dat hij nooit naar advies luistert, zelfs niet als hij weet dat hij fout zit.", en: "My son is so headstrong that he never listens to advice, not even when he knows he's wrong." }, accept: ["headstrong", "know-it-all", "opinionated", "self-willed"], drill: { jp: "Wees nou niet zo eigenwijs", en: "Don't be such a know-it-all" }, hint: "AY-khuh-ways. -e form: eigenwijze. Eigen (own) + wijs (wise): wise in your own eyes. Said of toddlers and teenagers, half fond, half annoyed. Not quite koppig (stubborn)." },
+        { id: "nl-u119l2-punctueel", type: "vocab", front: "punctueel", reading: "punctueel", meaning: "punctual", example: { jp: "Hij is altijd heel punctueel, dus als hij een keer te laat is, weet je dat er iets aan de hand is.", en: "He is always very punctual, so if he's late for once, you know something is up." }, accept: ["prompt", "timely", "always on time"], drill: { jp: "De trein was vandaag niet punctueel", en: "The train wasn't punctual today" }, hint: "punk-tu-AYL, Dutch u. -e form: punctuele. Also precise in work: punctueel werken = to work meticulously. Op tijd (on time) is the everyday way to say it." },
+        { id: "nl-u119l2-doorzettingsvermogen", type: "vocab", front: "het doorzettingsvermogen", reading: "hetdoorzettingsvermogen", meaning: "perseverance", example: { jp: "Zonder doorzettingsvermogen had ze haar diploma nooit gehaald, want ze had tegelijk twee banen.", en: "Without perseverance she would never have got her diploma, because she had two jobs at the same time." }, accept: ["persistence", "tenacity", "grit", "staying power"], drill: { jp: "Het doorzettingsvermogen van die vrouw is bijzonder", en: "That woman's perseverance is remarkable" }, hint: "DOAR-zet-tings-fer-moh-khuh. A het-word, no plural, usually without the article. Doorzetten (to keep going) + het vermogen (capacity). One long word for one plain virtue." },
+      ],
+    },
+    {
+      id: "nl-u119l3",
+      unit: 119,
+      lesson: 3,
+      title: "How someone treats others",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Describe how someone treats other people: caring, thoughtful, generous, loyal, tactful or naive.",
+      items: [
+        { id: "nl-u119l3-zorgzaam", type: "vocab", front: "zorgzaam", reading: "zorgzaam", meaning: "caring", example: { jp: "Mijn buren zijn erg zorgzaam: toen ik ziek was, brachten ze elke dag soep.", en: "My neighbors are very caring: when I was ill, they brought soup every day." }, accept: ["nurturing", "solicitous", "kind-hearted"], drill: { jp: "Hij is erg zorgzaam voor zijn moeder", en: "He is very caring towards his mother" }, hint: "ZORKH-zaam. -e form: zorgzame. De zorg (care) + -zaam. Een zorgzame vader. Zorgzaam voor = caring towards." },
+        { id: "nl-u119l3-attent", type: "vocab", front: "attent", reading: "attent", meaning: "thoughtful (considerate)", example: { jp: "Wat attent dat je aan mijn verjaardag hebt gedacht, terwijl je het zelf zo druk hebt.", en: "How thoughtful that you remembered my birthday, when you're so busy yourself." }, accept: ["thoughtful", "considerate", "attentive"], drill: { jp: "Dat cadeau was erg attent", en: "That present was very thoughtful" }, hint: "ah-TENT. -e form: attente. Used for small kind gestures: wat attent van je! = how thoughtful of you! Attent maken op = to draw attention to." },
+        { id: "nl-u119l3-vrijgevig", type: "vocab", front: "vrijgevig", reading: "vrijgevig", meaning: "generous", example: { jp: "Mijn opa was heel vrijgevig, en hij gaf elk jaar geld aan mensen die het moeilijk hadden.", en: "My grandad was very generous, and every year he gave money to people who were struggling." }, accept: ["open-handed", "giving", "free-handed"], drill: { jp: "Zijn ouders zijn erg vrijgevig", en: "His parents are very generous" }, hint: "vray-KHAY-vikh. -e form: vrijgevige. Vrij (free) + geven: giving freely. The opposite of gierig (stingy)." },
+        { id: "nl-u119l3-loyaal", type: "vocab", front: "loyaal", reading: "loyaal", meaning: "loyal", example: { jp: "Ook toen het bedrijf het moeilijk had, bleef ze loyaal en zocht ze geen andere baan.", en: "Even when the company was struggling, she stayed loyal and didn't look for another job." }, accept: ["faithful", "devoted", "true (loyal)"], drill: { jp: "Hij is altijd loyaal geweest", en: "He has always been loyal" }, hint: "loh-YAAL, long aa. -e form: loyale. De loyaliteit = loyalty. Loyaal aan je club, je vrienden, je werkgever." },
+        { id: "nl-u119l3-tactvol", type: "vocab", front: "tactvol", reading: "tactvol", meaning: "tactful", example: { jp: "Slecht nieuws moet je tactvol brengen, zeker als iemand het al moeilijk heeft.", en: "You have to break bad news tactfully, especially when someone is already having a hard time." }, accept: ["diplomatic", "discreet", "delicate"], drill: { jp: "Je zei het heel tactvol", en: "You said it very tactfully" }, hint: "TAKT-vol. -e form: tactvolle. De tact + vol. Tactloos = tactless. Dutch directness has a limit, and tactvol is where it lies." },
+        { id: "nl-u119l3-naief", type: "vocab", front: "naïef", reading: "naief", meaning: "naive", example: { jp: "Het was naïef om te denken dat hij het geld zou terugbetalen, want dat had hij nog nooit gedaan.", en: "It was naive to think he would pay the money back, because he had never done that before." }, accept: ["naïve", "gullible", "credulous"], drill: { jp: "Ze is jong en een beetje naïef", en: "She is young and a bit naive" }, hint: "nah-EEF — the trema says: a and ie are two separate sounds. -e form: naïeve (f becomes v). De naïviteit = naivety." },
+      ],
+    },
+    {
+      id: "nl-u119l4",
+      unit: 119,
+      lesson: 4,
+      title: "Temperament, attitude and traits",
+      cefr: "B2",
+      dominantMode: "produce",
+      canDo: "Discuss temperament and attitude: level-headed or impulsive, optimistic or pessimistic, and someone's best traits.",
+      items: [
+        { id: "nl-u119l4-nuchter", type: "vocab", front: "nuchter", reading: "nuchter", meaning: "level-headed (down-to-earth)", example: { jp: "Bij problemen blijft mijn vader altijd nuchter, terwijl mijn moeder zich meteen zorgen maakt.", en: "When there are problems my father always stays level-headed, while my mother immediately starts to worry." }, accept: ["level-headed", "down-to-earth", "sober", "matter-of-fact"], drill: { jp: "Blijf nou even nuchter", en: "Just stay level-headed for a moment" }, hint: "NUKH-ter, Dutch u + throat ch. -e form: nuchtere. Also sober (not drunk) and on an empty stomach: nuchter naar de dokter. 'Nuchter' is how many Dutch people like to see themselves." },
+        { id: "nl-u119l4-impulsief", type: "vocab", front: "impulsief", reading: "impulsief", meaning: "impulsive", example: { jp: "Ze nam de baan in Berlijn heel impulsief aan, zonder er met haar familie over te praten.", en: "She took the job in Berlin very impulsively, without talking it over with her family." }, accept: ["rash", "hasty", "on a whim"], drill: { jp: "Dat was een beetje impulsief", en: "That was a bit impulsive" }, hint: "im-pul-SEEF. -e form: impulsieve (f becomes v). De impuls = the impulse. Een impulsieve beslissing = a snap decision." },
+        { id: "nl-u119l4-optimistisch", type: "vocab", front: "optimistisch", reading: "optimistisch", meaning: "optimistic", example: { jp: "De dokter was optimistisch, want de operatie was goed gegaan en ze voelde zich al beter.", en: "The doctor was optimistic, because the operation had gone well and she was already feeling better." }, accept: ["hopeful", "positive", "upbeat"], drill: { jp: "Ik ben daar toch wel optimistisch over", en: "I'm still fairly optimistic about that" }, hint: "op-tee-MIS-tees — final -isch is said -ees. -e form: optimistische. De optimist. Voorzichtig optimistisch = cautiously optimistic." },
+        { id: "nl-u119l4-pessimistisch", type: "vocab", front: "pessimistisch", reading: "pessimistisch", meaning: "pessimistic", example: { jp: "Mijn vader is nogal pessimistisch: hij denkt altijd dat het morgen gaat regenen.", en: "My father is rather pessimistic: he always thinks it's going to rain tomorrow." }, accept: ["negative", "defeatist", "glass-half-empty"], drill: { jp: "Waarom ben je zo pessimistisch", en: "Why are you so pessimistic" }, hint: "pes-see-MIS-tees — final -isch is said -ees. -e form: pessimistische. De pessimist. Somber is a close, slightly stronger word." },
+        { id: "nl-u119l4-houding", type: "vocab", front: "de houding", reading: "dehouding", meaning: "attitude (posture)", example: { jp: "Door zijn arrogante houding tijdens vergaderingen werkt niemand graag met hem samen.", en: "Because of his arrogant attitude in meetings, nobody likes working with him." }, accept: ["attitude", "posture", "stance", "bearing"], drill: { jp: "De houding van de klant was vriendelijk", en: "The customer's attitude was friendly" }, hint: "HOU-ding, ou = ow. A de-word; plural houdingen. Both mental (een positieve houding) and physical (een rechte houding = a straight posture). From houden (to hold)." },
+        { id: "nl-u119l4-eigenschap", type: "vocab", front: "de eigenschap", reading: "deeigenschap", meaning: "trait (quality)", example: { jp: "Eerlijk zijn is volgens mij de belangrijkste eigenschap van een goede vriend.", en: "Being honest is, in my view, the most important quality in a good friend." }, accept: ["trait", "characteristic", "attribute", "feature"], drill: { jp: "Humor is de eigenschap die ik zoek", en: "Humor is the quality I look for" }, hint: "AY-khuh-skhap. A de-word; plural eigenschappen. Eigen (own) + -schap. Of people (een goede eigenschap) and of things (de eigenschappen van een materiaal)." },
+      ],
+    },
   ],
 };

@@ -1,18 +1,86 @@
-// NL Unit 97 — Ethics and responsibility (slot: ethics) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
+// NL Unit 97 — Ethiek en verantwoordelijkheid ("Ethics and responsibility") — B2
+// Slot u97: right and wrong, fair and unfair, moral choices, answering for what you do.
+// OWNED, carded: de ethiek, de moraal, het dilemma, rechtvaardig, onrechtvaardig,
+// de integriteit, oneerlijk, verwerpelijk, verantwoorden, de keuzevrijheid.
+// OWNED but already taught (used, not carded): het belang, het geweten (u58).
+// Refills: moreel, de norm, het kwaad, het fatsoen, het onrecht, rechtvaardigen,
+// de verleiding, het eigenbelang, de solidariteit, de waardigheid, aansprakelijk,
+// nalatig, schenden, verraden. (schuldig went to u92, the lower slot.)
 // lang/unit/lesson are stamped in src/data/index.js.
 export const NL_UNIT97 = {
   id: "nl-u97",
   lang: "nl",
-  title: "Ethics and responsibility",
+  title: "Ethiek en verantwoordelijkheid",
   order: 97,
   stage: "b2",
   lessons: [
-    { id: "nl-u97l1", title: "Lesson 1", locked: true },
-    { id: "nl-u97l2", title: "Lesson 2", locked: true },
-    { id: "nl-u97l3", title: "Lesson 3", locked: true },
-    { id: "nl-u97l4", title: "Lesson 4", locked: true },
+    {
+      id: "nl-u97l1",
+      unit: 97,
+      lesson: 1,
+      title: "Right and wrong",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Talk about morality in general terms: the norms a society holds, what is morally wrong even when it is legal, and what decency asks of you.",
+      items: [
+        { id: "nl-u97l1-ethiek", type: "vocab", front: "de ethiek", reading: "deethiek", meaning: "ethics", example: { jp: "Bij ethiek gaat het om vragen waarop geen makkelijk antwoord bestaat: mag een dokter bijvoorbeeld liegen om een patiënt te beschermen?", en: "Ethics is about questions that have no easy answer: may a doctor, for example, lie to protect a patient?" }, accept: ["moral philosophy", "moral principles", "code of ethics"], drill: { jp: "De ethiek van de wetenschap is belangrijk", en: "The ethics of science are important" }, hint: "ay-TEEK — the th is a plain t, never English th. No plural. Adjective: ethisch (een ethisch probleem, ethische vragen)." },
+        { id: "nl-u97l1-moraal", type: "vocab", front: "de moraal", reading: "demoraal", meaning: "morality (moral code)", example: { jp: "Elke samenleving heeft een eigen moraal, maar sommige regels, zoals niet doden, gelden bijna overal.", en: "Every society has its own morality, but some rules, like not killing, apply almost everywhere." }, accept: ["morality", "morals", "moral of a story"], drill: { jp: "Wat is de moraal van het verhaal", en: "What is the moral of the story" }, hint: "moh-RAAL — the stress is at the end. Two senses: a moral code (de moraal van een samenleving) and the moral of a story (de moraal van het verhaal). Not het moreel, which means morale." },
+        { id: "nl-u97l1-moreel", type: "vocab", front: "moreel", reading: "moreel", meaning: "moral (right or wrong)", example: { jp: "Volgens de wet mocht het bedrijf het, maar moreel was het natuurlijk fout.", en: "Under the law the company was allowed to do it, but morally it was of course wrong." }, accept: ["moral", "morally", "ethical"], drill: { jp: "Dat is een moreel probleem", en: "That is a moral problem" }, hint: "moh-REEL. -e form: morele (een morele plicht). Also an adverb: moreel fout = morally wrong. As a het-noun, het moreel means morale: het moreel van de soldaten was laag." },
+        { id: "nl-u97l1-norm", type: "vocab", front: "de norm", reading: "denorm", meaning: "norm", example: { jp: "Vroeger was het de norm dat vrouwen stopten met werken als ze trouwden, maar in een paar generaties is dat helemaal veranderd.", en: "It used to be the norm that women stopped working when they married, but in a few generations that has changed completely." }, accept: ["standard", "social rule", "convention"], drill: { jp: "Dat is de norm in Nederland", en: "That is the norm in the Netherlands" }, hint: "NORM. Plural: normen. Normen en waarden = norms and values, a fixed pair in Dutch public debate. Also a technical standard: aan de norm voldoen = to meet the standard." },
+        { id: "nl-u97l1-kwaad", type: "vocab", front: "het kwaad", reading: "hetkwaad", meaning: "evil", example: { jp: "Volgens de schrijver zit het kwaad niet in een paar slechte mensen, maar in gewone mensen die niets doen.", en: "According to the writer, evil doesn't lie in a few bad people, but in ordinary people who do nothing." }, accept: ["wickedness", "wrong (evil)", "harm"], drill: { jp: "Het kwaad wint niet altijd", en: "Evil doesn't always win" }, hint: "KWAAT — the final d is said t. A het-word, no plural. Goed en kwaad = good and evil. As an adjective, kwaad means angry: kwaad zijn op iemand." },
+        { id: "nl-u97l1-fatsoen", type: "vocab", front: "het fatsoen", reading: "hetfatsoen", meaning: "decency", example: { jp: "Je hoeft het niet met haar eens te zijn, maar uit fatsoen luister je wel naar wat ze zegt.", en: "You don't have to agree with her, but out of decency you do listen to what she says." }, accept: ["propriety", "good manners", "respectability"], drill: { jp: "Waar is het fatsoen gebleven", en: "Whatever happened to decency" }, hint: "fat-SOEN — oe as in boek. A het-word, no plural. Fatsoenlijk = decent, proper. Fatsoen is how you treat others; de beleefdheid (u72) is just the manners." },
+      ],
+    },
+    {
+      id: "nl-u97l2",
+      unit: 97,
+      lesson: 2,
+      title: "Fair and unfair",
+      cefr: "B2",
+      dominantMode: "produce",
+      canDo: "Say whether something is just or unjust, call out unfairness, and ask how anyone can justify it.",
+      items: [
+        { id: "nl-u97l2-rechtvaardig", type: "vocab", front: "rechtvaardig", reading: "rechtvaardig", meaning: "just (morally right)", example: { jp: "Is het rechtvaardig dat rijke mensen minder belasting betalen dan mensen die bijna niets hebben?", en: "Is it just that rich people pay less tax than people who have almost nothing?" }, accept: ["just", "fair (just)", "righteous"], drill: { jp: "Die straf was niet rechtvaardig", en: "That punishment was not just" }, hint: "rekht-VAAR-dukh. -e form: rechtvaardige (een rechtvaardige straf). Noun: de rechtvaardigheid (u58). More principled than eerlijk (u31), which is everyday fairness." },
+        { id: "nl-u97l2-onrechtvaardig", type: "vocab", front: "onrechtvaardig", reading: "onrechtvaardig", meaning: "unjust", example: { jp: "De boete was onrechtvaardig, want de regel stond nergens en niemand had hem erover verteld.", en: "The fine was unjust, because the rule wasn't written anywhere and nobody had told him about it." }, accept: ["unrighteous", "wrongful", "inequitable"], drill: { jp: "Dat vind ik echt onrechtvaardig", en: "I think that's really unjust" }, hint: "ON-rekht-vaar-dukh — the stress jumps to on-. -e form: onrechtvaardige. on- + rechtvaardig." },
+        { id: "nl-u97l2-oneerlijk", type: "vocab", front: "oneerlijk", reading: "oneerlijk", meaning: "unfair (dishonest)", example: { jp: "Het is oneerlijk dat kinderen van rijke ouders betere kansen krijgen, want ze hebben daar zelf niets voor gedaan.", en: "It's unfair that children of rich parents get better opportunities, because they've done nothing for it themselves." }, accept: ["unfair", "dishonest", "not fair"], drill: { jp: "De wedstrijd was oneerlijk", en: "The match was unfair" }, hint: "ON-ayr-luk. -e form: oneerlijke. Both unfair (een oneerlijke verdeling) and dishonest (een oneerlijk antwoord). on- + eerlijk (u31)." },
+        { id: "nl-u97l2-onrecht", type: "vocab", front: "het onrecht", reading: "hetonrecht", meaning: "injustice", example: { jp: "Wie onrecht ziet en zijn mond houdt, maakt het volgens haar alleen maar erger.", en: "Whoever sees injustice and keeps quiet only makes it worse, according to her." }, accept: ["wrong (injustice)", "unfairness", "inequity"], drill: { jp: "Ze schrijft over het onrecht in de wereld", en: "She writes about the injustice in the world" }, hint: "ON-rekht. A het-word, no plural. Iemand onrecht aandoen = to do someone wrong. Ten onrechte = wrongly, unjustly. on- + het recht (u58)." },
+        { id: "nl-u97l2-rechtvaardigen", type: "vocab", front: "rechtvaardigen", reading: "rechtvaardigen", meaning: "to justify", example: { jp: "Hoe kan de regering zo'n dure maatregel rechtvaardigen, terwijl er tegelijk op scholen wordt bezuinigd?", en: "How can the government justify such an expensive measure while cuts are being made to schools at the same time?" }, accept: ["legitimise", "legitimize", "warrant", "vindicate"], drill: { jp: "Hoe kun je dat rechtvaardigen", en: "How can you justify that" }, hint: "rekht-VAAR-dukh-en. rechtvaardigde, heeft gerechtvaardigd — not separable. Zich rechtvaardigen = to justify yourself. Made from rechtvaardig." },
+        { id: "nl-u97l2-verwerpelijk", type: "vocab", front: "verwerpelijk", reading: "verwerpelijk", meaning: "reprehensible", example: { jp: "Dat hij loog om zijn eigen fouten te verstoppen, vond iedereen verwerpelijk.", en: "Everyone found it reprehensible that he lied to hide his own mistakes." }, accept: ["objectionable", "despicable", "morally wrong"], drill: { jp: "Wat hij deed is verwerpelijk", en: "What he did is reprehensible" }, hint: "ver-WER-pe-luk. -e form: verwerpelijke. From verwerpen (to reject): so wrong it must be rejected. Formal — in speech people say schandalig or gewoon fout." },
+      ],
+    },
+    {
+      id: "nl-u97l3",
+      unit: 97,
+      lesson: 3,
+      title: "Choices, temptation and the common good",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Lay out a moral dilemma: the temptation, your own interest against other people's, and what freedom of choice and dignity demand.",
+      items: [
+        { id: "nl-u97l3-dilemma", type: "vocab", front: "het dilemma", reading: "hetdilemma", meaning: "dilemma", example: { jp: "Het dilemma is duidelijk: als ik de waarheid vertel, verliest mijn vriendin haar baan, en als ik zwijg, lieg ik eigenlijk ook.", en: "The dilemma is clear: if I tell the truth, my friend loses her job, and if I keep quiet, I'm actually lying too." }, accept: ["quandary", "predicament", "difficult choice"], drill: { jp: "Het dilemma houdt me 's nachts wakker", en: "The dilemma keeps me awake at night" }, hint: "die-LEM-ma. A het-word; plural dilemma's — the apostrophe keeps the a long. Met een dilemma zitten = to face a dilemma." },
+        { id: "nl-u97l3-keuzevrijheid", type: "vocab", front: "de keuzevrijheid", reading: "dekeuzevrijheid", meaning: "freedom of choice", example: { jp: "Tegenstanders van het verbod zeggen dat het om keuzevrijheid gaat: volwassenen moeten zelf kunnen kiezen wat ze eten.", en: "Opponents of the ban say it's about freedom of choice: adults must be able to choose for themselves what they eat." }, accept: ["free choice", "liberty of choice", "right to choose"], drill: { jp: "De keuzevrijheid van de klant is groot", en: "The customer's freedom of choice is great" }, hint: "KEU-ze-vray-hayt. No plural. de keuze (u37) + de vrijheid (u58). A favourite word in Dutch debates about health, schools and pensions." },
+        { id: "nl-u97l3-verleiding", type: "vocab", front: "de verleiding", reading: "deverleiding", meaning: "temptation", example: { jp: "De verleiding was groot om het geld te houden, want niemand had gezien dat hij het vond.", en: "The temptation to keep the money was great, because nobody had seen him find it." }, accept: ["lure", "enticement", "seduction"], drill: { jp: "Ze gaf toe aan de verleiding", en: "She gave in to the temptation" }, hint: "ver-LAY-ding. Plural: verleidingen. Verleiden = to tempt, also to seduce. De verleiding weerstaan = to resist temptation." },
+        { id: "nl-u97l3-eigenbelang", type: "vocab", front: "het eigenbelang", reading: "heteigenbelang", meaning: "self-interest", example: { jp: "Politici zeggen dat ze aan het land denken, maar vaak denken ze vooral aan hun eigenbelang.", en: "Politicians say they're thinking of the country, but often they're mainly thinking of their own interest." }, accept: ["own interest", "selfishness", "personal gain"], drill: { jp: "Het eigenbelang van de partij woog zwaarder", en: "The party's self-interest weighed more heavily" }, hint: "AY-ghen-be-lang. A het-word because het belang (u58) is. Uit eigenbelang = out of self-interest. Also written as two words: je eigen belang." },
+        { id: "nl-u97l3-solidariteit", type: "vocab", front: "de solidariteit", reading: "desolidariteit", meaning: "solidarity", example: { jp: "De zorgverzekering werkt door solidariteit: wie gezond is, betaalt ook voor wie ziek is.", en: "Health insurance works through solidarity: whoever is healthy also pays for whoever is ill." }, accept: ["mutual support", "fellowship", "unity (solidarity)"], drill: { jp: "De solidariteit tussen generaties is belangrijk", en: "Solidarity between generations is important" }, hint: "soh-lie-daa-rie-TAYT. No plural. Solidair = in solidarity: solidair zijn met iemand. The idea behind Dutch health insurance and pensions." },
+        { id: "nl-u97l3-waardigheid", type: "vocab", front: "de waardigheid", reading: "dewaardigheid", meaning: "dignity", example: { jp: "Ook in een verzorgingshuis heeft iedereen recht op waardigheid, hoe ziek of oud iemand ook is.", en: "Even in a care home everyone has a right to dignity, however ill or old someone is." }, accept: ["self-respect", "worth (dignity)", "honour", "honor"], drill: { jp: "De waardigheid van ieder mens telt", en: "The dignity of every person counts" }, hint: "WAAR-dukh-hayt. No plural. From waardig (dignified), which comes from de waarde (u58). Een waardig afscheid = a dignified farewell." },
+      ],
+    },
+    {
+      id: "nl-u97l4",
+      unit: 97,
+      lesson: 4,
+      title: "Answering for what you do",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Say who is responsible, liable or negligent, and talk about breaking rules, trust and promises.",
+      items: [
+        { id: "nl-u97l4-verantwoorden", type: "vocab", front: "verantwoorden", reading: "verantwoorden", meaning: "to account for", example: { jp: "Een minister moet elke uitgave kunnen verantwoorden, en als dat niet lukt, komt hij in de problemen.", en: "A minister has to be able to account for every expense, and if he can't, he gets into trouble." }, accept: ["answer for", "explain and defend", "be accountable for"], drill: { jp: "Je moet je keuze kunnen verantwoorden", en: "You have to be able to account for your choice" }, hint: "ver-ANT-wohr-den. verantwoordde, heeft verantwoord — not separable. Zich verantwoorden = to answer for yourself. Related to verantwoordelijk (u56); verantwoord = sound, responsible: een verantwoorde keuze." },
+        { id: "nl-u97l4-integriteit", type: "vocab", front: "de integriteit", reading: "deintegriteit", meaning: "integrity", example: { jp: "Niemand twijfelt aan haar integriteit: ze heeft nooit een cadeau aangenomen van een bedrijf waarmee ze werkte.", en: "Nobody doubts her integrity: she has never accepted a gift from a company she worked with." }, accept: ["uprightness", "probity", "incorruptibility"], drill: { jp: "De integriteit van de politie is belangrijk", en: "The integrity of the police is important" }, hint: "in-te-ghrie-TAYT. No plural. Integer (in-TAY-gher) = honest, incorruptible: een integer persoon. A key word whenever Dutch media report on politicians and officials." },
+        { id: "nl-u97l4-aansprakelijk", type: "vocab", front: "aansprakelijk", reading: "aansprakelijk", meaning: "liable", example: { jp: "Als je kind bij de buren een raam kapotmaakt, ben je als ouder aansprakelijk voor de schade.", en: "If your child breaks a window at the neighbours', you as the parent are liable for the damage." }, accept: ["legally responsible", "answerable", "accountable (legally)"], drill: { jp: "Wie is hier eigenlijk aansprakelijk", en: "Who is actually liable here" }, hint: "aan-SPRAA-ke-luk. -e form: aansprakelijke. Iemand aansprakelijk stellen = to hold someone liable. Legal responsibility for damage; verantwoordelijk (u56) is the everyday word." },
+        { id: "nl-u97l4-nalatig", type: "vocab", front: "nalatig", reading: "nalatig", meaning: "negligent", example: { jp: "De verhuurder was nalatig: hij wist al maanden dat de trap kapot was, maar deed er niets aan.", en: "The landlord was negligent: he had known for months that the stairs were broken, but did nothing about it." }, accept: ["neglectful", "remiss", "derelict (in duty)"], drill: { jp: "De school is erg nalatig geweest", en: "The school has been very negligent" }, hint: "NAA-laa-tukh. -e form: nalatige. From nalaten, to fail to do. Formal and legal: nalatig handelen = to act negligently. Noun: de nalatigheid." },
+        { id: "nl-u97l4-schenden", type: "vocab", front: "schenden", reading: "schenden", meaning: "to violate (breach)", example: { jp: "De krant schond de afspraak door het interview toch te publiceren.", en: "The newspaper broke the agreement by publishing the interview anyway." }, accept: ["breach", "violate", "infringe"], drill: { jp: "Hij wil zijn belofte niet schenden", en: "He doesn't want to break his promise" }, hint: "SKHEN-den. Strong verb: schond, heeft geschonden. Formal, for rights, rules, promises and trust: de mensenrechten schenden, het vertrouwen schenden. Noun: de schending." },
+        { id: "nl-u97l4-verraden", type: "vocab", front: "verraden", reading: "verraden", meaning: "to betray", example: { jp: "Ze voelde zich verraden toen haar vriendin aan de hele klas vertelde wat ze haar in vertrouwen had verteld.", en: "She felt betrayed when her friend told the whole class what she had told her in confidence." }, accept: ["double-cross", "sell out", "give away (a secret)"], drill: { jp: "Ik zou je nooit verraden", en: "I would never betray you" }, hint: "ver-RAA-den. verraadde (also verried), heeft verraden. Also to give away without meaning to: zijn gezicht verraadde alles. Noun: het verraad; de verrader = the traitor." },
+      ],
+    },
   ],
 };

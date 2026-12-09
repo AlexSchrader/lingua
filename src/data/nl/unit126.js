@@ -1,18 +1,90 @@
-// NL Unit 126 — Vocabulary 16 (B2) (slot: coverage-b2-16) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
+// NL Unit 126 — Spreekwoorden en gezegden ("Proverbs and sayings") — B2
+// Slot u126, the B2 capstone: idioms carded whole as fronts. meaning = the sense,
+// hint = the literal image. Each drill holds the front verbatim, so a front is
+// headworded in the shape it can keep in a short sentence: the infinitive after a
+// modal (Ik wil eerst de kat uit de boom kijken), or a fixed sentence/phrase as is.
+// Deviation from the allocation: `iets onder de knie hebben` is carded as
+// `onder de knie hebben` — with `iets` in the front no natural ≤8-word drill keeps
+// it verbatim (one says "het onder de knie hebben"). Same idiom, same sense.
+// Refills: de koe bij de hoorns vatten, het roer omgooien, tegen de lamp lopen,
+// water bij de wijn doen, de kool en de geit sparen, een storm in een glas water,
+// aan de bel trekken, tussen wal en schip vallen, in het water vallen,
+// op de lange baan schuiven, van de regen in de drup, mosterd na de maaltijd.
 // lang/unit/lesson are stamped in src/data/index.js.
 export const NL_UNIT126 = {
   id: "nl-u126",
   lang: "nl",
-  title: "Vocabulary 16 (B2)",
+  title: "Spreekwoorden en gezegden",
   order: 126,
   stage: "b2",
   lessons: [
-    { id: "nl-u126l1", title: "Lesson 1", locked: true },
-    { id: "nl-u126l2", title: "Lesson 2", locked: true },
-    { id: "nl-u126l3", title: "Lesson 3", locked: true },
-    { id: "nl-u126l4", title: "Lesson 4", locked: true },
+    {
+      id: "nl-u126l1",
+      unit: 126,
+      lesson: 1,
+      title: "Waiting, deciding, speaking plainly",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Use idioms for holding back, getting straight to the point, tackling a problem, and a decision that has finally been made.",
+      items: [
+        { id: "nl-u126l1-dekatuitdeboomkijken", type: "vocab", front: "de kat uit de boom kijken", reading: "dekatuitdeboomkijken", meaning: "to see which way the wind blows", example: { jp: "Veel bedrijven kijken voorlopig de kat uit de boom, omdat niemand weet wat de nieuwe regering gaat doen.", en: "Many companies are biding their time for now, because nobody knows what the new government will do." }, accept: ["bide your time", "sit tight", "hold back (before acting)"], drill: { jp: "Laten we de kat uit de boom kijken", en: "Let's see which way the wind blows" }, hint: "Literally 'watch the cat out of the tree': see where the cat jumps before you move. Stronger than afwachten (u62): you are cautiously holding back. Splits: we kijken de kat uit de boom." },
+        { id: "nl-u126l1-metdedeurinhuisvallen", type: "vocab", front: "met de deur in huis vallen", reading: "metdedeurinhuisvallen", meaning: "to come straight to the point", example: { jp: "Ik val maar meteen met de deur in huis: we moeten geld besparen, en jouw functie verdwijnt.", en: "I'll come straight to the point: we have to save money, and your position is going." }, accept: ["be blunt", "cut to the chase", "get straight to the point"], drill: { jp: "Laat ik met de deur in huis vallen", en: "Let me come straight to the point" }, hint: "Literally 'fall into the house with the door'. Usually the speaker announces it: Ik val maar met de deur in huis… = I'll be blunt." },
+        { id: "nl-u126l1-dekoebijdehoornsvatten", type: "vocab", front: "de koe bij de hoorns vatten", reading: "dekoebijdehoornsvatten", meaning: "to take the bull by the horns", example: { jp: "Na maanden van klachten vatte de nieuwe directeur de koe eindelijk bij de hoorns.", en: "After months of complaints the new director finally took the bull by the horns." }, accept: ["act decisively", "tackle it head-on", "grasp the nettle"], drill: { jp: "We moeten de koe bij de hoorns vatten", en: "We have to take the bull by the horns" }, hint: "Literally 'grab the cow by the horns' — English has a bull. vatten is an old word for grab. Splits: hij vatte de koe bij de hoorns." },
+        { id: "nl-u126l1-dekogelisdoordekerk", type: "vocab", front: "de kogel is door de kerk", reading: "dekogelisdoordekerk", meaning: "the decision has finally been made", example: { jp: "Na lang twijfelen hebben we het huis gekocht, dus de kogel is door de kerk en we gaan verhuizen.", en: "After a lot of hesitating we've bought the house, so the die is cast and we're moving." }, accept: ["the die is cast", "it's settled", "it has been decided"], drill: { jp: "De kogel is door de kerk hoor", en: "It's been decided, you know" }, hint: "Literally 'the bullet has gone through the church'. Said with relief once a long-awaited decision is finally made. A fixed sentence: always in this form." },
+        { id: "nl-u126l1-hetroeromgooien", type: "vocab", front: "het roer omgooien", reading: "hetroeromgooien", meaning: "to change course radically", example: { jp: "Na twintig jaar bij de bank gooide hij het roer om en begon hij een eigen winkel.", en: "After twenty years at the bank he changed course completely and opened his own shop." }, accept: ["change tack", "turn things around", "make a fresh start"], drill: { jp: "We moeten het roer omgooien", en: "We have to change course" }, hint: "Literally 'throw the rudder over' — het roer is the helm of a ship. Separable: hij gooit het roer om, gooide om, heeft omgegooid." },
+        { id: "nl-u126l1-voordehandliggen", type: "vocab", front: "voor de hand liggen", reading: "voordehandliggen", meaning: "to be obvious", example: { jp: "Het ligt voor de hand dat de prijzen stijgen als de energie duurder wordt.", en: "It's obvious that prices go up when energy gets more expensive." }, accept: ["be self-evident", "be the obvious choice", "go without saying"], drill: { jp: "Dat zou voor de hand liggen", en: "That would be obvious" }, hint: "Literally 'lie in front of the hand' — within easy reach. Splits: het ligt voor de hand. Voor de hand liggend = obvious." },
+      ],
+    },
+    {
+      id: "nl-u126l2",
+      unit: 126,
+      lesson: 2,
+      title: "Getting it right — or being found out",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Use idioms for mastering something, hitting the nail on the head, things running smoothly, and being caught out.",
+      items: [
+        { id: "nl-u126l2-onderdekniehebben", type: "vocab", front: "onder de knie hebben", reading: "onderdekniehebben", meaning: "to have mastered (have the hang of)", example: { jp: "Na een paar weken had ik het nieuwe systeem helemaal onder de knie.", en: "After a few weeks I had completely got the hang of the new system." }, accept: ["have the hang of", "have mastered", "have got the knack of"], drill: { jp: "Ik wil het snel onder de knie hebben", en: "I want to get the hang of it quickly" }, hint: "Literally 'have it under the knee', like pinning something down. Usually with iets or het: iets onder de knie hebben. Onder de knie krijgen = to get the hang of." },
+        { id: "nl-u126l2-despijkeropzijnkopslaan", type: "vocab", front: "de spijker op zijn kop slaan", reading: "despijkeropzijnkopslaan", meaning: "to hit the nail on the head", example: { jp: "Met één zin sloeg ze de spijker op zijn kop: het probleem was niet het geld, maar het vertrouwen.", en: "With one sentence she hit the nail on the head: the problem wasn't the money but the trust." }, accept: ["be spot on", "nail it", "get it exactly right"], drill: { jp: "Lotte kan de spijker op zijn kop slaan", en: "Lotte can hit the nail on the head" }, hint: "The same image as English: de kop of a nail is its head (de kop = head, of animals and things). Splits: je slaat de spijker op zijn kop, sloeg, heeft geslagen." },
+        { id: "nl-u126l2-oprolletjeslopen", type: "vocab", front: "op rolletjes lopen", reading: "oprolletjeslopen", meaning: "to run smoothly (like clockwork)", example: { jp: "Dankzij een goede voorbereiding liep het verhuizen op rolletjes, en om vijf uur was alles klaar.", en: "Thanks to good preparation the move went like clockwork, and by five o'clock everything was done." }, accept: ["go like clockwork", "go smoothly", "go without a hitch"], drill: { jp: "Alles zal op rolletjes lopen", en: "Everything will run smoothly" }, hint: "Literally 'run on little rollers'. het rolletje = a small roller. Splits: het liep op rolletjes, is op rolletjes gelopen." },
+        { id: "nl-u126l2-doordemandvallen", type: "vocab", front: "door de mand vallen", reading: "doordemandvallen", meaning: "to be exposed (as a fraud)", example: { jp: "Hij deed alsof hij arts was, maar bij de eerste moeilijke vraag viel hij door de mand.", en: "He pretended to be a doctor, but at the first difficult question he was exposed." }, accept: ["be found out", "be caught out", "give yourself away"], drill: { jp: "Hij zal snel door de mand vallen", en: "He'll soon be found out" }, hint: "Literally 'fall through the basket'. Said of someone whose lie or bluff collapses. Splits: hij viel door de mand, is door de mand gevallen (with zijn)." },
+        { id: "nl-u126l2-tegendelamplopen", type: "vocab", front: "tegen de lamp lopen", reading: "tegendelamplopen", meaning: "to get caught (red-handed)", example: { jp: "De dief liep na een maand tegen de lamp, omdat een buurman hem had herkend.", en: "The thief got caught after a month, because a neighbor had recognized him." }, accept: ["be caught red-handed", "get nabbed", "get busted"], drill: { jp: "De dief zal tegen de lamp lopen", en: "The thief will get caught" }, hint: "Literally 'walk into the lamp', like a moth. Mostly about criminals and cheats being caught. Splits: hij liep tegen de lamp, is tegen de lamp gelopen." },
+        { id: "nl-u126l2-nukomtdeaapuitdemouw", type: "vocab", front: "nu komt de aap uit de mouw", reading: "nukomtdeaapuitdemouw", meaning: "now the real motive comes out", example: { jp: "Wil hij dus geld lenen? Nu komt de aap uit de mouw en begrijp ik waarom hij opeens zo aardig was.", en: "So he wants to borrow money? Now the truth comes out, and I understand why he was suddenly so nice." }, accept: ["motive revealed", "now the truth comes out", "the cat is out of the bag"], drill: { jp: "En nu komt de aap uit de mouw", en: "And now we see what's really going on" }, hint: "Literally 'now the monkey comes out of the sleeve': the hidden motive appears. A fixed sentence; also heard as Daar komt de aap uit de mouw." },
+      ],
+    },
+    {
+      id: "nl-u126l3",
+      unit: 126,
+      lesson: 3,
+      title: "Conflict and compromise",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Use idioms for hypocrisy, a score to settle, meeting halfway, pleasing both sides, a fuss about nothing, and raising the alarm.",
+      items: [
+        { id: "nl-u126l3-boteropjehoofdhebben", type: "vocab", front: "boter op je hoofd hebben", reading: "boteropjehoofdhebben", meaning: "to be guilty of the same thing yourself", example: { jp: "Hij klaagt dat ik altijd te laat ben, maar hij heeft zelf boter op zijn hoofd.", en: "He complains that I'm always late, but he's no better himself." }, accept: ["hypocritical", "be a hypocrite", "be no better yourself"], drill: { jp: "Je mag geen boter op je hoofd hebben", en: "You mustn't be guilty of it yourself" }, hint: "Literally 'have butter on your head'. The usual picture: butter on your head melts in the sun and gives you away. The pronoun follows the person: hij heeft boter op zijn hoofd." },
+        { id: "nl-u126l3-eenappeltjeteschillenhebben", type: "vocab", front: "een appeltje te schillen hebben", reading: "eenappeltjeteschillenhebben", meaning: "to have a bone to pick", example: { jp: "Met de buren heb ik nog een appeltje te schillen, want hun muziek staat elke nacht veel te hard.", en: "I've got a bone to pick with the neighbors, because their music is far too loud every night." }, accept: ["settle scores", "have a score to settle", "have words with someone"], drill: { jp: "Dan zullen we een appeltje te schillen hebben", en: "Then we'll have a bone to pick" }, hint: "Literally 'have a little apple to peel' — het appeltje, small form of de appel. With met: Ik heb nog een appeltje met jou te schillen." },
+        { id: "nl-u126l3-waterbijdewijndoen", type: "vocab", front: "water bij de wijn doen", reading: "waterbijdewijndoen", meaning: "to make concessions", example: { jp: "Als beide partijen geen water bij de wijn doen, komt er nooit een akkoord.", en: "If neither party makes concessions, there will never be an agreement." }, accept: ["meet halfway", "give ground", "back down a little"], drill: { jp: "We moeten allebei water bij de wijn doen", en: "We both have to make concessions" }, hint: "Literally 'add water to the wine': dilute your demands. Splits: ze doen water bij de wijn, deden, hebben gedaan. The result is het compromis (u93)." },
+        { id: "nl-u126l3-dekoolendegeitsparen", type: "vocab", front: "de kool en de geit sparen", reading: "dekoolendegeitsparen", meaning: "to try to please both sides", example: { jp: "De burgemeester probeerde de kool en de geit te sparen, maar uiteindelijk was niemand tevreden.", en: "The mayor tried to keep both sides happy, but in the end nobody was satisfied." }, accept: ["fence-sit", "keep everyone happy", "please both sides"], drill: { jp: "Hij wil de kool en de geit sparen", en: "He wants to keep both sides happy" }, hint: "Literally 'spare the cabbage and the goat': keep the goat alive AND the cabbage uneaten. Usually with willen or proberen." },
+        { id: "nl-u126l3-eenstormineenglaswater", type: "vocab", front: "een storm in een glas water", reading: "eenstormineenglaswater", meaning: "a fuss about nothing", example: { jp: "Iedereen was boos over de nieuwe regel, maar een week later bleek het een storm in een glas water.", en: "Everyone was angry about the new rule, but a week later it turned out to be a storm in a teacup." }, accept: ["overreaction", "a storm in a teacup", "a tempest in a teapot"], drill: { jp: "Het was een storm in een glas water", en: "It was a storm in a teacup" }, hint: "Literally 'a storm in a glass of water' — British English puts it in a teacup, American English in a teapot. No verb to bend: het was / bleek een storm in een glas water." },
+        { id: "nl-u126l3-aandebeltrekken", type: "vocab", front: "aan de bel trekken", reading: "aandebeltrekken", meaning: "to sound the alarm (raise concerns)", example: { jp: "Leraren trekken al jaren aan de bel over de werkdruk, maar er verandert weinig.", en: "Teachers have been sounding the alarm about the workload for years, but little changes." }, accept: ["raise the alarm", "blow the whistle", "raise concerns"], drill: { jp: "Je moet op tijd aan de bel trekken", en: "You have to raise the alarm in time" }, hint: "Literally 'pull the bell' — ring the alarm bell. Very common in news Dutch. Splits: ze trekken aan de bel, trokken, hebben getrokken." },
+      ],
+    },
+    {
+      id: "nl-u126l4",
+      unit: 126,
+      lesson: 4,
+      title: "When things go wrong",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Use idioms for staying afloat, falling through the cracks, plans collapsing or being shelved, things getting worse, and help that comes too late.",
+      items: [
+        { id: "nl-u126l4-hethoofdbovenwaterhouden", type: "vocab", front: "het hoofd boven water houden", reading: "hethoofdbovenwaterhouden", meaning: "to keep your head above water", example: { jp: "Met twee banen kan ze net het hoofd boven water houden, maar sparen lukt niet.", en: "With two jobs she can just about keep her head above water, but saving is impossible." }, accept: ["stay afloat", "get by", "keep afloat"], drill: { jp: "We kunnen het hoofd boven water houden", en: "We can keep our heads above water" }, hint: "The same image as English — usually about money or workload. Splits: ze houdt het hoofd boven water, hield, heeft gehouden." },
+        { id: "nl-u126l4-tussenwalenschipvallen", type: "vocab", front: "tussen wal en schip vallen", reading: "tussenwalenschipvallen", meaning: "to fall through the cracks", example: { jp: "Kinderen die volwassen worden, vallen vaak tussen wal en schip, omdat de zorg voor jonge mensen dan opeens stopt.", en: "Children who become adults often fall through the cracks, because care for young people then suddenly stops." }, accept: ["be overlooked", "slip through the net", "fall between two stools"], drill: { jp: "Niemand mag tussen wal en schip vallen", en: "Nobody should fall through the cracks" }, hint: "Literally 'fall between the quay and the ship' — into the water, where nobody sees you. Splits: hij valt tussen wal en schip, is gevallen (with zijn)." },
+        { id: "nl-u126l4-inhetwatervallen", type: "vocab", front: "in het water vallen", reading: "inhetwatervallen", meaning: "to fall through (of plans)", example: { jp: "Door de storm viel ons plan om naar het strand te gaan helemaal in het water.", en: "Because of the storm our plan to go to the beach fell through completely." }, accept: ["fall through", "come to nothing", "be called off"], drill: { jp: "Het plan kan in het water vallen", en: "The plan may fall through" }, hint: "Literally 'fall into the water'. Of plans, trips and deals. Splits: het viel in het water, is in het water gevallen (with zijn)." },
+        { id: "nl-u126l4-opdelangebaanschuiven", type: "vocab", front: "op de lange baan schuiven", reading: "opdelangebaanschuiven", meaning: "to put on the back burner", example: { jp: "De regering heeft de nieuwe wet op de lange baan geschoven, omdat er geen geld voor is.", en: "The government has put the new law on the back burner, because there's no money for it." }, accept: ["shelve", "kick into the long grass", "put off indefinitely"], drill: { jp: "Ze willen het op de lange baan schuiven", en: "They want to put it on the back burner" }, hint: "Literally 'push onto the long track'. Splits: ze schuiven het op de lange baan, schoven, hebben geschoven. Much stronger than uitstellen (u48)." },
+        { id: "nl-u126l4-vanderegenindedrup", type: "vocab", front: "van de regen in de drup", reading: "vanderegenindedrup", meaning: "out of the frying pan into the fire", example: { jp: "Hij nam ontslag vanwege zijn baas, maar bij het nieuwe bedrijf kwam hij van de regen in de drup.", en: "He quit because of his boss, but at the new company he went out of the frying pan into the fire." }, accept: ["worse off", "from bad to worse", "out of the frying pan"], drill: { jp: "Dat is van de regen in de drup", en: "That's out of the frying pan into the fire" }, hint: "Literally 'from the rain into the drip': out of the rain, under a dripping gutter. Usually with komen: van de regen in de drup komen." },
+        { id: "nl-u126l4-mosterdnademaaltijd", type: "vocab", front: "mosterd na de maaltijd", reading: "mosterdnademaaltijd", meaning: "help that comes too late", example: { jp: "Het excuus van het bedrijf is nu mosterd na de maaltijd, want de klanten zijn al weg.", en: "The company's apology comes too late now, because the customers have already gone." }, accept: ["belated", "too little too late", "after the horse has bolted"], drill: { jp: "Dat advies is mosterd na de maaltijd", en: "That advice comes too late" }, hint: "Literally 'mustard after the meal': served once you've already eaten. No verb to bend: usually Dat is mosterd na de maaltijd." },
+      ],
+    },
   ],
 };

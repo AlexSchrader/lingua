@@ -1,18 +1,88 @@
-// NL Unit 106 — Grammar 9 — conditional nuance and counterfactuals (slot: grammar-9) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
+// NL Unit 106 — Grammatica 9: het irreële en de voorwaarde ("The unreal and the condition") — B2
+// Slot u106, Grammar 9. Dutch builds the unreal with zou + infinitive (Ik zou het
+// kopen) and, about the past, with zou … hebben/zijn + participle or plain had/was
+// (Als ik het had geweten, zou ik zijn gekomen / was ik gekomen). "In case" is
+// mocht + infinitive at the head of the clause (Mocht u vragen hebben, …), and
+// "if only" is inversion + maar (Had ik het maar geweten). Grammar has no item type,
+// so the cards are the connectives and frames that open these clauses; the
+// examples carry zou, had, was and mocht.
+// alsof, tenzij (u36), ook al, anders (u29), mits, indien (u73) and eventueel (u62)
+// are taught — used, not re-carded. mocht is a form of mogen and is taught in hints.
 // lang/unit/lesson are stamped in src/data/index.js.
 export const NL_UNIT106 = {
   id: "nl-u106",
   lang: "nl",
-  title: "Grammar 9 — conditional nuance and counterfactuals",
+  title: "Grammatica 9: het irreële en de voorwaarde",
   order: 106,
   stage: "b2",
   lessons: [
-    { id: "nl-u106l1", title: "Lesson 1", locked: true },
-    { id: "nl-u106l2", title: "Lesson 2", locked: true },
-    { id: "nl-u106l3", title: "Lesson 3", locked: true },
-    { id: "nl-u106l4", title: "Lesson 4", locked: true },
+    {
+      id: "nl-u106l1",
+      unit: 106,
+      lesson: 1,
+      title: "Supposing: stel dat, gesteld dat",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Set up a hypothetical — Stel dat je een miljoen krijgt: wat zou je doen? — and reason from an assumption with zou.",
+      items: [
+        { id: "nl-u106l1-steldat", type: "vocab", front: "stel dat", reading: "steldat", meaning: "suppose (that)", example: { jp: "Stel dat je morgen een miljoen euro krijgt: zou je dan blijven werken of zou je meteen stoppen?", en: "Suppose you got a million euros tomorrow: would you keep working, or would you stop straight away?" }, accept: ["suppose", "supposing", "let's say", "imagine that"], drill: { jp: "Stel dat de trein te laat is", en: "Suppose the train is late" }, hint: "STEL dat — the command form of stellen (to put): 'put the case that'. The verb goes to the end: stel dat hij komt. The answer usually has zou: … wat zou je doen?" },
+        { id: "nl-u106l1-gestelddat", type: "vocab", front: "gesteld dat", reading: "gestelddat", meaning: "assuming that (formal)", example: { jp: "Gesteld dat de cijfers kloppen, zou het tekort over tien jaar twee keer zo groot zijn.", en: "Assuming the figures are correct, the shortage would be twice as big in ten years." }, accept: ["assuming that", "granted that", "on the assumption that", "assuming"], drill: { jp: "Gesteld dat hij gelijk heeft", en: "Assuming that he is right" }, hint: "khe-STELT dat — the participle of stellen. More formal than stel dat: reports, essays, debates. Verb to the end: gesteld dat het klopt, …" },
+        { id: "nl-u106l1-veronderstellen", type: "vocab", front: "veronderstellen", reading: "veronderstellen", meaning: "to presume (suppose)", example: { jp: "Ik veronderstel dat iedereen het verslag gelezen heeft, dus ik ga meteen naar de vragen.", en: "I presume everyone has read the report, so I'll go straight to the questions." }, accept: ["presume", "presuppose", "surmise", "take for granted"], drill: { jp: "Dat kun je niet veronderstellen", en: "You can't presume that" }, hint: "ver-on-der-STEL-len, not separable: veronderstelde, heeft verondersteld. Formal for ervan uitgaan or aannemen (u54)." },
+        { id: "nl-u106l1-veronderstelling", type: "vocab", front: "de veronderstelling", reading: "deveronderstelling", meaning: "supposition (assumption)", example: { jp: "Het plan ging uit van de veronderstelling dat de rente laag zou blijven, maar die veronderstelling was fout.", en: "The plan started from the assumption that interest rates would stay low, but that assumption was wrong." }, accept: ["supposition", "assumption", "presumption", "presupposition"], drill: { jp: "De veronderstelling bleek niet te kloppen", en: "The supposition turned out to be wrong" }, hint: "ver-on-der-STEL-ling. A de-word; plural veronderstellingen. Uitgaan van de veronderstelling dat … = to start from the assumption that …" },
+        { id: "nl-u106l1-hypothetisch", type: "vocab", front: "hypothetisch", reading: "hypothetisch", meaning: "hypothetical", example: { jp: "Het is maar een hypothetische vraag, maar wat zou jij hebben gedaan als je de baan had gekregen?", en: "It's only a hypothetical question, but what would you have done if you had got the job?" }, accept: ["hypothetical", "conjectural", "supposed", "imagined"], drill: { jp: "Dit is een hypothetisch geval", en: "This is a hypothetical case" }, hint: "hie-poh-TAY-ties — -isch is said 'ees'. -e form: een hypothetische vraag; but een hypothetisch geval (een + het-word). From de hypothese." },
+        { id: "nl-u106l1-intheorie", type: "vocab", front: "in theorie", reading: "intheorie", meaning: "in theory", example: { jp: "In theorie kan iedereen overstappen naar een goedkopere zorgverzekeraar, maar bijna niemand doet het.", en: "In theory anyone can switch to a cheaper health insurer, but hardly anyone does." }, accept: ["in theory", "theoretically", "on paper"], drill: { jp: "In theorie klopt het verhaal", en: "In theory the story adds up" }, hint: "in tay-oh-REE — stress on the last syllable. Inversion follows: in theorie KAN het … Usually answered by maar …: in theorie wel, maar in de praktijk niet." },
+      ],
+    },
+    {
+      id: "nl-u106l2",
+      unit: 106,
+      lesson: 2,
+      title: "In case: mocht …, voor het geval dat",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Plan for what might happen — voor het geval dat, in geval van brand, zo ja / zo niet — and read the formal mocht u … in letters.",
+      items: [
+        { id: "nl-u106l2-geval", type: "vocab", front: "het geval", reading: "hetgeval", meaning: "case (instance)", example: { jp: "In dit geval maakt de zorgverzekering een uitzondering, maar dat is lang niet altijd het geval.", en: "In this case the health insurance makes an exception, but that is by no means always the case." }, accept: ["case", "instance", "matter", "occurrence"], drill: { jp: "Dat is hier niet het geval", en: "That is not the case here" }, hint: "khe-VAL. A het-word; plural gevallen. Het geval zijn = to be the case. It builds the frames of this unit: in dat geval, in geval van, voor het geval dat, in het ergste geval." },
+        { id: "nl-u106l2-voorhetgevaldat", type: "vocab", front: "voor het geval dat", reading: "voorhetgevaldat", meaning: "in case (that)", example: { jp: "Neem een jas mee, voor het geval dat het vanavond gaat regenen. Mocht het droog blijven, dan heb je hem niet nodig.", en: "Take a coat, in case it rains tonight. Should it stay dry, you won't need it." }, accept: ["in case", "just in case", "in the event that", "should it happen that"], drill: { jp: "Neem geld mee voor het geval dat", en: "Take some money just in case" }, hint: "vohr ut khe-VAL dat — verb to the end: voor het geval dat het regent. Alone at the end it means 'just in case'. Formal twin: mocht + infinitive first — Mocht het regenen, dan … (mocht is the past of mogen)." },
+        { id: "nl-u106l2-ingevalvan", type: "vocab", front: "in geval van", reading: "ingevalvan", meaning: "in the event of", example: { jp: "In geval van brand mag u de lift niet gebruiken, maar moet u de trap nemen.", en: "In the event of fire you must not use the lift but take the stairs." }, accept: ["in the event of", "in case of", "in the case of"], drill: { jp: "Bel de brandweer in geval van brand", en: "Call the fire brigade in case of fire" }, hint: "in khe-VAL van — followed by a NOUN, not a clause: in geval van brand, in geval van ziekte. The language of notices; voor het geval dat takes a whole clause." },
+        { id: "nl-u106l2-indatgeval", type: "vocab", front: "in dat geval", reading: "indatgeval", meaning: "in that case", example: { jp: "Misschien is de trein te laat; in dat geval zou ik een taxi nemen, want anders mis je het begin.", en: "Maybe the train will be late; in that case I'd take a taxi, because otherwise you'll miss the start." }, accept: ["in that case", "in which case", "that being so", "if that happens"], drill: { jp: "In dat geval blijf ik thuis", en: "In that case I'll stay at home" }, hint: "in DAT khe-VAL — inversion follows: in dat geval BLIJF ik, never 'in dat geval ik blijf'. Points back to a condition just mentioned." },
+        { id: "nl-u106l2-zoja", type: "vocab", front: "zo ja", reading: "zoja", meaning: "if so", example: { jp: "Gebruikt u medicijnen? Zo ja, welke en hoe vaak?", en: "Do you take any medicines? If so, which ones and how often?" }, accept: ["if so", "if yes", "if that's the case"], drill: { jp: "Zo ja dan bel ik je vanavond", en: "If so I'll call you tonight" }, hint: "zoh YAA — typical on forms and in letters: Heeft u kinderen? Zo ja, hoeveel? Its partner is zo niet." },
+        { id: "nl-u106l2-zoniet", type: "vocab", front: "zo niet", reading: "zoniet", meaning: "if not", example: { jp: "Komt u op tijd? Zo niet, laat het ons dan even weten, zodat we iemand anders kunnen bellen.", en: "Will you be on time? If not, please let us know, so that we can call someone else." }, accept: ["if not", "failing that", "if that's not the case"], drill: { jp: "Zo niet dan gaan we zonder hem", en: "If not we'll go without him" }, hint: "zoh NEET — often followed by dan + inversion: Zo niet, dan gaan we … The partner of zo ja, and a politer way to say anders (u29)." },
+      ],
+    },
+    {
+      id: "nl-u106l3",
+      unit: 106,
+      lesson: 3,
+      title: "Best case, worst case, conditions",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Weigh outcomes — in het beste geval, in het ergste geval, desnoods — and set conditions with op voorwaarde dat and zelfs als.",
+      items: [
+        { id: "nl-u106l3-inhetergstegeval", type: "vocab", front: "in het ergste geval", reading: "inhetergstegeval", meaning: "in the worst case", example: { jp: "In het ergste geval moet de operatie worden uitgesteld, maar de arts verwacht niet dat het zo ver komt.", en: "In the worst case the operation will have to be postponed, but the doctor doesn't expect it to come to that." }, accept: ["at worst", "in the worst case", "worst case", "if worst comes to worst"], drill: { jp: "In het ergste geval verlies ik mijn baan", en: "At worst I lose my job" }, hint: "in ut ERKH-ste khe-VAL — ergst, the superlative of erg (bad). Inversion follows: in het ergste geval MOET je … A calm way to size up a risk." },
+        { id: "nl-u106l3-inhetbestegeval", type: "vocab", front: "in het beste geval", reading: "inhetbestegeval", meaning: "at best", example: { jp: "In het beste geval duurt de wachttijd drie maanden, en dat is al lang voor iemand met veel pijn.", en: "At best the waiting time is three months, and that's already long for someone in a lot of pain." }, accept: ["at best", "in the best case", "best case", "if all goes well"], drill: { jp: "In het beste geval win ik", en: "At best I win" }, hint: "in ut BES-te khe-VAL — best, the superlative of goed (beter, best). Inversion follows. Often sceptical: in het beste geval een gelijkspel = a draw at best." },
+        { id: "nl-u106l3-desnoods", type: "vocab", front: "desnoods", reading: "desnoods", meaning: "if need be", example: { jp: "Als de trein niet rijdt, neem ik desnoods een taxi, ook al is dat duur.", en: "If the train isn't running, I'll take a taxi if need be, even though that's expensive." }, accept: ["if need be", "at a pinch", "in a pinch", "as a last resort"], drill: { jp: "Ik kom desnoods op de fiets", en: "If need be I'll come by bike" }, hint: "des-NOHTS — from de nood (need, emergency). Signals a fallback you'd rather avoid: desnoods slaap ik op de bank. zo nodig (u73) is more neutral." },
+        { id: "nl-u106l3-opvoorwaardedat", type: "vocab", front: "op voorwaarde dat", reading: "opvoorwaardedat", meaning: "on condition that", example: { jp: "Je mag de auto lenen op voorwaarde dat je zelf de benzine betaalt.", en: "You can borrow the car on condition that you pay for the petrol yourself." }, accept: ["on condition that", "on the condition that", "on the understanding that", "provided"], drill: { jp: "Ik help je op voorwaarde dat jij kookt", en: "I'll help you on condition that you cook" }, hint: "op VOHR-waar-de dat — de voorwaarde (u61) = condition. Verb to the end. Means the same as mits (u73), spelled out — and far more common in speech." },
+        { id: "nl-u106l3-zelfsals", type: "vocab", front: "zelfs als", reading: "zelfsals", meaning: "even if", example: { jp: "Zelfs als ik het geld had gehad, zou ik die auto niet hebben gekocht: hij is gewoon te groot.", en: "Even if I had had the money, I wouldn't have bought that car: it's simply too big." }, accept: ["even if", "even supposing", "even in the event that"], drill: { jp: "Ik ga zelfs als het regent", en: "I'm going even if it rains" }, hint: "ZELFS als — zelfs (u29) + als. Not ook al (u29): ook al = even though (it IS so); zelfs als = even if (it may be, or isn't)." },
+        { id: "nl-u106l3-denkbaar", type: "vocab", front: "denkbaar", reading: "denkbaar", meaning: "conceivable", example: { jp: "Het is denkbaar dat de regering valt, maar dan zouden er pas in de zomer nieuwe verkiezingen zijn.", en: "It's conceivable that the government falls, but then there wouldn't be new elections until the summer." }, accept: ["conceivable", "imaginable", "thinkable", "within the realm of possibility"], drill: { jp: "Dat scenario is goed denkbaar", en: "That scenario is quite conceivable" }, hint: "DENK-baar — denken + -baar (-able). -e form: alle denkbare oplossingen. The opposite is ondenkbaar." },
+      ],
+    },
+    {
+      id: "nl-u106l4",
+      unit: 106,
+      lesson: 4,
+      title: "Looking back: the unreal past",
+      cefr: "B2",
+      dominantMode: "produce",
+      canDo: "Talk about what might have been — Als ik dat had geweten, zou ik … hebben gedaan; achteraf; wat als … — and about what you cannot imagine.",
+      items: [
+        { id: "nl-u106l4-achteraf", type: "vocab", front: "achteraf", reading: "achteraf", meaning: "in hindsight", example: { jp: "Achteraf gezien hadden we beter een andere zorgverzekeraar kunnen kiezen, maar dat wisten we toen nog niet.", en: "In hindsight we'd have done better to choose a different health insurer, but we didn't know that then." }, accept: ["in hindsight", "with hindsight", "looking back", "afterwards"], drill: { jp: "Achteraf had ik spijt", en: "Afterwards I regretted it" }, hint: "AKH-ter-af — achter (behind) + af. Achteraf gezien = with hindsight. Inversion follows, and the unreal past is its natural partner: achteraf HAD ik beter thuis kunnen blijven." },
+        { id: "nl-u106l4-warehetnietdat", type: "vocab", front: "ware het niet dat", reading: "warehetnietdat", meaning: "were it not that", example: { jp: "Ik zou het huis meteen kopen, ware het niet dat de hypotheek veel te hoog is.", en: "I'd buy the house immediately, were it not that the mortgage is far too high." }, accept: ["were it not that", "if it weren't for the fact that", "but for the fact that", "except that"], drill: { jp: "Ware het niet dat ik moe was", en: "Were it not that I was tired" }, hint: "WAA-re ut NEET dat — ware is an old subjunctive of zijn, frozen in this phrase. Formal and a little literary; the main clause has zou: ik zou komen, ware het niet dat … In speech: als … niet …" },
+        { id: "nl-u106l4-watals", type: "vocab", front: "wat als", reading: "watals", meaning: "what if", example: { jp: "Wat als ik die baan in Rotterdam had aangenomen? Dan had mijn leven er heel anders uitgezien.", en: "What if I had taken that job in Rotterdam? Then my life would have looked very different." }, accept: ["what if", "what happens if", "what would happen if"], drill: { jp: "Wat als niemand komt", en: "What if nobody comes" }, hint: "wat ALS — the verb goes to the end: wat als hij niet komt? About the past, use had or was: wat als ik had gezegd … — and the answer takes had/zou: dan had ik …" },
+        { id: "nl-u106l4-zichvoorstellen", type: "vocab", front: "zich voorstellen", reading: "zichvoorstellen", meaning: "to imagine (picture)", example: { jp: "Ik kan me niet voorstellen hoe mijn leven eruit zou zien als ik nooit naar Nederland was gekomen.", en: "I can't imagine what my life would look like if I had never come to the Netherlands." }, accept: ["imagine", "picture", "envisage", "introduce oneself"], drill: { jp: "Niemand kan zich voorstellen hoe dat voelt", en: "Nobody can imagine how that feels" }, hint: "zikh VOHR-stel-len, separable and reflexive: ik stel me voor, stelde me voor, heeft zich voorgesteld. Two senses: to imagine (ik kan het me voorstellen) and to introduce yourself (mag ik me even voorstellen?). Stel je voor! = imagine!" },
+        { id: "nl-u106l4-onvoorstelbaar", type: "vocab", front: "onvoorstelbaar", reading: "onvoorstelbaar", meaning: "unimaginable", example: { jp: "Twintig jaar geleden was het onvoorstelbaar dat je met je telefoon zou kunnen betalen, en nu doet iedereen het.", en: "Twenty years ago it was unimaginable that you would be able to pay with your phone, and now everyone does it." }, accept: ["unimaginable", "inconceivable", "unthinkable", "incredible"], drill: { jp: "Die armoede is onvoorstelbaar", en: "That poverty is unimaginable" }, hint: "on-vohr-STEL-baar — on- + voorstellen + -baar: 'un-imagine-able'. -e form: een onvoorstelbare hoeveelheid. Stronger than ondenkbaar." },
+        { id: "nl-u106l4-terugkijken", type: "vocab", front: "terugkijken", reading: "terugkijken", meaning: "to look back (on)", example: { jp: "Als ik terugkijk op mijn tijd als student, zou ik veel dingen anders hebben gedaan, maar ik heb nergens echt spijt van.", en: "When I look back on my time as a student, I'd have done many things differently, but I don't really regret anything." }, accept: ["look back", "look back on", "reflect (on the past)", "rewatch"], drill: { jp: "Ik wil niet terugkijken", en: "I don't want to look back" }, hint: "te-RUKH-kay-ken, separable: ik kijk terug, keek terug, heeft teruggekeken. Terugkijken op = to look back on. Also: to watch a programme again later." },
+      ],
+    },
   ],
 };

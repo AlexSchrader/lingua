@@ -1,18 +1,84 @@
-// NL Unit 116 — Vocabulary 6 (B2) (slot: coverage-b2-6) — B2
-// SCAFFOLD STUB. Replace the locked lessons below with 4 real lessons of
-// 5-8 cards each (aim 6). Every lesson needs a canDo. Every example may use only
-// vocab introduced at or before this unit. See RUNBOOK-new-language.md §4.
+// NL Unit 116 — Techniek in huis ("Technology in the home") — B2
+// Slot u116 (coverage-b2-6). Electricity (plugs, sockets, fuses), water (taps,
+// pipes, leaks, drains), heating and energy, and faults and repairs. Already
+// carded and used freely: de verwarming, lekken, de lekkage, de storing, de stroom,
+// de lamp, repareren, het gereedschap, het apparaat, het zonnepaneel, vervangen.
+// het lek (the hole) is glossed apart from de lekkage (the water damage).
 // lang/unit/lesson are stamped in src/data/index.js.
 export const NL_UNIT116 = {
   id: "nl-u116",
   lang: "nl",
-  title: "Vocabulary 6 (B2)",
+  title: "Techniek in huis",
   order: 116,
   stage: "b2",
   lessons: [
-    { id: "nl-u116l1", title: "Lesson 1", locked: true },
-    { id: "nl-u116l2", title: "Lesson 2", locked: true },
-    { id: "nl-u116l3", title: "Lesson 3", locked: true },
-    { id: "nl-u116l4", title: "Lesson 4", locked: true },
+    {
+      id: "nl-u116l1",
+      unit: 116,
+      lesson: 1,
+      title: "Plugs, sockets, switches and fuses",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Talk about the electrics in a home: plugs, sockets, cords, switches and a blown fuse.",
+      items: [
+        { id: "nl-u116l1-stekker", type: "vocab", front: "de stekker", reading: "destekker", meaning: "plug (electric)", example: { jp: "Haal altijd de stekker uit het stopcontact voordat je een apparaat schoonmaakt, anders is het gevaarlijk.", en: "Always pull the plug out of the socket before you clean an appliance, otherwise it's dangerous." }, accept: ["plug", "power plug", "electric plug"], drill: { jp: "De stekker past hier niet", en: "The plug doesn't fit here" }, hint: "STEK-ker. A de-word; plural stekkers. From steken (to stick in). De stekker eruit trekken = to pull the plug — also of a project that is stopped." },
+        { id: "nl-u116l1-stopcontact", type: "vocab", front: "het stopcontact", reading: "hetstopcontact", meaning: "socket (wall)", example: { jp: "In deze oude slaapkamer is maar één stopcontact, dus ik kan de lamp en mijn laptop niet tegelijk gebruiken.", en: "There's only one socket in this old bedroom, so I can't use the lamp and my laptop at the same time." }, accept: ["socket", "outlet", "power socket", "power point"], drill: { jp: "Het stopcontact zit achter de bank", en: "The socket is behind the sofa" }, hint: "STOP-kon-takt. A het-word; plural stopcontacten. Stoppen here means 'to put in', not 'to stop'. Dutch sockets are the round two-pin type used across most of Europe." },
+        { id: "nl-u116l1-schakelaar", type: "vocab", front: "de schakelaar", reading: "deschakelaar", meaning: "switch (light)", example: { jp: "De schakelaar zit achter de deur, dus in het donker kun je hem bijna niet vinden.", en: "The switch is behind the door, so in the dark you can hardly find it." }, accept: ["switch", "light switch", "on-off switch"], drill: { jp: "De schakelaar doet het niet meer", en: "The switch doesn't work any more" }, hint: "SKHAA-kuh-laar, sch = s + throat sound. A de-word; plural schakelaars. Schakelen = to switch, also to change gear. Het licht aandoen / uitdoen = to turn the light on / off." },
+        { id: "nl-u116l1-snoer", type: "vocab", front: "het snoer", reading: "hetsnoer", meaning: "cord (electric)", example: { jp: "Het snoer van de lamp is te kort, dus hij staat nu midden in de kamer in plaats van in de hoek.", en: "The lamp's cord is too short, so it's now standing in the middle of the room instead of in the corner." }, accept: ["cord", "cable", "flex", "lead (electric)"], drill: { jp: "Het snoer is helemaal kapot", en: "The cord is completely broken" }, hint: "SNOOR, oe = oo. A het-word; plural snoeren. The flexible cable of an appliance. Een verlengsnoer = an extension cord; snoerloos or draadloos = cordless." },
+        { id: "nl-u116l1-zekering", type: "vocab", front: "de zekering", reading: "dezekering", meaning: "fuse", example: { jp: "Als je de wasmachine en de oven tegelijk aanzet, slaat de zekering door en zit het hele huis in het donker.", en: "If you switch on the washing machine and the oven at the same time, the fuse trips and the whole house is in the dark." }, accept: ["circuit breaker", "breaker", "trip switch"], drill: { jp: "De zekering is weer gesprongen", en: "The fuse has blown again" }, hint: "ZAY-kuh-ring. A de-word; plural zekeringen. From zeker (safe, sure). In daily speech also de stop: de stoppen zijn doorgeslagen = the fuses have blown." },
+        { id: "nl-u116l1-meterkast", type: "vocab", front: "de meterkast", reading: "demeterkast", meaning: "meter cupboard (fuse box)", example: { jp: "Als de stroom uitvalt, moet je eerst in de meterkast kijken of er een zekering is gesprongen.", en: "If the power goes off, you should first look in the meter cupboard to see whether a fuse has blown." }, accept: ["fuse box", "meter cabinet", "utility cupboard"], drill: { jp: "De meterkast zit vlak bij de deur", en: "The meter cupboard is right by the door" }, hint: "MAY-ter-kast. A de-word; plural meterkasten. Every Dutch home has one near the front door: the meters for gas, water and electricity, plus the zekeringen. A very Dutch institution." },
+      ],
+    },
+    {
+      id: "nl-u116l2",
+      unit: 116,
+      lesson: 2,
+      title: "Taps, pipes, leaks and drains",
+      cefr: "B2",
+      dominantMode: "recognize",
+      canDo: "Describe a plumbing problem — a dripping tap, a leaking pipe, a blocked drain — and call in a plumber.",
+      items: [
+        { id: "nl-u116l2-kraan", type: "vocab", front: "de kraan", reading: "dekraan", meaning: "tap (faucet)", example: { jp: "De kraan in de badkamer lekt al weken, maar de huisbaas heeft nog steeds niemand gestuurd.", en: "The tap in the bathroom has been leaking for weeks, but the landlord still hasn't sent anyone." }, accept: ["faucet", "water tap", "spigot"], drill: { jp: "Draai de kraan maar dicht", en: "Just turn the tap off" }, hint: "KRAAN, long aa. A de-word; plural kranen. Also a crane on a building site (the bird is de kraanvogel). Dutch tap water is excellent: ask for een glas kraanwater." },
+        { id: "nl-u116l2-leiding", type: "vocab", front: "de leiding", reading: "deleiding", meaning: "pipe (supply line)", example: { jp: "Als het lang hard vriest, moet je de leiding naar de tuin leeg laten lopen, anders gaat hij kapot.", en: "If it freezes hard for a long time, you have to drain the pipe to the garden, otherwise it will burst." }, accept: ["pipe", "pipework", "water pipe", "conduit"], drill: { jp: "De leiding loopt onder de vloer", en: "The pipe runs under the floor" }, hint: "LAY-ding. A de-word; plural leidingen. Leiden = to lead: a pipe or cable leads water, gas or power. Second sense: the lead or management — wij hebben de leiding = we're in the lead." },
+        { id: "nl-u116l2-lek", type: "vocab", front: "het lek", reading: "hetlek", meaning: "leak (hole)", example: { jp: "De loodgieter heeft het lek in de leiding gevonden, maar de vloer moet open om het te repareren.", en: "The plumber has found the leak in the pipe, but the floor has to come up to repair it." }, accept: ["leak", "puncture", "leaking spot"], drill: { jp: "Het lek zit in de badkamer", en: "The leak is in the bathroom" }, hint: "LEK, short e. A het-word; plural lekken. The hole itself; lekken is the verb and de lekkage the water damage. As an adjective: mijn band is lek = my tyre is flat." },
+        { id: "nl-u116l2-afvoer", type: "vocab", front: "de afvoer", reading: "deafvoer", meaning: "drain", example: { jp: "Het water in de douche loopt heel langzaam weg, dus volgens mij zit de afvoer vol haren.", en: "The water in the shower drains away really slowly, so I think the drain is full of hair." }, accept: ["drainpipe", "plughole", "waste pipe"], drill: { jp: "De afvoer loopt weer goed", en: "The drain is running properly again" }, hint: "AF-voor, oe = oo. A de-word; plural afvoeren. Afvoeren = to carry away. Gooi geen vet in de afvoer — fat blocks it." },
+        { id: "nl-u116l2-verstopping", type: "vocab", front: "de verstopping", reading: "deverstopping", meaning: "blockage", example: { jp: "Door een verstopping in de afvoer stond er water in de keuken, en we moesten meteen een loodgieter laten komen.", en: "Because of a blockage in the drain there was water in the kitchen, and we had to get a plumber in straight away." }, accept: ["clog", "obstruction", "blocked drain"], drill: { jp: "De verstopping is eindelijk weg", en: "The blockage is finally gone" }, hint: "fer-STOP-ping. A de-word; plural verstoppingen. Verstopt = blocked: de wc is verstopt. Also of the nose: een verstopte neus = a blocked nose. (Verstoppen alone means to hide.)" },
+        { id: "nl-u116l2-loodgieter", type: "vocab", front: "de loodgieter", reading: "deloodgieter", meaning: "plumber", example: { jp: "Een goede loodgieter is moeilijk te vinden, en als hij in het weekend moet komen, is hij ook nog duur.", en: "A good plumber is hard to find, and if he has to come at the weekend, he's expensive too." }, accept: ["pipe fitter", "plumbing engineer", "tradesman (plumbing)"], drill: { jp: "De loodgieter komt morgen om negen uur", en: "The plumber is coming tomorrow at nine" }, hint: "LOAT-khee-ter. A de-word; plural loodgieters. Het lood (lead) + gieten (to pour): a caster of lead, from when pipes were made of it." },
+      ],
+    },
+    {
+      id: "nl-u116l3",
+      unit: 116,
+      lesson: 3,
+      title: "Heating, insulation and the energy bill",
+      cefr: "B2",
+      dominantMode: "recall",
+      canDo: "Discuss keeping a home warm and the energy bill: the boiler, thermostat, radiators, draughts and insulation.",
+      items: [
+        { id: "nl-u116l3-ketel", type: "vocab", front: "de ketel", reading: "deketel", meaning: "boiler (central heating)", example: { jp: "Onze ketel is al twintig jaar oud, dus we willen hem vervangen door een nieuwe die minder energie gebruikt.", en: "Our boiler is already twenty years old, so we want to replace it with a new one that uses less energy." }, accept: ["boiler", "heating boiler", "furnace", "kettle"], drill: { jp: "De ketel is weer kapot", en: "The boiler is broken again" }, hint: "KAY-tul, long ee. A de-word; plural ketels. Usually de cv-ketel (cv = centrale verwarming). Also an old-fashioned kettle; the electric one is de waterkoker." },
+        { id: "nl-u116l3-thermostaat", type: "vocab", front: "de thermostaat", reading: "dethermostaat", meaning: "thermostat", example: { jp: "Sinds de energie zo duur is geworden, zetten we de thermostaat een stuk lager en dragen we thuis gewoon een trui.", en: "Since energy got so expensive, we turn the thermostat down quite a bit and just wear a sweater at home." }, accept: ["temperature control", "heating control", "room thermostat"], drill: { jp: "Wie heeft de thermostaat hoger gezet", en: "Who turned the thermostat up" }, hint: "ter-moh-STAAT, th = t. A de-word; plural thermostaten. De thermostaat hoger / lager zetten = to turn the heating up / down." },
+        { id: "nl-u116l3-radiator", type: "vocab", front: "de radiator", reading: "deradiator", meaning: "radiator", example: { jp: "Als de radiator in de slaapkamer koud blijft, zit er waarschijnlijk lucht in de leiding.", en: "If the radiator in the bedroom stays cold, there's probably air in the pipe." }, accept: ["heater", "heating panel", "convector"], drill: { jp: "De radiator in de keuken is koud", en: "The radiator in the kitchen is cold" }, hint: "rah-dee-AA-tor. A de-word; plural radiatoren or radiators. In daily speech also just de verwarming: hang je jas op de verwarming. Ontluchten = to bleed it." },
+        { id: "nl-u116l3-isoleren", type: "vocab", front: "isoleren", reading: "isoleren", meaning: "to insulate", example: { jp: "Als je de muren en de vloer goed isoleert, gebruik je veel minder energie en blijft je huis in de zomer koeler.", en: "If you insulate the walls and the floor well, you use much less energy and your house stays cooler in summer." }, accept: ["insulate", "isolate", "draught-proof", "draft-proof"], drill: { jp: "We willen dit jaar de zolder isoleren", en: "We want to insulate the attic this year" }, hint: "ee-zoh-LAY-ruh. Regular: isoleerde, geïsoleerd — note the trema. Both insulate (a house) and isolate (a person). De isolatie = the insulation." },
+        { id: "nl-u116l3-tocht", type: "vocab", front: "de tocht", reading: "detocht", meaning: "draught (cold air)", example: { jp: "Bij dat oude raam komt veel tocht binnen, dus ik zit in de winter liever aan de andere kant van de kamer.", en: "A lot of draught comes in at that old window, so in winter I'd rather sit on the other side of the room." }, accept: ["draught", "draft", "cold air"], drill: { jp: "Ik voel de tocht onder de deur", en: "I can feel the draught under the door" }, hint: "TOKHT, ch = throat sound. A de-word, no plural in this sense. Het tocht hier = there's a draught. Second meaning: a trip or expedition, as in de Elfstedentocht." },
+        { id: "nl-u116l3-energierekening", type: "vocab", front: "de energierekening", reading: "deenergierekening", meaning: "energy bill", example: { jp: "Na de koude winter was onze energierekening bijna twee keer zo hoog als het jaar ervoor.", en: "After the cold winter our energy bill was almost twice as high as the year before." }, accept: ["power bill", "electricity bill", "utility bill"], drill: { jp: "De energierekening is deze maand lager", en: "The energy bill is lower this month" }, hint: "ay-ner-ZHEE-ray-kuh-ning. A de-word; plural energierekeningen. De energie + de rekening (bill). You pay a fixed monthly advance (het voorschot) and settle up once a year." },
+      ],
+    },
+    {
+      id: "nl-u116l4",
+      unit: 116,
+      lesson: 4,
+      title: "Installing, power cuts and the repairman",
+      cefr: "B2",
+      dominantMode: "produce",
+      canDo: "Arrange for something to be installed or fixed, and explain what went wrong when the power failed.",
+      items: [
+        { id: "nl-u116l4-monteur", type: "vocab", front: "de monteur", reading: "demonteur", meaning: "mechanic (repairman)", example: { jp: "De monteur zou tussen acht en twaalf uur komen, maar om drie uur zat ik nog steeds te wachten.", en: "The repairman was supposed to come between eight and twelve, but at three o'clock I was still waiting." }, accept: ["mechanic", "repairman", "technician", "fitter"], drill: { jp: "De monteur heeft de ketel gerepareerd", en: "The repairman fixed the boiler" }, hint: "mon-TEUR, eu as in leuk. A de-word; plural monteurs. Monteren = to assemble. Comes to fix the boiler, the washing machine or your car." },
+        { id: "nl-u116l4-aansluiten", type: "vocab", front: "aansluiten", reading: "aansluiten", meaning: "to connect (hook up)", example: { jp: "We hebben een nieuwe wasmachine gekocht, maar de winkel komt hem pas over een week aansluiten.", en: "We've bought a new washing machine, but the shop is only coming to connect it in a week's time." }, accept: ["connect", "hook up", "plug in", "link up"], drill: { jp: "Wie gaat de nieuwe lamp aansluiten", en: "Who is going to connect the new lamp" }, hint: "AAN-slui-tuh, ui as in huis. Separable: hij sluit de wasmachine aan, heeft hem aangesloten. Also 'to agree with': ik sluit me aan bij Sanne = I agree with Sanne." },
+        { id: "nl-u116l4-installeren", type: "vocab", front: "installeren", reading: "installeren", meaning: "to install", example: { jp: "Het installeren van de zonnepanelen duurde maar één dag, maar op de vergunning hebben we maanden gewacht.", en: "Installing the solar panels took only one day, but we waited months for the permit." }, accept: ["install", "set up", "put in", "mount"], drill: { jp: "Ik moet de nieuwe app nog installeren", en: "I still have to install the new app" }, hint: "in-stah-LAY-ruh. Regular: installeerde, geïnstalleerd — trema again. For machines and software alike. De installatie = the installation." },
+        { id: "nl-u116l4-uitvallen", type: "vocab", front: "uitvallen", reading: "uitvallen", meaning: "to cut out (power, machine)", example: { jp: "Toen de stroom uitviel, waren we net aan het koken, dus we hebben met kaarsen op tafel gegeten.", en: "When the power cut out we were just cooking, so we ate with candles on the table." }, accept: ["cut out", "go off", "break down", "stop working"], drill: { jp: "De verwarming kan in de winter uitvallen", en: "The heating can fail in winter" }, hint: "UIT-fal-luh. Separable, takes zijn: de stroom viel uit, is uitgevallen. Also of people and plans: twee spelers vielen uit = dropped out; de les valt uit = the lesson is cancelled." },
+        { id: "nl-u116l4-kortsluiting", type: "vocab", front: "de kortsluiting", reading: "dekortsluiting", meaning: "short circuit", example: { jp: "Door een kortsluiting in een oude wasmachine ontstond er brand, maar de rookmelder heeft ons op tijd gewaarschuwd.", en: "A short circuit in an old washing machine started a fire, but the smoke alarm warned us in time." }, accept: ["short-circuit", "electrical short", "electrical fault"], drill: { jp: "De kortsluiting kwam door water", en: "The short circuit was caused by water" }, hint: "KORT-slui-ting. A de-word; plural kortsluitingen. Kort + sluiten (to close): the current takes the short way round. Also figurative: er was kortsluiting tussen ons = we got our wires crossed." },
+        { id: "nl-u116l4-handleiding", type: "vocab", front: "de handleiding", reading: "dehandleiding", meaning: "manual (instructions)", example: { jp: "Zonder de handleiding had ik de kast nooit in elkaar kunnen zetten, ook al was die alleen in het Engels.", en: "Without the manual I could never have put the cupboard together, even though it was only in English." }, accept: ["manual", "instructions", "user guide", "handbook"], drill: { jp: "Lees eerst even de handleiding", en: "Read the manual first" }, hint: "HANT-lay-ding. A de-word; plural handleidingen. De hand + leiden (to lead). Lees eerst de handleiding = read the manual first — advice almost nobody follows." },
+      ],
+    },
   ],
 };
