@@ -28,7 +28,7 @@ export const NL_UNIT12 = {
       id: "nl-u12l1",
       unit: 12,
       lesson: 1,
-      title: "Verb second: often, always, never, maybe",
+      title: "Verb second: often, always, never, maybe — September and October",
       cefr: "A1",
       dominantMode: "produce",
       canDo: "Start a sentence with a time or frequency word and keep the verb second: Vaak loop ik naar het station.",
@@ -39,6 +39,8 @@ export const NL_UNIT12 = {
         { id: "nl-u12l1-vaak", type: "vocab", front: "vaak", reading: "vaak", meaning: "often", example: { jp: "Vaak loop ik naar het station.", en: "I often walk to the station." }, accept: ["frequently", "a lot (often)", "many times"], drill: { jp: "Hoe vaak eet jij soep", en: "How often do you eat soup" }, hint: "Long aa, v close to f: faak. Put it first and the subject moves behind the verb: Vaak loop ik — never 'Vaak ik loop'. Hoe vaak? = how often?" },
         { id: "nl-u12l1-misschien", type: "vocab", front: "misschien", reading: "misschien", meaning: "maybe", example: { jp: "Misschien regent het morgen.", en: "Maybe it will rain tomorrow." }, accept: ["perhaps", "possibly", "might"], drill: { jp: "Misschien is hij ziek", en: "Maybe he is ill" }, hint: "sch = s + throaty ch: mis-SKHEEN. Fronted, it takes the first slot, so the verb follows at once: Misschien is hij ziek." },
         { id: "nl-u12l1-weer", type: "vocab", front: "weer", reading: "weer", meaning: "again", example: { jp: "Het regent weer!", en: "It is raining again!" }, accept: ["once more", "another time", "back (again)"], drill: { jp: "Wij gaan weer naar Utrecht", en: "We are going to Utrecht again" }, hint: "Long ee + r: vayr — spelled like het weer (weather, unit 8). Without het it means again. Het regent weer! is the Dutch national sigh." },
+        { id: "nl-u12l1-september", type: "vocab", front: "september", reading: "september", meaning: "September (month)", example: { jp: "In september regent het vaak.", en: "In September it often rains." }, accept: ["September", "Sep", "Sept", "the month of September"], drill: { jp: "Ik heb in september altijd vakantie", en: "I always have a holiday in September" }, hint: "sep-TEM-ber, as in English, but lowercase: september. A month put first works like a time word: the verb stays second." },
+        { id: "nl-u12l1-oktober", type: "vocab", front: "oktober", reading: "oktober", meaning: "October (month)", example: { jp: "In oktober is de lucht vaak grijs.", en: "In October the sky is often grey." }, accept: ["October", "Oct", "the month of October"], drill: { jp: "Oktober is altijd nat", en: "October is always wet" }, hint: "ok-TOH-ber — with a k, not a c. Lowercase: oktober." },
       ],
     },
     {
@@ -56,6 +58,7 @@ export const NL_UNIT12 = {
         { id: "nl-u12l2-nog", type: "vocab", front: "nog", reading: "nog", meaning: "still (yet)", example: { jp: "Is er nog koffie?", en: "Is there any coffee left?" }, accept: ["yet", "another", "more"], drill: { jp: "Ik ben nog moe", en: "I am still tired" }, hint: "Short o, final g = ch: nokh. Three jobs: still (Ik ben nog moe), more/another (nog een koffie), and nog niet = not yet." },
         { id: "nl-u12l2-al", type: "vocab", front: "al", reading: "al", meaning: "already", example: { jp: "Is het al vijf uur?", en: "Is it five o'clock already?" }, accept: ["by now", "yet (already)", "as early as"], drill: { jp: "Daan is al in Utrecht", en: "Daan is already in Utrecht" }, hint: "Short a: al. Is het al…? = is it already…? The opposite is nog niet (not yet)." },
         { id: "nl-u12l2-toch", type: "vocab", front: "toch", reading: "toch", meaning: "anyway", example: { jp: "Het regent, maar ik loop toch.", en: "It is raining, but I am walking anyway." }, accept: ["still (anyway)", "after all", "right?", "though"], drill: { jp: "Jij komt toch morgen", en: "You are coming tomorrow, right" }, hint: "Short o + throaty ch: tokh. Two jobs: 'anyway, despite that' and, in a question, 'right?' — asking someone to agree. Very Dutch; learn it from the examples." },
+        { id: "nl-u12l2-voorbij", type: "vocab", front: "voorbij", reading: "voorbij", meaning: "over (finished)", example: { jp: "De winter is al voorbij.", en: "Winter is already over." }, accept: ["over", "finished", "past", "gone by"], drill: { jp: "Is de vakantie nu voorbij", en: "Is the holiday over now" }, hint: "voor-BAY — ij = 'ay', stress at the end. Two uses: over/finished (de zomer is voorbij) and past/by (de bus rijdt voorbij = the bus drives past)." },
       ],
     },
     {
