@@ -471,6 +471,17 @@ export const useStore = create(
 
       dismissSyncNotice: () => set({ syncNotice: null }),
 
+      // Count one showing of a lesson's "why" note (src/data/why.js) — shown after a
+      // missed answer, so the count is where learners struggle. Lives in `stats`,
+      // which already syncs to the learner's cloud row; across learners it is read
+      // with the query in docs/WHY-NOTES.md. Sandbox runs never call this.
+      noteWhyShown: (lessonId) =>
+        set((s) => {
+          if (!lessonId) return s;
+          const shown = s.stats?.whyShown ?? {};
+          return { stats: { ...s.stats, whyShown: { ...shown, [lessonId]: (shown[lessonId] ?? 0) + 1 } } };
+        }),
+
       // Apply a cloud progress blob. MERGES over the current item set so items
       // added in a newer app version (absent from an older cloud blob) still
       // exist at rung 0 — a pull never makes a unit disappear. Cloud item ids no

@@ -937,6 +937,50 @@ test("reviews are app-judged — no self-grading, grades persist", async ({ page
   expect(errors).toEqual([]);
 });
 
+// A miss shows the lesson's "why" note (src/data/ja/why.js has one for ja-u20l1),
+// once per lesson per session, and counts it in stats.whyShown.
+test("a missed answer shows the lesson's why note once, and counts it", async ({ page }) => {
+  const errors = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  const base = reviewState();
+  const v = [
+    ["ja-u20l1-tsukaimasu", "つかいます", "tsukaimasu", "use"],
+    ["ja-u20l1-akemasu", "あけます", "akemasu", "open"],
+    ["ja-u20l1-shimemasu", "しめます", "shimemasu", "close"],
+  ];
+  const items = {};
+  for (const [id, front, reading, meaning] of v) {
+    items[id] = { id, type: "vocab", front, reading, meaning, lang: "ja", unit: 20, lesson: 1, example: null, accept: [], rung: 1, srs: dueCard() };
+  }
+  base.state.items = items;
+  await page.addInitScript((json) => {
+    if (!localStorage.getItem("lingua-v1")) localStorage.setItem("lingua-v1", json);
+  }, JSON.stringify(base));
+  await page.goto("/");
+  await page.getByTestId("start-session").click();
+
+  const wrongThenContinue = async () => {
+    await page.locator('[data-correct="false"]').first().click();
+    await page.getByRole("button", { name: "Continue" }).click();
+  };
+
+  // First miss → the note, with its rule and example.
+  await wrongThenContinue();
+  await expect(page.getByTestId("why-note")).toBeVisible();
+  await expect(page.getByText("Why it works this way")).toBeVisible();
+  await expect(page.getByText("まどをあけます。")).toBeVisible();
+  await page.getByRole("button", { name: "Got it" }).click();
+
+  // Second miss from the SAME lesson → straight on, no second note.
+  await page.locator('[data-correct="false"]').first().waitFor({ state: "visible" });
+  await wrongThenContinue();
+  await expect(page.getByTestId("why-note")).toHaveCount(0);
+
+  const shown = await page.evaluate(() => JSON.parse(localStorage.getItem("lingua-v1")).state.stats.whyShown);
+  expect(shown).toEqual({ "ja-u20l1": 1 });
+  expect(errors).toEqual([]);
+});
+
 // ---- Dev Mode (hidden playtest panel) --------------------------------------
 
 test("dev mode: unlock from Settings, panel shows diagnostics, isolated run leaves store unchanged", async ({ page }) => {

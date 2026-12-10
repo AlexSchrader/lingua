@@ -8,6 +8,7 @@ import BuildCard from "../components/games/BuildCard.jsx";
 import TraceCard from "../components/games/TraceCard.jsx";
 import SpeakCard from "../components/games/SpeakCard.jsx";
 import CardBreath from "../components/CardBreath.jsx";
+import { useWhyAfterMiss } from "../components/WhyNote.jsx";
 import Celebration from "../components/Celebration.jsx";
 import Mascot from "../components/Mascot.jsx";
 import { useStore } from "../store/useStore.js";
@@ -99,6 +100,8 @@ export default function Lesson() {
     rollDailyGoal: useStore((s) => s.rollDailyGoal),
   };
   const { graduateItem, completeLesson, rollDailyGoal } = runnerWriters(sandbox, realWriters);
+  // After a missed answer, the lesson's "why" note (once per lesson per run).
+  const why = useWhyAfterMiss({ track: !sandbox });
 
   const lesson = useMemo(
     () => getLesson(lessonId),
@@ -305,12 +308,17 @@ export default function Lesson() {
     const result = { pass: grade !== "again", clean: grade === "good" || grade === "easy" };
     tally.current.done += 1;
     if (result.pass) tally.current.right += 1;
-    const { state, graduated } = answerStep(learn, result);
-    // setLearn BEFORE graduateItem: graduateItem triggers a Zustand useSyncExternalStore
-    // notification that forces a synchronous React re-render. Queuing the learn-state
-    // update first ensures React picks up pos+1 in that sync render instead of pos.
-    setLearn(state);
-    if (graduated) graduateItem(graduated.id, graduated.grade);
+    const advance = () => {
+      const { state, graduated } = answerStep(learn, result);
+      // setLearn BEFORE graduateItem: graduateItem triggers a Zustand useSyncExternalStore
+      // notification that forces a synchronous React re-render. Queuing the learn-state
+      // update first ensures React picks up pos+1 in that sync render instead of pos.
+      setLearn(state);
+      if (graduated) graduateItem(graduated.id, graduated.grade);
+    };
+    // A miss shows the lesson's "why" note first; the card moves on after "Got it".
+    if (why.intercept(item.id, grade, advance)) return;
+    advance();
   };
 
   // --- current card ---
@@ -436,7 +444,7 @@ export default function Lesson() {
     >
       {/* Keyed remount per card drives the entrance "breath" (fade + brief
           input guard) so carried taps don't bleed into the next card. */}
-      <CardBreath key={k}>{card}</CardBreath>
+      <CardBreath key={why.panel ? `${k}-why` : k}>{why.panel ?? card}</CardBreath>
     </PhaseShell>
   );
 }
