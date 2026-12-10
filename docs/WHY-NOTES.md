@@ -45,9 +45,9 @@ limit 50;
 - **Cost (estimates — no real call has been made yet):** typical **1–3¢** a question; worst case about **9¢** (long answer + thinking at the 4,000-token cap); so up to ~**$1.80** per learner per day per instance.
 - **To switch it on:**
   1. **Anthropic Console → set a monthly spend limit on the key first.** That is the only hard ceiling.
-  2. Vercel → Settings → Environment Variables (Production): `ANTHROPIC_API_KEY`, `ASK_WHY_ON` = `1`, `VITE_ASK_WHY` = `1`.
+  2. Vercel → Settings → Environment Variables, ticked for **Preview and Production**: `ANTHROPIC_API_KEY`, `ASK_WHY_ON` = `1`, `VITE_ASK_WHY` = `1`.
   3. **Redeploy** (Deployments → latest → Redeploy). Env changes only reach a NEW deployment.
-  4. Try one question on a preview first — the request has only been tested against a stub.
+  4. Ask one question on a preview deployment before telling learners — the request has only been tested against a stub. If answers fail with a timeout, the function's time limit on Vercel is below the 25-second wait; raise it there.
 - **To switch it off:** set `ASK_WHY_ON` to `0` (or delete it) **and redeploy** — the running deployment keeps the old value until then. Faster in an emergency: revoke the key in the Anthropic Console (instant).
 - Code: `api/ask-why.js` (server; tests in `tests/unit/ask-why.test.mjs`), `src/components/AskWhy.jsx`, `src/store/askWhy.js`.
 
