@@ -1018,6 +1018,18 @@ test("a missed answer INSIDE A LESSON shows the why note too, and counts it", as
   expect(errors).toEqual([]);
 });
 
+test("Ask why ships dark: no button, and no call to the explainer, unless the build switches it on", async ({ page }) => {
+  // It costs money per answer, so a build without VITE_ASK_WHY=1 must not show it.
+  const calls = [];
+  page.on("request", (r) => { if (r.url().includes("/api/ask-why")) calls.push(r.url()); });
+  await page.goto("/");
+  await page.getByTestId("start-session").click();
+  await page.getByTestId("lesson-begin").click();
+  await expect(page.getByText(/card 1 of/)).toBeVisible();
+  await expect(page.getByTestId("ask-why")).toHaveCount(0);
+  expect(calls).toEqual([]);
+});
+
 // ---- Dev Mode (hidden playtest panel) --------------------------------------
 
 test("dev mode: unlock from Settings, panel shows diagnostics, isolated run leaves store unchanged", async ({ page }) => {

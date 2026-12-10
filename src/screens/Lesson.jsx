@@ -9,6 +9,7 @@ import TraceCard from "../components/games/TraceCard.jsx";
 import SpeakCard from "../components/games/SpeakCard.jsx";
 import CardBreath from "../components/CardBreath.jsx";
 import { useWhyAfterMiss } from "../components/WhyNote.jsx";
+import { useAskWhy } from "../components/AskWhy.jsx";
 import Celebration from "../components/Celebration.jsx";
 import Mascot from "../components/Mascot.jsx";
 import { useStore } from "../store/useStore.js";
@@ -161,6 +162,8 @@ export default function Lesson() {
   const [started, setStarted] = useState(false);
 
   const learnStep = currentStep(learn);
+  // "Ask why" (ships dark: VITE_ASK_WHY=1). Not in dev sandbox runs — every answer costs money.
+  const ask = useAskWhy({ lessonId: sandbox ? null : lessonId, itemId: learnStep?.id });
   const done = learnStep === null;
 
   // StudyBot (test builds only): which screen of the lesson this is, how far in,
@@ -448,11 +451,20 @@ export default function Lesson() {
       title={`${sandbox ? "🧪 Dev · " : ""}${label} · card ${Math.min(learn.pos + 1, total)} of ${total}`}
       progress={progress}
       onClose={() => navigate(home)}
-      onBack={learn.pos > 0 && !why.panel ? back : undefined}
+      onBack={learn.pos > 0 && !why.panel && !ask.open ? back : undefined}
+      aside={why.panel ? null : ask.button}
     >
       {/* Keyed remount per card drives the entrance "breath" (fade + brief
           input guard) so carried taps don't bleed into the next card. */}
-      <CardBreath key={why.panel ? `${k}-why` : k}>{why.panel ?? card}</CardBreath>
+      <CardBreath key={why.panel ? `${k}-why` : k}>
+        {why.panel ?? (
+          <>
+            {ask.panel}
+            {/* Hidden, not unmounted, while "Ask why" is open: a half-typed answer survives. */}
+            <div style={{ display: ask.open ? "none" : "contents" }}>{card}</div>
+          </>
+        )}
+      </CardBreath>
     </PhaseShell>
   );
 }

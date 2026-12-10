@@ -36,6 +36,20 @@ limit 50;
 - **It only covers lessons that have a note** — 6 today.
 - **The truer struggle signal is per item, and already exists:** every reviewed item's FSRS card (with its `lapses`) rides the synced progress. A per-item miss report built on that is a separate piece of work, not done here.
 
+## "Ask why" — the learner asks, Claude explains (SHIPS OFF)
+- **What it is:** an **Ask why** button at the top right of a lesson. The learner types a question (≤ 300 characters); the reply is the rule in 2–3 sentences plus one example.
+- **What Claude sees:** the lesson's words, meanings, examples and hints — looked up **on the server** from the content files by lesson id — the card the learner is on, and their question. Nothing else. The app can't send its own "lesson".
+- **Who can use it:** signed-in learners only (the server checks their Supabase sign-in). Signed out → "Sign in to ask".
+- **Limit:** 20 questions a learner a day (`ASK_WHY_DAILY_CAP`) — **per server instance**, so a soft limit, not a billing guarantee (same as the Doodle tutor).
+- **Cost:** Claude Opus 5.5 at low effort. **Estimate, not measured:** about 1–3 cents a question.
+- **To switch it on (Vercel → Settings → Environment Variables):**
+  1. `ANTHROPIC_API_KEY` — the Claude key (Production).
+  2. `ASK_WHY_ON` = `1` — the server switch.
+  3. `VITE_ASK_WHY` = `1` — shows the button (needs a redeploy).
+  4. `VITE_SUPABASE_URL` / `VITE_SUPABASE_ANON_KEY` are already set; the server reuses them.
+- **To switch it off:** remove `ASK_WHY_ON` → the server refuses at once; the button says it isn't on.
+- Code: `api/ask-why.js` (server, tests in `tests/unit/ask-why.test.mjs`), `src/components/AskWhy.jsx`, `src/store/askWhy.js`.
+
 ## Limits (known)
 - Counts ride on `stats`, which syncs last-write-wins: two devices used offline can lose a few counts. Fine for spotting patterns, not exact.
 - Only signed-in learners reach Supabase. A learner using the app without an account is counted only on their own device.

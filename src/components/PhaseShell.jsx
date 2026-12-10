@@ -6,7 +6,7 @@ import { C, F } from "../theme.js";
 // model so lessons feel native on a phone.
 // onBack (optional): renders a "previous card" control — a visual step back to
 // recover from an accidental skip. Callers omit it where back isn't meaningful.
-export default function PhaseShell({ title, progress, onClose, onBack, children, footer }) {
+export default function PhaseShell({ title, progress, onClose, onBack, children, footer, aside }) {
   return (
     <div
       style={{
@@ -81,6 +81,8 @@ export default function PhaseShell({ title, progress, onClose, onBack, children,
               }}
             />
           </div>
+          {/* A quiet secondary action, right of the progress bar (e.g. "Ask why"). */}
+          {aside}
         </div>
         {title && (
           <div style={{ marginTop: 8, fontSize: 13, fontWeight: 600, color: C.inkSoft }}>{title}</div>
