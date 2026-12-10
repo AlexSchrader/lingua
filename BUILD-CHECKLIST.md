@@ -43,7 +43,7 @@ This file is updated as part of the PR that completes work. When a task is finis
 
 - **💡 "WHY" NOTES — THE RULE BEHIND A LESSON, SHOWN AFTER A MISS (2026-12-10, Feature CC) — draft PRs, stacked: data (`claude/why-notes-data`) → display (`claude/why-notes-show`).** Alex: *"Each lesson gets a short 'why' note… when the user answers wrong, show the why note… track which notes get shown the most."* How it works + the all-learners SQL: `docs/WHY-NOTES.md`.
   - **Data:** `src/data/<lang>/why.js`, keyed by lesson; `validateWhyNotes` (contract.js) on `validate:content`; shape in `CONTENT.md` → "Why note". `lessonIdOf` reads the lesson from the data, not the id (45 nl cards moved lessons and kept their ids).
-  - **Display:** after a miss in a Lesson or Review → the note + "Got it". Once per lesson, max 3 per session; never after a stroke, speaking, or Latin typed can't-hear miss. Rules in `src/store/whyPick.js` (unit-tested); smoke drives one Lesson and one Review miss.
+  - **Display:** after a miss in a Lesson or Review → the note + "Got it". Once per lesson, max 3 per session; never after a stroke or speaking miss, or a typed can't-hear escape outside Japanese. Rules in `src/store/whyPick.js` (unit-tested); smoke drives one Lesson and one Review miss.
   - **Count:** `stats.whyShown[lessonId]`, synced with `stats`. It is "how often a note was needed", **not a miss rate** — the doc says why.
   - [ ] **(Alex — tone) 6 sample notes only** (ja-u20l1, ja-u138l3, fr-u1l3, es-u7l2, es-u36l5, de-u13l1). Authoring the other ~5,950 lessons is a curriculum-crew job, held until Alex approves how they read.
   - [ ] **(Feature CC — follow-up) A per-item miss report from synced FSRS `lapses`** — the real "where people struggle" signal; `whyShown` has no denominator.

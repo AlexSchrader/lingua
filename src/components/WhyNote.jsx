@@ -60,7 +60,7 @@ export function WhyNote({ lessonId, note, onDone }) {
 
 // Show a lesson's note after a miss — at most once per lesson and
 // WHY_MAX_PER_SESSION per session, never after a stroke/speaking miss or a typed
-// can't-hear escape. The rules are pickWhy (src/store/whyPick.js, unit-tested).
+// can't-hear escape outside Japanese. The rules are pickWhy (src/store/whyPick.js, unit-tested).
 //
 //   const why = useWhyAfterMiss({ track: !sandbox });
 //   onGraded = (grade) => { if (why.intercept(item.id, grade, advance, kind)) return; advance(); }

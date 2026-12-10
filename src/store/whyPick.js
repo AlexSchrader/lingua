@@ -13,7 +13,7 @@ export const WHY_MAX_PER_SESSION = 3;
 // handwriting, a speaking miss is the mic or the accent.
 export const NOT_RULE_KINDS = new Set(["trace", "speak"]);
 
-// A typed dictation's "Can't hear it" escape: on a Latin script it is graded
+// A typed dictation's "Can't hear it" escape: in every script but Japanese it is graded
 // `again` outright (nothing left to answer), so the miss is about sound, not the
 // rule — skip it. On Japanese it reveals the kana and the card stays answerable,
 // so a miss after it is a real miss — don't. (A choice card's escape turns the card
