@@ -73,7 +73,10 @@ export const WHY_MAX_PER_SESSION = 3;
 //   render: why.panel ?? card
 //
 // Only call intercept for a miss that is about KNOWING the word — not a stroke
-// card, a speaking card, or a "Can't hear it" escape (pass why.skip as onCantHear).
+// card, a speaking card, or a TYPED dictation's "Can't hear it" escape (pass
+// why.skip as that TypeCard's onCantHear: on a Latin script the escape is graded
+// `again` outright). A choice card's escape is NOT skipped — it turns the card
+// sighted, so a wrong pick after it is a real miss.
 // Those are sound, mic or handwriting misses; a rule note answers the wrong
 // question, and counting them would blur the "where learners struggle" data.
 //

@@ -270,7 +270,7 @@ export default function Review() {
   } else if (silenced.kind === "choice:reverse") {
     card = <ChoiceCard item={item} allItems={items} onGraded={onGraded} reverse />;
   } else if (silenced.kind === "listen:choice") {
-    card = <ChoiceCard item={item} allItems={items} onGraded={onGraded} onCantHear={(id) => { noteCantHear(id); why.skip(id); }} audioFirst />;
+    card = <ChoiceCard item={item} allItems={items} onGraded={onGraded} onCantHear={noteCantHear} audioFirst />;
   } else if (step.kind === "cloze:choice") {
     card = <ClozeCard item={item} allItems={items} onGraded={onGraded} />;
   } else if (step.kind === "particle:choice") {

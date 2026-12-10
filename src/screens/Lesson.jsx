@@ -317,18 +317,27 @@ export default function Lesson() {
       if (graduated) graduateItem(graduated.id, graduated.grade);
     };
     // A miss shows the lesson's "why" note first; the card moves on after "Got it".
-    // Teach steps are stroke cards: a stroke miss is handwriting, not the rule.
-    if (learnStep.step !== "teach" && why.intercept(item.id, grade, advance)) return;
+    // Only a miss about KNOWING the word gets the note: a stroke (trace) or speaking
+    // (speak) miss is handwriting or the mic, not the rule. cardKind is set below,
+    // in the same render, before any answer can call this.
+    const ruleMiss = cardKind !== "trace" && cardKind !== "speak";
+    if (ruleMiss && why.intercept(item.id, grade, advance)) return;
     advance();
   };
 
   // --- current card ---
+  // Which card kind is on screen — onCheck reads it to skip non-rule misses.
+  let cardKind;
+  const liveKind = (kindKey) => {
+    assertLiveKind(kindKey);
+    cardKind = kindKey;
+  };
   const item = items[learnStep.id];
   const k = `l${learn.pos}`;
   let label;
   let card;
   if (learnStep.step === "teach") {
-    assertLiveKind("teach");
+    liveKind("teach");
     label = "Learn";
     card = <TeachCard item={item} onAdvance={advanceTeach} />;
   } else if (learnStep.step === "check1") {
@@ -348,7 +357,7 @@ export default function Lesson() {
     // "Can't hear it? Show it" escape turns this back into the old sighted card
     // for anyone muted, deaf, or somewhere noisy.
     const earable = hasAudio(item);
-    assertLiveKind(earable ? "listen:choice" : "choice");
+    liveKind(earable ? "listen:choice" : "choice");
     label = "Practice";
     card = <ChoiceCard item={item} allItems={items} onGraded={onCheck} audioFirst={earable} />;
   } else if (isGlyph(item) && learnStep.step !== "check1") {
@@ -361,7 +370,7 @@ export default function Lesson() {
       // by stroke. Nothing replaces this for a drawn script, which is exactly why
       // a drawn letter gets a FOURTH check rather than giving this slot away.
       // (Yōon digraphs have no single stroke entry, so they are not drawn.)
-      assertLiveKind("trace");
+      liveKind("trace");
       card = <TraceCard item={item} mode="guided" onGraded={onCheck} />;
     } else if (learnStep.step === "check3") {
       // TYPE WHAT YOU HEAR. Alex, 2026-09-16, looking at the card this replaces:
@@ -376,9 +385,9 @@ export default function Lesson() {
       // A1, so both scripts land where Alex asked. Falls back to produce only for
       // a letter with no clip, which the corpus currently has none of.
       const dictate = hasAudio(item);
-      assertLiveKind(dictate ? "listen:type" : "type:produce");
+      liveKind(dictate ? "listen:type" : "type:produce");
       card = dictate
-        ? <TypeCard item={item} listen onGraded={onCheck} />
+        ? <TypeCard item={item} listen onGraded={onCheck} onCantHear={why.skip} />
         : <TypeCard item={item} mode="produce" onGraded={onCheck} />;
     } else {
       // SAY IT — check2 on a typed letter, check4 on a drawn one. The rung the app
@@ -386,7 +395,7 @@ export default function Lesson() {
       // but only reachable from a rung-4 review, which no unit-1 learner has. It
       // plays the letter, arms the mic and grades leniently; no mic or no endpoint
       // degrades to an ungraded "say it" prompt rather than blocking the lesson.
-      assertLiveKind("speak");
+      liveKind("speak");
       // A LETTER IS NOW GRADED, if there is a measured key for it.
       //
       // This used to be `shadow` unconditionally: a transcriber cannot tell "ay"
@@ -421,19 +430,19 @@ export default function Lesson() {
   } else if (learnStep.step === "check3") {
     // SAY IT — a WORD's third check, from unit 2 on. (A letter's check3 is the
     // typing card, routed in the glyph branch above.)
-    assertLiveKind("speak");
+    liveKind("speak");
     label = "Practice";
     card = <SpeakCard item={item} onGraded={onCheck} />;
   } else if (isTraceable(item)) {
     // A traceable NON-glyph (kanji vocab) still recalls by writing.
-    assertLiveKind("trace");
+    liveKind("trace");
     label = "Practice";
     card = <TraceCard item={item} mode="guided" onGraded={onCheck} />;
   } else {
     const mode = recallMode(item);
-    assertLiveKind(`type:${mode}`);
+    liveKind(`type:${mode}`);
     label = "Practice";
-    card = <TypeCard item={item} mode={mode} onGraded={onCheck} onCantHear={why.skip} />;
+    card = <TypeCard item={item} mode={mode} onGraded={onCheck} />;
   }
 
   return (

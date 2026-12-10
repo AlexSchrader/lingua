@@ -981,6 +981,43 @@ test("a missed answer shows the lesson's why note once, and counts it", async ({
   expect(errors).toEqual([]);
 });
 
+test("a missed answer INSIDE A LESSON shows the why note too, and counts it", async ({ page }) => {
+  // The test above drives Review; this drives the Lesson runner, which routes its
+  // own cards (teach / hear-it / type / trace / say) and has its own miss filter.
+  test.setTimeout(60_000);
+  const errors = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.addInitScript((json) => {
+    if (!localStorage.getItem("lingua-v1")) localStorage.setItem("lingua-v1", json);
+  }, JSON.stringify(japaneseLearner()));
+  await page.goto("/lesson/ja-u20l1");
+  await page.getByTestId("lesson-begin").click();
+
+  const note = page.getByTestId("why-note");
+  const wrong = page.locator('[data-correct="false"]');
+  let missed = false;
+  for (let i = 0; i < 20 && !(await note.isVisible().catch(() => false)); i++) {
+    if (!missed && (await wrong.first().isVisible().catch(() => false))) {
+      await wrong.first().click();
+      await page.getByRole("button", { name: "Continue" }).click();
+      missed = true;
+      continue;
+    }
+    if (!(await playCard(page))) break;
+  }
+  expect(missed).toBe(true);
+  await expect(note).toBeVisible();
+  await expect(note.getByText("まどをあけます。")).toBeVisible();
+  // While the note is up, Back can't rewind the card under it.
+  await expect(page.getByRole("button", { name: "Previous card" })).toHaveCount(0);
+  await page.getByRole("button", { name: "Got it" }).click();
+  await expect(note).toHaveCount(0);
+
+  const shown = await page.evaluate(() => JSON.parse(localStorage.getItem("lingua-v1")).state.stats.whyShown);
+  expect(shown).toEqual({ "ja-u20l1": 1 });
+  expect(errors).toEqual([]);
+});
+
 // ---- Dev Mode (hidden playtest panel) --------------------------------------
 
 test("dev mode: unlock from Settings, panel shows diagnostics, isolated run leaves store unchanged", async ({ page }) => {
