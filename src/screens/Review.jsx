@@ -249,7 +249,9 @@ export default function Review() {
     // The grade is already saved above; a miss shows the lesson's "why" note before
     // the next card (once per lesson per session).
     const next = () => setIdx((i) => i + 1);
-    if (why.intercept(item.id, grade, next)) return;
+    // Stroke and speaking misses are handwriting / mic misses, not the rule.
+    const ruleMiss = silenced.kind !== "trace" && silenced.kind !== "speak";
+    if (ruleMiss && why.intercept(item.id, grade, next)) return;
     next();
   };
   // In silent mode a listening card becomes its sighted twin rather than being
@@ -268,13 +270,13 @@ export default function Review() {
   } else if (silenced.kind === "choice:reverse") {
     card = <ChoiceCard item={item} allItems={items} onGraded={onGraded} reverse />;
   } else if (silenced.kind === "listen:choice") {
-    card = <ChoiceCard item={item} allItems={items} onGraded={onGraded} onCantHear={noteCantHear} audioFirst />;
+    card = <ChoiceCard item={item} allItems={items} onGraded={onGraded} onCantHear={(id) => { noteCantHear(id); why.skip(id); }} audioFirst />;
   } else if (step.kind === "cloze:choice") {
     card = <ClozeCard item={item} allItems={items} onGraded={onGraded} />;
   } else if (step.kind === "particle:choice") {
     card = <ClozeCard item={item} allItems={items} onGraded={onGraded} particle />;
   } else if (silenced.kind === "listen:type") {
-    card = <TypeCard item={item} listen onGraded={onGraded} onCantHear={noteCantHear} />;
+    card = <TypeCard item={item} listen onGraded={onGraded} onCantHear={(id) => { noteCantHear(id); why.skip(id); }} />;
   } else if (silenced.kind === "type") {
     card = <TypeCard item={item} mode={silenced.mode} onGraded={onGraded} />;
   } else if (step.kind === "trace") {

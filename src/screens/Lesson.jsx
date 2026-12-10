@@ -317,7 +317,8 @@ export default function Lesson() {
       if (graduated) graduateItem(graduated.id, graduated.grade);
     };
     // A miss shows the lesson's "why" note first; the card moves on after "Got it".
-    if (why.intercept(item.id, grade, advance)) return;
+    // Teach steps are stroke cards: a stroke miss is handwriting, not the rule.
+    if (learnStep.step !== "teach" && why.intercept(item.id, grade, advance)) return;
     advance();
   };
 
@@ -432,7 +433,7 @@ export default function Lesson() {
     const mode = recallMode(item);
     assertLiveKind(`type:${mode}`);
     label = "Practice";
-    card = <TypeCard item={item} mode={mode} onGraded={onCheck} />;
+    card = <TypeCard item={item} mode={mode} onGraded={onCheck} onCantHear={why.skip} />;
   }
 
   return (
@@ -440,7 +441,7 @@ export default function Lesson() {
       title={`${sandbox ? "🧪 Dev · " : ""}${label} · card ${Math.min(learn.pos + 1, total)} of ${total}`}
       progress={progress}
       onClose={() => navigate(home)}
-      onBack={learn.pos > 0 ? back : undefined}
+      onBack={learn.pos > 0 && !why.panel ? back : undefined}
     >
       {/* Keyed remount per card drives the entrance "breath" (fade + brief
           input guard) so carried taps don't bleed into the next card. */}

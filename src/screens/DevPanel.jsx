@@ -75,10 +75,14 @@ function Stat({ label, value, warn }) {
 // Hidden playtest panel — visible only when Dev Mode is unlocked. Reads from
 // UNITS data (no hardcoded unit names): launches any lesson directly (bypassing
 // ladder/unlock gating) in a fully isolated sandbox run. See src/store/dev.js.
+const NO_WHY = {};
+
 export default function DevPanel() {
   const navigate = useNavigate();
   const devMode = useStore((s) => s.devMode);
-  const whyShown = useStore((s) => s.stats?.whyShown ?? {});
+  // Select the raw object and default OUTSIDE the selector: `?? {}` inside it
+  // returns a new object every render, which loops useSyncExternalStore.
+  const whyShown = useStore((s) => s.stats?.whyShown) ?? NO_WHY;
   const resetAll = useStore((s) => s.resetAll);
   const replayOnboarding = useStore((s) => s.replayOnboarding);
   const devLearnItems = useStore((s) => s.devLearnItems);
@@ -345,10 +349,10 @@ export default function DevPanel() {
         </div>
       </Section>
 
-      {/* Where THIS learner struggles: how often each lesson's "why" note was shown
+      {/* How often each lesson's "why" note was shown to THIS learner
           (once per lesson per session, after a miss). Every learner's counts are in
           their cloud row; docs/WHY-NOTES.md has the query that adds them up. */}
-      <Section title="Why notes shown — where you struggle">
+      <Section title="Why notes shown, by lesson">
         {Object.keys(whyShown).length === 0 ? (
           <div style={{ fontSize: 13, color: C.inkSoft }}>None yet — a note shows after a missed answer in a lesson that has one.</div>
         ) : (
