@@ -381,3 +381,47 @@ export function validateContent(units, languages) {
 
   return { errors, warnings };
 }
+
+// --- validateWhyNotes ---------------------------------------------------------
+// A "why" note is the rule behind a lesson (src/data/<lang>/why.js), shown after a
+// missed answer. It must be SHORT — the learner just got something wrong, and a
+// wall of text there is the opposite of help — and it must belong to a real,
+// playable lesson, or it can never be shown.
+export const WHY_MAX_CHARS = 450;
+export const WHY_MAX_SENTENCES = 3;
+
+// Sentences in an English rule: a . ! or ? followed by a space or the end. Target-
+// language snippets inside the rule (。) don't count.
+export function countSentences(text) {
+  return (String(text).trim().match(/[.!?](?=\s|$)/g) ?? []).length;
+}
+
+export function validateWhyNotes(notes, units) {
+  const errors = [];
+  const warnings = [];
+  const lessons = new Set();
+  for (const u of units) for (const l of u.lessons) if (l.items) lessons.add(l.id);
+  for (const [id, note] of Object.entries(notes ?? {})) {
+    const at = `why ${id}`;
+    if (!lessons.has(id)) errors.push(`${at}: no playable lesson has this id`);
+    if (!note || typeof note !== "object") { errors.push(`${at}: must be an object`); continue; }
+    const extra = Object.keys(note).filter((k) => k !== "rule" && k !== "example");
+    if (extra.length) errors.push(`${at}: unknown field(s) ${extra.join(", ")} — only rule and example`);
+    const rule = typeof note.rule === "string" ? note.rule.trim() : "";
+    if (!rule) errors.push(`${at}: rule must be a non-empty string`);
+    else {
+      if (rule.length > WHY_MAX_CHARS) errors.push(`${at}: rule is ${rule.length} characters — keep it to ${WHY_MAX_CHARS}`);
+      const n = countSentences(rule);
+      if (n > WHY_MAX_SENTENCES) errors.push(`${at}: rule has ${n} sentences — keep it to ${WHY_MAX_SENTENCES}`);
+    }
+    const ex = note.example;
+    if (!ex || typeof ex !== "object") errors.push(`${at}: example must be { text, en }`);
+    else {
+      if (typeof ex.text !== "string" || !ex.text.trim()) errors.push(`${at}: example.text must be a non-empty string`);
+      if (typeof ex.en !== "string" || !ex.en.trim()) errors.push(`${at}: example.en must be a non-empty string`);
+      const extraEx = Object.keys(ex).filter((k) => k !== "text" && k !== "en");
+      if (extraEx.length) errors.push(`${at}: example has unknown field(s) ${extraEx.join(", ")}`);
+    }
+  }
+  return { errors, warnings };
+}

@@ -63,6 +63,29 @@ content file may assume Japanese, or assume any particular language is first.
 | canDo        | string   | ✓        | one-sentence learner outcome (shown on lesson card) |
 | items        | ITEM[]   | ✓        | at least one item |
 
+## "Why" note (per lesson, optional)
+
+The rule behind a lesson, shown to the learner right after they miss an item from it. Lives in `src/data/<lang>/why.js`, keyed by lesson id — **not** in the unit file and not in the UI, so it can be edited on its own. Register a new language's file in `src/data/why.js` (one import, one spread). Checked by `validateWhyNotes` on `npm run validate:content`.
+
+```js
+"ja-u20l1": {
+  rule: "Japanese puts the verb last, so it needs a tag to show which word the action lands on. を is that tag: ...",
+  example: { text: "まどをあけます。", en: "I open the window — まど is what gets opened." },
+},
+```
+
+| field | rule (hard — exit non-zero) |
+|---|---|
+| key | a playable lesson id |
+| `rule` | plain English, **1–3 sentences, at most 450 characters**. The learner just got something wrong — explain the rule, don't lecture. |
+| `example` | `{ text, en }`, both non-empty. ONE line in the target language that shows the rule, and its meaning plus the point it proves. |
+
+- **Explain the rule, not the word.** The item's `hint` already carries the word-level memory hook; the note is what ties the lesson's items together.
+- **Vocabulary-theme lessons** (shops, weather, the body) get a note only when the words share a real pattern (`-ería` = a shop). No pattern → no note; filler is worse than nothing.
+- **The example obeys the same rule as every example:** only words taught by the end of that lesson.
+
+---
+
 ## Lesson (locked stub)
 
 Only three fields are allowed — any additional field is a validation error.
