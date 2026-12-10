@@ -41,7 +41,7 @@ This file is updated as part of the PR that completes work. When a task is finis
 
 > **⟳ Reconciliation (2026-07-10, CC):** the entries below this block are historical and several lag reality — this bullet is the current truth. A full line-by-line re-tick is deferred; trust this summary for "what's done now."
 
-- **💡 "WHY" NOTES — THE RULE BEHIND A LESSON, SHOWN AFTER A MISS (2026-12-10, Feature CC) — draft PRs, stacked: data (`claude/why-notes-data`) → display (`claude/why-notes-show`).** Alex: *"Each lesson gets a short 'why' note… when the user answers wrong, show the why note… track which notes get shown the most."* How it works + the all-learners SQL: `docs/WHY-NOTES.md`.
+- **💡 "WHY" NOTES — THE RULE BEHIND A LESSON, SHOWN AFTER A MISS (2026-12-10, Feature CC) — draft PRs, stacked: data PR #145 (`claude/why-notes-data`) → display PR #146 (`claude/why-notes-show`). Merge #145 first.** Alex: *"Each lesson gets a short 'why' note… when the user answers wrong, show the why note… track which notes get shown the most."* How it works + the all-learners SQL: `docs/WHY-NOTES.md`.
   - **Data:** `src/data/<lang>/why.js`, keyed by lesson; `validateWhyNotes` (contract.js) on `validate:content`; shape in `CONTENT.md` → "Why note". `lessonIdOf` reads the lesson from the data, not the id (45 nl cards moved lessons and kept their ids).
   - **Display:** after a miss in a Lesson or Review → the note + "Got it". Once per lesson, max 3 per session; never after a stroke or speaking miss, or a typed can't-hear escape outside Japanese. Rules in `src/store/whyPick.js` (unit-tested); smoke drives one Lesson and one Review miss.
   - **Count:** `stats.whyShown[lessonId]`, synced with `stats`. It is "how often a note was needed", **not a miss rate** — the doc says why.
