@@ -317,11 +317,9 @@ export default function Lesson() {
       if (graduated) graduateItem(graduated.id, graduated.grade);
     };
     // A miss shows the lesson's "why" note first; the card moves on after "Got it".
-    // Only a miss about KNOWING the word gets the note: a stroke (trace) or speaking
-    // (speak) miss is handwriting or the mic, not the rule. cardKind is set below,
-    // in the same render, before any answer can call this.
-    const ruleMiss = cardKind !== "trace" && cardKind !== "speak";
-    if (ruleMiss && why.intercept(item.id, grade, advance)) return;
+    // cardKind (set below, in the same render, before any answer can call this)
+    // lets pickWhy skip stroke and speaking misses — not the rule.
+    if (why.intercept(item.id, grade, advance, cardKind)) return;
     advance();
   };
 

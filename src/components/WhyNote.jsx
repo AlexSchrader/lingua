@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { C, F } from "../theme.js";
 import { useStore } from "../store/useStore.js";
-import { whyFor, lessonIdOf } from "../data/why.js";
+import { pickWhy, cantHearSkips } from "../store/whyPick.js";
 import { getLesson } from "../data/index.js";
 import { useBotSurface } from "../studybot/bus.js";
 
@@ -58,27 +58,14 @@ export function WhyNote({ lessonId, note, onDone }) {
   );
 }
 
-// At most this many notes in one session. A review-debt day can miss words from a
-// dozen lessons; past this, an extra screen per miss is friction exactly when the
-// learner is already struggling.
-export const WHY_MAX_PER_SESSION = 3;
-
-// Show a lesson's note after a miss, at most ONCE per lesson per session, and at
-// most WHY_MAX_PER_SESSION in all: a learner who misses three words from the same
-// lesson needs the rule once, not three times.
+// Show a lesson's note after a miss — at most once per lesson and
+// WHY_MAX_PER_SESSION per session, never after a stroke/speaking miss or a typed
+// can't-hear escape. The rules are pickWhy (src/store/whyPick.js, unit-tested).
 //
 //   const why = useWhyAfterMiss({ track: !sandbox });
-//   onGraded = (grade) => { if (why.intercept(item.id, grade, advance)) return; advance(); }
-//   <TypeCard onCantHear={why.skip} … />
+//   onGraded = (grade) => { if (why.intercept(item.id, grade, advance, kind)) return; advance(); }
+//   <TypeCard listen onCantHear={why.skip} … />   (typed dictation only)
 //   render: why.panel ?? card
-//
-// Only call intercept for a miss that is about KNOWING the word — not a stroke
-// card, a speaking card, or a TYPED dictation's "Can't hear it" escape (pass
-// why.skip as that TypeCard's onCantHear: on a Latin script the escape is graded
-// `again` outright). A choice card's escape is NOT skipped — it turns the card
-// sighted, so a wrong pick after it is a real miss.
-// Those are sound, mic or handwriting misses; a rule note answers the wrong
-// question, and counting them would blur the "where learners struggle" data.
 //
 // intercept() returns true when it took over; `then` runs when the learner taps
 // "Got it". `track` counts the showing (noteWhyShown) — off in sandbox runs, which
@@ -90,19 +77,16 @@ export function useWhyAfterMiss({ track = true } = {}) {
   const noteWhyShown = useStore((s) => s.noteWhyShown);
 
   const skip = (itemId) => {
-    skipped.current.add(itemId);
+    if (cantHearSkips(itemId)) skipped.current.add(itemId);
   };
 
-  const intercept = (itemId, grade, then) => {
-    if (skipped.current.delete(itemId)) return false;
-    if (grade !== "again") return false;
-    if (shown.current.size >= WHY_MAX_PER_SESSION) return false;
-    const lessonId = lessonIdOf(itemId);
-    const note = whyFor(lessonId);
-    if (!note || shown.current.has(lessonId)) return false;
-    shown.current.add(lessonId);
-    if (track) noteWhyShown(lessonId);
-    setPending({ lessonId, note, then });
+  const intercept = (itemId, grade, then, kind) => {
+    const pick = pickWhy({ itemId, grade, kind, shown: shown.current, skipped: skipped.current });
+    skipped.current.delete(itemId);
+    if (!pick) return false;
+    shown.current.add(pick.lessonId);
+    if (track) noteWhyShown(pick.lessonId);
+    setPending({ ...pick, then });
     return true;
   };
 

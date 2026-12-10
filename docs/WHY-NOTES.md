@@ -3,8 +3,8 @@
 ## What a learner sees
 - A lesson can have a **"why" note**: the rule behind it in 1–3 sentences, plus one example.
 - When the learner **misses** an answer, the card shows its correction as usual. Then, if that item's lesson has a note, the note appears ("Why it works this way") with a **Got it** button.
-- **Once per lesson per session, and at most 3 notes per session** (`WHY_MAX_PER_SESSION` in `src/components/WhyNote.jsx`). Three misses from the same lesson show the note once; a bad review day doesn't become a pile of extra screens.
-- **Only misses about knowing the word.** No note (and no count) after a stroke card, a speaking card, or the "Can't hear it" escape on a type-what-you-hear card — those are handwriting, mic or sound problems, not the rule. (On a pick-the-answer card, "Can't hear it" shows the word, so a wrong pick after it still counts.)
+- **Once per lesson per session, and at most 3 notes per session** (`WHY_MAX_PER_SESSION` in `src/store/whyPick.js`, which holds all of these rules). Three misses from the same lesson show the note once; a bad review day doesn't become a pile of extra screens.
+- **Only misses about knowing the word.** No note (and no count) after a stroke card, a speaking card, or the "Can't hear it" escape on a type-what-you-hear card in a Latin-script language — those are handwriting, mic or sound problems, not the rule. (On a pick-the-answer card, and on Japanese dictation, "Can't hear it" shows the word and you can still answer, so a miss after it still counts.)
 - The note names its lesson, so in a mixed review it's clear which card it belongs to.
 - Lessons and reviews both do this. Dev-panel sandbox runs show the note but never count it.
 

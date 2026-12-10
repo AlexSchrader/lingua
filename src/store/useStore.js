@@ -472,7 +472,8 @@ export const useStore = create(
       dismissSyncNotice: () => set({ syncNotice: null }),
 
       // Count one showing of a lesson's "why" note (src/data/why.js) — shown after a
-      // missed answer, so the count is where learners struggle. Lives in `stats`,
+      // missed answer — "how often this note was needed", not a miss rate (see
+      // docs/WHY-NOTES.md for what it can and can't tell you). Lives in `stats`,
       // which already syncs to the learner's cloud row; across learners it is read
       // with the query in docs/WHY-NOTES.md. Sandbox runs never call this.
       noteWhyShown: (lessonId) =>

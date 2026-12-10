@@ -249,9 +249,8 @@ export default function Review() {
     // The grade is already saved above; a miss shows the lesson's "why" note before
     // the next card (once per lesson per session).
     const next = () => setIdx((i) => i + 1);
-    // Stroke and speaking misses are handwriting / mic misses, not the rule.
-    const ruleMiss = silenced.kind !== "trace" && silenced.kind !== "speak";
-    if (ruleMiss && why.intercept(item.id, grade, next)) return;
+    // The card kind lets pickWhy skip stroke and speaking misses — not the rule.
+    if (why.intercept(item.id, grade, next, silenced.kind)) return;
     next();
   };
   // In silent mode a listening card becomes its sighted twin rather than being
