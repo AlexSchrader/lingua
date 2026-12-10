@@ -31,7 +31,7 @@ limit 50;
 ```
 
 ## What the count does and doesn't tell you
-- **It's "how often this note was needed", not a miss rate.** There is no denominator: a lesson more learners reach will show more, even if it's easier. Compare `times_shown / learners` in the query, not raw totals.
+- **It's "how often this note was needed", not a miss rate.** There is no denominator: a lesson more learners reach will show more, even if it's easier. The query's `learners` column counts only learners who were SHOWN the note, not everyone who reached the lesson — so it can't turn this into a rate either.
 - **1 miss and 10 misses in one session both count 1** (once per lesson per session), and past 3 notes a session the rest aren't shown or counted — so on a heavy review day, the lessons that came up first get the counts.
 - **It only covers lessons that have a note** — 6 today.
 - **The truer struggle signal is per item, and already exists:** every reviewed item's FSRS card (with its `lapses`) rides the synced progress. A per-item miss report built on that is a separate piece of work, not done here.
