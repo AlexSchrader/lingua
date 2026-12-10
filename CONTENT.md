@@ -82,7 +82,7 @@ The rule behind a lesson, shown to the learner right after they miss an item fro
 
 - **Explain the rule, not the word.** The item's `hint` already carries the word-level memory hook; the note is what ties the lesson's items together.
 - **Vocabulary-theme lessons** (shops, weather, the body) get a note only when the words share a real pattern (`-ería` = a shop). No pattern → no note; filler is worse than nothing.
-- **The example obeys the same rule as every example:** only words taught by the end of that lesson.
+- **The example obeys the same rule as every example:** only words taught by the end of that lesson. **The validator does not check this** (it checks shape and length) — verify by hand with `npm run taught -- <lang>`.
 
 ---
 

@@ -8,6 +8,8 @@
 //     example: { text: "one line in the target language", en: "what it means / why it shows the rule" },
 //   }
 // The example may only use words taught by the end of that lesson (CONTENT.md).
+// NOT machine-checked: validateWhyNotes checks shape and length only. Check each
+// example's words by hand with `npm run taught -- <lang>` before committing.
 // A lesson with no note simply shows none.
 export const JA_WHY = {
   "ja-u20l1": {
