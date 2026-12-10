@@ -163,6 +163,9 @@ export default function Lesson() {
 
   const learnStep = currentStep(learn);
   // "Ask why" (ships dark: VITE_ASK_WHY=1). Not in dev sandbox runs — every answer costs money.
+  // Offered ONLY where the answer is already on screen: a teach card, or the why note
+  // after a miss. On a check card it would hand over the answer and the card would
+  // then grade a word the learner didn't know as known.
   const ask = useAskWhy({ lessonId: sandbox ? null : lessonId, itemId: learnStep?.id });
   const done = learnStep === null;
 
@@ -452,19 +455,11 @@ export default function Lesson() {
       progress={progress}
       onClose={() => navigate(home)}
       onBack={learn.pos > 0 && !why.panel && !ask.open ? back : undefined}
-      aside={why.panel ? null : ask.button}
+      aside={learnStep?.step === "teach" || why.panel ? ask.button : null}
     >
       {/* Keyed remount per card drives the entrance "breath" (fade + brief
           input guard) so carried taps don't bleed into the next card. */}
-      <CardBreath key={why.panel ? `${k}-why` : k}>
-        {why.panel ?? (
-          <>
-            {ask.panel}
-            {/* Hidden, not unmounted, while "Ask why" is open: a half-typed answer survives. */}
-            <div style={{ display: ask.open ? "none" : "contents" }}>{card}</div>
-          </>
-        )}
-      </CardBreath>
+      <CardBreath key={ask.open ? `${k}-ask` : why.panel ? `${k}-why` : k}>{ask.panel ?? why.panel ?? card}</CardBreath>
     </PhaseShell>
   );
 }

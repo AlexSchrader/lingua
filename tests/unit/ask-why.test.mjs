@@ -4,7 +4,8 @@
 // the caller.
 import { test, beforeEach } from "node:test";
 import assert from "node:assert/strict";
-import handler, { parseBody, buildPrompt, findLesson, resetDailyCap, takeFromDailyCap, QUESTION_MAX } from "../../api/ask-why.js";
+import { readdirSync, existsSync } from "node:fs";
+import handler, { parseBody, buildPrompt, findLesson, resetDailyCap, takeFromDailyCap, QUESTION_MAX, LOADERS, WHY_LOADERS } from "../../api/ask-why.js";
 
 const ON = { ASK_WHY_ON: "1", ANTHROPIC_API_KEY: "test-key", SUPABASE_URL: "https://sb.example", SUPABASE_ANON_KEY: "anon" };
 const GOOD_TOKEN = "good-token";
@@ -82,8 +83,8 @@ test("body checks: lesson id shape, empty and over-long questions", () => {
   assert.ok(parseBody({ lessonId: "es-u36l5", question: "   " }).error);
   assert.ok(parseBody({ lessonId: "es-u36l5", question: "a".repeat(QUESTION_MAX + 1) }).error);
   assert.ok(parseBody("not json").error);
-  const ok = parseBody({ lessonId: "es-u36l5", itemId: "fr-u1l1-x", question: " why? " });
-  assert.deepEqual(ok, { lang: "es", lessonId: "es-u36l5", itemId: null, question: "why?" }, "an item from another lesson is dropped");
+  const ok = parseBody({ lessonId: "es-u36l5", itemId: "x".repeat(121), question: " why? " });
+  assert.deepEqual(ok, { lang: "es", lessonId: "es-u36l5", itemId: null, question: "why?" }, "an over-long item id is dropped");
 });
 
 test("an answered question returns the reply, and the request carries the lesson from the content files", async () => {
@@ -135,6 +136,44 @@ test("the per-learner daily cap stops the next question, per learner and per day
   assert.equal(takeFromDailyCap("other", 1, new Date("2026-12-11T00:01:00Z")), true, "a new day resets it");
 });
 
+test("a card that moved lessons (old id) is still found; a card from another lesson is not", async () => {
+  const nl = await findLesson("nl", "nl-u2l1");
+  assert.match(buildPrompt("nl", nl, "nl-u9l2-morgen", "why?"), /<current_card>/, "45 nl cards keep an id from another lesson");
+  const es = await findLesson("es", "es-u36l5");
+  assert.doesNotMatch(buildPrompt("es", es, "fr-u1l3-liaison", "why?"), /<current_card>/);
+});
+
+test("the lesson's authored why note goes into the prompt, so the answer agrees with it", async () => {
+  const calls = [];
+  await handler(req(), mockRes(), { env: ON, fetchImpl: stubFetch(calls) });
+  const prompt = calls.find((c) => c.url.includes("anthropic")).body.messages[0].content;
+  assert.match(prompt, /<why_note>[\s\S]*haber/);
+});
+
+test("a failed call gives the question back; an answered one does not", async () => {
+  const env = { ...ON, ASK_WHY_DAILY_CAP: "1" };
+  const down = async (url) =>
+    url.endsWith("/auth/v1/user") ? { ok: true, status: 200, json: async () => ({ id: "u9" }) } : { ok: false, status: 529, json: async () => ({ error: { message: "overloaded" } }) };
+  const a = mockRes();
+  await handler(req(), a, { env, fetchImpl: down });
+  assert.equal(a.statusCode, 502);
+  const throws = async (url) => {
+    if (url.endsWith("/auth/v1/user")) return { ok: true, status: 200, json: async () => ({ id: "u9" }) };
+    throw new Error("timeout");
+  };
+  const b = mockRes();
+  await handler(req(), b, { env, fetchImpl: throws });
+  assert.equal(b.statusCode, 500);
+  const ok = async (url) =>
+    url.endsWith("/auth/v1/user") ? { ok: true, status: 200, json: async () => ({ id: "u9" }) } : { ok: true, status: 200, json: async () => ({ stop_reason: "end_turn", content: [{ type: "text", text: "Because." }] }) };
+  const c = mockRes();
+  await handler(req(), c, { env, fetchImpl: ok });
+  assert.equal(c.statusCode, 200, "both failures were refunded, so the 1-a-day question is still there");
+  const d = mockRes();
+  await handler(req(), d, { env, fetchImpl: ok });
+  assert.equal(d.statusCode, 429);
+});
+
 test("a refusal or an empty answer is an error, not a blank reply", async () => {
   for (const content of [[], [{ type: "text", text: "  " }]]) {
     const res = mockRes();
@@ -147,7 +186,18 @@ test("a refusal or an empty answer is an error, not a blank reply", async () => 
   const f = async (url) =>
     url.endsWith("/auth/v1/user") ? { ok: true, status: 200, json: async () => ({ id: "u" }) } : { ok: true, status: 200, json: async () => ({ stop_reason: "refusal", content: [] }) };
   await handler(req(), res, { env: ON, fetchImpl: f });
-  assert.equal(res.statusCode, 502);
+  assert.equal(res.statusCode, 422, "a refusal carries a learner-facing sentence");
+});
+
+test("every content language has a lesson loader, and every why file has a why loader", () => {
+  const dir = new URL("../../src/data/", import.meta.url);
+  const langs = readdirSync(dir, { withFileTypes: true })
+    .filter((d) => d.isDirectory() && /^[a-z]{2}$/.test(d.name) && existsSync(new URL(`${d.name}/index.js`, dir)))
+    .map((d) => d.name)
+    .sort();
+  assert.deepEqual(Object.keys(LOADERS).sort(), langs, "a new language needs a line in LOADERS (api/ask-why.js)");
+  const withWhy = langs.filter((l) => existsSync(new URL(`${l}/why.js`, dir)));
+  assert.deepEqual(Object.keys(WHY_LOADERS).sort(), withWhy, "a new why.js needs a line in WHY_LOADERS (api/ask-why.js)");
 });
 
 test("every live language's loader resolves a real lesson", async () => {

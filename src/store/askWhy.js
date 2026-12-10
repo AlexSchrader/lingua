@@ -22,8 +22,13 @@ export async function askWhy({ lessonId, itemId, question }) {
     });
     const body = await r.json().catch(() => ({}));
     if (r.ok && body.reply) return { reply: body.reply };
+    if (r.status === 401) return { error: SIGN_IN };
     if (r.status === 503) return { error: "Ask why isn't switched on yet." };
-    return { error: body.error || "Couldn't get an answer — try again in a moment." };
+    // 400 (question too long/empty), 422 (a refusal) and 429 (today's questions used) carry a
+    // sentence written for the learner. Anything else is a server/setup problem
+    // whose message is for the developer, never the learner.
+    if ((r.status === 400 || r.status === 422 || r.status === 429) && body.error) return { error: body.error };
+    return { error: "Couldn't get an answer just now — try again in a moment." };
   } catch {
     return { error: "You look offline — try again when you're connected." };
   }

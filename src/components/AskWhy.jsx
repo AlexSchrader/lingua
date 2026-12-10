@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { MessageCircleQuestion } from "lucide-react";
 import { C, F } from "../theme.js";
 import { useStore } from "../store/useStore.js";
@@ -11,19 +11,23 @@ import { askWhy, ASK_WHY_ON, QUESTION_MAX } from "../store/askWhy.js";
 // unless ASK_WHY_ON=1 — every answer costs money, so Alex switches both on.
 //
 //   const ask = useAskWhy({ lessonId, itemId });
-//   <PhaseShell aside={ask.button}> … {ask.panel} <div hidden={ask.open}>{card}</div>
+//   <PhaseShell aside={ask.button}> … {ask.panel ?? card}
 //
-// The card stays MOUNTED (only hidden) while the panel is open, so a learner who
-// was halfway through typing an answer comes back to it, not to a blank card.
+// Offer the button ONLY where the answer is already on screen (a teach card, the
+// why note after a miss) — never on a card that is testing the learner.
 export function useAskWhy({ lessonId, itemId }) {
   const [open, setOpen] = useState(false);
   const [question, setQuestion] = useState("");
   const [state, setState] = useState({ phase: "idle" }); // idle | asking | answer | error
   const signedIn = useStore((s) => !!s.auth?.user);
+  // Bumped on close: a reply that lands after the panel was closed is dropped,
+  // so reopening never shows an old answer under an empty box.
+  const asked = useRef(0);
 
   if (!ASK_WHY_ON || !lessonId) return { open: false, button: null, panel: null };
 
   const close = () => {
+    asked.current += 1;
     setOpen(false);
     setQuestion("");
     setState({ phase: "idle" });
@@ -32,7 +36,9 @@ export function useAskWhy({ lessonId, itemId }) {
     const q = question.trim();
     if (!q || state.phase === "asking") return;
     setState({ phase: "asking" });
+    const mine = ++asked.current;
     const r = await askWhy({ lessonId, itemId, question: q });
+    if (mine !== asked.current) return;
     setState(r.reply ? { phase: "answer", reply: r.reply } : { phase: "error", error: r.error });
   };
 
