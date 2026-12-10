@@ -1,4 +1,4 @@
-// "Why" notes for Japanese lessons — the rule behind a lesson, in 2–3 sentences,
+// "Why" notes for Japanese lessons — the rule behind a lesson, in 1–3 sentences,
 // plus one memorable example. Keyed by LESSON id. Shown to the learner right after
 // they miss an item from that lesson. Pure data: edit freely, no app code changes.
 //
@@ -7,7 +7,9 @@
 //     rule:    "1–3 plain English sentences, at most 450 characters",
 //     example: { text: "one line in the target language", en: "what it means / why it shows the rule" },
 //   }
-// The example may only use words taught by the end of that lesson (CONTENT.md).
+// The example may only use words taught by the end of that lesson (CONTENT.md) —
+// except in a lesson ABOUT sounds or spelling (e.g. fr-u1l3), which may reuse its
+// own items' example words, as its cards already do.
 // NOT machine-checked: validateWhyNotes checks shape and length only. Check each
 // example's words by hand with `npm run taught -- <lang>` before committing.
 // A lesson with no note simply shows none.

@@ -42,6 +42,8 @@ test("an item finds its lesson's note; an item from a lesson with none finds not
   assert.equal(lessonIdOf("ja-u20l1-tsukaimasu"), "ja-u20l1");
   assert.equal(lessonIdOf("ja-u203l3-kihonteki"), "ja-u203l3");
   assert.equal(lessonIdOf("not-an-id"), null);
+  // A card that moved lessons keeps its old id; the note follows the DATA.
+  assert.equal(lessonIdOf("nl-u9l2-morgen"), "nl-u2l1");
   assert.equal(whyFor("ja-u20l1-tsukaimasu"), WHY_NOTES["ja-u20l1"]);
   assert.equal(whyFor("ja-u20l1"), WHY_NOTES["ja-u20l1"]);
   assert.equal(whyFor("ja-u5l1-ha"), null);
