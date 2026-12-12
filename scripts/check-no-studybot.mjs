@@ -27,6 +27,10 @@ const dir = path.resolve(studybot ? "dist-studybot" : "dist");
 // Strings that exist only in StudyBot code: the global's name, the text tutor's
 // endpoint, and the two secrets' header/parameter names it may send.
 const MARKERS = ["StudyBot", "/api/tutor-text", "x-vercel-protection-bypass", "x-tutor-token"];
+// Dev-only test doubles (src/store/testAdminFake.js, the TEST_AUTH seed). They sit
+// behind `!import.meta.env.PROD`; if a refactor broke that fold, a learner's build
+// would carry a fake admin. Production only — checked alongside the StudyBot markers.
+const DEV_ONLY = ["__LINGUA_FAKE_ADMIN__", "__LINGUA_TEST_AUTH__", "fakeAdminInvites", "fakeFeedback"];
 
 if (!fs.existsSync(dir)) {
   console.error(`check-no-studybot: ${path.relative(process.cwd(), dir)}/ does not exist — build it first (${studybot ? "npm run build:studybot" : "npm run build"}).`);
@@ -48,7 +52,7 @@ for (const f of files(dir)) {
   const text = fs.readFileSync(f, "utf8");
   texts.push([f, text]);
   scanned++;
-  for (const m of MARKERS) if (text.includes(m)) hits.set(m, [...(hits.get(m) ?? []), path.relative(dir, f)]);
+  for (const m of studybot ? MARKERS : [...MARKERS, ...DEV_ONLY]) if (text.includes(m)) hits.set(m, [...(hits.get(m) ?? []), path.relative(dir, f)]);
 }
 
 let failed = false;
@@ -57,7 +61,7 @@ if (!studybot) {
     console.error(`FAIL: production build contains "${m}" in ${fl.join(", ")}`);
     failed = true;
   }
-  if (!failed) console.log(`check-no-studybot: OK — ${scanned} files in dist/, no StudyBot marker.`);
+  if (!failed) console.log(`check-no-studybot: OK — ${scanned} files in dist/, no StudyBot marker, no dev-only test double.`);
 } else {
   if (!hits.has("StudyBot")) {
     console.error("FAIL: dist-studybot/ has no StudyBot hook — was it built with --mode studybot?");

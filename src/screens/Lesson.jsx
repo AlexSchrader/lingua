@@ -449,6 +449,7 @@ export default function Lesson() {
       progress={progress}
       onClose={() => navigate(home)}
       onBack={learn.pos > 0 && !why.panel ? back : undefined}
+      report={sandbox ? undefined : { screen: "lesson", lessonId, itemId: item?.id, front: item?.front, cardTitle: label }}
     >
       {/* Keyed remount per card drives the entrance "breath" (fade + brief
           input guard) so carried taps don't bleed into the next card. */}

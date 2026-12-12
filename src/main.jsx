@@ -6,6 +6,11 @@ import ErrorBoundary from "./components/ErrorBoundary.jsx";
 import { setActiveTheme, resolveTheme, C } from "./theme.js";
 import { useStore } from "./store/useStore.js";
 import { STUDYBOT } from "./studybot/flag.js";
+import { captureInviteFromUrl } from "./lib/access.js";
+
+// Opened from an invite link (…/?invite=ABCD-2345)? Keep the code for sign-up and
+// take it out of the address bar before anything renders. See src/lib/access.js.
+captureInviteFromUrl();
 
 // StudyBot (Doodle's study window) — TEST BUILDS ONLY. In a normal build STUDYBOT
 // is the literal `false`, this branch is dropped and ./studybot/hook.js is never
