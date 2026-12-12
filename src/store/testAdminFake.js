@@ -10,6 +10,31 @@
 // They are exercised against a real Postgres engine; see BUILD-CHECKLIST.
 export const FAKE_ADMIN_MARKER = "__LINGUA_FAKE_ADMIN__";
 
+// Feedback: a shared in-memory inbox, so a test can send as the learner and read
+// it back as the admin in the same page.
+export function fakeFeedback({ delayMs = 0 } = {}) {
+  const rows = [];
+  let id = 0;
+  const wait = () => new Promise((r) => setTimeout(r, delayMs));
+  return {
+    send: async (message, context) => {
+      await wait();
+      if (/please fail/i.test(message)) return { error: "Couldn't send just now. Check your connection and try again — what you wrote is still here." };
+      rows.unshift({ id: ++id, username: "alex", message, context: context ?? {}, created_at: new Date().toISOString(), done_at: null });
+      return { ok: true };
+    },
+    admin: {
+      list: async () => (await wait(), { ok: true, data: [...rows.filter((r) => !r.done_at), ...rows.filter((r) => r.done_at)].map((r) => ({ ...r })) }),
+      setDone: async (rid, done) => {
+        await wait();
+        const r = rows.find((x) => x.id === rid);
+        if (r) r.done_at = done ? new Date().toISOString() : null;
+        return { ok: true, data: !!r };
+      },
+    },
+  };
+}
+
 export function fakeAdminInvites({ delayMs = 0 } = {}) {
   const invites = [];
   const people = [

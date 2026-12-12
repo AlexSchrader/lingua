@@ -2054,3 +2054,99 @@ test("early access: a learner who is not the admin never sees the panel", async 
   await expect(page.getByText("Account", { exact: true })).toBeVisible();
   await expect(page.getByText("Early access", { exact: true })).toHaveCount(0);
 });
+
+// ── FEEDBACK ─────────────────────────────────────────────────────────────────
+// Alex, 2026-12-08: real users need a way to reach him, the way Doodle does on
+// Telegram. Storage and the once-only Telegram relay are supabase/feedback.sql +
+// api/feedback-notify.js (unit-tested, and the SQL exercised against a real
+// Postgres engine). These drive the SCREENS against the dev-only fake.
+
+test("feedback: from a lesson card, the flag sends THAT card — and Alex reads it in his inbox", async ({ page }) => {
+  test.skip(process.env.SMOKE_MODE === "preview", GATE_ONLY_IN_DEV);
+  const errors = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.setViewportSize({ width: 360, height: 780 });
+  await page.addInitScript((json) => localStorage.setItem("lingua-v1", json), JSON.stringify(japaneseLearner()));
+  await gateOn(page, { user: { ...TEST_USER, username: "alex" }, isAdmin: true });
+  await page.goto("/");
+
+  await page.getByTestId("start-session").click();
+  await page.getByTestId("lesson-begin").click();
+  await expect(page.getByText(/card 1 of/)).toBeVisible();
+
+  await page.getByRole("button", { name: "Report a problem with this card" }).click();
+  const sheet = page.getByTestId("feedback-sheet");
+  await expect(sheet.getByText("What's wrong with this card?")).toBeVisible();
+  // The learner is told exactly what goes with the message.
+  await expect(sheet.getByText(/We'll include this card in lesson ja-/)).toBeVisible();
+
+  // Empty → Send waits; nothing scolds.
+  await expect(sheet.getByRole("button", { name: "Send" })).toBeDisabled();
+
+  // A stray tap on the dim area (putting the phone keyboard away) or Escape never
+  // throws away what was typed — only Cancel does.
+  await sheet.getByLabel("Your feedback").fill("half a thought");
+  await page.mouse.click(180, 20);
+  await page.keyboard.press("Escape");
+  await expect(sheet.getByLabel("Your feedback")).toHaveValue("half a thought");
+
+  // A failed send keeps what was typed.
+  await sheet.getByLabel("Your feedback").fill("please fail this once");
+  await sheet.getByRole("button", { name: "Send" }).click();
+  await expect(sheet.getByText(/what you wrote is still here/)).toBeVisible();
+  await expect(sheet.getByLabel("Your feedback")).toHaveValue("please fail this once");
+
+  await sheet.getByLabel("Your feedback").fill("The audio says a different word");
+  await sheet.getByRole("button", { name: "Send" }).click();
+  await expect(sheet.getByText("Sent — thank you")).toBeVisible();
+  await sheet.getByRole("button", { name: "Close" }).click();
+  await expect(sheet).toHaveCount(0);
+  // Still on the same card — reporting never costs the learner their place.
+  await expect(page.getByText(/card 1 of/)).toBeVisible();
+
+  // Alex's inbox (same page, same in-memory store).
+  await page.getByRole("button", { name: "Close lesson" }).click();
+  await page.getByRole("button", { name: "Settings" }).click();
+  await expect(page.getByText("Feedback from learners")).toBeVisible();
+  const row = page.getByTestId("feedback-row").first();
+  await expect(row.getByText("The audio says a different word")).toBeVisible();
+  await expect(row.getByText(/ja-.*ja-/)).toBeVisible(); // card id + lesson id
+  await expect(page.getByText("1 open")).toBeVisible();
+  await row.getByRole("button", { name: "Mark as dealt with" }).click();
+  await expect(page.getByText("All dealt with")).toBeVisible();
+  // The ticked row stays where it was, so a mis-tap is undone in the same spot.
+  await row.getByRole("button", { name: "Mark as not dealt with" }).click();
+  await expect(page.getByText("1 open")).toBeVisible();
+
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  expect(overflow, "nothing scrolls sideways at 360px").toBeLessThanOrEqual(0);
+  expect(errors, errors.join("; ")).toEqual([]);
+});
+
+test("feedback: a learner sends from Settings, and never sees Alex's inbox", async ({ page }) => {
+  test.skip(process.env.SMOKE_MODE === "preview", GATE_ONLY_IN_DEV);
+  await page.addInitScript((json) => localStorage.setItem("lingua-v1", json), JSON.stringify(japaneseLearner()));
+  await gateOn(page, { user: TEST_USER });
+  await page.goto("/settings");
+
+  await expect(page.getByText("Feedback from learners")).toHaveCount(0);
+  await page.getByRole("button", { name: "Send feedback" }).click();
+  const sheet = page.getByTestId("feedback-sheet");
+  await expect(sheet.getByText(/the settings screen/)).toBeVisible();
+  await sheet.getByLabel("Your feedback").fill("Love it");
+  await sheet.getByRole("button", { name: "Send" }).click();
+  await expect(sheet.getByText("Sent — thank you")).toBeVisible();
+});
+
+test("feedback: with no account (local-only), there is no flag and no feedback section — nothing that cannot send", async ({ page }) => {
+  // No gateOn: the default smoke configuration, which is also what a build without
+  // Supabase runs as. Feedback needs an account, so it must not be offered.
+  await page.addInitScript((json) => localStorage.setItem("lingua-v1", json), JSON.stringify(japaneseLearner()));
+  await page.goto("/");
+  await page.getByTestId("start-session").click();
+  await page.getByTestId("lesson-begin").click();
+  await expect(page.getByText(/card 1 of/)).toBeVisible();
+  await expect(page.getByRole("button", { name: "Report a problem with this card" })).toHaveCount(0);
+  await page.goto("/settings");
+  await expect(page.getByRole("button", { name: "Send feedback" })).toHaveCount(0);
+});
