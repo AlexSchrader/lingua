@@ -164,6 +164,56 @@ test("checkMeaning: a multi-sense gloss accepts EITHER sense (rice/meal)", () =>
   assert.ok(checkMeaning("a fine", genki) || checkMeaning("fine", genki));
 });
 
+test("checkMeaning: 'or' splits only a plain 'X or Y' — never a fixed phrase (teaching scan 2026-12-08)", () => {
+  const m = (meaning, accept = []) => ({ meaning, accept });
+  // Real senses still split.
+  assert.ok(checkMeaning("sister", m("brother or sister")));
+  assert.ok(checkMeaning("wreck", m("a crash or a wreck")));
+  assert.ok(checkMeaning("lorry", m("a car, bus or lorry")));
+  // Fixed phrases are ONE answer: a fragment must not pass.
+  assert.ok(!checkMeaning("later", m("sooner or later")), "いずれ graded 'later' correct");
+  assert.ok(!checkMeaning("more", m("or more")), "いじょう graded 'more' correct");
+  assert.ok(!checkMeaning("less", m("more or less")));
+  assert.ok(!checkMeaning("not", m("whether or not")));
+  assert.ok(!checkMeaning("water", m("dirty air or water")));
+  assert.ok(checkMeaning("sooner or later", m("sooner or later")), "the whole phrase still passes");
+  // A parenthetical is an aside, never two answers.
+  assert.ok(!checkMeaning("plural)", m("your (formal or plural)")));
+  assert.ok(!checkMeaning("therapy", m("to prescribe (a medicine or therapy)")));
+  assert.ok(checkMeaning("prescribe", m("to prescribe (a medicine or therapy)")));
+  assert.deepEqual(meaningVariants(m("to sign (formally, in an official act)")), ["sign"]);
+  assert.ok(checkMeaning("rat", m("a mouse or a rat or a squirrel")), "three single words still split");
+  assert.ok(checkMeaning("legal standing", m("founding rules, or legal standing")), "a later part may open with 'or'");
+  assert.ok(checkMeaning("otherwise", m("otherwise, or else")) && !checkMeaning("else", m("otherwise, or else")));
+});
+
+test("checkMeaning: UK/US spelling, hyphens and apostrophes are not graded (teaching scan 2026-12-08)", () => {
+  const m = (meaning, accept = []) => ({ meaning, accept });
+  assert.ok(checkMeaning("division of labor", m("division of labour")));
+  assert.ok(checkMeaning("have traveled", m("have travelled")));
+  assert.ok(checkMeaning("driving license", m("driving licence")));
+  assert.ok(checkMeaning("organization chart", m("organisation chart")));
+  assert.ok(checkMeaning("center", m("centre")));
+  assert.ok(checkMeaning("colour", m("color")), "both directions");
+  assert.ok(checkMeaning("full time work", m("full-time work")));
+  assert.ok(checkMeaning("drivers license", m("driver's license")));
+  // The fold must not invent matches between different words.
+  assert.ok(!checkMeaning("for", m("four")));
+  assert.ok(!checkMeaning("our", m("or")));
+  assert.ok(!checkMeaning("septembre", m("September")), "a French front must not pass as its own meaning");
+  assert.ok(checkMeaning("self-centered", m("self-centred")));
+  assert.ok(checkMeaning("signaled", m("signalled")));
+  assert.ok(checkMeaning("fulfillment", m("fulfilment")));
+  assert.ok(!checkMeaning("filed", m("filled")));
+  // Apostrophes are only forgiven on a possessive, never between different words.
+  assert.ok(!checkMeaning("we're", m("were")));
+  assert.ok(!checkMeaning("it's", m("its")));
+  assert.ok(!checkMeaning("fold", m("-fold")));
+  assert.ok(!checkMeaning("check", m("cheque")));
+  // Display is untouched: variants keep the author's spelling.
+  assert.deepEqual(meaningVariants(m("colour")), ["colour"]);
+});
+
 test("meaningVariants: distinct senses, deduped", () => {
   const v = meaningVariants({ meaning: "rice/meal", accept: ["cooked rice", "meal"] });
   assert.ok(v.includes("rice") && v.includes("meal") && v.includes("cooked rice"));
