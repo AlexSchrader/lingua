@@ -507,6 +507,13 @@ export const useStore = create(
           for (const k of ["languages", "streak", "stats", "daily", "devMode", "settings", "profile", "milestonesEarned"]) {
             if (blob[k] !== undefined) next[k] = blob[k];
           }
+          // A pulled `daily` from an EARLIER day is not today's record. The app shell's
+          // rollover (seedOnce) runs once, on mount — usually before the sign-in pull
+          // lands — so without this a pull on the first open of a day brings back
+          // yesterday's "lesson done / reviews cleared", and today's reviews are skipped.
+          if (next.daily && next.daily.date !== todayISO()) {
+            next.daily = { date: todayISO(), reviewsCleared: false, lessonDone: false, clearedLangs: [] };
+          }
           // `profile` is replaced wholesale, so a blob written by an older build
           // (or an un-updated tab on another device) carries no `languagesChosen`
           // and would re-expose this profile to the legacy-cascade fingerprint on
