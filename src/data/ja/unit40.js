@@ -23,7 +23,7 @@ export const UNIT40 = {
         { id: "ja-u40l1-kuro", type: "kanji", front: "黒", reading: "kuro", meaning: "black", example: { jp: "黒いねこがいます。", en: "There is a black cat." }, accept: ["dark","the colour black","jet black","blackish"], hint: "黒 = black (くろ). The bottom is 火 (fire) — soot turns things black." },
         { id: "ja-u40l1-iro", type: "kanji", front: "色", reading: "iro", meaning: "color", example: { jp: "すきな色は青です。", en: "My favorite color is blue." }, accept: ["colour","a colour","hue","shade"], hint: "色 = color (いろ). 何色 = what color?" },
         { id: "ja-u40l1-akarui", type: "kanji", front: "明", reading: "akarui", meaning: "bright", example: { jp: "へやは明るいです。", en: "The room is bright." }, accept: ["light","clear","well-lit","cheerful"], hint: "明 = bright — 日 (sun) + 月 (moon) together give light." },
-        { id: "ja-u40l1-shirokuro", type: "vocab", front: "白黒", reading: "shirokuro", meaning: "black and white", example: { jp: "あの車は白黒です。", en: "That car is black and white." }, drill: { jp: "ねこは白黒です。", en: "The cat is black and white." }, accept: ["monochrome","black-and-white","white and black","grayscale"], hint: "白 (white) + 黒 (black), in that order — Japanese says white first. 白黒テレビ = a black-and-white TV." },
+        { id: "ja-u40l1-shirokuro", type: "vocab", front: "白黒", reading: "shirokuro", meaning: "black and white", example: { jp: "あの車は白黒です。", en: "That car is black and white." }, drill: { jp: "白黒のテレビをみました。", en: "I watched a black-and-white TV." }, accept: ["monochrome","black-and-white","white and black","grayscale"], hint: "白 (white) + 黒 (black), in that order — Japanese says white first. 白黒テレビ = a black-and-white TV." },
       ],
     },
     {

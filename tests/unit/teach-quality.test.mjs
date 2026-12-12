@@ -48,7 +48,7 @@ import assert from "node:assert/strict";
 import { UNITS } from "../../src/data/index.js";
 import { meaningVariants } from "../../src/store/answer.js";
 
-const ONE_SENTENCE_CEILING = { ru: 323, fr: 215, es: 211, de: 123, no: 106, ja: 20, hi: 0, id: 0, pt: 0 };
+const ONE_SENTENCE_CEILING = { ru: 0, fr: 213, es: 205, de: 120, no: 106, ja: 20, hi: 0, id: 0, pt: 0 };
 const THIN_ACCEPT_CEILING = { de: 0, es: 0, fr: 0, hi: 0, id: 0, ja: 0, no: 0, pt: 0, ru: 0 };
 // THE DOCUMENTED STANDARD IS THREE, NOT TWO, and the table above was measuring the wrong
 // bar. CONTENT.md says `accept[]` carries **at least 3**; this suite only ever checked
@@ -89,7 +89,7 @@ const UNDER_THREE_CEILING = { de: 0, es: 0, fr: 0, hi: 0, id: 0, ja: 0, no: 0, p
 // measure before that. Any language absent from the table below inherits 0, so a new
 // language cannot ship one.
 const DISTINCT_UNDER_TWO_CEILING = { de: 0, es: 0, fr: 0, hi: 0, id: 0, ja: 0, no: 0, pt: 0, ru: 0 };
-const DISTINCT_UNDER_THREE_CEILING = { pt: 256, ja: 43, es: 40, id: 14, de: 0, fr: 0, hi: 0, no: 0, ru: 0 };
+const DISTINCT_UNDER_THREE_CEILING = { pt: 251, ja: 41, es: 40, id: 10, de: 0, fr: 0, hi: 0, no: 0, ru: 0 };
 
 // ⚠️ ONE KNOWN BLIND SPOT IN THIS METRIC, flagged by the de/ru seat as I was adding it, and
 // it errs in the SAFE direction. `meaningVariants` splits a gloss on `or`, so a gloss that
