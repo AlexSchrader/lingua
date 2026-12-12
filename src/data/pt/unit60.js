@@ -286,7 +286,7 @@ export const PT_UNIT60 = {
           reading: "queixarse",
           meaning: "to complain (to grumble)",
           example: { jp: "Os vizinhos vão queixar-se do atraso à câmara, por isso o inquérito vai apurar tudo esta semana.", en: "The neighbours are going to complain about the delay to the council, and hence the inquiry will establish everything this week." },
-          drill: { jp: "Queixar-se do serviço no balcão", en: "Complaining about the service at the counter" },
+          drill: { jp: "Não vale a pena queixar-se do tempo", en: "There is no point complaining about the weather" },
           accept: ["complain", "to grumble", "to moan", "to make a complaint"],
           hint: "queixar-se DE alguma coisa. Set against reclamar (u27): you reclamar at a shop counter about a product, and queixar-se about a situation, a person, or — at the doctor's — a symptom.",
         },

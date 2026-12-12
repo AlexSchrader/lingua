@@ -230,7 +230,7 @@ export const PT_UNIT56 = {
           reading: "executar",
           meaning: "to carry out",
           example: { jp: "A equipa vai executar o procedimento novo, mas ninguém quer avaliar o resultado antes do prazo.", en: "The team is going to carry out the new procedure, but nobody wants to assess the result before the deadline." },
-          drill: { jp: "Executar a tarefa antes do prazo", en: "Carrying out the task before the deadline" },
+          drill: { jp: "É difícil executar a tarefa antes do prazo", en: "It is hard to carry out the task before the deadline" },
           accept: ["carry out", "to execute", "to perform", "to implement"],
           hint: "To do a plan that someone else designed. A execução is the carrying-out — and, as in English, both words have a darker legal sense.",
         },

@@ -111,8 +111,10 @@ test("the real corpus still reports its authored languages as live", () => {
   // across when German A1 was authored (u1-u20, all three blocks).
   assert.equal(isLive("pt"), true, "Portuguese has authored content");
   assert.equal(isLive("de"), true, "German has authored content (A1, u1-u20)");
+  // it moved across 2026-12-08 when Italian u1 (I suoni) was authored.
+  assert.equal(isLive("it"), true, "Italian has authored content (u1 onward)");
   const authored = new Set(UNITS.map((u) => u.lang));
-  for (const lang of ["it", "ko"])
+  for (const lang of ["ko"])
     assert.equal(isLive(lang), false, `${lang} has no units yet`);
   assert.ok(authored.has("ja") && authored.has("fr") && authored.has("pt") && authored.has("de"));
 });

@@ -51,3 +51,36 @@ test("reconstruct tolerates a legacy FULL-item overlay (old blobs)", () => {
   assert.equal(rebuilt[id].rung, 3, "progress read from the legacy item");
   assert.notEqual(rebuilt[id].front, "STALE", "content comes from the current seed, not the stale blob");
 });
+
+// `seeded` is the migration's mastery credit (migrate.js) and the one piece of progress
+// that is not rung/srs/passes. slimItems writes it and sync carries it, so a load that
+// reads the overlay back must keep it too — or the credit is gone after one reload.
+test("seeded credit survives slim → reconstruct", () => {
+  const [a, b] = Object.keys(seedItems()).slice(0, 2);
+  const full = reconstructItems({});
+  full[a] = { ...full[a], rung: 3, seeded: 6 };
+  full[b] = { ...full[b], rung: 2 };
+  const rebuilt = reconstructItems(slimItems(full));
+  assert.equal(rebuilt[a].seeded, 6, "the migration credit is still there after a reload");
+  assert.equal("seeded" in rebuilt[b], false, "an item without credit gains no seeded key");
+});
+
+test("seedOnce keeps the seeded credit when it rebuilds the deck", async () => {
+  const { useStore } = await import("../../src/store/useStore.js");
+  const id = Object.keys(seedItems())[0];
+  useStore.setState((s) => ({ items: { ...s.items, [id]: { ...s.items[id], rung: 3, seeded: 6 } } }));
+  useStore.getState().seedOnce();
+  assert.equal(useStore.getState().items[id].seeded, 6, "seedOnce must not drop the credit");
+  assert.equal(useStore.getState().items[id].rung, 3);
+});
+
+// The one live path that writes `seeded`: an old (v0) save loads, persist runs
+// migrateState, then merge runs reconstructItems on the same load. The credit the
+// migration just wrote must come out the other side.
+test("a v0 save keeps its migration credit through migrate → reconstruct", async () => {
+  const { migrateState } = await import("../../src/store/migrate.js");
+  const id = Object.keys(seedItems())[0];
+  const migrated = migrateState({ items: { [id]: { rung: 3, srs: { reps: 4 } } } }, 0);
+  assert.equal(migrated.items[id].seeded, 6, "migration credits 2 per rung");
+  assert.equal(reconstructItems(migrated.items)[id].seeded, 6, "and the load that follows keeps it");
+});

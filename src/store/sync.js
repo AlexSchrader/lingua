@@ -120,6 +120,97 @@ export function chooseSource(local, cloud) {
   return cloudAt > localAt ? "pull" : "push";
 }
 
+// --- upload plumbing ----------------------------------------------------------
+// Also pure: cloudSync.js hands these a Supabase call and a run function. Kept here
+// so the two failure modes they exist for are unit-tested without a network.
+
+// One upload attempt, normalised to { ok, error }. Never throws. The supabase-js
+// client in use returns network failures as `{ error, status: 0 }` rather than
+// throwing (postgrest-js 2.108), so in practice this is the returned-error path —
+// the catch is a safety net, because the old path sent any throw to
+// `.catch(() => {})`, which would have left the badge on "Syncing…" for good.
+export async function attemptUpload(send) {
+  try {
+    const res = await send();
+    const err = res?.error;
+    if (err) return { ok: false, error: describeError(err) };
+    return { ok: true, error: null };
+  } catch (e) {
+    return { ok: false, error: describeError(e) };
+  }
+}
+
+// A readable line for the badge and the toast — never "[object Object]".
+function describeError(e) {
+  if (e == null) return "unknown error";
+  if (typeof e === "string") return e;
+  if (e.message) return String(e.message);
+  try {
+    return JSON.stringify(e);
+  } catch {
+    return String(e);
+  }
+}
+
+// Runs uploads one at a time. A request made while one is in flight is neither
+// dropped nor run beside it — two upserts racing can land the OLDER blob last,
+// which is a silent rollback. It queues ONE follow-up run instead (any number of
+// requests during a flight collapse into it), and that run reads the newest state
+// when it starts. A `run` that throws does not wedge the queue.
+export function createUploadQueue(run) {
+  let running = null;
+  let again = false;
+  function request() {
+    if (running) {
+      again = true;
+      return running;
+    }
+    running = (async () => {
+      try {
+        do {
+          again = false;
+          try {
+            await run();
+          } catch {
+            /* run reports its own failures; the queue must keep working */
+          }
+        } while (again);
+      } finally {
+        running = null;
+      }
+    })();
+    return running;
+  }
+  return { request, busy: () => running !== null };
+}
+
+// Do two progress blobs hold the same thing? Compared by CONTENT, not by text:
+// Postgres stores the blob as jsonb, which reorders object keys, so the copy that
+// comes back from the server never string-matches the one that was sent. Used to
+// tell "the cloud is exactly what this device last sent or received" (nothing new
+// from anywhere else) from "another device changed it".
+export function sameProgress(a, b) {
+  return canonicalJSON(asSent(a)) === canonicalJSON(asSent(b));
+}
+
+// The blob as it travels: Dates (FSRS `due`, `last_review`) become ISO strings,
+// undefined disappears. A local blob still holds Date objects; the cloud copy never
+// does — comparing them raw would call every device "different".
+function asSent(v) {
+  return v == null ? null : JSON.parse(JSON.stringify(v));
+}
+
+function canonicalJSON(v) {
+  if (Array.isArray(v)) return `[${v.map(canonicalJSON).join(",")}]`;
+  if (v && typeof v === "object") {
+    const keys = Object.keys(v)
+      .filter((k) => v[k] !== undefined)
+      .sort();
+    return `{${keys.map((k) => `${JSON.stringify(k)}:${canonicalJSON(v[k])}`).join(",")}}`;
+  }
+  return JSON.stringify(v ?? null);
+}
+
 // --- a pull never lowers progress ------------------------------------------
 //
 // Alex lost real progress to sync. Whole-blob last-write-wins meant ONE stale copy
