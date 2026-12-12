@@ -20,6 +20,17 @@ function freshSeed() {
   return out;
 }
 
+// One item's progress laid back onto its fresh curriculum content. Shared by the two
+// rebuilds (reconstructItems on load, seedOnce on mount) so they cannot drift apart —
+// they did: both dropped `seeded`, the migration's mastery credit (migrate.js), which
+// slimItems writes and sync carries, so the credit was lost on the first reload.
+// `seeded` is set only when present, so an item without credit keeps its shape.
+function withProgress(fresh, p) {
+  const out = { ...fresh, rung: p.rung ?? 0, srs: p.srs ?? fresh.srs, passes: p.passes, passLog: p.passLog };
+  if (p.seeded != null) out.seeded = p.seeded;
+  return out;
+}
+
 // Rebuild the FULL item deck (content from the current curriculum) from a persisted
 // or cloud PROGRESS OVERLAY — the slim `{ id: { rung, srs } }` map that slimItems()
 // writes. Untouched items come straight from the fresh seed. This is the read-side
@@ -33,7 +44,7 @@ export function reconstructItems(overlay = {}) {
   for (const [id, fresh] of Object.entries(seed)) {
     const p = overlay?.[id];
     out[id] = p
-      ? { ...fresh, rung: p.rung ?? 0, srs: p.srs ?? fresh.srs, passes: p.passes, passLog: p.passLog }
+      ? withProgress(fresh, p)
       : fresh;
   }
   return out;
@@ -526,7 +537,7 @@ export const useStore = create(
           for (const [id, fresh] of Object.entries(seed)) {
             const p = prev[id];
             items[id] = p
-              ? { ...fresh, rung: p.rung ?? 0, srs: p.srs ?? fresh.srs, passes: p.passes, passLog: p.passLog }
+              ? withProgress(fresh, p)
               : fresh;
           }
           let daily = s.daily;
