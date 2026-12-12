@@ -23,7 +23,7 @@ export const UNIT34 = {
         { id: "ja-u34l1-tomeru", type: "kanji", front: "止", reading: "tomeru", meaning: "stop", example: { jp: "くるまを止めます。", en: "I stop the car." }, accept: ["halt", "cease", "bring to a halt"], hint: "止 = stop. Four strokes. ⚠️ ONE KANJI, TWO VERBS: とめます is you stopping something (を) and とまります is it stopping by itself (が) — the u22 pair. Read し in compounds: ちゅうし, cancellation." },
         { id: "ja-u34l1-kiru", type: "kanji", front: "切", reading: "kiru", meaning: "cut", example: { jp: "パンを切ります。", en: "I cut the bread." }, accept: ["slice", "chop", "sever"], hint: "切 = cut — 七 (seven) + 刀 (sword): the blade cuts. 大切 = important ('greatly cut'/precious)." },
         { id: "ja-u34l1-korobu", type: "kanji", front: "転", reading: "korobu", meaning: "roll", example: { jp: "こどもが転びます。", en: "The child tumbles over." }, accept: ["tumble", "fall over", "revolve"], hint: "転 = roll / turn — 車 (wheel) turning. 自転車 = bicycle ('self-turning wheel')." },
-        { id: "ja-u34l1-kaishi", type: "vocab", front: "開始", reading: "kaishi", meaning: "the start", example: { jp: "しごとの開始は九時です。", en: "Work starts at nine." }, drill: { jp: "開始は九時です。", en: "The start is at nine." }, accept: ["the beginning","commencement","start"], hint: "開 (open) + 始 (begin) — the formal word for a start. 開始します = to commence." },
+        { id: "ja-u34l1-kaishi", type: "vocab", front: "開始", reading: "kaishi", meaning: "the start", example: { jp: "しごとの開始は九時です。", en: "Work starts at nine." }, drill: { jp: "開始のじかんをおしえてください。", en: "Please tell me the start time." }, accept: ["the beginning","commencement","start"], hint: "開 (open) + 始 (begin) — the formal word for a start. 開始します = to commence." },
       ],
     },
     {
@@ -40,7 +40,7 @@ export const UNIT34 = {
         { id: "ja-u34l2-kaeru", type: "kanji", front: "帰", reading: "kaeru", meaning: "return (dictionary form)", example: { jp: "うちに帰ります。", en: "I go home." }, accept: ["go home", "return home", "head back"], hint: "帰 = return home — going back to where you belong. 帰る = to return home." },
         { id: "ja-u34l2-sumu", type: "kanji", front: "住", reading: "sumu", meaning: "live (dictionary form)", example: { jp: "とうきょうに住みます。", en: "I live in Tokyo." }, accept: ["reside", "dwell", "inhabit"], hint: "住 = live / reside — 亻 (person) + 主 (master): a person settled in a place. 住む = to live." },
         { id: "ja-u34l2-saru", type: "kanji", front: "去", reading: "saru", meaning: "leave", example: { jp: "かれは町を去りました。", en: "He left the town." }, accept: ["depart", "go away", "quit"], hint: "去 = leave / past — moving away from a place. 去年 = last year ('the year that left')." },
-        { id: "ja-u34l2-hodo", type: "vocab", front: "歩道", reading: "hodō", meaning: "the pavement", example: { jp: "子どもは歩道を歩きます。", en: "Children walk on the pavement." }, drill: { jp: "歩道を歩きます。", en: "I walk on the pavement." }, accept: ["the sidewalk","footpath","pavement","sidewalk"], hint: "歩 (walk) + 道 (road) — the part of the street that is for walking." },
+        { id: "ja-u34l2-hodo", type: "vocab", front: "歩道", reading: "hodō", meaning: "the pavement", example: { jp: "子どもは歩道を歩きます。", en: "Children walk on the pavement." }, drill: { jp: "歩道に自転車があります。", en: "There is a bicycle on the pavement." }, accept: ["the sidewalk","footpath","pavement","sidewalk"], hint: "歩 (walk) + 道 (road) — the part of the street that is for walking." },
       ],
     },
   ],

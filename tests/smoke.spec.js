@@ -420,6 +420,20 @@ test("can navigate all four tabs", async ({ page }) => {
   }
 });
 
+// Alex, 2026-12-08: the companion tab said it "failed to reach" ElevenLabs. With the
+// voice account gone, the tab must say "Coming soon" and never try to connect.
+test("the companion tab says Coming soon and never calls the voice service", async ({ page }) => {
+  const calls = [];
+  page.on("request", (r) => { if (/convai|elevenlabs/i.test(r.url())) calls.push(r.url()); });
+  await page.addInitScript((json) => localStorage.setItem("lingua-v1", json), JSON.stringify(japaneseLearner()));
+  await page.goto("/");
+  await page.getByRole("button", { name: "Haruki", exact: true }).click();
+  await expect(page.getByTestId("companion-soon")).toBeVisible();
+  await expect(page.getByText("Coming soon", { exact: true })).toBeVisible();
+  await expect(page.getByPlaceholder("Type a message…")).toHaveCount(0);
+  expect(calls).toEqual([]);
+});
+
 test("Today shows capability signals, not the streak/XP scoreboard", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByText("Learned", { exact: true })).toBeVisible();
