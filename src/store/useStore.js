@@ -9,7 +9,7 @@ import { matchesDevCode } from "./dev.js";
 import { earnedMilestones, milestoneCatalog } from "../data/milestones.js";
 import { CEFR_ORDER, cefrLevelReached, levelRank } from "./levels.js";
 import { persistKey } from "./preview.js";
-import { slimItems } from "./sync.js";
+import { slimItems, mergeItemProgress } from "./sync.js";
 
 // Seed every item with a fresh FSRS card attached as its srs. Card attachment
 // lives here (not in the data loader) per Brief 2.
@@ -496,12 +496,24 @@ export const useStore = create(
           const wiped = (Number(blob?.resetAt) || 0) > (Number(s.resetAt) || 0);
           const base = wiped ? freshSeed() : (Object.keys(s.items).length ? s.items : freshSeed());
           const items = { ...base };
-          // The cloud blob carries only the progress overlay ({ rung, srs }); apply
-          // it onto the content-bearing base rather than replacing the item, so the
-          // learner keeps the latest curriculum content. Backward-compatible with a
-          // legacy full-item blob (rung/srs are still read; extra fields ignored).
+          // The cloud blob carries the progress overlay slimItems writes — rung, srs,
+          // and the mastery evidence: passes, passLog, seeded. Apply it onto the
+          // content-bearing base rather than replacing the item, so the learner keeps
+          // the latest curriculum content.
+          //
+          // Mastery evidence used to be dropped here (only rung/srs were read). On a
+          // fresh device every bar read 0; on a device with its own history, the
+          // other device's passes were ignored — and either way the next upload
+          // overwrote the cloud's passes.
+          //
+          // Each item is MERGED, not overwritten (mergeItemProgress in sync.js): an
+          // older cloud copy can no longer lower a rung, a mastery bar or the review
+          // schedule this device already has. A wiped pull merges onto a fresh seed,
+          // so a deliberate reset still lands exactly as the other device made it.
           for (const [id, it] of Object.entries(blob.items ?? {})) {
-            if (items[id]) items[id] = { ...items[id], rung: it.rung ?? items[id].rung, srs: it.srs ?? items[id].srs };
+            const cur = items[id];
+            if (!cur) continue;
+            items[id] = mergeItemProgress(cur, it);
           }
           const next = { items, lastModified: Date.now(), resetAt: Number(blob?.resetAt) || s.resetAt || 0 };
           for (const k of ["languages", "streak", "stats", "daily", "devMode", "settings", "profile", "milestonesEarned"]) {
@@ -513,6 +525,11 @@ export const useStore = create(
           // yesterday's "lesson done / reviews cleared", and today's reviews are skipped.
           if (next.daily && next.daily.date !== todayISO()) {
             next.daily = { date: todayISO(), reviewsCleared: false, lessonDone: false, clearedLangs: [] };
+          }
+          // A milestone earned on this device stays earned: union, never replace —
+          // unless this pull IS a reset, which clears them on purpose.
+          if (!wiped && Array.isArray(s.milestonesEarned) && Array.isArray(next.milestonesEarned)) {
+            next.milestonesEarned = [...new Set([...next.milestonesEarned, ...s.milestonesEarned])];
           }
           // `profile` is replaced wholesale, so a blob written by an older build
           // (or an un-updated tab on another device) carries no `languagesChosen`

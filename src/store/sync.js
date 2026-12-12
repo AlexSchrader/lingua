@@ -210,3 +210,84 @@ function canonicalJSON(v) {
   }
   return JSON.stringify(v ?? null);
 }
+
+// --- a pull never lowers progress ------------------------------------------
+//
+// Alex lost real progress to sync. Whole-blob last-write-wins meant ONE stale copy
+// — an old phone, an old tab — could replace every item with older values. This is
+// the per-item rule a pull now applies instead: the cloud copy of an item is merged
+// with this device's copy, and the result is never behind either of them.
+//
+//   - rung + srs travel TOGETHER (one FSRS history can't be mixed with another),
+//     from the copy with MORE REVIEWS behind it (srs.reps — a counter that only
+//     goes up). More reviews = the copy that already contains the other's history:
+//       · a real lapse on an up-to-date device has one more review, so it wins —
+//         nextRung drops a rung on "again" on purpose, and that is the truth;
+//       · a STALE device that re-learns a word it never pulled starts that word
+//         over at 1 review, so it loses to the device that had it at rung 5 —
+//         even though its review is newer. (Recency alone got this wrong.)
+//     Equal reviews → the later srs.last_review; still equal → the higher rung.
+//     Counting reviews also keeps device clocks mostly out of it.
+//   - passes: max per kind. Passes only ever go up (recordPass), so the larger
+//     count is the one that has seen more evidence.
+//   - passLog: the later day; same day → the larger n (it is a daily cap, so
+//     the larger n is the conservative one).
+//   - seeded: max. It is migration credit that never shrinks.
+//
+// A deliberate reset does not come through here as a merge: hydrateFromCloud
+// starts a wiped pull from a fresh seed, so the reset's own values are the only
+// ones in play.
+function reviewedAt(srs) {
+  const t = srs?.last_review;
+  if (t == null) return -Infinity;
+  const ms = t instanceof Date ? t.getTime() : Date.parse(t);
+  return Number.isFinite(ms) ? ms : -Infinity;
+}
+
+function reviewCount(srs) {
+  const n = Number(srs?.reps);
+  return Number.isFinite(n) ? n : 0;
+}
+
+function maxPasses(a, b) {
+  if (!a) return b;
+  if (!b) return a;
+  const out = { ...a };
+  for (const k in b) out[k] = Math.max(Number(a[k]) || 0, Number(b[k]) || 0);
+  return out;
+}
+
+function laterPassLog(a, b) {
+  if (!a) return b;
+  if (!b) return a;
+  if (a.date !== b.date) return String(a.date) > String(b.date) ? a : b;
+  return (Number(b.n) || 0) > (Number(a.n) || 0) ? b : a;
+}
+
+// `local` is this device's full item (content + progress); `cloud` is the slim
+// overlay from the blob. Returns the full item with merged progress.
+export function mergeItemProgress(local, cloud) {
+  if (!cloud) return local;
+  let rung = local.rung ?? 0;
+  let srs = local.srs;
+  const cloudRung = cloud.rung ?? rung;
+  const lr = reviewCount(local.srs);
+  // A cloud copy with no schedule at all (never written by slimItems) can't out-count
+  // this device; it falls through to the date, then the rung.
+  const cr = cloud.srs ? reviewCount(cloud.srs) : lr;
+  const lt = reviewedAt(local.srs);
+  const ct = cloud.srs ? reviewedAt(cloud.srs) : -Infinity;
+  const cloudWins = cr !== lr ? cr > lr : ct !== lt ? ct > lt : cloudRung > rung;
+  if (cloudWins) {
+    rung = cloudRung;
+    srs = cloud.srs ?? srs;
+  }
+  const next = { ...local, rung, srs };
+  const passes = maxPasses(local.passes, cloud.passes);
+  if (passes) next.passes = passes;
+  const passLog = laterPassLog(local.passLog, cloud.passLog);
+  if (passLog) next.passLog = passLog;
+  const seeded = Math.max(Number(local.seeded) || 0, Number(cloud.seeded) || 0);
+  if (seeded > 0 || local.seeded != null || cloud.seeded != null) next.seeded = seeded;
+  return next;
+}
