@@ -14,6 +14,7 @@ import { SPEECH_CARRIERS } from "../data/speechCarriers.js";
 import SentenceCard from "../components/games/SentenceCard.jsx";
 import ConjugateCard from "../components/games/ConjugateCard.jsx";
 import CardBreath from "../components/CardBreath.jsx";
+import { useWhyAfterMiss } from "../components/WhyNote.jsx";
 import Celebration from "../components/Celebration.jsx";
 import { useStore, REVIEW_CAP, activeLangId } from "../store/useStore.js";
 import { isReviewable, nextRung, MAX_RUNG } from "../store/mastery.js";
@@ -120,6 +121,8 @@ export default function Review() {
   const capped = !sandbox && !fix && totalDue > reviewQueue.length;
 
   const [idx, setIdx] = useState(0);
+  // After a missed answer, the lesson's "why" note (once per lesson per session).
+  const why = useWhyAfterMiss({ track: !sandbox });
   const [finished, setFinished] = useState(false);
 
   // --- "you can't listen right now" ---------------------------------------
@@ -243,7 +246,12 @@ export default function Review() {
     } else {
       gradeItem(item.id, grade, kindKey);
     }
-    setIdx((i) => i + 1);
+    // The grade is already saved above; a miss shows the lesson's "why" note before
+    // the next card (once per lesson per session).
+    const next = () => setIdx((i) => i + 1);
+    // The card kind lets pickWhy skip stroke and speaking misses — not the rule.
+    if (why.intercept(item.id, grade, next, silenced.kind)) return;
+    next();
   };
   // In silent mode a listening card becomes its sighted twin rather than being
   // skipped: the learner still reviews the word, just through the eye. The item is
@@ -267,7 +275,7 @@ export default function Review() {
   } else if (step.kind === "particle:choice") {
     card = <ClozeCard item={item} allItems={items} onGraded={onGraded} particle />;
   } else if (silenced.kind === "listen:type") {
-    card = <TypeCard item={item} listen onGraded={onGraded} onCantHear={noteCantHear} />;
+    card = <TypeCard item={item} listen onGraded={onGraded} onCantHear={(id) => { noteCantHear(id); why.skip(id); }} />;
   } else if (silenced.kind === "type") {
     card = <TypeCard item={item} mode={silenced.mode} onGraded={onGraded} />;
   } else if (step.kind === "trace") {
@@ -354,7 +362,7 @@ export default function Review() {
 
       {/* Keyed remount per card drives the entrance "breath" (fade + brief
           input guard) so carried taps don't bleed into the next card. */}
-      <CardBreath key={`r${idx}`}>{card}</CardBreath>
+      <CardBreath key={why.panel ? `r${idx}-why` : `r${idx}`}>{why.panel ?? card}</CardBreath>
     </PhaseShell>
   );
 }

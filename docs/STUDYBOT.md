@@ -140,6 +140,7 @@ npm run build:studybot
 | `teach` | a teach card — **shows the answer**, which is what teaching is | with `shown` |
 | `question` | a card waiting for an answer | yes |
 | `feedback` | the card after an answer (`continue`) | yes |
+| `why` | after a missed answer, the lesson's "why" note (`got-it`); once per lesson per session | null |
 | `done` | a lesson's or a review's end screen | null |
 | `review` | the review runner between cards | null |
 | `tutor` | the tutor chat | null |

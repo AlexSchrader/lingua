@@ -2,7 +2,7 @@ import { useMemo, useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { ArrowLeft, AlertTriangle, RotateCcw, FlaskConical, Play, Sparkles, Eye } from "lucide-react";
 import { useStore } from "../store/useStore.js";
-import { UNITS, LANGUAGES, isLive } from "../data/index.js";
+import { UNITS, LANGUAGES, isLive, getLesson } from "../data/index.js";
 import { enterPreview, buildPreviewState } from "../store/preview.js";
 import { PERSIST_VERSION } from "../store/migrate.js";
 import { devDiagnostics, sandboxRoute, cardPreviewRoute, PREVIEW_STATES, PREVIEW_LABEL, reviewSandboxRoute, fixupSandboxRoute, microSandboxRoute, devLanguages, defaultDevLang } from "../store/dev.js";
@@ -75,9 +75,14 @@ function Stat({ label, value, warn }) {
 // Hidden playtest panel — visible only when Dev Mode is unlocked. Reads from
 // UNITS data (no hardcoded unit names): launches any lesson directly (bypassing
 // ladder/unlock gating) in a fully isolated sandbox run. See src/store/dev.js.
+const NO_WHY = {};
+
 export default function DevPanel() {
   const navigate = useNavigate();
   const devMode = useStore((s) => s.devMode);
+  // Select the raw object and default OUTSIDE the selector: `?? {}` inside it
+  // returns a new object every render, which loops useSyncExternalStore.
+  const whyShown = useStore((s) => s.stats?.whyShown) ?? NO_WHY;
   const resetAll = useStore((s) => s.resetAll);
   const replayOnboarding = useStore((s) => s.replayOnboarding);
   const devLearnItems = useStore((s) => s.devLearnItems);
@@ -342,6 +347,27 @@ export default function DevPanel() {
             ))}
           </div>
         </div>
+      </Section>
+
+      {/* How often each lesson's "why" note was shown to THIS learner
+          (once per lesson per session, after a miss). Every learner's counts are in
+          their cloud row; docs/WHY-NOTES.md has the query that adds them up. */}
+      <Section title="Why notes shown, by lesson">
+        {Object.keys(whyShown).length === 0 ? (
+          <div style={{ fontSize: 13, color: C.inkSoft }}>None yet — a note shows after a missed answer in a lesson that has one.</div>
+        ) : (
+          <div data-testid="why-shown" style={{ display: "flex", flexDirection: "column", gap: 4, fontSize: 13 }}>
+            {Object.entries(whyShown)
+              .sort((a, b) => b[1] - a[1])
+              .slice(0, 15)
+              .map(([id, n]) => (
+                <div key={id} style={{ display: "flex", justifyContent: "space-between", gap: 8 }}>
+                  <span>{id} · {getLesson(id)?.title ?? "?"}</span>
+                  <span style={{ fontWeight: 700 }}>{n}×</span>
+                </div>
+              ))}
+          </div>
+        )}
       </Section>
 
       <Section title="Preview flows">

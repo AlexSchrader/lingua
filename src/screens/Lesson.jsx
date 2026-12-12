@@ -8,6 +8,7 @@ import BuildCard from "../components/games/BuildCard.jsx";
 import TraceCard from "../components/games/TraceCard.jsx";
 import SpeakCard from "../components/games/SpeakCard.jsx";
 import CardBreath from "../components/CardBreath.jsx";
+import { useWhyAfterMiss } from "../components/WhyNote.jsx";
 import Celebration from "../components/Celebration.jsx";
 import Mascot from "../components/Mascot.jsx";
 import { useStore } from "../store/useStore.js";
@@ -99,6 +100,8 @@ export default function Lesson() {
     rollDailyGoal: useStore((s) => s.rollDailyGoal),
   };
   const { graduateItem, completeLesson, rollDailyGoal } = runnerWriters(sandbox, realWriters);
+  // After a missed answer, the lesson's "why" note (once per lesson per run).
+  const why = useWhyAfterMiss({ track: !sandbox });
 
   const lesson = useMemo(
     () => getLesson(lessonId),
@@ -305,21 +308,34 @@ export default function Lesson() {
     const result = { pass: grade !== "again", clean: grade === "good" || grade === "easy" };
     tally.current.done += 1;
     if (result.pass) tally.current.right += 1;
-    const { state, graduated } = answerStep(learn, result);
-    // setLearn BEFORE graduateItem: graduateItem triggers a Zustand useSyncExternalStore
-    // notification that forces a synchronous React re-render. Queuing the learn-state
-    // update first ensures React picks up pos+1 in that sync render instead of pos.
-    setLearn(state);
-    if (graduated) graduateItem(graduated.id, graduated.grade);
+    const advance = () => {
+      const { state, graduated } = answerStep(learn, result);
+      // setLearn BEFORE graduateItem: graduateItem triggers a Zustand useSyncExternalStore
+      // notification that forces a synchronous React re-render. Queuing the learn-state
+      // update first ensures React picks up pos+1 in that sync render instead of pos.
+      setLearn(state);
+      if (graduated) graduateItem(graduated.id, graduated.grade);
+    };
+    // A miss shows the lesson's "why" note first; the card moves on after "Got it".
+    // cardKind (set below, in the same render, before any answer can call this)
+    // lets pickWhy skip stroke and speaking misses — not the rule.
+    if (why.intercept(item.id, grade, advance, cardKind)) return;
+    advance();
   };
 
   // --- current card ---
+  // Which card kind is on screen — onCheck reads it to skip non-rule misses.
+  let cardKind;
+  const liveKind = (kindKey) => {
+    assertLiveKind(kindKey);
+    cardKind = kindKey;
+  };
   const item = items[learnStep.id];
   const k = `l${learn.pos}`;
   let label;
   let card;
   if (learnStep.step === "teach") {
-    assertLiveKind("teach");
+    liveKind("teach");
     label = "Learn";
     card = <TeachCard item={item} onAdvance={advanceTeach} />;
   } else if (learnStep.step === "check1") {
@@ -339,7 +355,7 @@ export default function Lesson() {
     // "Can't hear it? Show it" escape turns this back into the old sighted card
     // for anyone muted, deaf, or somewhere noisy.
     const earable = hasAudio(item);
-    assertLiveKind(earable ? "listen:choice" : "choice");
+    liveKind(earable ? "listen:choice" : "choice");
     label = "Practice";
     card = <ChoiceCard item={item} allItems={items} onGraded={onCheck} audioFirst={earable} />;
   } else if (isGlyph(item) && learnStep.step !== "check1") {
@@ -352,7 +368,7 @@ export default function Lesson() {
       // by stroke. Nothing replaces this for a drawn script, which is exactly why
       // a drawn letter gets a FOURTH check rather than giving this slot away.
       // (Yōon digraphs have no single stroke entry, so they are not drawn.)
-      assertLiveKind("trace");
+      liveKind("trace");
       card = <TraceCard item={item} mode="guided" onGraded={onCheck} />;
     } else if (learnStep.step === "check3") {
       // TYPE WHAT YOU HEAR. Alex, 2026-09-16, looking at the card this replaces:
@@ -367,9 +383,9 @@ export default function Lesson() {
       // A1, so both scripts land where Alex asked. Falls back to produce only for
       // a letter with no clip, which the corpus currently has none of.
       const dictate = hasAudio(item);
-      assertLiveKind(dictate ? "listen:type" : "type:produce");
+      liveKind(dictate ? "listen:type" : "type:produce");
       card = dictate
-        ? <TypeCard item={item} listen onGraded={onCheck} />
+        ? <TypeCard item={item} listen onGraded={onCheck} onCantHear={why.skip} />
         : <TypeCard item={item} mode="produce" onGraded={onCheck} />;
     } else {
       // SAY IT — check2 on a typed letter, check4 on a drawn one. The rung the app
@@ -377,7 +393,7 @@ export default function Lesson() {
       // but only reachable from a rung-4 review, which no unit-1 learner has. It
       // plays the letter, arms the mic and grades leniently; no mic or no endpoint
       // degrades to an ungraded "say it" prompt rather than blocking the lesson.
-      assertLiveKind("speak");
+      liveKind("speak");
       // A LETTER IS NOW GRADED, if there is a measured key for it.
       //
       // This used to be `shadow` unconditionally: a transcriber cannot tell "ay"
@@ -412,17 +428,17 @@ export default function Lesson() {
   } else if (learnStep.step === "check3") {
     // SAY IT — a WORD's third check, from unit 2 on. (A letter's check3 is the
     // typing card, routed in the glyph branch above.)
-    assertLiveKind("speak");
+    liveKind("speak");
     label = "Practice";
     card = <SpeakCard item={item} onGraded={onCheck} />;
   } else if (isTraceable(item)) {
     // A traceable NON-glyph (kanji vocab) still recalls by writing.
-    assertLiveKind("trace");
+    liveKind("trace");
     label = "Practice";
     card = <TraceCard item={item} mode="guided" onGraded={onCheck} />;
   } else {
     const mode = recallMode(item);
-    assertLiveKind(`type:${mode}`);
+    liveKind(`type:${mode}`);
     label = "Practice";
     card = <TypeCard item={item} mode={mode} onGraded={onCheck} />;
   }
@@ -432,12 +448,12 @@ export default function Lesson() {
       title={`${sandbox ? "🧪 Dev · " : ""}${label} · card ${Math.min(learn.pos + 1, total)} of ${total}`}
       progress={progress}
       onClose={() => navigate(home)}
-      onBack={learn.pos > 0 ? back : undefined}
+      onBack={learn.pos > 0 && !why.panel ? back : undefined}
       report={sandbox ? undefined : { screen: "lesson", lessonId, itemId: item?.id, front: item?.front, cardTitle: label }}
     >
       {/* Keyed remount per card drives the entrance "breath" (fade + brief
           input guard) so carried taps don't bleed into the next card. */}
-      <CardBreath key={k}>{card}</CardBreath>
+      <CardBreath key={why.panel ? `${k}-why` : k}>{why.panel ?? card}</CardBreath>
     </PhaseShell>
   );
 }
