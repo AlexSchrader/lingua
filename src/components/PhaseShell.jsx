@@ -1,12 +1,21 @@
-import { ArrowLeft } from "lucide-react";
+import { useState } from "react";
+import { ArrowLeft, Flag } from "lucide-react";
 import { C, F } from "../theme.js";
+import { useStore } from "../store/useStore.js";
+import FeedbackSheet, { feedbackAvailable } from "./FeedbackSheet.jsx";
 
 // Reusable lesson-phase layout: a pinned top bar (title + progress), a scrolling
 // body, and a pinned footer for the primary action. Mirrors AppShell's column
 // model so lessons feel native on a phone.
 // onBack (optional): renders a "previous card" control — a visual step back to
 // recover from an accidental skip. Callers omit it where back isn't meaningful.
-export default function PhaseShell({ title, progress, onClose, onBack, children, footer, aside }) {
+// report (optional): what is on screen ({ lessonId, itemId, front, … }) — shows a
+// small flag that opens the feedback sheet with that card attached. Only for a
+// signed-in learner with access; never in a StudyBot or local-only build.
+export default function PhaseShell({ title, progress, onClose, onBack, children, footer, report, aside }) {
+  const auth = useStore((s) => s.auth);
+  const [reporting, setReporting] = useState(false);
+  const canReport = !!report && feedbackAvailable(auth);
   return (
     <div
       style={{
@@ -83,6 +92,28 @@ export default function PhaseShell({ title, progress, onClose, onBack, children,
           </div>
           {/* A quiet secondary action, right of the progress bar (e.g. "Ask why"). */}
           {aside}
+          {canReport && (
+            <button
+              onClick={() => setReporting(true)}
+              aria-label="Report a problem with this card"
+              title="Report a problem with this card"
+              style={{
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                minWidth: 44,
+                minHeight: 44,
+                margin: -6,
+                border: "none",
+                background: "transparent",
+                cursor: "pointer",
+                color: C.inkSoft,
+                padding: 0,
+              }}
+            >
+              <Flag size={18} />
+            </button>
+          )}
         </div>
         {title && (
           <div style={{ marginTop: 8, fontSize: 13, fontWeight: 600, color: C.inkSoft }}>{title}</div>
@@ -107,6 +138,15 @@ export default function PhaseShell({ title, progress, onClose, onBack, children,
           {children}
         </div>
       </main>
+
+      {reporting && (
+        <FeedbackSheet
+          context={report}
+          prompt="What's wrong with this card?"
+          placeholder="What went wrong? If it marked you wrong, what did you type?"
+          onClose={() => setReporting(false)}
+        />
+      )}
 
       {footer && (
         <footer

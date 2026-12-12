@@ -12,6 +12,7 @@ import Review from "./screens/Review.jsx";
 import Auth from "./screens/Auth.jsx";
 import Onboarding from "./screens/Onboarding.jsx";
 import SetPassword from "./screens/SetPassword.jsx";
+import InviteGate from "./screens/InviteGate.jsx";
 import Mascot from "./components/Mascot.jsx";
 import MilestoneToast from "./components/MilestoneToast.jsx";
 import SyncToast from "./components/SyncToast.jsx";
@@ -28,7 +29,18 @@ import { C, F, setActiveTheme, resolveTheme } from "./theme.js";
 // A StudyBot build (STUDYBOT, test only) swaps in the TEXT tutor: no voice SDK is
 // even loaded, and no ElevenLabs call can be made (the account behind the voices
 // is gone). In a normal build the ternary folds away and TutorText is not emitted.
-const Haruki = lazy(() => (STUDYBOT ? import("./screens/TutorText.jsx") : import("./screens/Haruki.jsx")));
+//
+// A normal build shows "Coming soon" on the companion tab (CompanionSoon.jsx) for
+// the same reason: with the voice account gone, the real chat could only ever end
+// in a connection error. Set VITE_COMPANION=1 to bring the chat back.
+const COMPANION_LIVE = import.meta.env.VITE_COMPANION === "1";
+const Haruki = lazy(() =>
+  STUDYBOT
+    ? import("./screens/TutorText.jsx")
+    : COMPANION_LIVE
+      ? import("./screens/Haruki.jsx")
+      : import("./screens/CompanionSoon.jsx")
+);
 
 // Whether cloud auth is even possible in this build. Read synchronously from env
 // (not store) so the gate decides without a flash: no Supabase keys → no gate,
@@ -119,6 +131,12 @@ export default function App() {
     if (!auth.ready) return <Splash />;
     if (auth.recovery) return <SetPassword />;
     if (!auth.user) return <Auth />;
+    // EARLY ACCESS (src/lib/access.js, supabase/early-access.sql). Signed in is not
+    // enough: the account needs an invite. "checking" waits one round trip on the
+    // splash; a learner this device has let in before skips even that. Until the SQL
+    // is run on the Supabase project, every account reads as "granted".
+    if (auth.access === "denied" || auth.access === "error") return <InviteGate />;
+    if (auth.access !== "granted") return <Splash />;
     // Wait out ONLY the first cloud pull before deciding onboarding, so a returning
     // user's synced `onboarded` lands before we'd flash the onboarding screen. Gate
     // on `initialSyncDone`, NOT on `status === "syncing"`: onboarding writes a synced

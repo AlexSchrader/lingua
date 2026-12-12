@@ -326,7 +326,7 @@ export default function Review() {
   }
 
   return (
-    <PhaseShell title={`${sandbox ? "🧪 Dev · " : ""}${fix ? "Fix-up" : "Review"} · ${idx + 1}/${reviewQueue.length}`} progress={progress} onClose={() => navigate(home)}>
+    <PhaseShell title={`${sandbox ? "🧪 Dev · " : ""}${fix ? "Fix-up" : "Review"} · ${idx + 1}/${reviewQueue.length}`} progress={progress} onClose={() => navigate(home)} report={sandbox ? undefined : { screen: fix ? "fix-up" : "review", itemId: item?.id, front: item?.front, cardTitle: step?.kind }}>
       {/* Offered, never imposed — and it appears ABOVE the card rather than as a
           modal, so it never blocks an answer the learner was mid-way through.
           Wording matters here: it names the room, not the learner. "You keep

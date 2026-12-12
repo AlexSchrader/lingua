@@ -9,7 +9,7 @@ import { matchesDevCode } from "./dev.js";
 import { earnedMilestones, milestoneCatalog } from "../data/milestones.js";
 import { CEFR_ORDER, cefrLevelReached, levelRank } from "./levels.js";
 import { persistKey } from "./preview.js";
-import { slimItems } from "./sync.js";
+import { slimItems, mergeItemProgress } from "./sync.js";
 
 // Seed every item with a fresh FSRS card attached as its srs. Card attachment
 // lives here (not in the data loader) per Brief 2.
@@ -17,6 +17,17 @@ function freshSeed() {
   const seed = seedItems();
   const out = {};
   for (const [id, it] of Object.entries(seed)) out[id] = { ...it, srs: newCard() };
+  return out;
+}
+
+// One item's progress laid back onto its fresh curriculum content. Shared by the two
+// rebuilds (reconstructItems on load, seedOnce on mount) so they cannot drift apart —
+// they did: both dropped `seeded`, the migration's mastery credit (migrate.js), which
+// slimItems writes and sync carries, so the credit was lost on the first reload.
+// `seeded` is set only when present, so an item without credit keeps its shape.
+function withProgress(fresh, p) {
+  const out = { ...fresh, rung: p.rung ?? 0, srs: p.srs ?? fresh.srs, passes: p.passes, passLog: p.passLog };
+  if (p.seeded != null) out.seeded = p.seeded;
   return out;
 }
 
@@ -33,7 +44,7 @@ export function reconstructItems(overlay = {}) {
   for (const [id, fresh] of Object.entries(seed)) {
     const p = overlay?.[id];
     out[id] = p
-      ? { ...fresh, rung: p.rung ?? 0, srs: p.srs ?? fresh.srs, passes: p.passes, passLog: p.passLog }
+      ? withProgress(fresh, p)
       : fresh;
   }
   return out;
@@ -355,12 +366,22 @@ export const useStore = create(
       // debounced upload (e.g. the one that fires the instant onboarding writes a
       // synced slice) also sets status "syncing", and gating onboarding on that
       // unmounts the flow mid-step. See App.jsx's onboarding gate.
-      auth: { configured: false, ready: false, user: null, status: "idle", error: null, recovery: false, initialSyncDone: false },
+      // `access` is the invite gate (src/lib/access.js): "unknown" until a user signs
+      // in, then "checking" → "granted" | "denied" | "error". `isAdmin` shows the
+      // early-access controls in Settings; the database is what enforces them.
+      auth: { configured: false, ready: false, user: null, status: "idle", error: null, recovery: false, initialSyncDone: false, access: "unknown", isAdmin: false, inviteError: null },
       signUp: async () => ({ error: "Auth isn't configured." }),
       signIn: async () => ({ error: "Auth isn't configured." }),
       requestPasswordReset: async () => ({ error: "Auth isn't configured." }),
       updatePassword: async () => ({ error: "Auth isn't configured." }),
       signOut: async () => {},
+      redeemInvite: async () => ({ error: "Auth isn't configured." }),
+      retryAccess: async () => {},
+      adminInvites: null,
+      // Feedback (src/lib/feedback.js). Real calls are wired by cloudSync when an
+      // account exists; the stub answers honestly instead of pretending to send.
+      sendFeedback: async () => ({ error: "Sign in to send feedback." }),
+      adminFeedback: null,
 
       // Onboarding profile (persisted + synced via the progress blob). `onboarded`
       // gates the flow. `languages` = the ordered list the learner has STARTED
@@ -497,16 +518,40 @@ export const useStore = create(
           const wiped = (Number(blob?.resetAt) || 0) > (Number(s.resetAt) || 0);
           const base = wiped ? freshSeed() : (Object.keys(s.items).length ? s.items : freshSeed());
           const items = { ...base };
-          // The cloud blob carries only the progress overlay ({ rung, srs }); apply
-          // it onto the content-bearing base rather than replacing the item, so the
-          // learner keeps the latest curriculum content. Backward-compatible with a
-          // legacy full-item blob (rung/srs are still read; extra fields ignored).
+          // The cloud blob carries the progress overlay slimItems writes — rung, srs,
+          // and the mastery evidence: passes, passLog, seeded. Apply it onto the
+          // content-bearing base rather than replacing the item, so the learner keeps
+          // the latest curriculum content.
+          //
+          // Mastery evidence used to be dropped here (only rung/srs were read). On a
+          // fresh device every bar read 0; on a device with its own history, the
+          // other device's passes were ignored — and either way the next upload
+          // overwrote the cloud's passes.
+          //
+          // Each item is MERGED, not overwritten (mergeItemProgress in sync.js): an
+          // older cloud copy can no longer lower a rung, a mastery bar or the review
+          // schedule this device already has. A wiped pull merges onto a fresh seed,
+          // so a deliberate reset still lands exactly as the other device made it.
           for (const [id, it] of Object.entries(blob.items ?? {})) {
-            if (items[id]) items[id] = { ...items[id], rung: it.rung ?? items[id].rung, srs: it.srs ?? items[id].srs };
+            const cur = items[id];
+            if (!cur) continue;
+            items[id] = mergeItemProgress(cur, it);
           }
           const next = { items, lastModified: Date.now(), resetAt: Number(blob?.resetAt) || s.resetAt || 0 };
           for (const k of ["languages", "streak", "stats", "daily", "devMode", "settings", "profile", "milestonesEarned"]) {
             if (blob[k] !== undefined) next[k] = blob[k];
+          }
+          // A pulled `daily` from an EARLIER day is not today's record. The app shell's
+          // rollover (seedOnce) runs once, on mount — usually before the sign-in pull
+          // lands — so without this a pull on the first open of a day brings back
+          // yesterday's "lesson done / reviews cleared", and today's reviews are skipped.
+          if (next.daily && next.daily.date !== todayISO()) {
+            next.daily = { date: todayISO(), reviewsCleared: false, lessonDone: false, clearedLangs: [] };
+          }
+          // A milestone earned on this device stays earned: union, never replace —
+          // unless this pull IS a reset, which clears them on purpose.
+          if (!wiped && Array.isArray(s.milestonesEarned) && Array.isArray(next.milestonesEarned)) {
+            next.milestonesEarned = [...new Set([...next.milestonesEarned, ...s.milestonesEarned])];
           }
           // `profile` is replaced wholesale, so a blob written by an older build
           // (or an un-updated tab on another device) carries no `languagesChosen`
@@ -538,7 +583,7 @@ export const useStore = create(
           for (const [id, fresh] of Object.entries(seed)) {
             const p = prev[id];
             items[id] = p
-              ? { ...fresh, rung: p.rung ?? 0, srs: p.srs ?? fresh.srs, passes: p.passes, passLog: p.passLog }
+              ? withProgress(fresh, p)
               : fresh;
           }
           let daily = s.daily;
