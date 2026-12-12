@@ -12,7 +12,7 @@ import FeedbackSheet, { feedbackAvailable } from "./FeedbackSheet.jsx";
 // report (optional): what is on screen ({ lessonId, itemId, front, … }) — shows a
 // small flag that opens the feedback sheet with that card attached. Only for a
 // signed-in learner with access; never in a StudyBot or local-only build.
-export default function PhaseShell({ title, progress, onClose, onBack, children, footer, report }) {
+export default function PhaseShell({ title, progress, onClose, onBack, children, footer, report, aside }) {
   const auth = useStore((s) => s.auth);
   const [reporting, setReporting] = useState(false);
   const canReport = !!report && feedbackAvailable(auth);
@@ -90,6 +90,8 @@ export default function PhaseShell({ title, progress, onClose, onBack, children,
               }}
             />
           </div>
+          {/* A quiet secondary action, right of the progress bar (e.g. "Ask why"). */}
+          {aside}
           {canReport && (
             <button
               onClick={() => setReporting(true)}
