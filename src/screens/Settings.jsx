@@ -9,6 +9,7 @@ import { PERSIST_VERSION } from "../store/migrate.js";
 import { triggersSupported, notificationsSupported, notificationPermission, requestReminderPermission, scheduleDailyReminder, cancelReminders } from "../lib/reminders.js";
 import { C, F } from "../theme.js";
 import { VERSION } from "../version.js";
+import EarlyAccessAdmin from "../components/EarlyAccessAdmin.jsx";
 
 function Section({ title, children }) {
   return (
@@ -230,6 +231,12 @@ export default function Settings() {
           <div style={{ fontSize: 13, color: C.inkSoft }}>Signed out.</div>
         )}
       </Section>
+
+      {auth?.isAdmin && (
+        <Section title="Early access">
+          <EarlyAccessAdmin />
+        </Section>
+      )}
 
       <Section title="Appearance">
         <div style={{ display: "flex", gap: 8 }}>

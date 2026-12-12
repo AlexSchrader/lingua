@@ -12,6 +12,7 @@ import Review from "./screens/Review.jsx";
 import Auth from "./screens/Auth.jsx";
 import Onboarding from "./screens/Onboarding.jsx";
 import SetPassword from "./screens/SetPassword.jsx";
+import InviteGate from "./screens/InviteGate.jsx";
 import Mascot from "./components/Mascot.jsx";
 import MilestoneToast from "./components/MilestoneToast.jsx";
 import SyncToast from "./components/SyncToast.jsx";
@@ -130,6 +131,12 @@ export default function App() {
     if (!auth.ready) return <Splash />;
     if (auth.recovery) return <SetPassword />;
     if (!auth.user) return <Auth />;
+    // EARLY ACCESS (src/lib/access.js, supabase/early-access.sql). Signed in is not
+    // enough: the account needs an invite. "checking" waits one round trip on the
+    // splash; a learner this device has let in before skips even that. Until the SQL
+    // is run on the Supabase project, every account reads as "granted".
+    if (auth.access === "denied" || auth.access === "error") return <InviteGate />;
+    if (auth.access !== "granted") return <Splash />;
     // Wait out ONLY the first cloud pull before deciding onboarding, so a returning
     // user's synced `onboarded` lands before we'd flash the onboarding screen. Gate
     // on `initialSyncDone`, NOT on `status === "syncing"`: onboarding writes a synced

@@ -1,17 +1,24 @@
 import { useState } from "react";
 import { useStore } from "../store/useStore.js";
+import { readPendingInvite, formatCode, CODE_LENGTH } from "../lib/access.js";
 import { C, F } from "../theme.js";
 
 // Username + email + password auth (no third-party sign-in). Three modes share
 // one screen: log in (username + password), sign up (all three), and forgot
 // (email → reset link). On success the auth-state listener takes over — the gate
 // in App.jsx swaps this screen for onboarding or the app.
+//
+// EARLY ACCESS: sign-up asks for an invite code (src/lib/access.js). Opened from an
+// invite link, the screen starts on sign-up with the code already filled in — the
+// person was sent a link, so "create an account" is what they came to do.
 export default function Auth() {
   const signIn = useStore((s) => s.signIn);
   const signUp = useStore((s) => s.signUp);
   const requestPasswordReset = useStore((s) => s.requestPasswordReset);
 
-  const [mode, setMode] = useState("login"); // "login" | "signup" | "forgot"
+  const [linkCode] = useState(() => readPendingInvite());
+  const [mode, setMode] = useState(linkCode ? "signup" : "login"); // "login" | "signup" | "forgot"
+  const [invite, setInvite] = useState(linkCode ? formatCode(linkCode) : "");
   const [username, setUsername] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -41,7 +48,7 @@ export default function Auth() {
     setBusy(true);
     let res;
     if (mode === "login") res = await signIn({ username, password });
-    else if (mode === "signup") res = await signUp({ username, email, password });
+    else if (mode === "signup") res = await signUp({ username, email, password, invite });
     else res = await requestPasswordReset(email);
     setBusy(false);
 
@@ -75,11 +82,26 @@ export default function Auth() {
           <img src="/mascot/lingua-wave.png" alt="" aria-hidden style={{ width: 96, height: "auto", margin: "0 auto 8px" }} />
           <div style={{ fontFamily: F.disp, fontSize: 24, fontWeight: 700 }}>{title}</div>
           <div style={{ fontSize: 13, color: C.inkSoft, marginTop: 4 }}>
-            {mode === "forgot" ? "We'll email you a link to set a new one." : "Lingua — pick up where you left off."}
+            {mode === "forgot"
+              ? "We'll email you a link to set a new one."
+              : mode === "signup"
+                ? "Lingua is invite-only for now — you'll need the code from your invite."
+                : "Lingua — pick up where you left off."}
           </div>
         </div>
 
         <form onSubmit={submit} style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+          {mode === "signup" && (
+            <Field
+              label="Invite code"
+              value={invite}
+              onChange={(v) => setInvite(formatCode(v).slice(0, CODE_LENGTH + 1))}
+              placeholder="ABCD-2345"
+              autoComplete="one-time-code"
+              autoCapitalize="characters"
+              autoFocus={!linkCode}
+            />
+          )}
           {mode !== "forgot" && (
             <Field
               label="Username"
@@ -87,7 +109,7 @@ export default function Auth() {
               onChange={setUsername}
               autoComplete="username"
               autoCapitalize="none"
-              autoFocus
+              autoFocus={mode === "login" || !!linkCode}
             />
           )}
           {(mode === "signup" || mode === "forgot") && (
