@@ -8,7 +8,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { useStore, reconstructItems } from "../../src/store/useStore.js";
-import { extractProgress, slimItems, mergeItemProgress } from "../../src/store/sync.js";
+import { extractProgress, slimItems, mergeItemProgress, cloudOnlyItems, withCloudOnly, itemsReviewedAfter } from "../../src/store/sync.js";
 import { eligibleKinds } from "../../src/store/cardRouting.js";
 
 useStore.getState().seedOnce();
@@ -172,6 +172,47 @@ test("mergeItemProgress: which copy's rung + schedule wins", () => {
   }
 });
 
-// `seeded` is progress too, but reconstructItems/seedOnce drop it on reload until
-// PR #130 (claude/keep-seeded-credit) merges. Turn this into a real assertion then.
-test.todo("a reload keeps `seeded` credit (needs PR #130)");
+// `seeded` is progress too. reconstructItems/seedOnce dropped it on reload until
+// PR #130 (merged 2026-12-12); this was a todo until then.
+test("a reload keeps `seeded` credit", () => {
+  const id = Object.keys(useStore.getState().items)[0];
+  const items = { ...useStore.getState().items, [id]: { ...useStore.getState().items[id], rung: 3, seeded: 6 } };
+  const back = reconstructItems(JSON.parse(JSON.stringify(slimItems(items))))[id];
+  assert.equal(back.seeded, 6);
+  assert.equal(back.rung, 3);
+});
+
+// --- the upload side (2026-12-14) ---------------------------------------------
+// Every upload is a conditional write after merging the cloud row in; the end-to-end
+// guards (stale phone, race between read and write, two first inserts, both kinds of
+// reset, push-back after a pull) are in tests/unit/cloud-sync-wiring.test.mjs, which
+// has the fake Supabase they need. These are the pure parts.
+
+test("an upload carries items this build has never heard of instead of deleting them", () => {
+  const deck = { a: {}, b: {} };
+  const cloud = { a: { rung: 1 }, z: { rung: 4 } };
+  assert.deepEqual(cloudOnlyItems(cloud, deck), { z: { rung: 4 } }, "only the unknown id");
+  const sent = withCloudOnly({ items: { a: { rung: 2 } }, stats: { x: 1 } }, cloudOnlyItems(cloud, deck));
+  assert.deepEqual(sent.items, { a: { rung: 2 }, z: { rung: 4 } });
+  assert.deepEqual(sent.stats, { x: 1 });
+});
+
+test("an item this build knows but has not touched is NOT carried — this device's merge decides it", () => {
+  // `b` is in the deck untouched (slimItems leaves it out of the blob). It must not be
+  // treated as unknown, or a stale cloud copy would ride past mergeItemProgress.
+  assert.deepEqual(cloudOnlyItems({ b: { rung: 5 } }, { a: {}, b: {} }), {});
+});
+
+test("this device's own copy always wins the key over a carried-through cloud item", () => {
+  const sent = withCloudOnly({ items: { a: { rung: 2 } } }, { a: { rung: 9 } });
+  assert.equal(sent.items.a.rung, 2);
+});
+
+test("a reset keeps only the cloud items reviewed AFTER it", () => {
+  const items = {
+    before: { rung: 5, srs: { last_review: "2026-01-01T00:00:00.000Z" } },
+    after: { rung: 2, srs: { last_review: "2026-03-01T00:00:00.000Z" } },
+    never: { rung: 1 },
+  };
+  assert.deepEqual(Object.keys(itemsReviewedAfter(items, Date.parse("2026-02-01"))), ["after"]);
+});

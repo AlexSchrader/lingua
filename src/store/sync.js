@@ -133,11 +133,54 @@ export async function attemptUpload(send) {
   try {
     const res = await send();
     const err = res?.error;
-    if (err) return { ok: false, error: describeError(err) };
-    return { ok: true, error: null };
+    if (err) return { ok: false, error: describeError(err), code: err?.code ?? null, data: null };
+    return { ok: true, error: null, code: null, data: res?.data ?? null };
   } catch (e) {
-    return { ok: false, error: describeError(e) };
+    return { ok: false, error: describeError(e), code: e?.code ?? null, data: null };
   }
+}
+
+// Postgres "unique violation": an insert found a row already there — another device
+// created this learner's row first. The upload re-reads it and merges instead.
+export const ROW_EXISTS = "23505";
+
+// --- an upload never lowers progress either -------------------------------
+//
+// The pull side merges (mergeItemProgress). Until 2026-12-14 the PUSH side still
+// wrote this device's whole blob, so a device that had not pulled lately could put
+// older rungs, schedules and mastery evidence back over another device's newer ones.
+// cloudSync.js now folds the cloud row in before every write and writes only if the
+// row has not changed since it was read. These are that path's pure parts.
+
+// Items the cloud carries that this device's deck does not have at all — units a
+// newer build shipped, on a device still running an older cached build. Without them
+// an old build's upload would delete that progress from the cloud; with them it is
+// carried through untouched. `deck` is this device's full item map (content items,
+// touched or not), so "missing" means "this build has never heard of it", never
+// "untouched here".
+export function cloudOnlyItems(cloudItems = {}, deck = {}) {
+  const out = {};
+  for (const id in cloudItems ?? {}) if (!(id in (deck ?? {}))) out[id] = cloudItems[id];
+  return out;
+}
+
+// Items whose last review is AFTER `t` — progress another device made after this
+// device's reset. A reset clears what came before it, never what came after: a reset
+// that sat unsent (offline, app closed) must not wipe days of later work from the other
+// device when it finally goes up. Compares the other device's review time with this
+// device's reset time — two device clocks, so a large skew between them blurs the line;
+// it cannot be closer than that without a server-stamped reset.
+export function itemsReviewedAfter(items = {}, t = 0) {
+  const out = {};
+  for (const id in items ?? {}) if (reviewedAt(items[id]?.srs) > t) out[id] = items[id];
+  return out;
+}
+
+// The blob that actually goes up: this device's progress plus the cloud-only items.
+// This device's own items always win the key — they were just merged with the cloud.
+export function withCloudOnly(blob, extras) {
+  if (!extras || Object.keys(extras).length === 0) return blob;
+  return { ...blob, items: { ...extras, ...(blob?.items ?? {}) } };
 }
 
 // A readable line for the badge and the toast — never "[object Object]".

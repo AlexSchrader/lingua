@@ -508,6 +508,28 @@ export const useStore = create(
       // added in a newer app version (absent from an older cloud blob) still
       // exist at rung 0 — a pull never makes a unit disappear. Cloud item ids no
       // longer in the curriculum are simply ignored.
+      // Fold another device's ITEM progress into this one before an upload (cloudSync
+      // uploadNow). Items only, each merged by mergeItemProgress, so nothing here can
+      // go down. Everything else — settings, profile, languages, daily — is this
+      // device's newer edit and stays as it is; milestones are unioned. Not a reset
+      // path: a newer reset from another device goes through hydrateFromCloud instead.
+      mergeCloudItems: (blob) => {
+        set((s) => {
+          const items = { ...s.items };
+          for (const [id, it] of Object.entries(blob?.items ?? {})) {
+            const cur = items[id];
+            if (!cur) continue;
+            items[id] = mergeItemProgress(cur, it);
+          }
+          const next = { items };
+          if (Array.isArray(blob?.milestonesEarned) && Array.isArray(s.milestonesEarned)) {
+            next.milestonesEarned = [...new Set([...s.milestonesEarned, ...blob.milestonesEarned])];
+          }
+          return next;
+        });
+        get().reconcileMilestones({ toast: false });
+      },
+
       hydrateFromCloud: (blob) => {
         set((s) => {
           // A blob carrying a RESET newer than anything local is a wipe, not an

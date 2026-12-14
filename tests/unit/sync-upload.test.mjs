@@ -8,27 +8,31 @@ import { attemptUpload, createUploadQueue } from "../../src/store/sync.js";
 const tick = () => new Promise((r) => setTimeout(r, 0));
 
 test("attemptUpload: success → ok", async () => {
-  assert.deepEqual(await attemptUpload(async () => ({ error: null })), { ok: true, error: null });
-  assert.deepEqual(await attemptUpload(async () => undefined), { ok: true, error: null });
+  assert.deepEqual(await attemptUpload(async () => ({ error: null })), { ok: true, error: null, code: null, data: null });
+  assert.deepEqual(await attemptUpload(async () => undefined), { ok: true, error: null, code: null, data: null });
+  // The server's reply rides along: a conditional write reads its rows to tell
+  // "landed" from "the row changed underneath".
+  const rows = [{ updated_at: "2026-12-14T10:00:00.123456+00:00" }];
+  assert.deepEqual(await attemptUpload(async () => ({ data: rows, error: null })), { ok: true, error: null, code: null, data: rows });
 });
 
 test("attemptUpload: a RETURNED error → not ok, with its message", async () => {
   const r = await attemptUpload(async () => ({ error: { message: "row-level security" } }));
-  assert.deepEqual(r, { ok: false, error: "row-level security" });
+  assert.deepEqual(r, { ok: false, error: "row-level security", code: null, data: null });
 });
 
 test("attemptUpload: a THROWN error (network down) → not ok, never rethrown", async () => {
   const r = await attemptUpload(async () => {
     throw new TypeError("Failed to fetch");
   });
-  assert.deepEqual(r, { ok: false, error: "Failed to fetch" });
+  assert.deepEqual(r, { ok: false, error: "Failed to fetch", code: null, data: null });
 });
 
 test("attemptUpload: a synchronous throw from send is caught too", async () => {
   const r = await attemptUpload(() => {
     throw new Error("boom");
   });
-  assert.deepEqual(r, { ok: false, error: "boom" });
+  assert.deepEqual(r, { ok: false, error: "boom", code: null, data: null });
 });
 
 test("queue: never runs two uploads at once", async () => {
@@ -101,6 +105,7 @@ test("attemptUpload: an error object with no message reads as text, not [object 
   const r = await attemptUpload(async () => ({ error: { code: "PGRST301" } }));
   assert.equal(r.ok, false);
   assert.equal(r.error, '{"code":"PGRST301"}');
+  assert.equal(r.code, "PGRST301", "the code is kept, so a unique violation can be told apart");
 });
 
 test("sameProgress: key order does not matter (Postgres jsonb reorders keys)", async () => {
