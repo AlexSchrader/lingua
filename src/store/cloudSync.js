@@ -8,7 +8,18 @@ import { isPreview } from "./preview.js";
 import { testAuthSeed } from "./testAuth.js";
 import { useStore } from "./useStore.js";
 import { PERSIST_VERSION, migrateState } from "./migrate.js";
-import { attemptUpload, chooseSource, createUploadQueue, extractProgress, hasMeaningfulProgress, sameProgress } from "./sync.js";
+import {
+  ROW_EXISTS,
+  attemptUpload,
+  chooseSource,
+  cloudOnlyItems,
+  createUploadQueue,
+  itemsReviewedAfter,
+  extractProgress,
+  hasMeaningfulProgress,
+  sameProgress,
+  withCloudOnly,
+} from "./sync.js";
 import { cleanContext, cleanMessage, sendErrorMessage } from "../lib/feedback.js";
 import {
   accessFromCheck,
@@ -79,7 +90,113 @@ async function fetchCloud(userId) {
     .maybeSingle();
   if (error) throw error;
   if (!data) return null;
-  return { updatedAt: Date.parse(data.updated_at), blob: data.data ?? {}, version: data.version ?? 1 };
+  // `stamp` is the row's updated_at exactly as the server sent it. An upload writes
+  // only "where updated_at is still <stamp>", so it is compared as the server's own
+  // string, never re-formatted from a parsed Date (which would drop microseconds).
+  return { updatedAt: Date.parse(data.updated_at), stamp: data.updated_at, blob: data.data ?? {}, version: data.version ?? 1 };
+}
+
+// --- the cloud row as this device last saw it -------------------------------
+// An upload must never put older item progress over newer progress from another
+// device (Alex lost real progress to exactly that). So every write is CONDITIONAL:
+// "update the row only if it is still the version I last folded in". If another
+// device wrote in between, the write changes nothing, the upload re-reads the row,
+// merges it in (mergeCloudItems) and tries again.
+//
+//   UNKNOWN — not read since sign-in, or a conditional write just missed: read first.
+//   NO_ROW  — read, and there is no row yet: the first write is an insert.
+//   string  — the row's updated_at after the last read this device FOLDED IN, or
+//             after its own last write. Only ever set from a row whose content is
+//             already merged here — that is what makes the conditional write safe.
+const UNKNOWN = undefined;
+const NO_ROW = null;
+let knownStamp = UNKNOWN;
+// Items the cloud holds that this build's deck does not (a newer build's units).
+// Carried through every upload so an older cached build never deletes them.
+let cloudExtras = {};
+// The blob exactly as the server holds it after this device's last write or read.
+// "Has another device changed the cloud?" is a comparison with THIS — not with
+// settledSerialized, which leaves out cloudExtras.
+let serverBlob = null;
+const MAX_WRITE_TRIES = 3;
+
+function fail(error) {
+  useStore.getState().setAuth({ status: "error", error });
+  useStore.getState().resolveSyncNotice(false, error);
+}
+
+// Merge a freshly read cloud row into this device. Returns false when the row is a
+// newer RESET from another device, which is applied instead (it is a wipe, not progress
+// to merge) — the caller then has nothing of its own left to send.
+function foldIn(cloud) {
+  if (!cloud) {
+    knownStamp = NO_ROW;
+    cloudExtras = {};
+    serverBlob = null;
+    return true;
+  }
+  let blob = cloud.blob ?? {};
+  if ((cloud.version ?? 1) < PERSIST_VERSION) blob = migrateState({ ...blob }, cloud.version);
+  cloudHasProgress = hasMeaningfulProgress(blob);
+  const st = useStore.getState();
+  const localReset = Number(st.resetAt) || 0;
+  const remoteReset = Number(blob.resetAt) || 0;
+  if (remoteReset > localReset) {
+    // Another device reset AFTER anything this one has heard of. Pushing this device's
+    // progress over it would undo the learner's own "Reset everything". Apply it.
+    applyCloud(blob, cloud);
+    return false;
+  }
+  // This device's own reset, which the row has not heard of (its receipt is older):
+  // whatever the row holds was written by a device that did not know about the reset —
+  // pre-reset progress, however recently it landed — and it is exactly what the reset
+  // was meant to clear. Nothing of it is merged or carried through.
+  //
+  // Decided by the RECEIPTS, never by comparing this device's clock with the server's
+  // stamp: a save from another device landing just after the tap (or a device clock a
+  // few seconds behind the server) used to merge the old rungs straight back, and the
+  // reset was silently undone on every device (stats-auditor, 2026-12-14). Once the
+  // row carries this reset's receipt, the two agree and later progress merges normally.
+  const resetHere = localReset > remoteReset;
+  // ...but only what came BEFORE the reset. Words the other device reviewed after the
+  // tap are its own new progress and are merged as usual — otherwise a reset that sat
+  // unsent for a week would wipe the week (truth-agent, 2026-12-14).
+  const theirs = resetHere ? { ...blob, items: itemsReviewedAfter(blob.items, localReset) } : blob;
+  const alreadyHere = serverBlob && sameProgress(cloud.blob, serverBlob);
+  const nothingAfterReset = resetHere && Object.keys(theirs.items ?? {}).length === 0;
+  if (!alreadyHere && !nothingAfterReset) {
+    applyingCloud = true;
+    try {
+      st.mergeCloudItems(resetHere ? { items: theirs.items } : theirs);
+    } finally {
+      applyingCloud = false;
+    }
+    lastSerialized = JSON.stringify(blobNow());
+  }
+  cloudExtras = cloudOnlyItems(theirs.items, useStore.getState().items);
+  knownStamp = cloud.stamp;
+  serverBlob = cloud.blob;
+  return true;
+}
+
+// One conditional write. Resolves to "ok", "moved" (another device wrote first —
+// re-read and retry) or "failed".
+async function writeRow(userId, send) {
+  // updated_at is sent as well, though the touch_updated_at trigger (supabase/schema.sql)
+  // overrides it with the server's clock on every update. Belt and braces: if that
+  // trigger were ever missing, the stamp would still move on each write, so the
+  // conditional write would still detect another device's save.
+  const row = { data: send, version: PERSIST_VERSION, updated_at: new Date().toISOString() };
+  const res =
+    knownStamp === NO_ROW
+      ? await attemptUpload(() => supabase.from("progress").insert({ user_id: userId, ...row }).select("updated_at"))
+      : await attemptUpload(() =>
+          supabase.from("progress").update(row).eq("user_id", userId).eq("updated_at", knownStamp).select("updated_at")
+        );
+  if (!res.ok) return res.code === ROW_EXISTS ? { result: "moved" } : { result: "failed", error: res.error };
+  const rows = Array.isArray(res.data) ? res.data : res.data ? [res.data] : [];
+  if (rows.length === 0) return { result: "moved" };
+  return { result: "ok", stamp: rows[0].updated_at };
 }
 
 async function uploadNow() {
@@ -92,6 +209,39 @@ async function uploadNow() {
   // early in preview so currentUser is never set - but an upload that overwrites a
   // real cloud save deserves a check at the point of the write, not only at setup.
   if (isPreview()) return;
+  const userId = currentUser.id;
+  const mySession = session;
+  for (let attempt = 0; attempt < MAX_WRITE_TRIES; attempt++) {
+    // Read and merge first whenever this device does not know the row's current
+    // version. The common case — one device, nothing changed elsewhere — skips the
+    // read: the conditional write below is itself the check, so a closing app still
+    // gets its last answers out in ONE request (flushPending).
+    if (knownStamp === UNKNOWN) {
+      let cloud;
+      try {
+        cloud = await withTimeout(fetchCloud(userId), DECIDE_TIMEOUT_MS);
+      } catch (e) {
+        if (session === mySession) fail(String(e?.message ?? e));
+        return;
+      }
+      if (session !== mySession) return;
+      if (!foldIn(cloud)) {
+        // A newer reset from another device was applied: this device now matches the
+        // server, so there is nothing to send (unless applyCloud queued a push-back).
+        useStore.getState().setAuth({ status: isSettled() ? "synced" : "syncing", error: null });
+        return;
+      }
+    }
+    const out = await writeOnce(userId, mySession);
+    if (out !== "moved") return;
+    knownStamp = UNKNOWN; // someone else wrote since: read, merge, try again
+  }
+  if (session === mySession) fail("another device kept saving at the same time — will retry");
+}
+
+// One attempt at sending this device's state. Returns "done" (sent, refused on purpose,
+// or failed — all reported) or "moved" (the row changed underneath; caller retries).
+async function writeOnce(userId, mySession) {
   const blob = blobNow();
   // SAFETY INTERLOCK: never overwrite a cloud that holds real progress with an
   // empty/torn local state. This path fires debounced on ANY store change — a
@@ -105,35 +255,41 @@ async function uploadNow() {
   // profile back down. One-shot by construction — the receipt must be NEWER than
   // the one this session started with, so only a live reset opens the gate.
   const resetAt = Number(blob?.resetAt) || 0;
-  const deliberate = resetAt > seenResetAt;
+  // Also deliberate: a reset the server has not received yet, even one made in an
+  // earlier session (offline, then the app was closed). Without this, reopening showed
+  // "synced" while the reset sat refused here, then went up unannounced with the next
+  // answer. A receipt the server already has is not newer than its own, so a stale
+  // receipt in a restored blob still opens nothing.
+  const deliberate = resetAt > seenResetAt || (serverBlob != null && resetAt > (Number(serverBlob.resetAt) || 0));
   if (!hasMeaningfulProgress(blob) && cloudHasProgress && !deliberate) {
     console.warn("[sync] refused to upload an empty profile over a cloud with real progress");
     settledSerialized = JSON.stringify(blob); // refused on purpose — a flush must not retry it
     useStore.getState().setAuth({ status: "synced", error: null });
     useStore.getState().resolveSyncNotice(false, "protected save");
-    return;
+    return "done";
   }
   const serialized = JSON.stringify(blob);
   lastSerialized = serialized;
   inFlightSerialized = serialized;
-  const userId = currentUser.id;
-  const mySession = session;
-  const { ok, error } = await attemptUpload(() =>
-    supabase.from("progress").upsert({
-      user_id: userId,
-      data: blob,
-      version: PERSIST_VERSION,
-      updated_at: new Date().toISOString(),
-    })
-  );
+  // A reset the server has not received yet clears everything — including the items
+  // this build cannot see, which would otherwise ride through it and come back on a
+  // newer build's next pull.
+  if (resetAt > (Number(serverBlob?.resetAt) || 0)) cloudExtras = {};
+  const send = withCloudOnly(blob, cloudExtras);
+  const w = await writeRow(userId, send);
   inFlightSerialized = null;
   // Signed out, or into another account, while this was in flight: the answer is
   // about a session that no longer exists. Touch nothing — not the badge, not the
   // settled mark, not the interlock state the next sign-in seeds for itself.
-  if (session !== mySession) return;
+  if (session !== mySession) return "done";
+  if (w.result === "moved") return "moved";
+  const ok = w.result === "ok";
+  const error = w.error;
   if (ok) {
+    knownStamp = w.stamp;
+    serverBlob = JSON.parse(JSON.stringify(send));
     settledSerialized = serialized;
-    cloudHasProgress = hasMeaningfulProgress(blob);
+    cloudHasProgress = hasMeaningfulProgress(send);
     seenResetAt = Math.max(seenResetAt, resetAt); // receipt spent
     // "Synced" — and "saved to your account" — only if nothing changed while this
     // was in flight. Otherwise the newest state (say, the lesson that just finished)
@@ -149,6 +305,7 @@ async function uploadNow() {
     useStore.getState().setAuth({ status: "error", error });
     useStore.getState().resolveSyncNotice(false, error);
   }
+  return "done";
 }
 
 const uploads = createUploadQueue(uploadNow);
@@ -243,6 +400,7 @@ async function onSignIn(u) {
   currentUser = u;
   session++;
   signInDecided = false;
+  forgetRow(); // a new sign-in reads its own row before it writes
   // Anything the device already carried is history as far as the upload guard is
   // concerned; only a reset performed from here on counts as live intent. Seeded HERE,
   // not in decideSource, so a reset done while a retried decision is pending still counts.
@@ -310,19 +468,33 @@ async function decideSource() {
     // server stamps the row after the change it carries, so the cloud always looks newer.
     if (cloud && sameProgress(cloud.blob, local.blob)) {
       settledSerialized = JSON.stringify(local.blob);
+      rememberRow(cloud);
       signInDecided = true;
       useStore.getState().setAuth({ status: "synced", error: null });
       return;
     }
-    const decision = chooseSource(local, cloud);
+    // A reset made here that the row has not received (receipt newer than the row's) is
+    // the learner's latest intent, whatever the timestamps say: push it — foldIn will
+    // not merge the row's pre-reset items. Pulling would merge them back over the reset.
+    const unsentReset = !!cloud && (Number(local.blob?.resetAt) || 0) > (Number(cloud.blob?.resetAt) || 0);
+    const decision = unsentReset ? "push" : chooseSource(local, cloud);
     if (decision === "pull" && cloud) {
       let blob = cloud.blob;
       if ((cloud.version ?? 1) < PERSIST_VERSION) blob = migrateState({ ...blob }, cloud.version);
-      applyCloud(blob);
-      signInDecided = true;
-      useStore.getState().setAuth({ status: "synced", error: null });
+      signInDecided = true; // before applyCloud: it may push the merged result back
+      applyCloud(blob, cloud);
+      // "Synced" only if the pull left nothing to send back (applyCloud queued it).
+      useStore.getState().setAuth({ status: isSettled() ? "synced" : "syncing", error: null });
     } else {
       signInDecided = true;
+      // This device is newer — but "newer" is a whole-blob timestamp, and the cloud
+      // may still hold items another device moved further. Merge them in first, so the
+      // push below carries both. A newer reset from another device is applied instead,
+      // and then there is nothing to push.
+      if (!foldIn(cloud)) {
+        useStore.getState().setAuth({ status: "synced", error: null });
+        return;
+      }
       // Push — also creates the row on first sign-in. Not awaited: the upload settles
       // the badge itself, and the onboarding gate (initialSyncDone) only needs to know
       // nothing is coming DOWN. Awaiting it would hold a new sign-in behind a previous
@@ -363,10 +535,24 @@ async function pullFromCloud() {
     // from another device. Do not pull it back — the server's timestamp is later than
     // the change it carries, so the time check below would call it "newer" and
     // overwrite anything made here since (an answer given mid-upload, then not sent).
-    if (settledSerialized && sameProgress(cloud.blob, JSON.parse(settledSerialized))) return true;
+    if (serverBlob && sameProgress(cloud.blob, serverBlob)) {
+      knownStamp = cloud.stamp;
+      return true;
+    }
     const localAt = Number(useStore.getState().lastModified) || 0;
     const cloudAt = Number(cloud.updatedAt) || 0;
-    if (cloudAt <= localAt) return true; // local is same-or-newer — nothing to pull
+    // Local is same-or-newer as a whole — but another device did write, so its item
+    // progress is merged in here (never down), and catchUp's retryUnsent then pushes
+    // the merged result. Before 2026-12-14 this case was skipped, and the push that
+    // followed put this device's older items over the other device's.
+    // Same branch when this device holds a reset the row has not received: the row is
+    // pre-reset progress however new its stamp, and pulling it would merge it back over
+    // the reset (foldIn refuses to).
+    const unsentReset = (Number(useStore.getState().resetAt) || 0) > (Number(cloud.blob?.resetAt) || 0);
+    if (cloudAt <= localAt || unsentReset) {
+      foldIn(cloud);
+      return true;
+    }
     // SAFETY INTERLOCK: never pull an empty cloud over a local that has real
     // progress, even when the cloud row is newer (an empty profile pushed from a
     // torn session carries a fresh timestamp). Protects this device from a remote
@@ -382,8 +568,8 @@ async function pullFromCloud() {
     }
     let blob = cloud.blob;
     if ((cloud.version ?? 1) < PERSIST_VERSION) blob = migrateState({ ...blob }, cloud.version);
-    applyCloud(blob);
-    useStore.getState().setAuth({ status: "synced", error: null });
+    applyCloud(blob, cloud);
+    useStore.getState().setAuth({ status: isSettled() ? "synced" : "syncing", error: null });
     return true;
   } catch {
     /* offline / transient — try again on the next focus */
@@ -409,7 +595,7 @@ async function catchUp() {
 // Put a cloud blob into the store without it echoing back as a local change.
 // try/finally: a throw inside hydrate must not leave applyingCloud stuck on, which
 // would silently stop every later change from syncing for the rest of the session.
-function applyCloud(blob) {
+function applyCloud(blob, cloud = null) {
   applyingCloud = true;
   try {
     useStore.getState().hydrateFromCloud(blob);
@@ -419,6 +605,34 @@ function applyCloud(blob) {
   lastSerialized = JSON.stringify(blobNow());
   settledSerialized = lastSerialized; // just pulled: this IS the server's copy
   cloudHasProgress = hasMeaningfulProgress(blob);
+  // A reset that arrived from another device is accounted for: it must not later count
+  // as this device's own live reset and hold the empty-profile guard open.
+  seenResetAt = Math.max(seenResetAt, Number(blob?.resetAt) || 0);
+  if (!cloud) return;
+  rememberRow(cloud);
+  // The pull MERGED, so this device can now hold more than the cloud does (an item it
+  // had further along). Send that back now, rather than leaving the cloud behind until
+  // this device's next answer — another device opened meanwhile would read the lower
+  // copy. Conditional on the row just read, like every write.
+  const merged = withCloudOnly(blobNow(), cloudExtras).items ?? {};
+  if (!sameProgress(merged, blob.items ?? {})) {
+    settledSerialized = null;
+    if (signInDecided) uploads.request();
+  }
+}
+
+// The row just read is now fully reflected on this device (identical, or applied):
+// later writes may be conditional on it.
+function rememberRow(cloud) {
+  knownStamp = cloud.stamp;
+  serverBlob = cloud.blob;
+  cloudExtras = cloudOnlyItems(cloud.blob?.items, useStore.getState().items);
+}
+
+function forgetRow() {
+  knownStamp = UNKNOWN;
+  serverBlob = null;
+  cloudExtras = {};
 }
 
 function onSignOut() {
@@ -427,6 +641,7 @@ function onSignOut() {
   clearTimeout(uploadTimer);
   signInDecided = false; // the next sign-in compares with its cloud before any flush
   settledSerialized = null;
+  forgetRow();
   cloudHasProgress = false; // re-seeded from the fetch on the next sign-in
   seenResetAt = 0; // re-seeded on the next sign-in, from that device's own receipt
   // Local progress stays as the offline cache; next sign-in re-syncs it. Reset
