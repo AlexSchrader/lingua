@@ -10,7 +10,7 @@
     "check:no-studybot": "node scripts/check-no-studybot.mjs",
     "preview": "vite preview",
     "test": "playwright test",
-    "test:unit": "node --test tests/unit/",
+    "test:unit": "node scripts/test-unit.mjs",
     "validate:content": "node scripts/validate-content.mjs",
     "lint:curriculum": "node scripts/lint-curriculum.mjs",
     "check:drills:no": "node scripts/check-drills.mjs",
